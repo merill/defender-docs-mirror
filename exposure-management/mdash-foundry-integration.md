@@ -127,10 +127,10 @@ The standard scan configuration requires three models. These models are also req
 | Model | Required |
 | --- | --- |
 | `gpt-5.4` | Yes |
-| `gpt-5.3-codex` | No |
+| `gpt-5.3-codex` | No (but recommended) |
 | `gpt-5.4-mini` | Yes |
 
-1. Verify that all three model deployments are available in your Microsoft Foundry resource.
+Verify that all three model deployments are available in your Microsoft Foundry resource.
 
 ### Automatic model fallback
 
@@ -159,7 +159,7 @@ To enable this configuration, deploy the following models:
 | gpt-5.4 | Yes |
 | gpt-5.4-mini | Yes |
 | MAI-Cyber-1.1-Flash | Yes |
-| gpt-5.3-codex | No |
+| gpt-5.3-codex | No (but recommended) |
 
 If you've already completed Step 1, you only need to deploy MAI-Cyber-1.1-Flash. The model must be provisioned using Azure CLI (see below). Deployment through the Microsoft Foundry portal isn't currently supported.
 
@@ -298,6 +298,23 @@ To create a content filter, follow these steps:
 Codename MDASH needs to access your Microsoft Foundry endpoint to validate credentials and run agentic scans. When your Foundry resource networking is set to **Selected networks and private endpoints**, all inbound traffic is blocked by default, including requests from codename MDASH. Without allowing the required IP addresses, validation of the Foundry resource during MDASH onboarding will fail. If your Foundry resource has public access set to **All networks**, no action is required and you can continue to the next step.
 
 To allow Codename MDASH to access your Microsoft Foundry resource, you should run script to configure access:
+
+### Check your current networking configuration
+
+1. Open the [Azure portal](https://portal.azure.com/) and select the **Microsoft Foundry resource used for MDASH**, not the project or model deployment.
+2. In the resource’s left navigation menu, expand **Resource Management** and select **Networking**.
+3. Select the **Firewalls and virtual networks** tab.
+4. Under **Allow access from**, check the selected option:
+
+- **All networks:**No IP allowlisting is required for this resource firewall. Continue to the next setup step.
+    - **Selected Networks and Private Endpoints:** Verify that the required MDASH IP addresses are allowed. If they are not, follow the prerequisites and run the script below to add them.
+    - **Disabled:** Public endpoint access is disabled. Adding IP firewall rules alone will not enable access. Confirm the supported connectivity configuration with your network/security team before proceeding.
+
+1. After configuring the required access, return to the MDASH onboarding flow in Defender and retry Foundry connection validation.
+
+Note
+
+Checking the configuration does not require changing or saving settings. Do not switch to **All networks** solely to resolve onboarding issues without your organization’s security approval.
 
 ### Run a script
 

@@ -283,6 +283,9 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | databahn\_alerts\_CL | [DataBahn](/en-us/azure/sentinel/data-connectors-reference#databahn) | No | No |
 | databahn\_audit\_logs\_CL | [DataBahn](/en-us/azure/sentinel/data-connectors-reference#databahn) | No | No |
 | databahn\_device\_inventory\_CL | [DataBahn](/en-us/azure/sentinel/data-connectors-reference#databahn) | No | No |
+| DatadogAuditLogs\_CL | [Datadog Logs (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#datadog-logs-via-codeless-connector-framework) | No | No |
+| DatadogLogs\_CL | [Datadog Logs (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#datadog-logs-via-codeless-connector-framework) | Yes | Yes |
+| DatadogSecurityLogs\_CL | [Datadog Logs (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#datadog-logs-via-codeless-connector-framework) | No | No |
 | DataminrPulse\_Alerts\_CL | [Dataminr Pulse Alerts Data Connector (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#dataminr-pulse-alerts-data-connector-using-azure-functions) | No | No |
 | [DataverseActivity](/en-us/azure/azure-monitor/reference/tables/DataverseActivity) | [Microsoft Dataverse](/en-us/azure/sentinel/data-connectors-reference#microsoft-dataverse) | Yes | Yes |
 | datawizaserveraccess\_CL | [Datawiza DAP](/en-us/azure/sentinel/data-connectors-reference#datawiza-dap) | No | No |
@@ -410,8 +413,6 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | ImpervaWAFCloud\_CL | [Imperva Cloud WAF (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#imperva-cloud-waf-using-azure-functions) | Yes | Yes |
 | InfobloxInsight\_CL | [Infoblox IQ for Threat Defense Insight Data Connector via REST API](/en-us/azure/sentinel/data-connectors-reference#infoblox-iq-for-threat-defense-insight-data-connector-via-rest-api) | No | No |
 | InfoSecAnalytics\_CL | [InfoSecGlobal Data Connector](/en-us/azure/sentinel/data-connectors-reference#infosecglobal-data-connector) | No | No |
-| IntegrationTable\_CL | [ESET Protect Platform (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#eset-protect-platform-using-azure-functions) | Yes | Yes |
-| IntegrationTableIncidents\_CL | [ESET Protect Platform (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#eset-protect-platform-using-azure-functions) | Yes | Yes |
 | iocsent\_CL | [Check Point Cyberint IOC Connector](/en-us/azure/sentinel/data-connectors-reference#check-point-cyberint-ioc-connector) | Yes | Yes |
 | Ipinfo\_Abuse\_CL | [IPinfo Abuse Data Connector](/en-us/azure/sentinel/data-connectors-reference#ipinfo-abuse-data-connector) | No | No |
 | Ipinfo\_ASN\_CL | [IPinfo ASN Data Connector](/en-us/azure/sentinel/data-connectors-reference#ipinfo-asn-data-connector) | No | No |
@@ -524,10 +525,10 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | [PowerAutomateActivity](/en-us/azure/azure-monitor/reference/tables/PowerAutomateActivity) | [Microsoft Power Automate](/en-us/azure/sentinel/data-connectors-reference#microsoft-power-automate) | Yes | Yes |
 | [PowerBIActivity](/en-us/azure/azure-monitor/reference/tables/PowerBIActivity) | [Microsoft PowerBI](/en-us/azure/sentinel/data-connectors-reference#microsoft-powerbi) | Yes | Yes |
 | [PowerPlatformAdminActivity](/en-us/azure/azure-monitor/reference/tables/PowerPlatformAdminActivity) | [Microsoft Power Platform Admin Activity](/en-us/azure/sentinel/data-connectors-reference#microsoft-power-platform-admin-activity) | Yes | Yes |
-| PQReadiness\_CL | [QCrypton PQC Scanner (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-scanner-via-codeless-connector-framework) | No | No |
+| PQReadiness\_CL | [QCrypton PQC Scanner (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-scanner-via-codeless-connector-framework)[QCrypton PQC Scanner Agent](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-scanner-agent) | No | No |
 | prancer\_CL | [Prancer Data Connector](/en-us/azure/sentinel/data-connectors-reference#prancer-data-connector) | No | No |
 | PrismaCloudCompute\_CL | [Palo Alto Prisma Cloud CWPP (using REST API)](/en-us/azure/sentinel/data-connectors-reference#palo-alto-prisma-cloud-cwpp-using-rest-api) | Yes | Yes |
-| PRODAFTUstaCompromisedCards\_CL | [PRODAFT USTA - Payment Card Fraud Intelligence (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#prodaft-usta---payment-card-fraud-intelligence-via-codeless-connector-framework) | Yes | Yes |
+| PRODAFTUstaCompromisedCards\_CL | [PRODAFT USTA - Payment Card Fraud Intelligence (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#prodaft-usta---payment-card-fraud-intelligence-via-codeless-connector-framework) | No | No |
 | PRODAFTUstaCompromisedCredentials\_CL | [PRODAFT USTA - Account Takeover Prevention (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#prodaft-usta---account-takeover-prevention-via-codeless-connector-framework) | Yes | Yes |
 | [ProjectActivity](/en-us/azure/azure-monitor/reference/tables/ProjectActivity) | [Microsoft Project](/en-us/azure/sentinel/data-connectors-reference#microsoft-project) | Yes | Yes |
 | ProofpointPODMailLog\_CL | [Proofpoint On Demand Email Security (via Codeless Connector Platform)](/en-us/azure/sentinel/data-connectors-reference#proofpoint-on-demand-email-security-via-codeless-connector-platform) | Yes | Yes |

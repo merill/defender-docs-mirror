@@ -70,6 +70,10 @@ For more information on what's new with other Microsoft Defender security produc
 - [What's new in Microsoft Defender for Identity](/en-us/defender-for-identity/whats-new)
 - [What's new in Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/release-notes)
 
+## December 2026
+
+- **Continue your investigation in Advanced Hunting**: Email investigations often start in Threat Explorer or Campaigns and then need the flexibility of Advanced Hunting for deeper analysis or data beyond email. Until now, that meant rebuilding filters, entities, and scope from scratch. Now, select **Continue in Advanced Hunting** to open Advanced Hunting with your investigation context already in the query. For more information, see [Threat Explorer and Real-time detections](threat-explorer-real-time-detections-about) and [Campaigns in Microsoft Defender for Office 365](campaigns).
+
 ## November 2026
 
 - **Hunt for synthetic media (deepfake) detection events**: The [SyntheticMediaDetectionEvents table](/en-us/defender-xdr/advanced-hunting-synthetic-media-detection-events) in Microsoft Defender XDR advanced hunting contains details about synthetic media (deepfake) detected in Microsoft Teams, helping security teams investigate potential impersonation, fraud, or social engineering.

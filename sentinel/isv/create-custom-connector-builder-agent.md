@@ -21,12 +21,12 @@ manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Build custom Microsoft Sentinel data connectors in minutes with the AI connector builder agent in Visual Studio Code. Reduce development time from weeks to hours.
+description: Build custom Microsoft Sentinel data connectors with the generally available connector builder agent in Visual Studio Code. Reduce initial creation time from weeks to minutes.
 ms.author: edbaynash
 author: EdB-MSFT
 ms.reviewer: krishsa
 ms.topic: how-to
-ms.date: 2026-03-27T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
 locale: en-us
@@ -53,7 +53,7 @@ platformId: 4e08d847-7e93-0957-76a8-d6dc1e62ec94
 
 # Build custom connectors with AI in Microsoft Sentinel | Microsoft Learn
 
-The Microsoft Sentinel connector builder agent builds data connectors in minutes using the AI‑assisted workflow in the Microsoft Sentinel extension for Visual Studio Code (VS Code) with GitHub Copilot. This low‑code experience guides developers and Independent Software Vendors (ISVs) end‑to‑end by autonomously generating schemas, deployment assets, connector UI, secure secret handling, and polling logic. Built‑in validation surfaces any polling issues early, so you can validate event logs before deploying and ingesting data.
+The Microsoft Sentinel connector builder agent is generally available and builds data connectors in minutes using the AI‑assisted workflow in the Microsoft Sentinel extension for Visual Studio Code (VS Code) with GitHub Copilot. This low‑code experience guides developers and Independent Software Vendors (ISVs) end‑to‑end by autonomously generating schemas, deployment assets, connector UI, secure secret handling, and polling logic. Built‑in validation surfaces any polling issues early, so you can validate event logs before deploying and ingesting data.
 
 The Sentinel connector builder agent helps you:
 
@@ -70,11 +70,14 @@ Before you begin, ensure that you meet the following requirements:
 - Access to Visual Studio Code with GitHub Copilot
 - The [Microsoft Sentinel VS Code extension](https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel) installed
 - Microsoft Sentinel [Contributor](../roles#built-in-azure-roles-for-microsoft-sentinel) role to create or modify Sentinel data connectors
-- [Claude Sonnet 4.5 or later](https://claude.ai/login)
+- Access to a supported GitHub Copilot model in VS Code
 
 ## Benefits of connectors with agentic experience
 
-The Sentinel connector builder agent can **reduce connector development time from weeks to hours** for many common scenarios. Tasks that previously required multiple tools, manual handoffs, and repeated validation cycles can now be completed inline, enabling faster iteration and quicker readiness for deployment.
+The Sentinel connector builder agent provides faster, more reliable end-to-end CCF connector authoring with broader AI model choice:
+
+- **Simplified workflow and reduced build time.** Reduce initial connector creation time from weeks to minutes with a guided flow from REST API documentation to production-ready CCF connectors. The agent automatically generates table schemas, data collection rules (DCRs), and polling configurations, with built-in schema validation, live API and polling testing, and one-click deployment directly to your Microsoft Sentinel workspace.
+- **Greater model choice and flexibility.** Choose from supported GitHub Copilot models in VS Code to match your speed, reasoning, and cost preferences. Expanded model support gives developers and ISVs more flexibility for faster, more accurate connector generation.
 
 | Area | Non-AI connector development process | VS Code extension with Connector Builder Agent |
 | --- | --- | --- |

@@ -5966,6 +5966,36 @@ Use the following parameters to configure your DataBahn Highway destination to p
 - **Alerts Stream Name**: &lt;variable value provided at install time&gt;
 - **Device Inventory Stream Name**: &lt;variable value provided at install time&gt;
 
+**Datadog Logs (via Codeless Connector Framework)**
+
+**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+
+The Datadog Logs data connector ingests [Datadog](https://www.datadoghq.com/) audit events, indexed logs, and security signals into Microsoft Sentinel through the [Datadog API](https://docs.datadoghq.com/api/latest/). The supported data types provide administrative activity, application and infrastructure telemetry, and Datadog Security Monitoring detections for investigation.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `DatadogAuditLogs_CL` | No | No |
+| `DatadogLogs_CL` | Yes | Yes |
+| `DatadogSecurityLogs_CL` | No | No |
+
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+
+**Prerequisites:**
+
+- **Datadog API access**: **Datadog API and Application keys** are required. The Application key must have permission to read the selected data type. Security Logs require the `security_monitoring_signals_read` scope. See the [Datadog API and Application Keys documentation](https://docs.datadoghq.com/account_management/api-app-keys/).
+
+**Setup Instructions:**
+
+**1. Connections**
+
+Configure and manage Datadog connections.
+
+Enter your Datadog API host (the region your account uses), without a scheme or trailing slash. Valid values: `api.datadoghq.com` (US1), `api.us3.datadoghq.com` (US3), `api.us5.datadoghq.com` (US5), `api.datadoghq.eu` (EU1), `api.ap1.datadoghq.com` (AP1), `api.ap2.datadoghq.com` (AP2), `api.ddog-gov.com` (US1-FED), `api.us2.ddog-gov.com` (US2-FED), `api.uk1.datadoghq.com` (UK1).
+
+- Data Connectors Grid (configure in portal)
+
 **Datalake2Sentinel**
 
 **Supported by:**[Orange Cyberdefense](https://www.orangecyberdefense.com/global/contact)
@@ -7130,53 +7160,6 @@ Ermes Browser Security Events
 Connect using OAuth2 credentials
 
 - **API URL (optional)**: (https://api.shield.ermessecurity.com)
-
-**ESET Protect Platform (using Azure Functions)**
-
-**Supported by:**[ESET Enterprise Integrations](https://www.eset.com/int/about/contact/)
-
-The ESET Protect Platform data connector enables users to inject detections data from [ESET Protect Platform](https://www.eset.com/int/business/protect-platform/) using the provided [Integration REST API](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ESET%20Protect%20Platform/Data%20Connectors). Integration REST API runs as scheduled Azure Function App.
-
-**Log Analytics table(s):**
-
-| Table | DCR support | Lake-only ingestion |
-| --- | --- | --- |
-| `IntegrationTable_CL` | Yes | Yes |
-| `IntegrationTableIncidents_CL` | Yes | Yes |
-
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
-
-**Prerequisites:**
-
-- **Microsoft.Web/sites permissions**: Read and write permissions to Azure Functions to create a Function App is required. For more information, see [Azure Functions](/en-us/azure/azure-functions/).
-- **Permission to register an application in Microsoft Entra ID**: Sufficient permissions to register an application with your Microsoft Entra tenant are required.
-- **Permission to assign a role to the registered application**: Permission to assign the Monitoring Metrics Publisher role to the registered application in Microsoft Entra ID is required.
-
-**Setup Instructions:**
-
-> 
-> **NOTE:** The ESET Protect Platform data connector uses Azure Functions to connect to the ESET Protect Platform via Eset Connect API to pull detections logs into Microsoft Sentinel. This process might result in additional data ingestion costs. See details on the [Azure Functions pricing page](https://azure.microsoft.com/pricing/details/functions/).
-
-> 
-> **NOTE:** The newest version of the ESET PROTECT Platform and Microsoft Sentinel integration pulls not only detections logs but also newly created incidents. If your integration was set up before 20.06.2025, please follow [these steps](https://help.eset.com/eset_connect/update_ms_sentinel_integration.html) to update it.
-
-**Step 1 - Create an API user**
-
-Use this [instruction](https://help.eset.com/eset_connect/create_api_user_account.html) to create an ESET Connect API User account with **Login and Password**.
-
-**Step 2 - Create a registered application**
-
-Create a Microsoft Entra ID registered application by following the steps in the [Register a new application instruction.](/en-us/entra/identity-platform/quickstart-register-app)
-
-**Step 3 - Deploy the ESET Protect Platform data connector using the Azure Resource Manager (ARM) template**
-
-1. Click the **Deploy to Azure** button below.
-
-    [aka.ms](https://aka.ms/sentinel-EsetProtectionPlatform-azuredeploy)
-2. Select the name of the **Log Analytics workspace associated with your Microsoft Sentinel. Select the same Resource Group** as the Resource Group of the Log Analytics workspace.
-3. Type the parameters of the registered application in Microsoft Entra ID: **Azure Client ID, Azure Client Secret, Azure Tenant ID, Object ID. You can find the Object ID** on Azure Portal by following this path Microsoft Entra ID -&gt; Manage (on the left-side menu) -&gt; Enterprise applications -&gt; Object ID column (the value next to your registered application name).
-4. Provide the ESET Connect API user account **Login and Password obtained in Step 1**.
-5. Select one or more ESET products (ESET PROTECT, ESET Inspect, ESET Cloud Office Security) from which detections are retrieved.
 
 **Exchange Security Insights On-Premises Collector (Azure Monitor)**
 
@@ -8671,6 +8654,14 @@ The Google Cloud Platform (GCP) Security Command Center is a comprehensive secur
 | `{{graphQueriesTableName}}` | No | No |
 
 **Data collection rule support:** Not currently supported
+
+**Setup Instructions:**
+
+1. Set up your GCP environment You must have the following GCP resources defined and configured: topic, subscription for the topic, workload identity pool, workload identity provider and service account with permissions to get and consume from subscription. Terraform provides API for the IAM that creates the resources. [Link to Terraform scripts](https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation).
+
+- **Tenant ID: A unique identifier that is used as an input in the Terraform configuration within a GCP environment.**: &lt;variable value provided at install time&gt;
+
+1. Connect new collectors To enable GCP SCC for Microsoft Sentinel, click the Add new collector button, fill the required information in the context pane and click on Connect.
 
 **Google Threat Intelligence Relevance System Alerts**
 
@@ -15892,9 +15883,9 @@ The PRODAFT USTA Payment Card Fraud Intelligence data connector ingests compromi
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `PRODAFTUstaCompromisedCards_CL` | Yes | Yes |
+| `PRODAFTUstaCompromisedCards_CL` | No | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** Not currently supported
 
 **Prerequisites:**
 
@@ -16118,7 +16109,7 @@ The [QCrypton PQC Scanner](https://www.qcrypton.com/) data connector provides th
 
 **Prerequisites:**
 
-- **QCrypton API Key**: A QCrypton PQC Scanner API key is required. Obtain one from the [QCrypton Portal](https://portal.qcrypton.com).
+- **QCrypton API Key**: A QCrypton PQC Scanner API key is required. Obtain one from the [QCrypton Portal](https://www.qcrypton.com).
 
 **Setup Instructions:**
 
@@ -16126,8 +16117,40 @@ The [QCrypton PQC Scanner](https://www.qcrypton.com/) data connector provides th
 
 This connector polls the QCrypton PQC Scanner API to retrieve post-quantum cryptography readiness findings and ingest them into the **PQReadiness\_CL** table in your Log Analytics workspace.
 
-1. API Key Obtain your QCrypton API key from the [QCrypton Portal](https://portal.qcrypton.com). Navigate to **Settings &gt; API Keys** and generate a key with read access to scan findings.
+1. API Key Obtain your QCrypton API key from the [QCrypton Portal](https://www.qcrypton.com). Navigate to **Settings &gt; API Keys** and generate a key with read access to scan findings.
 2. API Server URL Enter the base URL of your QCrypton API server. The default is `https://api.qcrypton.com`. If you use a dedicated or regional instance, enter the URL provided by QCrypton.
+
+- **QCrypton API Key**: (Enter your QCrypton API key)
+- **QCrypton API Server URL**: (https://api.qcrypton.com)
+- Enable/Disable Connection
+
+**QCrypton PQC Scanner Agent**
+
+**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+
+The [QCrypton PQC Scanner Agent](https://www.qcrypton.com/) data connector ingests post-quantum cryptography readiness findings from internal network scans into Microsoft Sentinel through the QCrypton API. The Scanner Agent probes TLS posture on VNet-internal Azure endpoints and network appliances including F5 BIG-IP, Check Point, Palo Alto, Cisco ASA, and Fortinet FortiGate. Findings include quantum-vulnerable certificates, weak TLS configurations, classical key exchanges, and PQC readiness status.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `PQReadiness_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **QCrypton API Key**: A QCrypton PQC Scanner Agent API key is required. Obtain one from the [QCrypton Portal](https://www.qcrypton.com).
+
+**Setup Instructions:**
+
+**Connect QCrypton PQC Scanner Agent to Microsoft Sentinel**
+
+This connector polls the QCrypton PQC Scanner Agent API to retrieve post-quantum cryptography readiness findings from internal network scans and ingest them into the **PQReadiness\_CL** table in your Log Analytics workspace.
+
+1. Deploy the Scanner Agent Deploy the QCrypton PQC Scanner Agent as an Azure Container App in your VNet. Follow the [deployment guide](https://www.qcrypton.com/docs/scanner-agent) to configure appliance targets (F5 BIG-IP, Check Point, Palo Alto, Cisco, Fortinet) and Azure endpoint discovery.
+2. API Key Obtain your QCrypton API key from the [QCrypton Portal](https://www.qcrypton.com). Navigate to **Settings &gt; API Keys** and generate a key with read access to agent scan findings.
+3. API Server URL Enter the base URL of your QCrypton API server. The default is `https://api.qcrypton.com`. If you use a dedicated or regional instance, enter the URL provided by QCrypton.
 
 - **QCrypton API Key**: (Enter your QCrypton API key)
 - **QCrypton API Server URL**: (https://api.qcrypton.com)
@@ -18759,18 +18782,11 @@ The TheHive data connector provides the capability to ingest [TheHive](https://t
 
 **Setup Instructions:**
 
-**1. Configuration**
+**TheHive connections**
 
-Follow the instructions to configure the TheHive connector.
+Add independent TheHive connections. Select one or more connections to delete them.
 
-- **TheHive Base URL**: (TheHive instance base URL (e.g., `https://thehive.example.com`)) Get the API Key from your TheHive user profile settings. (or a dedicated user created for this purpose)
-- **Api Key**: (API key for TheHive API)
-
-**2. Connect**
-
-Enable the TheHive connector.
-
-- Enable/Disable Connection
+- Data Connectors Grid (configure in portal)
 
 **Theom**
 

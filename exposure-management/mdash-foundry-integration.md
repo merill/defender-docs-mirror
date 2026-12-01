@@ -113,62 +113,48 @@ From the Foundry project's **home** page, copy the values that the service needs
 
 Codename MDASH uses AI models deployed in Microsoft Foundry to perform agentic code security scans. Before running scans, deploy the required models in your Microsoft Foundry resource. You can also deploy GPT-5.3-Codex and the optional MAI Cyber (Preview) model. **GPT-5.3-Codex is no longer required.** If GPT-5.3-Codex isn't available, codename MDASH automatically uses GPT-5.4 instead. This fallback behavior is supported across all regions where codename MDASH is available.
 
-### Step 1: Deploy the standard models
-
-The standard scan configuration requires three models. These models are also required when using MAI Cyber (Preview).
-
-1. Sign in to [Microsoft Foundry](https://ai.azure.com) and open the project you created for codename MDASH.
-2. From the upper navigation menu, select **Build**.
-3. From the navigation menu, select **Models** or **Deployments**.
-4. Select the **Deployments** tab.
-5. Select **Deploy a base model**.
-6. Deploy each of the following models using the default settings or supported custom settings:
-
-| Model | Required |
-| --- | --- |
-| `gpt-5.4` | Yes |
-| `gpt-5.3-codex` | No (but recommended) |
-| `gpt-5.4-mini` | Yes |
-
-Verify that all three model deployments are available in your Microsoft Foundry resource.
-
-### Automatic model fallback
-
-Codename MDASH supports automatic model fallback when GPT-5.3-Codex isn't available in your Microsoft Foundry resource.
-
-**When GPT-5.3-Codex is available:** Codename MDASH uses GPT-5.3-Codex for its designated scanning tasks.
-
-**When GPT-5.3-Codex isn't available:** Codename MDASH automatically uses GPT-5.4 instead.
-
-**When GPT-5.4 isn't available:** The scan fails because GPT-5.4 is required.
-
-This fallback behavior applies across all supported regions and doesn't require additional configuration.
-
-Note
-
-Automatic fallback applies only when GPT-5.3-Codex isn't available. It doesn't apply to runtime failures or throttling. If a deployed model encounters these issues, the scan can fail.
-
-### Step 2: Deploy MAI Cyber (Preview), recommended
-
-**MAI Cyber (Preview) is the recommended scan configuration for codename MDASH.** To use the MAI Cyber Model, you must first [submit](https://forms.cloud.microsoft/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR13ffypyvwVJhqpm2XjyFblURUxFVkJHRlJUTFlQNlVFWElJTE45VTM1MS4u&amp;route=shorturl) a request and be approved. MAI Cyber is an optional model that can be used alongside the standard models to enhance agentic code security scanning.
-
-To enable this configuration, deploy the following models:
-
-| Model | Required |
-| --- | --- |
-| gpt-5.4 | Yes |
-| gpt-5.4-mini | Yes |
-| MAI-Cyber-1.1-Flash | Yes |
-| gpt-5.3-codex | No (but recommended) |
-
-If you've already completed Step 1, you only need to deploy MAI-Cyber-1.1-Flash. The model must be provisioned using Azure CLI (see below). Deployment through the Microsoft Foundry portal isn't currently supported.
-
 Note
 
 - **Deploy each model only once.** You don't need to deploy the standard models again when enabling MAI Cyber (Preview).
 - If GPT-5.3-Codex isn't available, codename MDASH automatically uses GPT-5.4 for the applicable scanning tasks.
 - MAI Cyber (Preview) is currently available only through the **Global Standard** deployment type. Before deploying the model, confirm that this deployment type meets your organization's data-processing and residency requirements.
 - MAI Cyber availability depends on the selected Microsoft Foundry region. For more information, see [Codename MDASH overview](ai-code-security-overview#cloud-and-region-support). Codename MDASH uses AI models deployed in Microsoft Foundry to perform agentic code security scans
+
+### Model deployment summary
+
+The following table summarizes the models required for each scan configuration.
+
+| Model | Standard | MAI Cyber (Preview), recommended |
+| --- | --- | --- |
+| `gpt-5.4` | Required | Required |
+| `gpt-5.3-codex` | No (but recommended) | No (but recommended) |
+| `gpt-5.4-mini` | Required | Required |
+| `MAI-Cyber-1.1-Flash` | Not required | Required |
+
+### Automatic model fallback
+
+Codename MDASH supports automatic model fallback when GPT-5.3-Codex isn't available in your Microsoft Foundry resource. This fallback behavior applies across all supported regions and doesn't require additional configuration. Automatic fallback applies only when GPT-5.3-Codex isn't available. It doesn't apply to runtime failures or throttling. If a deployed model encounters these issues, the scan can fail.
+
+- **When GPT-5.3-Codex is available:** Codename MDASH uses GPT-5.3-Codex for its designated scanning tasks.
+- **When GPT-5.3-Codex isn't available:** Codename MDASH automatically uses GPT-5.4 instead.
+- **When GPT-5.4 isn't available:** The scan fails because GPT-5.4 is required.
+
+### Step 1: Deploy the standard models
+
+1. Sign in to [Microsoft Foundry](https://ai.azure.com) and open the project you created for codename MDASH.
+2. From the upper navigation menu, select **Build**.
+3. From the navigation menu, select **Models** or **Deployments**.
+4. Select the **Deployments** tab.
+5. Select **Deploy a base model**.
+6. Deploy the required & recommended models using the default settings or supported custom settings.
+7. Verify that all three model deployments are available in your Microsoft Foundry resource.
+
+### Step 2: Deploy MAI Cyber (Preview), recommended
+
+**MAI Cyber (Preview) is the recommended scan configuration for codename MDASH.**
+
+1. To use the MAI Cyber Model, you must first [submit](https://forms.cloud.microsoft/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR13ffypyvwVJhqpm2XjyFblURUxFVkJHRlJUTFlQNlVFWElJTE45VTM1MS4u&amp;route=shorturl) a request and be approved. MAI Cyber is an optional model that can be used alongside the standard models to enhance agentic code security scanning.
+2. If you've already completed Step 1, you only need to deploy MAI-Cyber-1.1-Flash. The model must be provisioned using Azure CLI (see below). Deployment through the Microsoft Foundry portal isn't currently supported.
 
 #### Deploy MAI Cyber using Azure CLI
 
@@ -239,17 +225,6 @@ az cognitiveservices account deployment show \
   --name <FOUNDRY_RESOURCE_NAME> \
   --deployment-name mai-cyber-flash
 ```
-
-### Model deployment summary
-
-The following table summarizes the models required for each scan configuration.
-
-| Model | Standard | MAI Cyber (Preview), recommended |
-| --- | --- | --- |
-| `gpt-5.4` | Required | Required |
-| `gpt-5.3-codex` | Required | Required |
-| `gpt-5.4-mini` | Required | Required |
-| `MAI-Cyber-1.1-Flash` | Not required | Required |
 
 ## Configure the TPM rate limit
 

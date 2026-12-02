@@ -40,6 +40,12 @@ platformId: 2ac4c556-4117-2503-2baa-b37c8404c896
 
 # ServiceNow data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
 
+Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
+
+Important
+
+Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+
 To set up the ServiceNow CMDB integration, you need to provide the hostname of your ServiceNow instance and valid credentials. The connector supports both Basic Authentication and OAuth 2.0 as authentication options for read only access. Basic Authentication requires username and password to connect, and OAuth 2.0 is based on granting client credentials.
 
 Note

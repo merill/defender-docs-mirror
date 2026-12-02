@@ -40,6 +40,12 @@ platformId: 549e408d-d3f5-0d10-b3c2-b07382cc6f7a
 
 # Rapid7 data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
 
+Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
+
+Important
+
+Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+
 To set up the Rapid7 integration, you need the endpoint of your Rapid7 Platform API, such as “us.api.insight.rapid7.com”. The connector authenticates with API Key Auth using an Endpoint and API Key.
 
 ## Rapid7 configuration

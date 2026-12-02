@@ -59,6 +59,7 @@ This table includes supported releases for all supported platforms in the past s
 
 | OS | Build | Month released | Details | Learn more |
 | --- | --- | --- | --- | --- |
+| iOS | 1.1.83250101 | Nov 2026 | - Build: 1.1.83250101- Release: Nov 30, 2026 | Release details and updates |
 | Android | 1.0.9511.0102 | Nov 2026 | - Build: 1.0.9511.0102- Release: Nov 13, 2026 | Release details and updates |
 | iOS | 1.1.83150101 | Nov 2026 | - Build: 1.1.83150101- Release: Nov 18, 2026 | Release details and updates |
 | iOS | 1.1.82260102 | Nov 2026 | - Build: 1.1.82260102- Release: Nov 3, 2026 | Release details and updates |
@@ -1384,6 +1385,20 @@ See the full list of [Android UX improvements](android-new-ux).
 ## iOS releases
 
 For the latest UX improvements, see [iOS UX improvements](ios-new-ux).
+
+### iOS | Nov 2026 | Platform Version: 1.1.83250101
+
+#### Release details
+
+| Platform version | Release Date |
+| --- | --- |
+| 1.1.83250101 | Nov 30, 2026 |
+
+#### Enhancements and features
+
+| Feature Area | Update Summary |
+| --- | --- |
+| Bug fix | Fixed an issue where repeatedly tapping Third-Party Notices while loading could open multiple copies of the screen. |
 
 ### iOS | Nov 2026 | Platform Version: 1.1.83150101
 

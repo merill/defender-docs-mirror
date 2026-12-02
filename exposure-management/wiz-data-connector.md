@@ -40,6 +40,12 @@ platformId: 66d3e876-3c94-6644-17db-a42df03c995d
 
 # Wiz data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
 
+Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
+
+Important
+
+Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+
 To integrate with Wiz, you need to provide an authentication endpoint URL, and a valid Client ID and Client Secret generated using a Wiz service account.
 
 Note

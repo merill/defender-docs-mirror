@@ -13,9 +13,9 @@ ms.service: microsoft-defender-for-identity
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
 description: Learn the requirements and configuration steps to deploy the Defender for Identity sensor v3.x on eligible identity-role servers.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 ms.topic: how-to
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1015
 ms.reviewer: rlitinsky
 ai-usage: ai-assisted
 locale: en-us
@@ -91,7 +91,7 @@ Manual activation of Defender for Identity sensor v3.x on eligible AD FS, AD CS,
 
 Important
 
-If you deploy the Defender for Identity sensor v3.x only on AD FS, AD CS, or Microsoft Entra Connect servers, you must also install at least one v3.x sensor on a domain controller.
+When deploying v3.x sensors on AD FS, AD CS, or Microsoft Entra Connect servers that aren't domain controllers, also deploy at least one v3.x sensor on a domain controller in the same AD domain to synchronize Active Directory data.
 
 ### Licensing requirements
 

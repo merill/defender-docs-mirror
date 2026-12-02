@@ -38,6 +38,12 @@ platformId: 2145ae6c-5614-9c22-d3c9-9a1cb3b411bb
 
 # Tenable data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
 
+Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
+
+Important
+
+Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+
 To integrate with Tenable, you need Tenable Vulnerability Management API access and secret keys for authentication. To generate the secret keys, you must have Basic, Scan Operator, Standard, Scan Manager, or Administrator user roles in Tenable Vulnerability Management.
 
 ## Tenable configuration

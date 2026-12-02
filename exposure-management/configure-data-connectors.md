@@ -43,6 +43,12 @@ platformId: cfa2942d-ff72-5056-db84-4f7d68b2598b
 
 # Configure your data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
 
+Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
+
+Important
+
+Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+
 [Microsoft Security Exposure Management](microsoft-security-exposure-management) consolidates security posture data from all your digital assets, enabling you to map your attack surface and focus your security efforts on areas at greatest risk. Data from Microsoft Security products like Microsoft Defender for Endpoint, Microsoft Defender for Identity, Microsoft Defender for Cloud, Microsoft Entra ID, and others are automatically ingested and consolidated within Exposure Management. You can further enrich and extend this data by connecting to a range of external data sources.
 
 ## Prerequisites

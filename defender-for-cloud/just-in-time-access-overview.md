@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how just-in-time VM access in Microsoft Defender for Cloud reduces attack surface to lock down inbound management ports and allow access only when needed.
 ms.topic: how-to

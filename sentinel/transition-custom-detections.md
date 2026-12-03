@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Manually convert Microsoft Sentinel analytics rules to custom detections | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
 search.appverid: met150
 description: Learn how to manually convert Microsoft Sentinel analytics rules to Microsoft Defender custom detections and validate the replacement detections.
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-10-07T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance

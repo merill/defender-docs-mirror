@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Ingest Data to Microsoft Sentinel Data Lake | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/ingest-sample-data
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn how to populate the Microsoft Sentinel data lake with sample ISV telemetry using KQL jobs so you can query and test security signals immediately.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: smarapareddy
 ms.date: 2026-06-22T00:00:00.0000000Z
 ms.topic: how-to

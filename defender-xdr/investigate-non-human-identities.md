@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Non-human identities in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/investigate-non-human-identities
+author: anandd512
+ms.author: andeshpande
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about non-human identities in Microsoft Defender, including OAuth apps, service accounts, SaaS apps, identity types, and how to investigate them.
-ms.author: andeshpande
-author: anandd512
 ms.reviewer: maelgami
 ms.date: 2026-09-28T00:00:00.0000000Z
 ms.topic: concept-article

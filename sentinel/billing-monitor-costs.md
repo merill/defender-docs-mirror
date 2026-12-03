@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Manage and Monitor Costs for Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/billing-monitor-costs
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to manage and monitor costs and billing for Microsoft Sentinel by using cost analysis in the Azure portal and other methods.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: daniha
 ms.custom: subject-cost-optimization, msecd-doc-authoring-1016
 ms.topic: how-to
@@ -45,12 +44,12 @@ item_type: Content
 source_path: sentinel/billing-monitor-costs.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/1d9b4802-f23d-41f1-9e27-65deeceacb8d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/820483fb-3aa1-4b86-bc99-9a906a24f579
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 platformId: 37ae7173-e370-fa76-51ad-c5544e397b7d
 ---
 

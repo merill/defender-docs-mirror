@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create a Power BI report from Microsoft Sentinel data | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/powerbi
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to create a Power BI report from Microsoft Sentinel data by exporting a KQL query, building visualizations in Power BI Desktop, publishing to the Power BI service, and sharing the report in a Teams channel.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z

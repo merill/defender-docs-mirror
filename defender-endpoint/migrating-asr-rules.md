@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Migrating from non-Microsoft HIPS to attack surface reduction rules - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/migrating-asr-rules
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to map rules from a non-Microsoft Host Intrusion Prevention System (HIPS) solution to attack surface reduction rules in Microsoft Defender for Endpoint.
 ms.topic: upgrade-and-migration-article
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 audience: ITPro
-author: chrisda
-ms.author: chrisda
 ms.custom: asr, msecd-doc-authoring-1012
 ms.subservice: asr
 ms.collection:

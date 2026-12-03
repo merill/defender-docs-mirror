@@ -2,15 +2,14 @@
 layout: Conceptual
 title: What is Microsoft Defender for Business? - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-overview
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about Microsoft Defender for Business, which is a cybersecurity solution for small and medium sized businesses.
-author: chrisda
-ms.author: chrisda
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium

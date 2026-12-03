@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Microsoft Defender for Endpoint Cloud-delivered protection demonstration - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-cloud-delivered-protection
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: See how Cloud-delivered protection can automatically detect and delete malicious files.
 ms.service: defender-endpoint
-ms.author: lwainstein
-author: limwainstein
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.collection:

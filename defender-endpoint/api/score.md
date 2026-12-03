@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Score methods and properties - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/score
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Retrieves your organization's exposure score, device secure score, and exposure score by device group
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

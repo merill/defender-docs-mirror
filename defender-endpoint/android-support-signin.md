@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Troubleshoot Issues on Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-support-signin
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Resolve Defender for Endpoint on Android onboarding problems, including Permanent Protection errors on Xiaomi devices. Follow these steps to get devices protected.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

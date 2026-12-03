@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Guide to build and publish Microsoft Sentinel SIEM solutions | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-integration-guide
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article walks you through the entire lifecycle of how to build and publish solutions to Microsoft Sentinel.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: jesko
 ms.topic: concept-article
 ms.date: 2026-06-29T00:00:00.0000000Z

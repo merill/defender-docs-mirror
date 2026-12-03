@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Details and results of AIR in Defender for Office 365 Plan 2 - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/air-view-investigation-results
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: article
 ms.localizationpriority: medium
 ms.collection:

@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Microsoft Defender for Endpoint network protection for macOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/network-protection-macos
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to configure Microsoft Defender for Endpoint network protection on macOS devices to block malicious connections and enforce web protection policies.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2026-09-18T00:00:00.0000000Z
-author: paulinbar
-ms.author: painbar
 ms.reviewer: ericlaw
 ms.custom:
 - asr

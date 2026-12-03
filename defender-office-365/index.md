@@ -3,12 +3,13 @@ layout: Landing
 title: Microsoft Defender for Office 365 security documentation - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/
 summary: Learn about the robust security solutions in Defender for Office 365 to better protect your email and collaboration tools.
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about the robust security solutions in Defender for Office 365 to better protect your email and collaboration tools.
 services: office-365-security-compliance
 ms.service: defender-office-365
@@ -17,8 +18,6 @@ ms.collection:
 - m365-security
 - essentials-navigation
 ms.custom: intro-hub-or-landing
-author: chrisda
-ms.author: chrisda
 ms.date: 2024-01-19T00:00:00.0000000Z
 ms.localizationpriority: high
 locale: en-us

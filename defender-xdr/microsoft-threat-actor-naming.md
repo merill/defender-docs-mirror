@@ -2,18 +2,17 @@
 layout: Conceptual
 title: How Microsoft names threat actors - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming
+author: eavena
+ms.author: eravena
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how Microsoft names threat actors using a weather-based taxonomy. Find the full list of tracked actors with previous names and origin details.
 ms.service: defender-xdr
 ms.mktglfcycl: secure
 ms.sitesec: library
-author: eavena
-ms.author: eravena
 ms.reviewer: 
 ms.collection:
 - m365-security

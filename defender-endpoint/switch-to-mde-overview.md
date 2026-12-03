@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Migrate to Microsoft Defender for Endpoint from non-Microsoft endpoint protection - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/switch-to-mde-overview
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Move to Microsoft Defender for Endpoint, which includes Microsoft Defender Antivirus for your endpoint protection solution.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

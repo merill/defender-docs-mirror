@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Assign Security Roles and Permissions in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-roles-permissions
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Assign roles to your cybersecurity team. Learn about these roles and permissions in Defender for Business.
-author: chrisda
-ms.author: chrisda
 ms.topic: how-to
 ms.service: defender-business
 ms.localizationpriority: medium

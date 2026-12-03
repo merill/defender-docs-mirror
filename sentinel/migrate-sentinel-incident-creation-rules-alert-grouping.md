@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Migrate Microsoft Sentinel incident creation rules to alert grouping in Microsoft Defender | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/migrate-sentinel-incident-creation-rules-alert-grouping
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to migrate Microsoft Sentinel incident creation behavior to Microsoft Defender alert grouping rules during onboarding.
-ms.author: monaberdugo
-author: mberdugo
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -44,6 +43,12 @@ moniker_range_name:
 monikers: []
 item_type: Content
 source_path: sentinel/migrate-sentinel-incident-creation-rules-alert-grouping.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 platformId: 4f704602-97c3-06fc-8036-89eac910816b
 ---
 

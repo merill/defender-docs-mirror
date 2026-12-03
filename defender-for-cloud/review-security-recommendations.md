@@ -10,9 +10,8 @@ feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 zone_pivot_group_filename: defender-for-cloud/zone-pivots/zone-pivot-groups.json
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how to review security recommendations in Microsoft Defender for Cloud to improve the security posture of your environments.
 ms.topic: how-to

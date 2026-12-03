@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how to build Cloud Security Explorer queries in Microsoft Defender for Cloud to identify software vulnerabilities in virtual machines and container images.
 ms.topic: how-to

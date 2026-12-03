@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Define an access restriction policy for Standard-plan playbooks | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/define-playbook-access-restrictions
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
 description: This article shows how to define an access restriction policy for Microsoft Sentinel Standard-plan playbooks, so that they can support private endpoints.
 ms.topic: how-to
-ms.author: monaberdugo
-author: mberdugo
 ms.date: 2026-07-01T00:00:00.0000000Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016

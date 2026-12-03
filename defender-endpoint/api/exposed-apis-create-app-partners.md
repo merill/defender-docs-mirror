@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Partner access through Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-create-app-partners
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 ms.reviewer: 
 description: Learn how to design a web app to get programmatic access to  Microsoft Defender for Endpoint on behalf of your users.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.date: 2025-03-21T00:00:00.0000000Z
 ms.collection:

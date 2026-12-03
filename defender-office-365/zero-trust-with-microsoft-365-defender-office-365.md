@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Zero Trust with Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/zero-trust-with-microsoft-365-defender-office-365
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how Microsoft Defender for Office 365 supports Zero Trust principles for email and collaboration workloads, including threat protection capabilities and architecture considerations.
 ms.service: microsoft-365-zero-trust
-author: chrisda
-ms.author: chrisda
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

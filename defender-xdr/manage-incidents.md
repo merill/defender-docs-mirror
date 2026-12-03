@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Manage incidents in the Microsoft Defender portal (legacy) - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-incidents
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: yotam segev
 description: Discover how to assign, tag, and resolve incidents in Microsoft Defender. Improve your security operations with actionable insights and streamlined processes.
 ms.service: defender-xdr
 f1.keywords:
 - NOCSH
-ms.author: monaberdugo
-author: mberdugo
 ms.collection:
 - m365-security
 - usx-security

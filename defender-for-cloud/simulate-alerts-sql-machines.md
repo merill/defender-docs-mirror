@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Simulate alerts for SQL servers on machines to safely validate your Defender for Cloud detection and response workflows. Learn how to run and verify test alerts.
 ms.topic: how-to

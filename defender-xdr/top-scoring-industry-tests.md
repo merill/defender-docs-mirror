@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Top scoring in industry tests - Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/top-scoring-industry-tests
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: 
 description: View the latest scores and analysis of Microsoft Defender. It consistently achieves high scores in independent tests (AV-TEST, AV Comparatives, SE Labs, MITRE ATT&CK). View the latest scores and analysis.
 ms.service: defender-xdr
 ms.localizationpriority: high
-ms.author: guywild
-author: guywi-ms
 audience: ITPro
 ms.collection: -m365-security-compliance - tier3
 ms.topic: concept-article

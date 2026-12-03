@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how to improve AI alert triage in Microsoft Defender for Cloud by adding end-user and application context to Azure AI API calls.
 ms.topic: how-to

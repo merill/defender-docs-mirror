@@ -2,16 +2,15 @@
 layout: Conceptual
 title: How to configure quarantine permissions and policies - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/how-to-configure-quarantine-permissions-with-quarantine-policies
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: The steps to configure quarantine policies and permissions across different groups, including AdminOnlyPolicy, limited access, full access, and providing security admins and users with a simple way to manage false positive folders.
 ms.service: defender-office-365
-author: chrisda
-ms.author: chrisda
 ms.localizationpriority: medium
 ms.collection:
 - m365-guidance-templates

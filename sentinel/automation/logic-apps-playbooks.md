@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Azure Logic Apps for Microsoft Sentinel playbooks | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/logic-apps-playbooks
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
 description: Learn about Azure Logic Apps concepts and how they work with Microsoft Sentinel playbooks.
-ms.author: monaberdugo
-author: mberdugo
 ms.topic: concept-article
 ms.date: 2024-04-18T00:00:00.0000000Z
 ms.collection: usx-security

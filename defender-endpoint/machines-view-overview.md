@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Explore devices in the device inventory - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/machines-view-overview
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to view, customize, and manage devices in the Microsoft Defender for Endpoint device inventory.
 keywords: device inventory, explore devices, view devices, filter devices, device list, device management, device details
 ms.service: defender-endpoint
-ms.author: lwainstein
-author: limwainstein
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.collection:

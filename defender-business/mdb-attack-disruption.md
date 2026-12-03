@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Automatic Attack Disruption in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-attack-disruption
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Automatic attack disruption helps businesses limit ransomware damage. Learn how Defender for Business contains threats and gives your team time to respond.
-author: chrisda
-ms.author: chrisda
 ms.date: 2024-06-07T00:00:00.0000000Z
 ms.topic: article
 ms.service: defender-business

@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Overview of exclusions and indicators in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-exclusions-overview
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn when to use exclusions versus allow indicators in Microsoft Defender for Endpoint and Microsoft Defender Antivirus, and which alternatives to try before you create them.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
 ms.topic: how-to
-author: chrisda
-ms.author: chrisda
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.reviewer: joshbregman

@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Configure device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-configure
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Configure Microsoft Defender for Endpoint device control by using Microsoft Intune, the Microsoft Defender portal, custom OMA-URI profiles, or Group Policy.
-author: limwainstein
-ms.author: lwainstein
 ms.date: 2026-09-10T00:00:00.0000000Z
 ms.topic: how-to
 ms.service: defender-endpoint

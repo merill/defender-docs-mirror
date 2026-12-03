@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Devices in multitenant management - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-tenant-devices
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about multitenant device view in multitenant management of the Microsoft Defender XDR.
 ms.service: defender-xdr
-author: guywi-ms
-ms.author: guywild
 ms.collection:
 - m365-security
 - highpri

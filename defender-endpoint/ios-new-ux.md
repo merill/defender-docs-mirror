@@ -2,16 +2,15 @@
 layout: Conceptual
 title: User experiences in Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ios-new-ux
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about major user experience changes for versions of Microsoft Defender for Endpoint on iOS.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.reviewer: sunasing; denishdonga
 ms.localizationpriority: medium
 ms.date: 2026-07-22T00:00:00.0000000Z

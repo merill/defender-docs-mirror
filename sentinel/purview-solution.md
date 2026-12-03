@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Integrate Microsoft Sentinel and Microsoft Purview | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/purview-solution
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article describes how to use the Microsoft Sentinel data connector and solution for Microsoft Purview to enable data sensitivity insights, create rules to monitor when classifications have been detected, and get an overview about data found by Microsoft Purview, and where sensitive data resides in your organization.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z

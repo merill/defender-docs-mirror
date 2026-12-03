@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Anti-phishing protection - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-protection-about
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.assetid: 75af74b2-c7ea-4556-a912-8c48e07271d3

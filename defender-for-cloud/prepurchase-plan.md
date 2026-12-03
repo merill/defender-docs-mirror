@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Save on Microsoft Defender for Cloud by prepurchasing one-year Defender Cloud Units (DCUs). Learn how prepaid units are applied during the purchase term.
 ms.topic: how-to

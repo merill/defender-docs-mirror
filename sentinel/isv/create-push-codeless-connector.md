@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel CCF push connectors (preview) - Getting started guide | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/create-push-codeless-connector
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to create and deploy push-based codeless connectors for Microsoft Sentinel that sends data in real-time.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: krishsa
 ms.topic: how-to
 ms.date: 2026-01-28T00:00:00.0000000Z

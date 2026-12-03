@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Overview of next-generation protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/next-generation-protection
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of next-generation protection in Microsoft Defender for Endpoint. Reinforce the security perimeter of your network by using next-generation protection designed to catch all types of emerging threats.
 ms.service: defender-endpoint
 ms.localizationpriority: high
 ms.topic: concept-article
-author: paulinbar
-ms.author: painbar
 ms.reviewer: yongrhee
 ms.custom: nextgen
 ms.subservice: ngp

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Troubleshoot the Microsoft Sentinel solution for SAP applications agentless data connector | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-deploy-troubleshoot
+author: mberdugo
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: mapankra
 description: Learn how to troubleshoot specific issues that might occur in your Microsoft Sentinel solution for SAP applications agentless data connector deployment.
-ms.author: mapankra
-author: mberdugo
 ms.topic: troubleshooting
 ms.date: 2026-10-26T00:00:00.0000000Z
 ms.collection: usx-security

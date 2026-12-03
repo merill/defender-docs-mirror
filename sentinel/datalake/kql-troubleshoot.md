@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Troubleshoot KQL Queries for the Data Lake - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/kql-troubleshoot
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Troubleshoot KQL queries for the Microsoft Sentinel data lake.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: zeinam
 ms.topic: how-to
 ms.date: 2026-06-12T00:00:00.0000000Z
@@ -46,9 +45,11 @@ source_path: sentinel/datalake/kql-troubleshoot.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 platformId: b4ce3f55-6b02-87c2-770a-fc698d9c3e49
 ---
 

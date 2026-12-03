@@ -2,9 +2,8 @@
 layout: Conceptual
 title: Getting value from your data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/value-data-connectors
-author: DebLanger
-ms.author: dlanger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: exposure-management
 breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public

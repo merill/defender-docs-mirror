@@ -2,6 +2,8 @@
 layout: Conceptual
 title: AI-assisted custom graph authoring in Microsoft Sentinel (preview) - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/create-graphs-with-ai
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Use AI assistance in Visual Studio Code to create, modify, and query custom security graphs using Jupyter notebooks and GitHub Copilot.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: sourinpaul
 ms.topic: how-to
 ms.date: 2026-06-12T00:00:00.0000000Z

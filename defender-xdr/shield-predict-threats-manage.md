@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Manage predictive shielding in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats-manage
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Review predictive shielding details, enrich prediction data with Defender for Identity, track policy modifications with advanced hunting queries, and undo shielding actions in Microsoft Defender.
 ms.service: defender-xdr
-ms.author: monaberdugo
-author: mberdugo
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

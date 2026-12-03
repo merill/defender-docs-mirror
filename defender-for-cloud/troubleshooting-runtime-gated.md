@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Troubleshoot Gated Deployment in Kubernetes with this guide. Resolve onboarding, rule configuration, and exclusion issues to secure your container images.
 ms.date: 2025-10-29T00:00:00.0000000Z

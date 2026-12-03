@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Threat analytics for Microsoft Sentinel users (preview) | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/threat-analytics-sentinel
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about threat analytics and how Microsoft Sentinel users can access it in the Microsoft Defender portal.
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: prtanej
 ms.topic: concept-article
 ms.date: 2025-11-18T00:00:00.0000000Z
@@ -43,9 +42,11 @@ item_type: Content
 source_path: sentinel/threat-analytics-sentinel.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 platformId: a3104924-1b97-f1e3-7666-9e436677377c
 ---

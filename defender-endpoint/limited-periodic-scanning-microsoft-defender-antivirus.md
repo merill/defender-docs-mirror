@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Enable the limited periodic Microsoft Defender Antivirus scanning feature - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/limited-periodic-scanning-microsoft-defender-antivirus
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Enable limited periodic scanning on Windows 10 or Windows 11 so Microsoft Defender Antivirus can check for threats alongside another installed antivirus product. Includes important limitations for enterprise use.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
-author: chrisda
-ms.author: chrisda
 ms.custom: nextgen, msecd-doc-authoring-1016
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.reviewer: yongrhee

@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Visit the Microsoft Defender Portal - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-get-started
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Your security center in Defender for Business is the Microsoft Defender portal. Learn how to navigate the portal, and see your next steps.
-author: chrisda
-ms.author: chrisda
 ms.topic: get-started
 ms.service: defender-business
 ms.localizationpriority: medium

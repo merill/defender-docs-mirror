@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Security, Privacy, and Compliance - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-security-privacy-compliance
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Microsoft Defender for Business uses defense in depth and security hardening to protect your devices. Explore our security, privacy, and compliance commitments.
-author: chrisda
-ms.author: chrisda
 ms.topic: overview
 ms.service: defender-business
 ms.date: 2024-05-31T00:00:00.0000000Z

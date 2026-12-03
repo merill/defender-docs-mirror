@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Create dynamic rules for devices in asset rule management - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/configure-asset-rules
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Use asset rule management in Microsoft Defender for Endpoint to configure dynamic tagging for devices.
 ms.service: defender-xdr
-ms.author: guywild
-author: guywi-ms
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: User management for Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/manage-users-overview
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 description: Learn about the different options for user and user role management for Microsoft Defender for IoT.
 ms.date: 2022-11-13T00:00:00.0000000Z
 ms.topic: overview
@@ -39,12 +38,12 @@ item_type: Content
 source_path: defender-for-iot-azure/organizations/manage-users-overview.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
+- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
+- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
 - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
 platformId: 5958f543-b339-eab0-7d1f-1fa699576ab0
 ---
 

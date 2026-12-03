@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create Hunting Queries for Microsoft Sentinel Solutions | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-hunting-rules-creation
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article guides you through the process of creating and publishing hunting queries to Microsoft Sentinel solutions.
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: tbeerthuis
 ms.topic: how-to
 ms.date: 2026-06-25T00:00:00.0000000Z

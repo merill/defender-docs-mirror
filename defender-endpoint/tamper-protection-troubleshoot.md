@@ -4,18 +4,17 @@ title: Troubleshoot problems with tamper protection - Microsoft Defender for End
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-troubleshoot
 summary: >
   <p>Resolve common tamper protection problems on Windows and macOS and with the Preview feature on Linux. For an overview of protected settings, see <a href="tamper-protection-overview">Tamper protection overview</a>. For setup instructions, see <a href="tamper-protection-windows-configure">Configure tamper protection on Windows devices</a>, <a href="tamper-protection-macos-configure">Configure tamper protection for Microsoft Defender for Endpoint on macOS</a>, or <a href="tamper-protection-linux-audit-mode">Tamper protection in audit mode for Microsoft Defender for Endpoint on Linux</a>. For general questions, see <a href="tamper-protection-faq">Frequently asked questions about tamper protection</a>.</p>
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Resolve Microsoft Defender for Endpoint tamper protection problems on Windows and macOS and with the Preview feature on Linux.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: faq
-author: limwainstein
-ms.author: lwainstein
 ms.custom:
 - nextgen
 - msecd-doc-authoring-1016

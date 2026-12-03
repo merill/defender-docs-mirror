@@ -2,20 +2,19 @@
 layout: Conceptual
 title: Track your Microsoft Secure Score history and meet goals - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-history-metrics-trends
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Gain insights into activity that has affected your Microsoft Secure Score. Discover trends and set goals.
 ms.service: defender-xdr
 ms.mktglfcycl: deploy
 ms.localizationpriority: medium
 f1.keywords:
 - NOCSH
-ms.author: guywild
-author: guywi-ms
 audience: ITPro
 ms.collection:
 - m365-security

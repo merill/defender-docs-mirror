@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Schedule Microsoft Defender Antivirus protection updates - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-protection-update-schedule-microsoft-defender-antivirus
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Schedule the day, time, and interval for when protection updates should be downloaded.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2026-08-12T00:00:00.0000000Z
 ms.topic: how-to
-ms.author: sihamilt
-author: contributor-sh
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.reviewer: 
 ms.subservice: ngp

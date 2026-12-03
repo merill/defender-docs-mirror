@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Monitor ASR rule activity - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-monitor
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to monitor attack surface reduction (ASR) rule events using advanced hunting, the device timeline, and Windows Event Viewer in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar, yongrhee
 ms.custom: asr, msecd-doc-authoring-1016
 ms.topic: how-to

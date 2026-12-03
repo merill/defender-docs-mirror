@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Integrate your SIEM tools with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/configure-siem-defender
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Integrate supported SIEM tools with Microsoft Defender XDR by using REST APIs and connectors to pull incidents and stream event data.
 ms.service: defender-xdr
-ms.author: edbaynash
-author: EdB-MSFT
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

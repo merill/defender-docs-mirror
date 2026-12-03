@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Best practices for graph mapping in advanced hunting - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-graph-mapping-best-practices
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to prepare advanced hunting query results and map them to nodes and edges to build a readable, well-enriched graph in Microsoft Defender.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

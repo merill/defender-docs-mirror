@@ -2,6 +2,8 @@
 layout: Conceptual
 title: What is Microsoft Sentinel? | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about Microsoft Sentinel, an AI-first, cloud-native security information and event management (SIEM) and security platform that consolidates and analyzes security data at scale, empowers security operations teams with proactive, AI-enhanced defense capabilities, and provides unified tools for detecting, investigating, and responding to threats across hybrid and multicloud environments.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: efratka
 ms.topic: overview
 ms.date: 2025-09-14T00:00:00.0000000Z

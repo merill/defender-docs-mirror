@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Overview of Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-plan-1
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of Defender for Endpoint Plan 1. Learn about the features and capabilities included in this endpoint protection subscription.
-author: paulinbar
-ms.author: painbar
 ms.topic: overview
 ms.service: defender-endpoint
 ms.subservice: onboard

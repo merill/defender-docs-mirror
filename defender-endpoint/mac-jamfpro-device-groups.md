@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Set up device groups for Microsoft Defender for Endpoint in Jamf Pro - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-jamfpro-device-groups
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to create Jamf Pro computer groups to target Microsoft Defender for Endpoint profiles and policies to specific macOS devices.
 ms.service: defender-endpoint
-author: paulinbar
-ms.author: painbar
 ms.reviewer: joshbregman
 ms.localizationpriority: medium
 ms.collection:

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: The Advanced Security Information Model (ASIM) File Event normalization schema reference | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-file-event
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
 description: This article describes the Microsoft Sentinel File Event normalization schema.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.topic: reference
 ms.date: 2026-09-16T00:00:00.0000000Z
 locale: en-us

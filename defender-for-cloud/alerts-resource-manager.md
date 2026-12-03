@@ -11,7 +11,6 @@ uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: CESANU
 ms.author: cesanu
-manager: orspodek
 ms.service: defender-for-cloud
 description: Learn about the types of threats Microsoft Defender for Resource Manager detects in suspicious Azure resource management activity.
 ms.topic: overview

@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Client behavioral blocking - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/client-behavioral-blocking
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Client behavioral blocking is part of behavioral blocking and containment capabilities at Microsoft Defender for Endpoint
-author: limwainstein
-ms.author: lwainstein
 ms.reviewer: shwetaj
 ms.topic: concept-article
 ms.service: defender-endpoint

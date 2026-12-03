@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Transition from a Legacy On-premises Management Console to the Cloud - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/ot-deploy/transition-on-premises-management-console-to-cloud
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 description: Migrate from the legacy on-premises management console to the cloud-based Defender for IoT architecture. Learn the updated architecture approach, key retirement considerations, and planning guidance for the transition.
 ms.topic: how-to
 ms.date: 2026-06-12T00:00:00.0000000Z

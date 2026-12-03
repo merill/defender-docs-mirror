@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create ASIM parsers using AI agent skills in Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-create-parsers-ai-agent
+author: derricklee
+ms.author: derricklee
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
 description: Use GitHub Copilot or the Microsoft Sentinel VS Code extension skills to create, validate, deploy, and package ASIM parsers in Microsoft Sentinel so you can normalize security data faster.
-ms.author: derricklee
-author: derricklee
 ms.topic: how-to
 ms.date: 2026-11-26T00:00:00.0000000Z
 ai-usage: ai-assisted

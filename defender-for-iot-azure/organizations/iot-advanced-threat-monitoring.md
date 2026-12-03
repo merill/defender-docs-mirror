@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Investigate and detect threats for IoT devices - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/iot-advanced-threat-monitoring
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 description: This tutorial describes how to use the Microsoft Sentinel data connector and solution for Microsoft Defender for IoT to secure your entire  environment. Detect and respond to threats, including multistage attacks that may cross IT and OT boundaries.
 ms.topic: tutorial
 ms.date: 2022-09-18T00:00:00.0000000Z

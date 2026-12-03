@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel SIEM solution quality guidelines | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-siem-solution-quality-guidance
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn quality requirements and best practices to build, publish, and maintain Microsoft Sentinel SIEM solutions that deliver immediate customer value.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: 
 ms.topic: concept-article
 ms.date: 2026-06-02T00:00:00.0000000Z

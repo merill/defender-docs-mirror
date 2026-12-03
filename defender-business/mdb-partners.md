@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Resources for Microsoft Partners Working with Small and Medium-Sized Businesses - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-partners
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Download our new security guide or integrate your remote monitoring and management (RMM) tools and professional service automation (PSA) software.
-author: chrisda
-ms.author: chrisda
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Application card for Microsoft Sentinel MCP server - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-application-card
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn about the capabilities, intended uses, limitations, and responsible AI practices for Microsoft Sentinel's Model Context Protocol (MCP) server.
-author: poliveria
-ms.author: pauloliveria
 ms.revieweer: macasgra
 ms.topic: concept-article
 ms.custom:

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Provide managed security service provider (MSSP) access - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mssp-access
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to grant managed security service providers (MSSPs) delegated access to Microsoft Defender using role-based access control and Microsoft Entra ID Governance.
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.author: guywild
-author: guywi-ms
 ms.topic: how-to
 ms.collection:
 - m365-security

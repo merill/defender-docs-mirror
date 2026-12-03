@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Transition an existing Microsoft Sentinel deployment to ISOC | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-existing-sentinel-deployment
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to prepare an existing Microsoft Sentinel deployment for transition to Integrated Security Operations Center (ISOC) in Microsoft Defender.
-author: mberdugo
-ms.author: monaberdugo
 ms.localizationpriority: high
 ms.collection:
 - m365-security

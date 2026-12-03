@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Take action on advanced hunting results in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-take-action
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to take response actions on devices, identities, files, and emails directly from advanced hunting query results in Microsoft Defender XDR.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

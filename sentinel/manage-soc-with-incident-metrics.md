@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Manage your SOC Better with Incident Metrics in Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/manage-soc-with-incident-metrics
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Use information from the Microsoft Sentinel incident metrics screen and workbook to help you manage your Security Operations Center (SOC).
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: idpelleg
 ms.topic: how-to
 ms.custom: mvc, msecd-doc-authoring-1016

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Prioritize data connectors for Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/prioritize-data-connectors
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to plan and prioritize which data sources to use for your Microsoft Sentinel deployment.
-author: EdB-MSFT
 ms.topic: concept-article
 ms.date: 2023-06-29T00:00:00.0000000Z
-ms.author: edbaynash
 locale: en-us
 document_id: d315badf-fbaa-b130-2ea0-93aa7d77e6d0
 document_version_independent_id: 11f80fe5-d2e6-02ab-2af5-68b6f5599e0b

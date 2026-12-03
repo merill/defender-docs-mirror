@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Security Intelligence update troubleshooting from Microsoft Update source - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/security-intelligence-update-tshoot
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to troubleshoot security intelligence updates from your Microsoft Update source.
-author: limwainstein
-ms.author: lwainstein
 ms.date: 2025-05-08T00:00:00.0000000Z
 ms.topic: troubleshooting
 ms.service: defender-endpoint

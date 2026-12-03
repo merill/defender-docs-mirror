@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Application card for Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/application-card-copilot-defender
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about the capabilities, intended uses, limitations, and responsible AI practices for Microsoft Copilot in Microsoft Defender.
 ms.service: defender-xdr
 f1.keywords:
 - NOCSH
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: corinaf
 ms.localizationpriority: medium
 audience: ITPro

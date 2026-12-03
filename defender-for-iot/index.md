@@ -3,19 +3,18 @@ layout: Landing
 title: Microsoft Defender for IoT in the Defender portal (Preview) documentation - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/
 summary: Microsoft Defender for IoT in the Defender portal (Preview) provides visibility and threat protection for IoT/OT environments while reducing cyber risk through continuous vulnerability discovery, risk-based prioritization, and remediation.
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about Microsoft Defender for IoT in the Defender portal, and maximize the built-in security capabilities to protect devices, detect malicious activity, and remediate threats# Required; article description that is displayed in search results. < 160 chars.
 services: office-365-security-compliance
 ms.service: defender-for-iot
 ms.topic: landing-page
 ms.custom: intro-hub-or-landing
-author: limwainstein
-ms.author: lwainstein
 ms.date: 2024-06-23T00:00:00.0000000Z
 ms.localizationpriority: high
 locale: en-us

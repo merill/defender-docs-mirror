@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Implications - remove Microsoft Sentinel from workspace | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/offboard-implications
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about the impact of removing a Microsoft Sentinel instance from a Log Analytics workspace in the Azure or Defender portal.
-author: EdB-MSFT
 ms.topic: concept-article
 ms.date: 2025-02-06T00:00:00.0000000Z
-ms.author: edbaynash
 locale: en-us
 document_id: f2dd6a43-d85d-efc1-f5a5-09696b9d4039
 document_version_independent_id: d9b7b600-062d-784d-5636-6518b6b433e4

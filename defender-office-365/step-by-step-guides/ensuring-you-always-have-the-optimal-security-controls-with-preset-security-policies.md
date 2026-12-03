@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Set up the Standard or Strict preset security policies for Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/ensuring-you-always-have-the-optimal-security-controls-with-preset-security-policies
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Assign users to the Standard or Strict preset security policies in Microsoft Defender for Office 365. These recommended policies apply and maintain Microsoft's best-practice protection settings automatically.
 ms.service: defender-office-365
-author: chrisda
-ms.author: chrisda
 ms.localizationpriority: medium
 ms.collection:
 - m365-guidance-templates

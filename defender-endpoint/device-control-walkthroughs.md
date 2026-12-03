@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Device control walkthroughs - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-walkthroughs
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to work with device control in Defender for Endpoint.
-author: limwainstein
-ms.author: lwainstein
 ms.date: 2025-01-24T00:00:00.0000000Z
 ms.topic: overview
 ms.service: defender-endpoint

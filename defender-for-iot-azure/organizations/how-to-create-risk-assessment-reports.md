@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create risk assessment reports on an OT sensor - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/how-to-create-risk-assessment-reports
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 description: Gain insight into network risks detected by individual Defender for IoT OT sensors or an aggregate view of risks detected by all OT sensors.
 ms.date: 2026-07-03T00:00:00.0000000Z
 ms.topic: how-to

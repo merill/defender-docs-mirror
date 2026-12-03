@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Delete incidents in Microsoft Sentinel in the Azure portal | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/delete-incident
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Delete incidents in Microsoft Sentinel from the Azure portal or through the API, with guidance on when deletion is appropriate.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: idpelleg
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z
@@ -43,11 +42,13 @@ monikers: []
 item_type: Content
 source_path: sentinel/delete-incident.md
 cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
+- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 platformId: 8234ff7d-343d-84de-0fd9-7d455a215e54
 ---
 

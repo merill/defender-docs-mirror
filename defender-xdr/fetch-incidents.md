@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Fetch Microsoft Defender XDR incidents - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/fetch-incidents
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to fetch Microsoft Defender XDR incidents from a customer tenant
 ms.service: defender-xdr
-ms.author: edbaynash
-author: EdB-MSFT
 ms.localizationpriority: medium
 ms.collection:
 - m65-security-compliance

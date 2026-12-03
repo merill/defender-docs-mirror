@@ -3,6 +3,8 @@ layout: Landing
 title: Microsoft Defender for IoT documentation for organizations | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/
 summary: Microsoft Defender for IoT provides comprehensive threat detection for IoT/OT environments, with multiple deployment options that include cloud-connected, fully on-premises, or hybrid.
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -19,9 +21,7 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-manager: bagol
 description: Microsoft Defender for IoT provides comprehensive threat detection for IoT/OT environments, with multiple deployment options that include cloud-connected, fully on-premises, or hybrid.
-ms.author: lwainstein
 ms.topic: landing-page
 ms.collection: M365-security-compliance
 ms.date: 2022-07-10T00:00:00.0000000Z

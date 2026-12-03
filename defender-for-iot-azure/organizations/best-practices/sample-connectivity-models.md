@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Sample OT  network connectivity models - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/best-practices/sample-connectivity-models
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 description: This article describes sample connectivity methods for Microsoft Defender for IoT OT sensor connections.
 ms.date: 2022-11-08T00:00:00.0000000Z
 ms.topic: install-set-up-deploy

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Before you begin using the Microsoft Defender Experts Hunting service - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-prerequisites
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: 
 description: Review the prerequisites for Microsoft Defender Experts Hunting, including required licensing, onboarding, and setup steps before you begin using the service.
 ms.service: defender-experts-for-hunting
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

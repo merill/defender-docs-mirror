@@ -10,9 +10,8 @@ feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 zone_pivot_group_filename: defender-for-cloud/zone-pivots/zone-pivot-groups.json
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn about regulatory compliance in Microsoft Defender for Cloud, and how it helps ensure compliance with industry, regional, and global standards.
 ms.topic: concept-article

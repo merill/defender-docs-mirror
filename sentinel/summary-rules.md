@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Aggregate Microsoft Sentinel data with summary rules | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/summary-rules
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to aggregate large sets of Microsoft Sentinel data across log tiers with summary rules.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: how-to
 ms.date: 2026-11-10T00:00:00.0000000Z

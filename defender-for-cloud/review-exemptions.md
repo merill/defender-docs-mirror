@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Recommendation exemptions in Microsoft Defender for Cloud are easy to track. Learn how to review exempted resources, delete exemptions, and fix common errors.
 ms.topic: how-to

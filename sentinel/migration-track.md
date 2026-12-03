@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Track your Microsoft Sentinel Migration with a Workbook | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/migration-track
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to track your migration with a workbook, how to customize and manage the workbook, and how to use the workbook tabs for useful Microsoft Sentinel actions.
-author: EdB-MSFT
-ms.author: edbaynash
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z
 ms.collection: usx-security

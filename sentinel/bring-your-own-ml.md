@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Bring your own ML into Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/bring-your-own-ml
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article explains how to create and use your own machine learning algorithms for data analysis in Microsoft Sentinel.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: concept-article
 ms.date: 2021-11-09T00:00:00.0000000Z

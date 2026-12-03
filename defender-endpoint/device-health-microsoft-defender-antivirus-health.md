@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Device health Microsoft Defender Antivirus health report - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-health-microsoft-defender-antivirus-health
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Use the Microsoft Defender Antivirus report to track antivirus status and Microsoft Defender Antivirus engine, intelligence, and platform versions.
 ms.service: defender-endpoint
-ms.author: chrisda
-author: chrisda
 ms.localizationpriority: medium
 ms.date: 2025-04-08T00:00:00.0000000Z
 ms.collection:

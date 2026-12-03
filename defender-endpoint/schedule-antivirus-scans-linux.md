@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Schedule Microsoft Defender for Endpoint antivirus scans on Linux - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/schedule-antivirus-scans-linux
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to schedule Microsoft Defender for Endpoint antivirus scans on Linux using the Microsoft Defender portal, Microsoft Intune, managed JSON, or the command line.
 ms.service: defender-endpoint
 ms.mktglfocus: mdatp
-ms.author: painbar
-author: paulinbar
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.date: 2026-09-10T00:00:00.0000000Z

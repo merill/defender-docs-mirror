@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel Solution for SAP BTP overview | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-btp-solution-overview
+author: mberdugo
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: mapankra
 description: This article introduces the Microsoft Sentinel Solution for SAP BTP.
-ms.author: mapankra
-author: mberdugo
 ms.topic: concept-article
 ms.date: 2026-10-02T00:00:00.0000000Z
 ai-usage: ai-assisted

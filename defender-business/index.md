@@ -3,12 +3,13 @@ layout: Landing
 title: Microsoft Defender for Business documentation - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/
 summary: Simple, comprehensive endpoint security to help you protect your small or medium-sized business, so you can focus on what matters. Protect your computers, tablets, and phones with enterprise-grade security at an affordable price. Defender for Business is available as a standalone subscription or as part of Microsoft 365 Business Premium. See what's new at https://aka.ms/cybersecuritysmb.
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Defender for Business is a cybersecurity solution for small and medium-sized businesses to protect devices, such as computers, tablets, and phones. Protect devices with enterprise-grade security at an affordable price. Try or by Defender for Business today!
 ms.service: defender-business
 ms.topic: landing-page
@@ -20,8 +21,6 @@ ms.collection:
 - tier1
 - essentials-navigation
 ms.custom: intro-hub-or-landing
-author: chrisda
-ms.author: chrisda
 locale: en-us
 document_id: 172616aa-0b0c-dafd-1e55-71adef5e6e48
 document_version_independent_id: 172616aa-0b0c-dafd-1e55-71adef5e6e48

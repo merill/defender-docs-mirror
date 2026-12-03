@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Set Up Connectors for the Microsoft Sentinel Data Lake - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-connectors
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Set up connectors for the Microsoft Sentinel data lake and configure data retention across analytics and data lake tiers.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: sourinpaul
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z

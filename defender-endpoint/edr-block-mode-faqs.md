@@ -12,19 +12,18 @@ summary: >
   <li><a href="/defender-xdr">Microsoft Defender XDR</a></li>
 
   </ul>
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Find answers to frequently asked questions about endpoint detection and response (EDR) in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
 audience: ITPro
-author: paulinbar
-ms.author: painbar
 ms.reviewer: sugamar, kausd
 ms.custom:
 - asr

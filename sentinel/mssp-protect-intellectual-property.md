@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Protect Managed Security Service Provider (MSSPs) Intellectual Property in Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/mssp-protect-intellectual-property
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Protect Microsoft Sentinel intellectual property such as analytics rules, hunting queries, playbooks, and workbooks. Compare protection approaches for CSP and EA/PAYG customer purchasing models.
-author: EdB-MSFT
 ms.topic: how-to
 ms.date: 2026-06-15T00:00:00.0000000Z
-ms.author: edbaynash
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
 locale: en-us
@@ -42,13 +41,13 @@ monikers: []
 item_type: Content
 source_path: sentinel/mssp-protect-intellectual-property.md
 cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
 - https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d0989e16-62ed-4db0-8dd8-b1c704683638
 spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
 - https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/677796fe-69f7-4468-8f9b-540e903c4f4e
 platformId: 87454396-ec58-6b2d-5b55-a6018c82ee78
 ---
 

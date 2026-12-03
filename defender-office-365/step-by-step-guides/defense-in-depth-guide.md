@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Get Started with Defense In-Depth Configuration for Email Security - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/defense-in-depth-guide
+author: MSFTBen
+ms.author: benharri
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Step-by-step configuration guidance on how to get security value from Microsoft Defender for Office 365 when you have non-Microsoft email filtering.
 ms.service: defender-office-365
 f1.keywords:
 - NOCSH
-author: MSFTBen
-ms.author: benharri
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

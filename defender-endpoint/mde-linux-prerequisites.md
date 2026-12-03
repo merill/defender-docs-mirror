@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Prerequisites for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 ms.reviewer: gopkr,  megphapriya
 description: Describes the requirements needed to install and use Microsoft Defender for Endpoint on Linux.
 ms.service: defender-endpoint
-ms.author: sihamilt
-author: contributor-sh
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -124,12 +123,9 @@ For troubleshooting steps, see [Troubleshoot cloud connectivity issues for Micro
 
 Note
 
-**Microsoft Defender for Endpoint now extends support to Linux desktops (Public Preview).** All Linux distributions currently supported on servers are also supported on Linux desktops. Defender support is based on the underlying distribution and kernel version, irrespective of the desktop environment running on top of the distribution. Deployment packages, methods and security capabilities remain the same across both Linux servers and desktops.
+**Microsoft Defender for Endpoint now extends support to Linux desktops (GA) with Defender version** **101.26102.0001 and above**\*\*.\*\* All Linux distributions currently supported on servers are also supported on Linux desktops. Defender support is based on the underlying distribution and kernel version, irrespective of the desktop environment running on top of the distribution. Deployment packages, methods and security capabilities remain the same across both Linux servers and desktops.
 
-Microsoft Defender for Endpoint determines whether a Linux device should be classified as a Server or Workstation by evaluating multiple system and environment attributes in a predefined order. These signals include operating system metadata, distribution-specific product information, subscription and licensing details, system purpose declarations, cloud and vendor metadata, image SKUs, Ubuntu Pro contracts, VMware guest properties, installation records, and other distribution-specific attributes.
-
-> 
-> When the available signals do not conclusively identify a device as a Workstation, Microsoft Defender for Endpoint classifies the device as a Server by default. This behaviour is by design and ensures a deterministic classification when workstation-specific indicators are not present.
+Microsoft Defender for Endpoint determines whether a Linux device should be classified as a Server or Workstation by evaluating multiple system and environment attributes in a predefined order. These signals include operating system metadata, distribution-specific product information, subscription and licensing details, system purpose declarations, cloud and vendor metadata, image SKUs, Ubuntu Pro contracts, VMware guest properties, installation records, and other distribution-specific attributes. When the available signals do not conclusively identify a device as a Workstation, Microsoft Defender for Endpoint classifies the device as a Server by default. This behaviour is by design and ensures a deterministic classification when workstation-specific indicators are not present. **All Linux devices auto provisioned through Defender for Servers Plan 1 or Plan 2 license, are also classified as servers**.
 
 The following Linux server distributions are supported on servers and desktops:
 

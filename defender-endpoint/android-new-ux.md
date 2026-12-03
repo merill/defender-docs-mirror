@@ -2,16 +2,15 @@
 layout: Conceptual
 title: User Experiences in Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-new-ux
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Microsoft Defender for Endpoint on Android gets a refreshed interface with new dashboards, feature tiles, and alert cards. Learn how these updates help your users.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.reviewer: denishdonga
 ms.collection:

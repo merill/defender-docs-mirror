@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Run the client analyzer on Windows - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/run-analyzer-windows
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to run the Microsoft Defender for Endpoint Client Analyzer on Windows.
 ms.service: defender-endpoint
-ms.author: chrisda
-author: chrisda
 ms.reviewer: younghree
 ms.localizationpriority: medium
 ms.collection:

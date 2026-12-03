@@ -2,6 +2,8 @@
 layout: Conceptual
 title: What is Microsoft Sentinel’s support for MCP? - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn how Model Context Protocol (MCP)
-author: mberdugo
 ms.topic: overview
 ms.date: 2026-05-07T00:00:00.0000000Z
-ms.author: monaberdugo
 locale: en-us
 document_id: 7a3a1ca9-26ed-cc3e-2434-5e9b6ba953c0
 document_version_independent_id: dd3e812a-6e09-3541-4958-c02c3c3d4ad3

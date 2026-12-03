@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Integrate with partner services - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/integrate-overview
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 description: Learn about supported integrations across your organization's security stack with Microsoft Defender for IoT.
 ms.date: 2023-09-06T00:00:00.0000000Z
 ms.topic: overview

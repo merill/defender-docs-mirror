@@ -30,17 +30,16 @@ summary: >
   <p>For questions and answers about anti-malware protection, see <a href="anti-malware-protection-faq">Frequently asked questions: Anti-malware protection</a>.</p>
 
   <p>For questions and answers about anti-spoofing protection, see <a href="anti-phishing-protection-spoofing-faq">Anti-spoofing protection FAQ</a>.</p>
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 ms.date: 2026-07-24T00:00:00.0000000Z
 f1.keywords:
 - NOCSH
-author: chrisda
-ms.author: chrisda
 audience: ITPro
 ms.article: faq
 ms.localizationpriority: medium

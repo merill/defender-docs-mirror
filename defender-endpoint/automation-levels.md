@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Automation levels in automated investigation and remediation - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/automation-levels
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of automation levels and how they work in Microsoft Defender for Endpoint
-author: chrisda
 ms.service: defender-endpoint
 ms.subservice: edr
-ms.author: chrisda
 ms.localizationpriority: medium
 ms.date: 2025-04-04T00:00:00.0000000Z
 ms.collection:

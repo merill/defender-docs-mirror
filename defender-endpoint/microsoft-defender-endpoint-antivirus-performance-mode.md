@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Protect Dev Drive using performance mode - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-antivirus-performance-mode
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to configure and manage Microsoft Defender Antivirus performance mode to help protect Dev Drive for developer workloads.
 ms.service: defender-endpoint
 ms.localizationpriority: high
 ms.topic: how-to
-author: chrisda
-ms.author: chrisda
 ms.reviewer: pricci, yongrhee
 ms.custom: nextgen02, msecd-doc-authoring-1016
 ms.subservice: ngp

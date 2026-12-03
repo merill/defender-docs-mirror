@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Create an app to access Microsoft Defender for Endpoint without a user - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-create-app-webapp
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to grant a web app access to Microsoft Defender for Endpoint without a user.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.date: 2026-07-28T00:00:00.0000000Z
 ms.topic: how-to
 ms.subservice: reference

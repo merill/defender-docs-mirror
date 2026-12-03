@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Troubleshooting mail sent to Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/external-senders-mail-flow-troubleshooting
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: troubleshooting
 ms.localizationpriority: medium
 ms.assetid: f4caa4e1-e414-4b21-8822-31c08064c059

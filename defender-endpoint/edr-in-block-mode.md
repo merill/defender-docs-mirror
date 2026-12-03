@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Endpoint detection and response in block mode - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/edr-in-block-mode
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about endpoint detection and response in block mode.
-ms.author: sihamilt
-author: contributor-sh
 ms.reviewer: kausd
 ms.topic: article
 ms.service: defender-endpoint

@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Detect and investigate threats to AI agents using Microsoft Defender (Preview) - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to detect, investigate, and hunt for threats to AI agents using Microsoft Defender.
-ms.author: joshbregman
-author: j0shbregman
 ms.reviewer: itaicohen
 ms.service: microsoft-defender
 ms.update-cycle: 180-days

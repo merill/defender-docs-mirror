@@ -2,23 +2,23 @@
 layout: Conceptual
 title: Microsoft Defender for Office 365 in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-security-center-mdo
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about how Microsoft Defender for Office 365 operates in the Microsoft Defender portal.
 ms.date: 2024-09-11T00:00:00.0000000Z
-ms.author: guywild
-author: guywi-ms
 ms.topic: overview
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-ms.custom: admindeeplinkDEFENDER
+ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1030
 ms.service: defender-xdr
+ai-usage: ai-assisted
 locale: en-us
 document_id: 9901c125-47c8-9245-2c2a-a5419d1b8c50
 document_version_independent_id: 9901c125-47c8-9245-2c2a-a5419d1b8c50
@@ -104,6 +104,30 @@ Brings together incident and alert management across your email, devices, and id
 Tip
 
 **Email & collaboration alerts** at https://security.microsoft.com/viewalertsv2 is available in Defender for Office 365 Plan 1 only.
+
+##### Access historical alerts after upgrading from Defender for Office 365 Plan 1 to Plan 2
+
+When you upgrade from Microsoft Defender for Office 365 Plan 1 to Plan 2, historical alerts generated while using Plan 1 might not appear in the Microsoft Defender XDR alerts and incidents queues.
+
+This behavior occurs because Plan 1 and Plan 2 use different alert processing pipelines, and historical Plan 1 alerts aren't automatically migrated into the Plan 2 experience.
+
+###### View historical Plan 1 alerts
+
+If you need to access historical alerts generated before upgrading to Plan 2, you can use the legacy **Email & collaboration** **View alerts** page.
+
+To access a historical alert:
+
+1. Sign in to the Microsoft Defender portal at https://security.microsoft.com.
+2. Open the following URL in your browser, replacing the alert and tenant identifiers with the appropriate values:
+
+    `https://security.microsoft.com/viewalertsv2?id={Alert-ID}&tid={Tenant-ID}`
+3. Review the historical alert details.
+
+Important
+
+- You need the original Alert ID and Tenant ID to access the historical alert.
+- Historical alert availability is subject to applicable data retention periods.
+- This method provides access to individual historical alerts but doesn't migrate them into the Plan 2 alerts and incidents queues.
 
 #### Hunting
 

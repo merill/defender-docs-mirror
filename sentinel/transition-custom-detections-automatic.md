@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Automatically migrate Microsoft Sentinel analytics rules to custom detections | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-automatic
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to use the migration tool in SOC optimization recommendations to migrate Microsoft Sentinel analytics rules to custom detections in Microsoft Defender.
-author: mberdugo
-ms.author: monaberdugo
 ms.localizationpriority: high
 ms.collection:
 - m365-security

@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Summarize Email Threats with Microsoft Security Copilot in Email Entity - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/security-copilot-in-email-entity
+author: ajaj-shaikh
+ms.author: ajajshaikh
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: ajaj-shaikh
-ms.author: ajajshaikh
 ms.date: 2026-09-15T00:00:00.0000000Z
 ms.topic: article
 ms.service: defender-office-365

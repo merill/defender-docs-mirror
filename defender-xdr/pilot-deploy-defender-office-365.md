@@ -2,19 +2,18 @@
 layout: Conceptual
 title: How do I pilot and deploy Defender for Office 365? - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/pilot-deploy-defender-office-365
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: How to pilot and deploy Microsoft Defender for Office 365 in your production Microsoft 365 tenant.
 search.appverid: met150
 ms.service: defender-xdr
 f1.keywords:
 - NOCSH
-ms.author: guywild
-author: guywi-ms
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

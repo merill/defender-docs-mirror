@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Get started with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/get-started
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: This article describes how to get started and set up a license for Microsoft Defender for IoT in the Defender portal.
 ms.service: defender-for-iot
-author: limwainstein
-ms.author: lwainstein
 ms.localizationpriority: medium
 ms.date: 2026-05-31T00:00:00.0000000Z
 ms.topic: how-to

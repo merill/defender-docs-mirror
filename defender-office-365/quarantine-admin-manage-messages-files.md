@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Manage quarantined messages and files as an admin - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/quarantine-admin-manage-messages-files
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 065cc2cf-2f3a-47fd-a434-2a20b8f51d0c

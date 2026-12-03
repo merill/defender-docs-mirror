@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel SOAR content catalog | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-soar-content
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article displays and details the content provided by Microsoft Sentinel for security orchestration, automation, and response (SOAR), including playbooks and Logic Apps connectors.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: reference
 ms.date: 2021-10-18T00:00:00.0000000Z

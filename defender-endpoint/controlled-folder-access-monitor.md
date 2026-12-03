@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Monitor controlled folder access activity - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-monitor
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Monitor controlled folder access events with audit mode, advanced hunting, the device timeline, and Windows Event Viewer in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar, moeghasemi
 ms.custom:
 - asr

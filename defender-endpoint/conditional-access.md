@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Enable Conditional Access to better protect users, devices, and data - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/conditional-access
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Use Microsoft Intune device compliance and Microsoft Entra Conditional Access policies to restrict access to apps and data from devices that are at risk or noncompliant.
 ms.service: defender-endpoint
 ms.subservice: onboard
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

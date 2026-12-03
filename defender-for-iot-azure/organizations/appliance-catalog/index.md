@@ -3,6 +3,8 @@ layout: Landing
 title: Microsoft Defender for IoT - OT monitoring appliance reference | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/
 summary: Learn about the OT monitoring appliances supported for Microsoft Defender for IoT OT sensors, including any extra procedures required for each appliance type.
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -19,10 +21,8 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-manager: bagol
 description: Learn about the appliances available for use with Microsoft Defender for IoT OT sensors.
 ms.topic: landing-page
-ms.author: lwainstein
 ms.date: 2022-07-24T00:00:00.0000000Z
 locale: en-us
 document_id: 6a6171a8-53c1-fa40-12cf-84a7b9c19630

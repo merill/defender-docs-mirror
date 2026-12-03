@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Change Your Endpoint Security Subscription - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-manage-subscription
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about your options for managing your Defender for Business or Defender for Endpoint subscription settings.
-author: chrisda
-ms.author: chrisda
 ms.topic: overview
 ms.date: 2025-03-05T00:00:00.0000000Z
 ms.service: defender-business

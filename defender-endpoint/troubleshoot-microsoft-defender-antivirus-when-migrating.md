@@ -24,18 +24,17 @@ summary: >
   </ul>
 
   <p>Use this article to resolve issues while migrating from a non-Microsoft security solution to Microsoft Defender Antivirus.</p>
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Troubleshoot common errors when migrating to Microsoft Defender Antivirus.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: faq
-author: chrisda
-ms.author: chrisda
 ms.custom: nextgen
 ms.reviewer: yonghree
 ms.subservice: ngp

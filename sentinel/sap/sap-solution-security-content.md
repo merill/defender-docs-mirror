@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel solution for SAP applications - security content reference | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-solution-security-content
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: mapankra
 description: Learn about the built-in security content provided by the Microsoft Sentinel solution for SAP applications.
-ms.author: monaberdugo
-author: mberdugo
 ms.topic: reference
 ms.date: 2026-08-04T00:00:00.0000000Z
 ai-usage: ai-assisted
@@ -44,12 +43,12 @@ item_type: Content
 source_path: sentinel/sap/sap-solution-security-content.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 - https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
 platformId: 7989a1d2-99c1-04ae-0062-7a00aa86eddb
 ---
 

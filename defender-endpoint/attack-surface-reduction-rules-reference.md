@@ -2,19 +2,18 @@
 layout: Conceptual
 title: ASR rules reference - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about each attack surface reduction (ASR) rule in Microsoft Defender for Endpoint, including OS support, deployment methods, alert behavior, and per-rule configuration details.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
 audience: ITPro
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar, ericlaw
 ms.custom: asr, msecd-doc-authoring-1015
 ms.topic: reference

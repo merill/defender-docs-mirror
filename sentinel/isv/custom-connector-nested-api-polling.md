@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create pull codeless data connectors using nested API polling | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/custom-connector-nested-api-polling
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to build a Microsoft Sentinel Codeless Connector Framework (CCF) pull connector that uses nested API polling to chain REST API calls.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.topic: how-to
 ms.date: 2026-08-24T00:00:00.0000000Z
 ai-usage: ai-assisted

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: IdentityEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-identityevents-table
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about the IdentityEvents table in the advanced hunting schema, which contains information about identity events obtained from other cloud identity service providers.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

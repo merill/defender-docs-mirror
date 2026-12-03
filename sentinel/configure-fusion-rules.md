@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Configure multistage attack detection (Fusion) rules in Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/configure-fusion-rules
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Create and configure attack detection rules based on Fusion technology in Microsoft Sentinel.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z
@@ -44,10 +43,8 @@ item_type: Content
 source_path: sentinel/configure-fusion-rules.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 platformId: 95655348-b5d1-de5d-5154-3cf325388762
 ---
 

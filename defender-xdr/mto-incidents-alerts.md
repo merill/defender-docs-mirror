@@ -2,16 +2,15 @@
 layout: Conceptual
 title: View and manage incidents and alerts in Microsoft Defender multitenant management - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-incidents-alerts
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: View, triage, and manage incidents and alerts across multiple tenants and Microsoft Sentinel workspaces in Microsoft Defender multitenant management.
 ms.service: defender-xdr
-author: guywi-ms
-ms.author: guywild
 ms.collection:
 - m365-security
 - highpri

@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Enable security for AI agents using Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: itaicohen
 ms.service: microsoft-defender
 ms.date: 2026-10-30T00:00:00.0000000Z
@@ -35,11 +34,11 @@ source_path: defender-xdr/security-for-ai/get-started-defender-security-for-ai.m
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c389ea6b-b6a0-46df-93a1-1e21f25e19e7
+- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
 spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ada1b6-705b-4ed7-aad0-bffd1bd03dfa
+- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
 platformId: 24cbe069-0c09-da8f-26ec-c530caa9c339
 ---
 
@@ -57,7 +56,6 @@ Before you onboard cloud agents, make sure you have:
 
 - [Onboard to Microsoft Agent 365](/en-us/microsoft-agent-365/overview).
 - Security Administrator role or higher in Microsoft Entra ID.
-- For Copilot Studio real-time protection, you need collaboration with a Power Platform administrator.
 
 ## Connect data sources
 

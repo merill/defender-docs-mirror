@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Troubleshoot Microsoft Defender for Endpoint macOS extensions - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-support-sys-ext
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Diagnose and resolve Microsoft Defender for Endpoint system extension approval, profile deployment, and permission issues on macOS devices.
 ms.service: defender-endpoint
-author: paulinbar
-ms.author: painbar
 ms.reviewer: joshbregman
 ms.localizationpriority: medium
 ms.collection:

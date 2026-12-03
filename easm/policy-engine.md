@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Policy Engine Automation | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/policy-engine
+author: danielledennis
+ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
@@ -19,8 +21,6 @@ ms.suite: office
 adobe-target: true
 ms.service: defender-easm
 description: Automate inventory curation by leveraging the policy engine to proactively implement certain actions based on predetermined parameters.
-author: danielledennis
-ms.author: dandennis
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.topic: how-to
 ai-usage: ai-assisted
@@ -39,13 +39,13 @@ monikers: []
 item_type: Content
 source_path: easm/policy-engine.md
 cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c77bc83e-f0b0-4b63-836e-6630e606bf7c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 - https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b98eda1f-6af8-444f-bbfb-7f2366948cbc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 platformId: 91396aa0-f70c-4c97-8909-6dc58c9d6940
 ---
 

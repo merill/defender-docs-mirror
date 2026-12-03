@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Out-of-the-box (OOTB) content centralization changes - Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-content-centralize
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article describes upcoming centralization changes for out-of-the-box content in Microsoft Sentinel.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: whats-new
 ms.date: 2023-06-22T00:00:00.0000000Z

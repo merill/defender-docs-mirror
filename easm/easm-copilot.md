@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Security Copilot in Defender EASM | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/easm-copilot
+author: DanDennis
+ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
@@ -19,8 +21,6 @@ ms.suite: office
 adobe-target: true
 ms.service: defender-easm
 description: Learn how to use Microsoft Security Copilot to get information about your Microsoft Defender External Attack Surface Management (Defender EASM) data.
-author: DanDennis
-ms.author: dandennis
 ms.date: 2024-11-20T00:00:00.0000000Z
 ms.topic: integration
 ms.localizationpriority: high
@@ -39,11 +39,13 @@ monikers: []
 item_type: Content
 source_path: easm/easm-copilot.md
 cmProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 spProducts:
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
 - https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 platformId: a4a83d70-f61d-b12e-19f6-c88917770e2c
 ---
 

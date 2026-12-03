@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Configure Advanced Features in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/advanced-features
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Configure advanced Defender for Endpoint features such as EDR in block mode, tamper protection, live response, attack disruption, and custom network indicators.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.collection:

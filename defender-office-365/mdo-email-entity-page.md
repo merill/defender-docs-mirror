@@ -2,14 +2,13 @@
 layout: Conceptual
 title: The Email entity page in Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-email-entity-page
+author: ajaj-shaikh
+ms.author: ajajshaikh
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: ajaj-shaikh
-ms.author: ajajshaikh
 ms.date: 2026-04-16T00:00:00.0000000Z
 ms.topic: article
 ms.service: defender-office-365

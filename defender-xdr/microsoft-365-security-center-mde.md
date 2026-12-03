@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Microsoft Defender for Endpoint in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-security-center-mde
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Get an overview of what to expect when running Microsoft Defender for Endpoint in the Microsoft Defender portal
 ms.service: defender-xdr
 ms.localizationpriority: medium
 f1.keywords:
 - NOCSH
-ms.author: guywild
-author: guywi-ms
 ms.date: 2024-10-16T00:00:00.0000000Z
 audience: ITPro
 ms.topic: article

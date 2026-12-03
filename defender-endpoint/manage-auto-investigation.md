@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Review remediation actions following automated investigations - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-auto-investigation
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Review and approve (or reject) remediation actions following an automated investigation.
 ms.service: defender-endpoint
-author: chrisda
-ms.author: chrisda
 ms.localizationpriority: medium
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.collection:

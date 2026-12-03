@@ -2,6 +2,8 @@
 layout: Conceptual
 title: OT threat monitoring in enterprise security operation center (SOC) teams - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/concept-sentinel-integration
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 description: Learn about how integration with Microsoft Sentinel can help security operation center teams bridge the gap between IT and OT security.
 ms.date: 2022-03-24T00:00:00.0000000Z
 ms.topic: integration

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Schedule scans with Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-schedule-scan
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to schedule hourly, daily, and weekly Microsoft Defender for Endpoint antivirus scans on macOS by using profiles or the command line.
 ms.service: defender-endpoint
-author: paulinbar
-ms.author: painbar
 ms.reviewer: joshbregman
 ms.localizationpriority: medium
 ms.date: 2026-09-18T00:00:00.0000000Z

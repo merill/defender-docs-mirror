@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Connect data sources to UEBA with Microsoft 365 E5 - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/extend-ueba
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to connect supported Microsoft Defender XDR and third-party data sources to user and entity behavior analytics with Microsoft 365 E5.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-07-20T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance

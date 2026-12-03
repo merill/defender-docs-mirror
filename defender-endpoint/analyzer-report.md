@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Understand the Client Analyzer HTML Report - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/analyzer-report
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Defender for Endpoint Client Analyzer results can pinpoint connectivity and onboarding issues. Learn how to read the HTML report and resolve problems.
 ms.service: defender-endpoint
-ms.author: chrisda
-author: chrisda
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

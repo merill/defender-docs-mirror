@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn about the transition from grouped to individual recommendations in Microsoft Defender for Cloud, including operational impacts and best practices.
 ms.topic: best-practice
@@ -342,35 +341,6 @@ The following grouped recommendations transitioned under Microsoft Defender for 
 | Machines should have secrets findings resolved | `17618b1a-ed14-49bb-b37f-9f8ba967be8b` | ExposedSecrets |
 | EC2 instances should have secrets findings resolved | `490d3be5-0abd-485c-bcd7-b8d6c6f443c8` | ExposedSecrets |
 | VM instances should have secrets findings resolved | `17b615fd-ce09-494b-a3fa-5937a137a571` | ExposedSecrets |
-
-Note
-
-As part of the transition to individual recommendations, the **Machines should have a vulnerability assessment solution** recommendation will be deprecated on December 14, 2026. Customers should use individual recommendations in Microsoft Defender for Cloud to review and manage vulnerability assessment coverage. To support this transition, you can use the following Azure Resource Graph (ARG) query to identify machines without vulnerability assessment coverage and retrieve the equivalent value currently provided by the recommendation: 
-
-```kql
-resources 
-| where type in ('microsoft.compute/virtualmachines','microsoft.hybridcompute/machines') 
-| where subscriptionId in ('xxx') 
-| where type != 'microsoft.hybridcompute/machines' or tostring(properties.status) == 'Connected' 
-| extend machineId = tolower(id) 
-| extend nodeResourceGroupKey = strcat(subscriptionId, '/', tolower(resourceGroup)) 
-| join kind=leftouter ( 
-    resources 
-    | where type == 'microsoft.containerservice/managedclusters' 
-    | project nodeResourceGroupKey = strcat(subscriptionId, '/', tolower(tostring(properties.nodeResourceGroup))), isKubernetesNode = 1 
-    | distinct nodeResourceGroupKey, isKubernetesNode 
-) on nodeResourceGroupKey 
-| where isempty(isKubernetesNode) 
-| join kind=leftouter ( 
-    securityresources 
-    | where type == 'microsoft.security/softwareinventories' 
-    | project machineId = tolower(substring(id, 0, indexof(tolower(id), '/providers/microsoft.security/softwareinventories/'))), hasSoftwareInventory = 1 
-    | distinct machineId, hasSoftwareInventory 
-) on machineId 
-| where isempty(hasSoftwareInventory) 
-| project Machine = name, ResourceGroup = resourceGroup, Subscription = subscriptionId, Type = type, Location = location, MachineId = id 
-| order by Machine asc
-```
 
 | Recommendation | Recommendation ID |
 | --- | --- |

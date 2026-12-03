@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Configure automatic attack disruption in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to configure automatic attack disruption prerequisites in Microsoft Defender XDR, including Defender for Endpoint, Identity, Cloud Apps, and Sentinel integration.
-ms.author: guywild
-author: guywi-ms
 ms.topic: how-to
 ms.service: defender-xdr
 ms.localizationpriority: medium

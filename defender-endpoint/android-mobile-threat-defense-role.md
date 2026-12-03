@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Android Mobile Threat Defense (MTD) Role for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-mobile-threat-defense-role
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how the Android Mobile Threat Defense Role gives Microsoft Defender for Endpoint anti-tampering and reliability protections on managed Android devices.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.reviewer: smwasson
 ms.localizationpriority: medium
 ms.collection:

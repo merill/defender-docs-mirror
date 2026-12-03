@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Evaluate network protection - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/evaluate-network-protection
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: See how network protection works by testing common scenarios that it protects against.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
-author: limwainstein
-ms.author: lwainstein
 ms.reviewer: yongrhee
 ms.subservice: asr
 ms.collection:

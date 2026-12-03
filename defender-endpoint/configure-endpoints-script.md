@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Onboard Windows devices to Microsoft Defender for Endpoint with a local script - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-script
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to use a local script to onboard, verify, and offboard a limited number of Windows devices in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
-ms.author: sihamilt
-author: contributor-sh
 ms.reviewer: 
 ms.localizationpriority: medium
 ms.collection:

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Devices in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/devices-overview
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Understand the device lifecycle, roles, and how to manage devices in Microsoft Defender for Endpoint
 keywords: device lifecycle, device management, manage devices, device inventory, onboarded devices, discovered devices, device groups, device tags
 ms.service: defender-endpoint
-ms.author: lwainstein
-author: limwainstein
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

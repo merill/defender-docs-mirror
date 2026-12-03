@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create and use Microsoft Sentinel automation rules to manage response | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/create-manage-use-automation-rules
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Create, configure, and duplicate automation rules in Microsoft Sentinel to trigger response actions on incidents and alerts.
 ms.topic: how-to
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: sshuster
 ms.date: 2026-09-10T00:00:00.0000000Z
 ms.collection: usx-security

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Microsoft Defender for Endpoint on Windows - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-windows
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 ms.reviewer: 
 description: Learn about Microsoft Defender for Endpoint on Windows capabilities, including threat protection, EDR, attack surface reduction, vulnerability management, and deployment options.
 ms.service: defender-endpoint
-ms.author: sihamilt
-author: contributor-sh
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

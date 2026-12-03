@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel alert schema differences between standalone and XDR connectors | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/security-alert-schema-differences
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how alert schema, field mappings, and ingestion behavior differ between standalone connectors and the Microsoft Defender XDR connector in Microsoft Sentinel.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: idpelleg
 ms.topic: reference
 ms.date: 2026-06-17T00:00:00.0000000Z
@@ -43,11 +42,9 @@ source_path: sentinel/security-alert-schema-differences.md
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
 spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
 platformId: 155928e7-1e33-a64a-56e1-5a0361a44032
 ---
 

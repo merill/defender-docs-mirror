@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Address Unwanted Behaviors in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/address-unwanted-behaviors-mde
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Use exclusions, indicators, and other techniques to address false positives, performance issues, and app incompatibilities in Microsoft Defender for Endpoint.
-author: limwainstein
-ms.author: lwainstein
 ms.date: 2026-07-03T00:00:00.0000000Z
 ms.topic: how-to
 ms.service: defender-endpoint

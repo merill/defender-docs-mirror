@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Microsoft Defender Identity Security Overview - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/identity-security/identity-security-overview
+author: AbbyMSFT
+ms.author: abbyweisberg
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Protect your organization from identity-based threats with Microsoft Defender's integrated identity security solution. Detect, investigate, and respond to attacks across your environment.
-author: AbbyMSFT
-ms.author: abbyweisberg
 ms.reviewer: maelgami
 ms.date: 2026-02-18T00:00:00.0000000Z
 ms.topic: article

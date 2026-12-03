@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Configure your SAP system for the Microsoft Sentinel solution - Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/preparing-sap
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: mapankra
 description: Learn about extra preparations required in your SAP system to connect Microsoft Sentinel to your SAP system.
-ms.author: monaberdugo
-author: mberdugo
 ms.topic: how-to
 ms.date: 2026-08-04T00:00:00.0000000Z
 ms.collection: usx-security

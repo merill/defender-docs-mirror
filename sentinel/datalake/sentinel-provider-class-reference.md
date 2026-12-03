@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel data lake Microsoft Sentinel Provider class reference | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-provider-class-reference
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Reference documentation for the Microsoft Sentinel Provider class, which allows you to connect to the Microsoft Sentinel data lake and perform various operations.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: zeinam
 ms.topic: reference
 ms.date: 2026-02-08T00:00:00.0000000Z

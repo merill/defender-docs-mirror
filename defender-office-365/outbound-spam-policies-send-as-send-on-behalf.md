@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Outbound spam limits with Send As and Send on behalf permissions - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-policies-send-as-send-on-behalf
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how outbound spam policy limits apply when users send email with Send As or Send on behalf permissions in Exchange Online.
-author: chrisda
-ms.author: chrisda
 ms.topic: overview
 ms.service: defender-office-365
 ms.date: 2026-07-27T00:00:00.0000000Z

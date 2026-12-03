@@ -11,7 +11,6 @@ uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: CESANU
 ms.author: cesanu
-manager: orspodek
 ms.service: defender-for-cloud
 description: Discover the regional availability of Microsoft Defender for Cloud plans across Azure, AWS, and GCP. Find supported services by region and platform.
 ms.topic: concept-article

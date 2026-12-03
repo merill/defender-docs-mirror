@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Accessing incident notifications and DENs using Graph security API - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-graph-api
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: 
 description: Learn how to access Defender Experts Notifications (DENs) and related incident details by using the Microsoft Graph security API.
 ms.service: defender-experts-for-hunting
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

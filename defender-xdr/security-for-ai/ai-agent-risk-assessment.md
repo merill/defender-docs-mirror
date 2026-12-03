@@ -2,16 +2,15 @@
 layout: Conceptual
 title: AI agent posture risk in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-risk-assessment
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how Microsoft Defender assesses AI agent posture risk using risk indicators, risk levels, and security recommendations.
 ms.service: microsoft-defender
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: itaicohen
 ms.topic: concept-article
 ms.date: 2026-10-26T00:00:00.0000000Z

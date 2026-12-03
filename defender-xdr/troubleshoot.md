@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Troubleshoot Microsoft Defender XDR service issues - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/troubleshoot
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Find solutions and workarounds for known Microsoft Defender XDR service issues, including licensing, alerts, file submissions, and ServiceNow integration.
 ms.service: defender-xdr
-ms.author: guywild
-author: guywi-ms
 ms.localizationpriority: medium
 ms.collection:
 - m365-security-compliance

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Microsoft Defender XDR advanced hunting API - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/api-advanced-hunting
+author: Karinschwabacher13
+ms.author: kschwabacher
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to run advanced hunting queries using Microsoft Defender XDR's advanced hunting API
 ms.service: defender-xdr
-ms.author: kschwabacher
-author: Karinschwabacher13
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

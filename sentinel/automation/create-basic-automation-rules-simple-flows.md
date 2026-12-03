@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create basic automation rules with Simple Flows in the Microsoft Defender portal (preview) | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/create-basic-automation-rules-simple-flows
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
 description: Use Simple Flows in the Microsoft Defender portal to build case and alert automations directly in automation rules without Logic Apps or playbooks.
-ms.author: monaberdugo
-author: mberdugo
 ms.topic: how-to
 ms.date: 2026-05-20T00:00:00.0000000Z
 ms.collection: usx-security

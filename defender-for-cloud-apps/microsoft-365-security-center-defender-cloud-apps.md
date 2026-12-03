@@ -6,9 +6,8 @@ feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: AbbyMSFT
-manager: bagol
-ms.author: abbyweisberg
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.collection:
 - m365-security
 - tier2

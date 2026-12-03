@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Set up your Microsoft Defender XDR trial lab or pilot environment - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/setup-m365deval
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Set up a dedicated Microsoft Defender XDR trial lab or pilot environment in the Microsoft Defender portal, including tenant provisioning and subscription activation for a non-production evaluation.
 search.appverid: met150
 ms.service: defender-xdr
-ms.author: guywild
-author: guywi-ms
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

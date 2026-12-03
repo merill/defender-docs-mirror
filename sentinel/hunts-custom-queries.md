@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create custom hunting queries in Microsoft Sentinel - Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/hunts-custom-queries
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Create custom hunting queries in Microsoft Sentinel to proactively investigate suspicious activity across your data sources. Learn how to write, clone, and edit KQL-based hunting queries for threat investigation.
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: efratka
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z

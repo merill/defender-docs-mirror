@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Onboard Windows devices in Azure Virtual Desktop - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/onboard-windows-multi-session-device
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about onboarding Windows devices to Defender for Endpoint in Azure Virtual Desktop
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: install-set-up-deploy
-author: paulinbar
-ms.author: painbar
 ms.custom: nextgen
 ms.reviewer: thdoucet
 ms.collection:

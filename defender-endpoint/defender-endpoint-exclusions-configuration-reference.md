@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Exclusions reference for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-exclusions-configuration-reference
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Compare how to configure Microsoft Defender for Endpoint and Microsoft Defender Antivirus exclusions with each management tool, from Intune to PowerShell.
-author: paulinbar
-ms.author: painbar
 ms.reviewer: joshbregman
 ms.service: defender-endpoint
 ms.subservice: onboard

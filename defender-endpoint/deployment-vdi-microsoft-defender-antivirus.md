@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Configure Microsoft Defender Antivirus on a remote desktop or virtual desktop infrastructure environment - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/deployment-vdi-microsoft-defender-antivirus
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of how to configure Microsoft Defender Antivirus in a remote desktop or non-persistent virtual desktop environment.
 ms.localizationpriority: medium
 ms.date: 2026-08-20T00:00:00.0000000Z
 ms.topic: how-to
-author: chrisda
-ms.author: chrisda
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.reviewer: jesquive
 ms.subservice: ngp

@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Reference Policies, practices, and guidelines - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/external-senders-policies-practices-guidelines
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: article
 ms.localizationpriority: medium
 ms.assetid: ff3f140b-b005-445f-bfe0-7bc3f328aaf0

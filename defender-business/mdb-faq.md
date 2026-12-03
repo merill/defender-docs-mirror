@@ -4,16 +4,15 @@ title: Microsoft Defender for Business Frequently Asked Questions - Microsoft De
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-faq
 summary: >
   <p>Use this article to get answers to questions you might have about Defender for Business.</p>
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get answers to questions about Defender for Business, a cybersecurity solution for small and medium sized businesses.
 search.appverid: MET150
-author: chrisda
-ms.author: chrisda
 audience: Admin
 ms.topic: faq
 ms.service: defender-business

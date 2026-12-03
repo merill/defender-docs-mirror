@@ -2,6 +2,8 @@
 layout: Conceptual
 title: What is Microsoft Sentinel SIEM? | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/overview
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about Microsoft Sentinel, a scalable, cloud-native SIEM and SOAR that uses AI, analytics, and automation for threat detection, investigation, and response.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: overview
 ms.date: 2026-01-28T00:00:00.0000000Z

@@ -2,18 +2,17 @@
 layout: Conceptual
 title: ASR rules overview - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about attack surface reduction (ASR) rules in Microsoft Defender Antivirus, including requirements, configuration methods, modes, exclusions, and policy conflict resolution.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1012
 ms.topic: concept-article

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: What is Microsoft Sentinel MCP server's tool collection? - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-tools-overview
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn about the different MCP collection of tools in Microsoft Sentinel
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: macasgra
 ms.topic: article
 ms.date: 2026-05-04T00:00:00.0000000Z

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel service limits | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-service-limits
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article provides a list of service limits for Microsoft Sentinel, divided into the different service areas.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: reference
 ms.date: 2025-03-19T00:00:00.0000000Z

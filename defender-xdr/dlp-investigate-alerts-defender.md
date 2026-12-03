@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Investigate data loss alerts with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-defender
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Investigate Microsoft Purview Data Loss Prevention (DLP) alerts and incidents in Microsoft Defender XDR. Learn how to view correlated incidents, hunt across compliance and security data, and take remediation actions.
 ms.service: defender-xdr
-ms.author: monaberdugo
-author: mberdugo
 ms.collection:
 - m365-security
 - tier2

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Configure Azure Event Hubs for Microsoft Defender XDR event ingestion - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/configure-event-hub
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Configure Azure Event Hubs to ingest streaming events from Microsoft Defender XDR for downstream integration and analysis.
 ms.service: defender-xdr
-ms.author: edbaynash
-author: EdB-MSFT
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

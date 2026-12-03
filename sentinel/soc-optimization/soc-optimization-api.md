@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Use SOC optimizations programmatically | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-api
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: yohasson
 description: Learn how to use Microsoft Sentinel SOC optimization recommendations programmatically.
 ms.pagetype: security
-ms.author: monaberdugo
-author: mberdugo
 ms.collection:
 - usx-security
 ms.topic: concept-article

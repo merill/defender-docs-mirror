@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Configure offline security intelligence updates for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-support-offline-security-intelligence-update
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Configure offline security intelligence updates for Microsoft Defender for Endpoint on Linux devices with limited or no internet connectivity.
 ms.service: defender-endpoint
 ms.subservice: linux
-ms.author: painbar
-author: paulinbar
 ms.reviewer: gopkr
 ms.localizationpriority: medium
 ms.collection:

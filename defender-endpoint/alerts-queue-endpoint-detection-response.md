@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Alerts Queue in Microsoft Defender - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/alerts-queue-endpoint-detection-response
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Use the alerts queue in Microsoft Defender XDR to view, organize, and manage security alerts. Learn how to investigate threats involving devices, files, and users.
 keywords: 
 ms.service: defender-endpoint
-ms.author: lwainstein
-author: limwainstein
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

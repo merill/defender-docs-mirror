@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Supported triggers and actions in Microsoft Sentinel playbooks | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/playbook-triggers-actions
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
 description: Learn in greater depth how to give your playbooks access to the information in your Microsoft Sentinel alerts and incidents and use that information to take remedial actions.
 ms.topic: concept-article
-ms.author: monaberdugo
-author: mberdugo
 ms.date: 2025-08-21T00:00:00.0000000Z
 ms.collection: usx-security
 locale: en-us

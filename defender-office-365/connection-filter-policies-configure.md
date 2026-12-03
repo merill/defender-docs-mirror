@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Configure the default connection filter policy - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/connection-filter-policies-configure
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 6ae78c12-7bbe-44fa-ab13-c3768387d0e3

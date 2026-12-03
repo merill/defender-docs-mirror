@@ -5,15 +5,14 @@ canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/cef-format
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: AbbyMSFT
-manager: bagol
-ms.author: abbyweisberg
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
 description: Provides samples of logs sent from Microsoft Defender for Identity to your SIEM.
-ms.date: 2024-09-22T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00.0000000Z
 ms.topic: article
 ms.reviewer: rlitinsky
 locale: en-us
@@ -93,6 +92,12 @@ Priorities:
 
 `12-19-2018 14:17:46 Auth.Error 127.0.0.1 1 2018-12-19T12:17:34.645993+00:00 DC1 CEF 3288 SmbDataExfiltrationSecurityAlert |Microsoft|Azure ATP|2.60.0.0|SmbDataExfiltrationSecurityAlert|[PREVIEW] Data exfiltration over SMB|10|start=2018-12-19T12:14:12.4932821Z app=Smb shost=CLIENT1 msg=Eugene Jenkins (Software Engineer) on DC2 copied suspicious files to CLIENT1. externalId=2030 cs1Label=url cs1=https\://security.microsoft.com/alerts/aa3ca2ec9d-2c67-44cc-a2d6-391716611bb6 cs2Label=trigger cs2=new cs3Label=shostfqdn cs3=client1.contoso.com`
 
+### Directory Services Restore Mode password change
+
+This illustrative CEF payload uses sample account and device names, with placeholders for the version and alert URL:
+
+`0|Microsoft|Azure ATP|<version>|DsrmPasswordChangeSecurityAlert|Directory Services Restore Mode Password Change|5|start=2026-10-20T12:00:00.0000000Z suser=user1 shost=CLIENT1 dhost=DC1 msg=user1 on CLIENT1 have changed the directory services restore mode password of DC1. externalId=2438 cs1Label=url cs1=<alert-url> cs2Label=trigger cs2=new`
+
 ### Honeytoken activity
 
 `02-21-2018 16:20:36 Auth.Warning 192.168.0.220 1 2018-02-21T14:20:34.106162+00:00 CENTER CEF 6076 HoneytokenActivitySecurityAlert |Microsoft|Azure ATP|2.22.4228.22540|HoneytokenActivitySecurityAlert|Honeytoken activity|5|start=2018-02-21T14:20:26.6705617Z app=Kerberos suser=honey msg=The following activities were performed by honey:\r\nLogged in to CLIENT2 via DC1. externalId=2014 cs1Label=url cs1=https\://security.microsoft.com/alerts/aa9249fe9a-c883-46dd-a4da-2a1fca5f211c cs2Label=trigger cs2=new cs3Label=shostfqdn cs3=client1.contoso.com`
@@ -152,10 +157,6 @@ Priorities:
 ### Suspected Golden Ticket usage (forged authorization data)
 
 `10-29-2018 11:22:04 Auth.Error 192.168.0.202 1 2018-10-29T09:21:59.288337+00:00 DC3 CEF 3908 ForgedPacSecurityAlert |Microsoft|Azure ATP|2.52.5704.46184|ForgedPacSecurityAlert|Privilege escalation using forged authorization data|10|start=2018-10-29T09:19:43.6403358Z app=Kerberos suser=user1 msg=user1 failed to escalate privileges against DC1 to host/domain1.test.local from CLIENT1 by using forged authorization data. externalId=2013 cs1Label=url cs1=https\://security.microsoft.com/alerts/aab698d438-5013-4bca-be0b-f219f8b69108 cs2Label=trigger cs2=new cs3Label=shostfqdn cs3=client1.contoso.com`
-
-### Suspected identity theft (Pass-the-Hash)
-
-`02-21-2018 17:04:47 Auth.Error 192.168.0.220 1 2018-02-21T15:04:33.537583+00:00 CENTER CEF 6076 PassTheHashSecurityAlert |Microsoft|Azure ATP|2.22.4228.22540|PassTheHashSecurityAlert|Identity theft using Pass-the-Hash attack|10|start=2018-02-21T15:02:22.2577465Z app=Kerberos suser=Eugene Jenkins msg=Eugene Jenkins (Software Engineer)'s hash was stolen from one of the computers previously logged into by Eugene Jenkins (Software Engineer) and used from CLIENT1. externalId=2017 cs1Label=url cs1=https\://security.microsoft.com/alerts/aa511f1487-2915-477d-be2e-04cfba702ccd cs2Label=trigger cs2=update cs3Label=shostfqdn cs3=client1.contoso.com`
 
 ### Suspected identity theft (Pass-the-Ticket)
 

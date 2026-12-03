@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Set up Web Content Filtering in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-web-content-filtering
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to set up, view, and edit your web content filtering policy in Microsoft Defender for Business.
-author: chrisda
-ms.author: chrisda
 ms.date: 2026-07-03T00:00:00.0000000Z
 ms.topic: how-to
 ms.service: defender-business

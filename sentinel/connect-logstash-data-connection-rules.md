@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Stream Logs to Microsoft Sentinel via Logstash and DCR-Based API | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-logstash-data-connection-rules
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to configure the Logstash output plugin with Data Collection Rules to stream logs into custom or standard tables in Microsoft Sentinel.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: krishsa
 ms.topic: how-to
 ms.date: 2026-08-21T00:00:00.0000000Z
@@ -44,11 +43,9 @@ item_type: Content
 source_path: sentinel/connect-logstash-data-connection-rules.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 - https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
 platformId: 2ba8252e-8f99-e431-e7db-9ca9b11370dc
 ---

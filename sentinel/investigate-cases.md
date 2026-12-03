@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Investigate Incidents with Microsoft Sentinel (legacy) | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/investigate-cases
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Use the legacy incident investigation experience in Microsoft Sentinel to review, assign, and investigate security incidents in the Azure portal.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: idpelleg
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z

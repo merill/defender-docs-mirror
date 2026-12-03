@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Microsoft Defender for Endpoint standard connectivity URLs - US government - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/standard-device-connectivity-urls-gov
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get a list of the standard connectivity URLs required to onboard and maintain devices in Microsoft Defender for Endpoint in US government cloud environments.
-ms.author: sihamilt
-author: contributor-sh
 ms.topic: how-to
 ms.service: defender-endpoint
 ms.subservice: onboard

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Onboard Windows client devices to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/onboard-client
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Find out how to onboard Windows client devices to Defender for Endpoint.
 ms.service: defender-endpoint
-ms.author: sihamilt
-author: contributor-sh
 ms.localizationpriority: medium
 ms.reviewer: 
 ms.collection:

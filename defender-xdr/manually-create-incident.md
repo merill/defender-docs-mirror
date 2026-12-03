@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Manually create an incident or alert in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manually-create-incident
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: isco
 description: Learn how to manually create incidents and alerts on demand in the Microsoft Defender portal for investigation and operational workflows.
-ms.author: monaberdugo
-author: mberdugo
 ms.service: defender-xdr
 f1.keywords:
 - NOCSH

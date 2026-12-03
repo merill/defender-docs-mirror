@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how to identify and manage false-positive security recommendations for specialized storage accounts, including Databricks DBFS storage, in Microsoft Defender for Storage.
 ms.date: 2026-06-21T00:00:00.0000000Z

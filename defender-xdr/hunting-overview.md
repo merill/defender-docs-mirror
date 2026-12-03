@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Threat hunting features in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/hunting-overview
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about threat hunting features in the Microsoft Defender portal.
-author: mberdugo
-ms.author: monaberdugo
 ms.service: defender-xdr
 ms.date: 2026-08-19T00:00:00.0000000Z
 ms.collection:

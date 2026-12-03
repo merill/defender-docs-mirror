@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Protect folders from ransomware with controlled folder access - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-overview
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Controlled folder access in Microsoft Defender Antivirus protects your important folders from ransomware by allowing only trusted apps to change files.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2026-07-02T00:00:00.0000000Z
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar
 ms.custom:
 - asr

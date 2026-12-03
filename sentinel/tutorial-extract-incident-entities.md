@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Extract incident entities with non-native actions | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/tutorial-extract-incident-entities
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: In this tutorial, you extract entity types with action types that aren't native to Microsoft Sentinel, and save these actions in a playbook to use for SOC automation.
 ms.topic: tutorial
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: efratka
 ms.date: 2024-03-14T00:00:00.0000000Z
 ms.collection: usx-security

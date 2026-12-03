@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Behavioral blocking and containment - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/behavioral-blocking-containment
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Explore behavioral blocking and containment capabilities in Microsoft Defender for Endpoint that identify and stop threats based on behaviors and process trees.
-author: limwainstein
-ms.author: lwainstein
 ms.reviewer: shwetaj
 ms.topic: concept-article
 ms.service: defender-endpoint

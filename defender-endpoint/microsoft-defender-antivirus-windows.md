@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Microsoft Defender Antivirus in Windows Overview - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-windows
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to manage, configure, and use Microsoft Defender Antivirus, built-in anti-malware and antivirus protection.
 ms.service: defender-endpoint
 ms.localizationpriority: high
 ms.date: 2026-10-05T00:00:00.0000000Z
 ms.topic: overview
-ms.author: sihamilt
-author: contributor-sh
 ms.reviewer: mkaminska, yongrhee,  ericlaw
 ms.custom: nextgen
 ms.subservice: ngp

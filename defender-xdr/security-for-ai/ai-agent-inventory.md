@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Discover AI agents and assess security posture using Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-inventory
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to discover AI agents, review their risk and security posture, and access recommendations, incidents, alerts, and Advanced Hunting in Microsoft Defender.
 ms.service: microsoft-defender
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: itaicohen
 ms.topic: how-to
 ms.date: 2026-11-03T00:00:00.0000000Z

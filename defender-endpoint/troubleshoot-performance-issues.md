@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Troubleshoot performance issues - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-performance-issues
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Troubleshoot high CPU usage related to the real-time protection service in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.date: 2025-10-20T00:00:00.0000000Z
 ms.topic: troubleshooting

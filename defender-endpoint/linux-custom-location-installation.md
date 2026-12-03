@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Enabling deployment of Microsoft Defender for Endpoint for Linux to a custom location - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-custom-location-installation
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Describes how to deploy Microsoft Defender for Endpoint on Linux to a custom location instead of the default location.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.reviewer: meghapriya
 ms.localizationpriority: medium
 ms.collection:

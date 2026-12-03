@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Tamper resiliency with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-resiliency
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Strengthen Microsoft Defender for Endpoint tamper resiliency with centralized management, device protections, driver controls, and detection.
-author: limwainstein
-ms.author: lwainstein
 ms.reviewer: joshbregman
 ms.service: defender-endpoint
 ms.subservice: ngp

@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Manage incident cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-incident-cases
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to assign, update, resolve, and review incident cases in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-author: guywi-ms
-ms.author: guywild
-ms.date: 2026-08-19T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -200,7 +199,7 @@ To resolve or close an incident case:
 8. Add resolution notes or closing notes to document the outcome.
 9. Select **Save**.
 
-When you resolve or close an incident case, the status change is synced to the related incident. Related alerts keep their own status and aren't automatically resolved when the incident case is resolved or closed.
+When you resolve or close an incident case, the status change is synced to the related incident. Resolving an incident case also automatically resolves all active alerts linked to the incident case.
 
 Classification, determination, and closing notes are stored on both the incident case and the related incident.
 

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Transition Your Microsoft Sentinel Environment to the Defender Portal | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/move-to-defender
+author: robicz
+ms.author: soulisabag
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Move Microsoft Sentinel operations from the Azure portal to the Microsoft Defender portal.
-ms.author: soulisabag
-author: robicz
 ms.reviewer: soulisabag
 ms.topic: how-to
 ms.date: 2026-09-10T00:00:00.0000000Z

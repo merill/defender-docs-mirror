@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Defender-IoT-micro-agent for Eclipse ThreadX API - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/threadx-security-module-api
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 ms.subservice: device-builders
 description: Reference API for the Defender-IoT-micro-agent for Eclipse ThreadX.
 ms.topic: reference

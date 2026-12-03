@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Troubleshoot agent health issues with Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-health-status
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Investigate macOS Defender agent health issues
-author: paulinbar
-ms.author: painbar
 ms.reviewer: lianx; joshbregman
 ms.localizationpriority: medium
 ms.service: defender-endpoint

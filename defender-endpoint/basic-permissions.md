@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Assign Microsoft Defender for Endpoint basic permissions - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/basic-permissions
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how existing Microsoft Defender for Endpoint customers can assign full or read-only portal access by using Microsoft Graph PowerShell.
 ms.service: defender-endpoint
 ms.subservice: onboard
-ms.author: painbar
-author: paulinbar
 ms.localizationpriority: medium
 ms.custom:
 - msecd-doc-authoring-1015

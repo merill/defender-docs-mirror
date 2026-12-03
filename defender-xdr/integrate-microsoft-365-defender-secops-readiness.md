@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Step 2. Perform a SOC integration readiness assessment using the Zero Trust Framework - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/integrate-microsoft-365-defender-secops-readiness
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: The basics of performing a SOC integration readiness assessment using the Zero Trust Framework when integrating Microsoft Defender XDR into your security operations.
 ms.service: defender-xdr
-ms.author: guywild
-author: guywi-ms
 ms.localizationpriority: medium
 ms.collection:
 - msftsolution-secops

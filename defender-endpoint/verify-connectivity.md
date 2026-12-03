@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Verify client connectivity to Microsoft Defender for Endpoint service URLs - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/verify-connectivity
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to verify client connectivity to Defender for Endpoint service URLs
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.reviewer: mkaminska
 ms.localizationpriority: medium
 ms.collection:

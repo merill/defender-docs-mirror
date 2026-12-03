@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Unified identity security recommendations (Preview) - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/identity-security/identity-security-recommendations
+author: AbbyMSFT
+ms.author: abbyweisberg
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn which identity sources and applications are covered by security recommendations in Microsoft Defender, including Active Directory, SaaS apps, and non-Microsoft identity providers.
-ms.author: abbyweisberg
-author: AbbyMSFT
 ms.reviewer: maelgami
 ms.date: 2026-03-17T00:00:00.0000000Z
 ms.topic: concept-article

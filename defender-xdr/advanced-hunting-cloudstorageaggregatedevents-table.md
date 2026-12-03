@@ -2,17 +2,16 @@
 layout: Conceptual
 title: CloudStorageAggregatedEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-cloudstorageaggregatedevents-table
+author: poliveria
+ms.author: eitanbremler
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about the CloudStorageAggregatedEvents table in the advanced hunting schema, which contains information about storage activity and related events.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
-ms.author: eitanbremler
-author: poliveria
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

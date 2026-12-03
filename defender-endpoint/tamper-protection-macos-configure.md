@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Configure tamper protection for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-macos-configure
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to configure tamper protection for Microsoft Defender for Endpoint on macOS by using Intune, Jamf, or the mdatp command-line tool.
 ms.service: defender-endpoint
-ms.author: lwainstein
-author: limwainstein
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

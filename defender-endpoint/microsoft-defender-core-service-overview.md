@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Microsoft Defender Core service overview - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-core-service-overview
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of Microsoft Defender Core service.
-author: paulinbar
-ms.author: painbar
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.subservice: ngp

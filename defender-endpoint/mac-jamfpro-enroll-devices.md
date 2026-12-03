@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Enroll macOS devices in Jamf Pro for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-jamfpro-enroll-devices
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to enroll macOS devices in Jamf Pro so they can receive Microsoft Defender for Endpoint profiles and deployment policies.
 ms.service: defender-endpoint
-author: paulinbar
-ms.author: painbar
 ms.reviewer: joshbregman
 ms.localizationpriority: medium
 ms.collection:

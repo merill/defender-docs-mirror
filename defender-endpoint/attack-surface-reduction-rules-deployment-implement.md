@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Enable your ASR rules deployment - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-deployment-implement
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to enable attack surface reduction (ASR) rules by transitioning from Audit to Block mode and expanding to other deployment rings.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar
 ms.custom: asr, msecd-doc-authoring-1016
 ms.topic: how-to

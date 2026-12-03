@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Schedule an antivirus scan using Anacron with Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/schedule-antivirus-scan-anacron
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to schedule an antivirus scan in Microsoft Defender for Endpoint on Linux for better protection of your organization's assets.
 ms.service: defender-endpoint
-ms.author: chrisda
-author: chrisda
 ms.localizationpriority: medium
 ms.date: 2025-05-15T00:00:00.0000000Z
 ms.collection:

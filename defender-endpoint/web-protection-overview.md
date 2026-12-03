@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Web protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/web-protection-overview
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Overview of web threat protection, web content filtering, and custom indicators in Microsoft Defender for Endpoint, including browser support, precedence rules, and advanced hunting queries.
 ms.service: defender-endpoint
-ms.author: lwainstein
-author: limwainstein
 ms.reviewer: ericlaw
 ms.localizationpriority: medium
 ms.date: 2026-07-03T00:00:00.0000000Z

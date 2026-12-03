@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Configuration protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/secure-controlled-configuration
+author: SecureITBlanket
+ms.author: jcedola
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how configuration protection enforces cloud-managed Microsoft Defender Antivirus settings and prevents configuration drift and policy conflicts.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2026-09-29T00:00:00.0000000Z
 ms.topic: concept-article
-author: SecureITBlanket
-ms.author: jcedola
 ms.reviewer: jcedola
 ms.subservice: ngp
 ms.collection:

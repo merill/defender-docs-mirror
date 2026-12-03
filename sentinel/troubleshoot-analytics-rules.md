@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Troubleshooting analytics rules in Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/troubleshoot-analytics-rules
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to deal with certain known issues that can affect analytics rules, and understand the meaning of AUTO DISABLED.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: troubleshooting-general
 ms.custom: devx-track-arm-template

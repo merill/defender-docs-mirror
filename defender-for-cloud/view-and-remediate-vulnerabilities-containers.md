@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how to view and remediate vulnerability findings for running containers in Microsoft Defender for Cloud.
 ms.custom: build-2023, sfi-image-nochange, msecd-doc-authoring-1013

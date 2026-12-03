@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Use network protection to help prevent connections to malicious or suspicious sites - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/network-protection
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Protect your network by preventing users from accessing known malicious and suspicious network addresses.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2026-08-12T00:00:00.0000000Z
-author: paulinbar
-ms.author: painbar
 ms.reviewer: ericlaw
 ms.custom: asr, msecd-doc-authoring-1015
 ai-usage: ai-assisted

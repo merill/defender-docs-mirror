@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Microsoft Defender Antivirus security intelligence and product updates and support - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-updates
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about security intelligence updates, platform updates, and engine updates for Microsoft Defender Antivirus, including rollback and support options.
 ms.service: defender-endpoint
 ms.localizationpriority: high
 ms.date: 2026-05-14T00:00:00.0000000Z
 ms.topic: reference
-author: chrisda
-ms.author: chrisda
 ms.subservice: ngp
 ms.custom: msecd-doc-authoring-1012
 locale: en-us

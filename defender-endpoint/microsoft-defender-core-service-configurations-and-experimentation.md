@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Microsoft Defender Core service configurations and experimentation - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-core-service-configurations-and-experimentation
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Understand the interaction between Microsoft Defender Core Service and the Experimentation and Configuration Service (ECS).
 ms.service: defender-endpoint
-author: paulinbar
-ms.author: painbar
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.date: 2024-07-19T00:00:00.0000000Z

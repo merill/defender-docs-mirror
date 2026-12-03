@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Zero Trust with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/zero-trust-with-microsoft-defender-endpoint
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Microsoft Defender for Endpoint contributes to a strong Zero Trust strategy and architecture.
 ms.service: microsoft-365-zero-trust
-ms.author: lwainstein
-author: limwainstein
 ms.localizationpriority: medium
 ms.date: 2024-05-10T00:00:00.0000000Z
 ms.collection:

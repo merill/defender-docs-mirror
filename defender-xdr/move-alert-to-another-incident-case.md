@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Move alerts from one incident case to another in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/move-alert-to-another-incident-case
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to move an alert from one incident case to another in the Microsoft Defender portal to correct alert correlation.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-07-15T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance

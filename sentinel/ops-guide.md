@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Operational guide - Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/ops-guide
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about the operational recommendations to help security operations teams to plan and run security activities.
 ms.date: 2024-08-30T00:00:00.0000000Z
 ms.topic: reference
-ms.author: edbaynash
-author: EdB-MSFT
 locale: en-us
 document_id: d4c790d4-7709-2796-78bb-dae59490267d
 document_version_independent_id: 6f8dc9e2-381f-fd5f-936b-eebf7468fe27

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Optimize Microsoft Defender XDR data ingestion | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-optimize-xdr-ingestion
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
 search.appverid: met150
 description: Learn how to stop duplicate Microsoft Defender XDR data ingestion in Microsoft Sentinel after updating your security operations content to use Advanced Hunting data.
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-11-15T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance
@@ -48,11 +47,11 @@ source_path: sentinel/transition-optimize-xdr-ingestion.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 platformId: 7bc486fd-750a-cfad-9da1-8f0b611373ea
 ---
 

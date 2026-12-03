@@ -2,17 +2,16 @@
 layout: Conceptual
 title: New features in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint
+author: yaronyahav-ms
+ms.author: yaronyahav
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: This article describes new features available in Microsoft Defender for Endpoint, including both Windows and cross-platform updates.
 ms.topic: whats-new
 ms.service: defender-endpoint
-author: yaronyahav-ms
-ms.author: yaronyahav
 ms.reviewer: noamhadash,  yongrhee
 ms.localizationpriority: medium
 ms.date: 2026-11-16T00:00:00.0000000Z

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Enable Attack Disruption Actions on AWS with Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/aws-disruption
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Configure your AWS environment so Microsoft Sentinel can take automated attack disruption actions on SAML-assumed roles or IAM accounts when alerts are triggered.
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: eyalhaik
 ms.date: 2026-07-01T00:00:00.0000000Z
 ms.topic: how-to

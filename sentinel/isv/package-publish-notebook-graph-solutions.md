@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Package and publish Microsoft Sentinel graph and notebook solutions | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/package-publish-notebook-graph-solutions
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Package a SentinelLake zip, create a Partner Center SaaS offer, and publish a Microsoft Sentinel notebook or custom graph solution to the Microsoft Security Store.
-author: EdB-MSFT
-ms.author: edbaynash
 ms.reviewer: smarapareddy
 ms.topic: how-to
 ms.date: 2026-06-21T00:00:00.0000000Z

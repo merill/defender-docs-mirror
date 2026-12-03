@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Report false positives or false negatives following automated investigation and response - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/air-report-false-positives-negatives
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Was something missed or wrongly detected by AIR in Microsoft Defender for Office 365 Plan 2? Learn how to submit false positives or false negatives to Microsoft for analysis.
-author: chrisda
-ms.author: chrisda
 ms.service: defender-office-365
 ms.date: 2026-07-03T00:00:00.0000000Z
 ms.localizationpriority: medium

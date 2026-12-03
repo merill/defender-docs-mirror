@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Enable Microsoft Sentinel SIEM and Initial Features and Content | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/enable-sentinel-features-content
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: As the first step of your deployment, you enable Microsoft Sentinel, and then enable the health and audit feature, solutions, and content.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: abhiag
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Discover Your Attack Surface | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/discovering-your-attack-surface
+author: danielledennis
+ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
@@ -19,8 +21,6 @@ ms.suite: office
 adobe-target: true
 ms.service: defender-easm
 description: Microsoft has preemptively configured the attack surfaces of many organizations, mapping their initial attack surface by discovering infrastructure that’s connected to known assets.
-author: danielledennis
-ms.author: dandennis
 ms.date: 2022-07-14T00:00:00.0000000Z
 ms.topic: tutorial
 ms.custom: sfi-image-nochange

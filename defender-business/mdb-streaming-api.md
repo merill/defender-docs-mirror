@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Use the Streaming API with Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-streaming-api
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Use the Defender for Business streaming API to send device, network, and sign-in events to Microsoft Sentinel, Event Hubs, or Azure Storage.
-author: chrisda
-ms.author: chrisda
 ms.date: 2026-07-03T00:00:00.0000000Z
 ms.topic: how-to
 ms.service: microsoft-365-security

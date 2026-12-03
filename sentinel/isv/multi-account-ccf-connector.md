@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Support Multiple Connections in a Codeless Connector | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/multi-account-ccf-connector
+author: mgulledge
+ms.author: mgulledge
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Build a Microsoft Sentinel codeless (CCF) data connector that supports multiple source connections in a single workspace, with SailPoint IdentityNow as the example.
 ms.topic: how-to
 ms.date: 2026-08-05T00:00:00.0000000Z
-author: mgulledge
-ms.author: mgulledge
 ms.reviewer: mgulledge
 locale: en-us
 document_id: 09c774aa-5990-78c6-b96b-8385e3b43207

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Troubleshoot Microsoft Defender for Endpoint NetExt on macOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-troubleshoot-netext-mde
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Temporarily disable and restore the Microsoft Defender for Endpoint network extension to investigate network latency on macOS devices.
 ms.service: defender-endpoint
-author: paulinbar
-ms.author: painbar
 ms.reviewer: joshbregman
 ms.localizationpriority: medium
 ms.collection:

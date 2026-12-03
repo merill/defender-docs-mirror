@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Microsoft Defender for Endpoint AI agent support matrix - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn which local AI agents, MCP server configurations, and runtime protection methods Microsoft Defender for Endpoint supports.
-author: j0shbregman
-ms.author: joshbregman
 ms.service: defender-endpoint
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1030

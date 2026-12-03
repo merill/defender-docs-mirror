@@ -3,12 +3,13 @@ layout: Landing
 title: Microsoft Defender for Endpoint documentation - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/
 summary: Microsoft Defender for Endpoint delivers preventative protection, post-breach detection, automated investigation, and response.
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about Microsoft Defender for Endpoint and maximize the built-in security capabilities to protect devices, detect malicious activity, and remediate threats# Required; article description that is displayed in search results. < 160 chars.
 services: office-365-security-compliance
 ms.service: defender-endpoint
@@ -17,8 +18,6 @@ ms.collection:
 - m365-security
 - essentials-navigation
 ms.custom: intro-hub-or-landing
-author: paulinbar
-ms.author: painbar
 ms.date: 2024-01-19T00:00:00.0000000Z
 ms.localizationpriority: high
 locale: en-us

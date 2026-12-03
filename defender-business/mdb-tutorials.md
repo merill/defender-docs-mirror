@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Learning Resources for Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-tutorials
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of learning resources to help you get started with security operations and Defender for Business.
-author: chrisda
-ms.author: chrisda
 ms.topic: concept-article
 ms.service: defender-business
 ms.localizationpriority: medium

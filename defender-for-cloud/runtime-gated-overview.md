@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how gated deployment in Microsoft Defender for Containers uses vulnerability findings to audit or deny Kubernetes deployments.
 ms.date: 2026-06-01T00:00:00.0000000Z

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Configure Microsoft Defender for Endpoint system extensions using Jamf Pro - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-sys-extensions-using-jamf
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Configure Full Disk Access, system extensions, and the network extension for Microsoft Defender for Endpoint on macOS using Jamf Pro.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.reviewer: joshbregman
 ms.localizationpriority: medium
 ms.collection:

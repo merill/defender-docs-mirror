@@ -2,6 +2,8 @@
 layout: Conceptual
 title: SAP LogServ integration with Microsoft Sentinel Solution for SAP overview | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-logserv-overview
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,16 +19,14 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: mapankra
 description: This article introduces the Microsoft Sentinel Solution for SAP integration with SAP LogServ, an SAP-provided add-on that extends monitoring beyond the SAP application layer to infrastructure, database, and OS logs for SAP RISE customers.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.topic: concept-article
-ms.date: 2026-04-07T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
+ai-usage: ai-assisted
 ms.collection: usx-security
 locale: en-us
 document_id: a1ebabd5-b377-26f7-f861-ed36c48a148b
@@ -62,7 +62,7 @@ SAP LogServ is an optional service within your SAP Cloud ERP private (RISE) pack
 
 Tip
 
-For latest updates and guidance, see the [SAP LogServ blog series](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/ultimate-blog-series-sap-logserv-integration-with-microsoft-sentinel/ba-p/14126401).
+For deployment guidance and updates, see the [SAP LogServ blog series](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/ultimate-blog-series-sap-logserv-integration-with-microsoft-sentinel/ba-p/14126401). For a practitioner's perspective, read how [Microsoft, an early adopter of the integration, uses LogServ to monitor its own RISE with SAP estate](https://techcommunity.microsoft.com/blog/microsoftsentinelblog/protecting-microsofts-sap-workload-with-microsoft-sentinel-for-sap-the-rise-with/4571716).
 
 ## What logs does SAP LogServ provide?
 
@@ -112,13 +112,24 @@ Note
 
 Only **Azure-hosted SAP RISE** customers have the option for fully integrated deployment. For SAP RISE on other platforms, [SAP's self-hosted log forwarder](https://pypi.org/project/sap-ecs-log-forwarder/) needs to be installed on a customer-hosted component with network connectivity to the SAP LogServ service and the Microsoft Sentinel Data Collection Endpoint. The forwarder has dedicated configuration options for Microsoft Sentinel for SAP. See SAP's [announcement blog](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/enhancing-the-support-for-rise-on-aws-amp-gcp-logserv-with-sentinel-for-sap/ba-p/14428222) for more details.
 
+Important
+
+If your organization uses GCC High or Azure Government, or has FedRAMP requirements, confirm the hosting locations before choosing a deployment method:
+
+- If both SAP RISE and Microsoft Sentinel are hosted in Azure Government, you can use the fully integrated deployment.
+- If SAP RISE isn't hosted in Azure Government and your Sentinel workspace is a sovereign or compliance-sensitive destination, use [SAP's self-hosted log forwarder](https://pypi.org/project/sap-ecs-log-forwarder/). Run it on a customer-managed component with network access to SAP LogServ and the Sentinel data collection endpoint.
+
+GCC High is a [Microsoft 365 government environment](/en-us/copilot/plan/gov-overview), while Azure Government is a separate Azure cloud. Both Azure commercial and Azure Government have [FedRAMP](/en-us/compliance/regulatory/offering-fedramp) High authorizations for in-scope services. For details, see [cloud feature availability for US Government customers](/en-us/azure/security/fundamentals/feature-availability) and [Microsoft Sentinel feature availability](../feature-availability).
+
+Confirm SAP LogServ solution availability and your compliance requirements with SAP and Microsoft.
+
 ## Deploy the solution
 
 1. Install the **SAP LogServ (RISE), S/4HANA Cloud Private Edition** solution from the [Microsoft Sentinel Content Hub](https://azuremarketplace.microsoft.com/marketplace/apps/sap_jasondau.azure-sentinel-solution-saplogserv?tab=Overview). The connector deployment creates a Data Collection Endpoint and Data Collection Rule in the same resource group as your Log Analytics workspace.
 
     If the deploying user lacks permissions to create a Microsoft Entra app registration automatically, create the app registration separately, supply a secret, and assign the app ID to the Data Collection Rule with the [Monitoring Metrics Publisher](/en-us/azure/role-based-access-control/built-in-roles/monitor#monitoring-metrics-publisher) role.
 2. Contact your **SAP ECS CDM or ECS TSM** to initiate onboarding. Copy `sap-logserv-sentinel-integration@service.microsoft.com` on the email with the subject line **SAP LogServ and Microsoft Sentinel - Activation**, including your SAP RISE customer details.
-3. Share the following configuration details with SAP through a secure channel:
+3. For a fully integrated deployment, share the following configuration details with SAP through a secure channel:
 
     - Microsoft Entra tenant ID
     - Microsoft Entra app ID
@@ -126,11 +137,11 @@ Only **Azure-hosted SAP RISE** customers have the option for fully integrated de
     - Data Collection Endpoint URL
     - Data Collection Rule Immutable ID
 
-SAP validates eligibility and configures automatic log forwarding to your Microsoft Sentinel for SAP workspace.
+SAP validates eligibility and configures automatic log forwarding for a fully integrated deployment. If you use the self-hosted forwarder, obtain the onboarding details from SAP and configure the forwarder to send logs to your Microsoft Sentinel workspace.
 
 Tip
 
-Before sharing your configuration with SAP, consider performing a smoke test to validate end-to-end connectivity. For guidance, see the [SAP LogServ blog series](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/ultimate-blog-series-sap-logserv-integration-with-microsoft-sentinel/ba-p/14126401).
+Consider performing a smoke test to validate end-to-end connectivity before sharing your configuration with SAP or configuring the forwarder. For guidance, see the [SAP LogServ blog series](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/ultimate-blog-series-sap-logserv-integration-with-microsoft-sentinel/ba-p/14126401).
 
 ## Discovering SAP LogServ data in Microsoft Sentinel for SAP
 

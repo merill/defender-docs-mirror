@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Data collection for advanced troubleshooting on Windows - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/data-collection-analyzer
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to use the client analyzer to collect data for complex troubleshooting scenarios.
 ms.service: defender-endpoint
-ms.author: chrisda
-author: chrisda
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.collection:

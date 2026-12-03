@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Prioritize and manage Automated Investigations and Response (AIR) - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/how-to-prioritize-and-manage-automated-investigations-and-response-air
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Analyze investigations and approve Automated Investigation and Response (AIR) actions from the Action Center. Learn how AIR assesses threat scope and recommends remediation actions in Microsoft Defender for Office 365.
 ms.service: defender-office-365
-author: chrisda
-ms.author: chrisda
 ms.localizationpriority: medium
 ms.collection:
 - m365-guidance-templates

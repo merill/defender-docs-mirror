@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Connect Microsoft Sentinel to Amazon Web Services to Ingest AWS Service Log Data | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-aws
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Use the AWS connector to delegate Microsoft Sentinel access to AWS resource logs, creating a trust relationship between Amazon Web Services and Microsoft Sentinel.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: krishsa
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: FAQs related to Microsoft Defender Experts MDR Managed response - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-faq-managed-response
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: 
 description: Frequently asked questions related to managed response notifications
 ms.service: defender-experts-for-xdr
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

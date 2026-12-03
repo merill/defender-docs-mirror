@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Sentinel solution quality guidelines | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-solution-quality-guidance
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article guides you through the process of publishing high quality solutions for Microsoft Sentinel.
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: tbeerthuis
 ms.topic: best-practice
 ms.date: 2025-09-18T00:00:00.0000000Z

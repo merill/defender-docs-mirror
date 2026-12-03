@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Manage unified role-based access control in multitenant management - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-urbac
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to view, create, edit, delete, and import roles for unified role-based access control (URBAC) across multiple tenants in the Microsoft Defender portal.
 ms.service: defender-xdr
-author: guywi-ms
-ms.author: guywild
 ms.collection:
 - m365-security
 - highpri

@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Understand how to implement Zero Trust principles to secure an enterprise infrastructure that includes Microsoft Defender for Cloud
 ms.date: 2024-07-17T00:00:00.0000000Z

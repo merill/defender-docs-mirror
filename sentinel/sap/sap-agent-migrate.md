@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Migrate to the Microsoft Sentinel agentless SAP data connector | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-agent-migrate
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: mapankra
 description: Migrate from the retired containerized SAP agent to the supported agentless data connector so SAP logs continue flowing to Microsoft Sentinel.
-ms.author: monaberdugo
-author: mberdugo
 ms.topic: how-to
 ms.date: 2026-09-17T00:00:00.0000000Z
 ms.collection: usx-security

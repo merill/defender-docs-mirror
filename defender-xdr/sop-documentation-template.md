@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Create a compromised identity incident response SOP template - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/sop-documentation-template
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Use this template to create and customize a standard operating procedure for compromised identity incident responses in Microsoft Defender XDR.
 ms.service: defender-xdr
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1016
-author: mberdugo
-ms.author: monaberdugo
 ms.reviewer: Yuval Derman
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.collection:

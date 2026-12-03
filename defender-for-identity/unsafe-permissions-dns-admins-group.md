@@ -6,7 +6,6 @@ feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
 author: LiorShapiraa
-manager: bagol
 ms.author: liorshapira
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity

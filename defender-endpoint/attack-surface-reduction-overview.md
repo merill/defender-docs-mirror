@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Attack surface reduction in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-overview
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Reduce your attack surface with Microsoft Defender for Endpoint capabilities like ASR rules, exploit protection, network protection, and controlled folder access.
-author: chrisda
-ms.author: chrisda
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.topic: concept-article

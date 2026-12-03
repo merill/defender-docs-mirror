@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Migrate servers to Microsoft Defender for Endpoint by using Configuration Manager - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/application-deployment-via-mecm
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to use Microsoft Configuration Manager to migrate Windows Server 2012 R2 and 2016 from MMA to Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: onboard
-author: paulinbar
-ms.author: painbar
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

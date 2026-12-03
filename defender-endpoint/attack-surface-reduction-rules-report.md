@@ -2,18 +2,17 @@
 layout: Conceptual
 title: ASR rules report - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-report
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: View ASR rule detections, device configuration status, and exclusion management in the Attack surface reduction rules report in the Microsoft Defender portal.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar
 ms.custom: msecd-doc-authoring-1016 - asr - sfi-ga-nochange
 ms.topic: how-to

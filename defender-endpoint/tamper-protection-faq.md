@@ -30,19 +30,18 @@ summary: >
   <li>macOS</li>
 
   </ul>
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get answers to common questions about configuring and managing Microsoft Defender for Endpoint tamper protection on Windows and macOS devices.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
 audience: ITPro
-author: paulinbar
-ms.author: painbar
 ms.reviewer: joshbregman, sugamar
 ms.topic: faq
 ms.collection:

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Configuring Microsoft Defender Experts app in Teams - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-teams-app-permissions
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: pauloliveria
 description: 'Microsoft Defender Experts Teams troubleshooting: Resolve app installation, permission, and channel availability problems quickly.'
 ms.service: defender-experts-for-xdr
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

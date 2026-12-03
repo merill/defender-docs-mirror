@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Manage device scope and relevance in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-device-scope-relevance
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Control which devices are relevant to your security operations through automatic transient tagging and manual device exclusion.
 keywords: device scope, device relevance, exclude devices, transient devices, device exclusion, transient tagging, device inventory, manage devices
 ms.service: defender-endpoint
-ms.author: lwainstein
-author: limwainstein
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

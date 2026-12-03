@@ -2,17 +2,16 @@
 layout: Conceptual
 title: The new Defender server security experience - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/azure-server-integration
+author: limwainstein
+ms.author: kschwabacher
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Review cloud and endpoint information, investigate threats, and check access for servers in Microsoft Defender.
 ms.service: defender-endpoint
 ms.subservice: onboard
-author: limwainstein
-ms.author: kschwabacher
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

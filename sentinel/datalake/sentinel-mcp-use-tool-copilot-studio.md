@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Add Microsoft Sentinel MCP tools to AI agents in Microsoft Copilot Studio - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-use-tool-copilot-studio
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Add Microsoft Sentinel MCP security tools or custom tools to AI agents in Microsoft Copilot Studio. Includes steps for authentication, app registration, and connecting tool collections.
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: macasgra
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z
@@ -44,10 +43,10 @@ item_type: Content
 source_path: sentinel/datalake/sentinel-mcp-use-tool-copilot-studio.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c389ea6b-b6a0-46df-93a1-1e21f25e19e7
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ada1b6-705b-4ed7-aad0-bffd1bd03dfa
 platformId: 93dc67e8-a9c8-f7ec-980e-ee9d608e2de0
 ---
 

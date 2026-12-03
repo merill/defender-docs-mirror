@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Start an Investigation by Searching Large Datasets | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/investigate-large-datasets
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about search jobs and restoring data from long-term retention in Microsoft Sentinel.
-author: EdB-MSFT
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z
-ms.author: edbaynash
 ms.collection: usx-security
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted

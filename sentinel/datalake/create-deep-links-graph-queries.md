@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create deep links to Microsoft Sentinel graph queries | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/create-deep-links-graph-queries
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn how to build a Microsoft Sentinel graph deep link that opens, and optionally runs, a query on a specific graph by using URL parameters.
-author: EdB-MSFT
-ms.author: edbaynash
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1012
 ms.date: 2026-07-05T00:00:00.0000000Z

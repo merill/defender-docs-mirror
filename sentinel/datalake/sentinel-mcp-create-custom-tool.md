@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Create and use custom Microsoft Sentinel MCP tools - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-create-custom-tool
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn how to set up and use custom Microsoft Sentinel Model Context Protocol (MCP) tools using saved KQL queries in advanced hunting
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: macasgra
 ms.topic: get-started
 ms.date: 2025-11-24T00:00:00.0000000Z

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: How Microsoft identifies malware and potentially unwanted applications - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/criteria
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how Microsoft reviews software for privacy violations and other negative behavior, to determine if it's malware or a potentially unwanted application.
 ms.service: defender-xdr
-author: poliveria
-ms.author: pauloliveria
 ms.reviewer: andanut, elahehsamani
 ms.collection:
 - m365-security

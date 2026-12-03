@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Hunts in Microsoft Defender Experts Hunting overview - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-hunts
+author: dpersaud-microsoft
+ms.author: dpersaud
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how Hunts in Microsoft Defender Experts Hunting gives security teams visibility into in-progress and completed expert-led threat investigations.
 ms.service: defender-experts-for-hunting
-ms.author: dpersaud
-author: dpersaud-microsoft
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

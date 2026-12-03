@@ -3,20 +3,19 @@ layout: Landing
 title: Microsoft Defender XDR documentation - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/
 summary: Learn about the robust security solutions in Microsoft Defender XDR so that you can better protect your enterprise across attack surfaces.
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about the robust security solutions in Microsoft Defender XDR so that you can better protect your enterprise across attack surfaces.
 services: office-365-security-compliance
 ms.service: defender-xdr
 ms.topic: landing-page
 ms.collection: essentials-navigation
 ms.custom: intro-hub-or-landing
-author: guywi-ms
-ms.author: guywild
 ms.date: 2025-01-06T00:00:00.0000000Z
 ms.localizationpriority: high
 locale: en-us

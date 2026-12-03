@@ -3,6 +3,8 @@ layout: Landing
 title: Microsoft Sentinel documentation | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/
 summary: Microsoft Sentinel provides attack detection, threat visibility, proactive hunting, and threat response to help you stop threats before they cause harm.
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -18,14 +20,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Microsoft Sentinel provides attack detection, threat visibility, proactive hunting, and threat response to help you stop threats before they cause harm.
 ms.topic: landing-page
-author: guywi-ms
-ms.author: guywild
 ms.date: 2025-01-03T00:00:00.0000000Z
 locale: en-us
 document_id: 3bfc9058-5207-8371-75e8-34bc992e897c

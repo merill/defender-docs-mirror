@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Connect Microsoft Sentinel to the Microsoft Defender portal | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-onboard
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to connect your Microsoft Sentinel environment to the Defender portal to unify your security operations.
-author: mberdugo
-ms.author: monaberdugo
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -52,8 +51,10 @@ item_type: Content
 source_path: sentinel/microsoft-sentinel-onboard.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 platformId: 2558029e-dac3-0cec-4ab6-f5ee14a44de3
 ---
 

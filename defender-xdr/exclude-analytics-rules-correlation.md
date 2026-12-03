@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Manage detection rule correlation settings in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/exclude-analytics-rules-correlation
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to include or exclude analytics rules and custom detections from Microsoft Defender XDR correlation to control incident creation behavior.
 ms.service: defender-xdr
-ms.author: monaberdugo
-author: mberdugo
 ms.localizationpriority: medium
 reviewer: noa nutkevitch
 ms.collection:

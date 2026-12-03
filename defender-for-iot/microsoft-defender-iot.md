@@ -2,16 +2,15 @@
 layout: Conceptual
 title: What is Microsoft Defender for IoT in the Defender portal? - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/microsoft-defender-iot
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Microsoft Defender for IoT in the Defender portal is a unified security solution built specifically to identify IoT and OT devices, vulnerabilities, and threats.
 ms.service: defender-for-iot
-ms.author: lwainstein
-author: limwainstein
 ms.localizationpriority: medium
 ms.topic: concept-article
 ms.date: 2024-06-11T00:00:00.0000000Z

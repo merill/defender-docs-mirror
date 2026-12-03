@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Anomalies detected by the Microsoft Sentinel machine learning engine | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/anomalies-reference
+author: NoaGoren-Microsoft
+ms.author: noagoren
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about the anomalies detected by Microsoft Sentinel's machine learning engines.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.topic: reference
 ms.date: 2026-05-07T00:00:00.0000000Z
@@ -41,13 +40,9 @@ monikers: []
 item_type: Content
 source_path: sentinel/anomalies-reference.md
 cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 platformId: 9cf5783b-62d9-1481-11a5-53ce70dbabe7
 ---
 
@@ -671,12 +666,12 @@ Microsoft Sentinel's customizable, machine learning-based anomalies can identify
 
 - Anomalous Azure operations
 - Anomalous Code Execution
-- Anomalous local account creation
+- Anomalous local account creation (to be deprecated on January 1, 2027)
 - Anomalous user activities in Office Exchange
-- Attempted computer brute force
-- Attempted user account brute force
-- Attempted user account brute force per login type
-- Attempted user account brute force per failure reason
+- Attempted computer brute force (to be deprecated on January 1, 2027)
+- Attempted user account brute force (to be deprecated on January 1, 2027)
+- Attempted user account brute force per login type (to be deprecated on January 1, 2027)
+- Attempted user account brute force per failure reason (to be deprecated on January 1, 2027)
 - Detect machine generated network beaconing behavior
 - Domain generation algorithm (DGA) on DNS domains
 - Excessive Downloads via Palo Alto GlobalProtect
@@ -684,11 +679,11 @@ Microsoft Sentinel's customizable, machine learning-based anomalies can identify
 - Potential domain generation algorithm (DGA) on next-level DNS Domains
 - Suspicious volume of AWS API calls from Non-AWS source IP address
 - Suspicious volume of AWS write API calls from a user account
-- Suspicious volume of logins to computer
-- Suspicious volume of logins to computer with elevated token
-- Suspicious volume of logins to user account
-- Suspicious volume of logins to user account by logon types
-- Suspicious volume of logins to user account with elevated token
+- Suspicious volume of logins to computer (to be deprecated on January 1, 2027)
+- Suspicious volume of logins to computer with elevated token (to be deprecated on January 1, 2027)
+- Suspicious volume of logins to user account (to be deprecated on January 1, 2027)
+- Suspicious volume of logins to user account by logon types (to be deprecated on January 1, 2027)
+- Suspicious volume of logins to user account with elevated token (to be deprecated on January 1, 2027)
 
 ### Anomalous Azure operations
 
@@ -718,6 +713,8 @@ Back to Machine learning-based anomalies list | Back to top
 
 ### Anomalous local account creation
 
+(to be deprecated on January 1, 2027)
+
 **Description:** This algorithm detects anomalous local account creation on Windows systems. Attackers may create local accounts to maintain access to targeted systems. This algorithm analyzes local account creation activity over the prior 14 days by users. It looks for similar activity on the current day from users who were not previously seen in historical activity. You can specify an allowlist to filter known users from triggering this anomaly.
 
 | Attribute | Value |
@@ -744,6 +741,8 @@ Back to Machine learning-based anomalies list | Back to top
 
 ### Attempted computer brute force
 
+(to be deprecated on January 1, 2027)
+
 **Description:** This algorithm detects an unusually high volume of failed login attempts (security event ID 4625) per computer over the past day. The model is trained on the previous 21 days of Windows security event logs.
 
 | Attribute | Value |
@@ -756,6 +755,8 @@ Back to Machine learning-based anomalies list | Back to top
 Back to Machine learning-based anomalies list | Back to top
 
 ### Attempted user account brute force
+
+(to be deprecated on January 1, 2027)
 
 **Description:** This algorithm detects an unusually high volume of failed login attempts (security event ID 4625) per user account over the past day. The model is trained on the previous 21 days of Windows security event logs.
 
@@ -770,6 +771,8 @@ Back to Machine learning-based anomalies list | Back to top
 
 ### Attempted user account brute force per login type
 
+(to be deprecated on January 1, 2027)
+
 **Description:** This algorithm detects an unusually high volume of failed login attempts (security event ID 4625) per user account per logon type over the past day. The model is trained on the previous 21 days of Windows security event logs.
 
 | Attribute | Value |
@@ -782,6 +785,8 @@ Back to Machine learning-based anomalies list | Back to top
 Back to Machine learning-based anomalies list | Back to top
 
 ### Attempted user account brute force per failure reason
+
+(to be deprecated on January 1, 2027)
 
 **Description:** This algorithm detects an unusually high volume of failed login attempts (security event ID 4625) per user account per failure reason over the past day. The model is trained on the previous 21 days of Windows security event logs.
 
@@ -887,6 +892,8 @@ Back to Machine learning-based anomalies list | Back to top
 
 ### Suspicious volume of logins to computer
 
+(to be deprecated on January 1, 2027)
+
 **Description:** This algorithm detects an unusually high volume of successful logins (security event ID 4624) per computer over the past day. The model is trained on the previous 21 days of Windows Security event logs.
 
 | Attribute | Value |
@@ -899,6 +906,8 @@ Back to Machine learning-based anomalies list | Back to top
 Back to Machine learning-based anomalies list | Back to top
 
 ### Suspicious volume of logins to computer with elevated token
+
+(to be deprecated on January 1, 2027)
 
 **Description:** This algorithm detects an unusually high volume of successful logins (security event ID 4624) with administrative privileges, per computer, over the last day. The model is trained on the previous 21 days of Windows Security event logs.
 
@@ -913,6 +922,8 @@ Back to Machine learning-based anomalies list | Back to top
 
 ### Suspicious volume of logins to user account
 
+(to be deprecated on January 1, 2027)
+
 **Description:** This algorithm detects an unusually high volume of successful logins (security event ID 4624) per user account over the past day. The model is trained on the previous 21 days of Windows Security event logs.
 
 | Attribute | Value |
@@ -926,6 +937,8 @@ Back to Machine learning-based anomalies list | Back to top
 
 ### Suspicious volume of logins to user account by logon types
 
+(to be deprecated on January 1, 2027)
+
 **Description:** This algorithm detects an unusually high volume of successful logins (security event ID 4624) per user account, by different logon types, over the past day. The model is trained on the previous 21 days of Windows Security event logs.
 
 | Attribute | Value |
@@ -938,6 +951,8 @@ Back to Machine learning-based anomalies list | Back to top
 Back to Machine learning-based anomalies list | Back to top
 
 ### Suspicious volume of logins to user account with elevated token
+
+(to be deprecated on January 1, 2027)
 
 **Description:** This algorithm detects an unusually high volume of successful logins (security event ID 4624) with administrative privileges, per user account, over the last day. The model is trained on the previous 21 days of Windows Security event logs.
 

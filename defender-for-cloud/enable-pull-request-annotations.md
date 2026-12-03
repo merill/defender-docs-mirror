@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Add pull request annotations in GitHub or in Azure DevOps. By adding pull request annotations, your SecOps, and developer teams so that they can be on the same page when it comes to mitigating issues.
 ms.topic: overview

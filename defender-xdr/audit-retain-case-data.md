@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Audit and retain case data in Log Analytics - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/audit-retain-case-data
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how case management activity is automatically synced to Log Analytics for auditing, retention, investigation, and reporting.
-author: guywi-ms
-ms.author: guywild
 ms.service: defender-xdr
 ms.topic: how-to
 ms.date: 2026-07-05T00:00:00.0000000Z

@@ -3,19 +3,18 @@ layout: FAQ
 title: Attack surface reduction frequently asked questions (FAQ) - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-faq
 summary: ''
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Find answers to frequently asked questions about attack surface reduction rules, exclusions, licensing, and recommendations in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
 audience: ITPro
-author: chrisda
-ms.author: chrisda
 ms.reviewer: sugamar
 ms.custom: asr, msecd-doc-authoring-1012
 ms.topic: faq

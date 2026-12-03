@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Audit and track changes to incident tasks in Microsoft Sentinel in the Azure portal | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/audit-track-tasks
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article explains how you, as a SOC manager, can audit the history of Microsoft Sentinel incident tasks, and track changes to them, in order to gauge your task assignments and their contribution to your SOC's efficiency and effectiveness.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: idpelleg
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z

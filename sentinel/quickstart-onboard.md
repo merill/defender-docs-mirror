@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Onboard to Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/quickstart-onboard
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: In this quickstart, you enable Microsoft Sentinel, and set up data connectors to monitor and protect your environment.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: soulisabag
 ms.topic: how-to
 ms.date: 2026-07-02T00:00:00.0000000Z

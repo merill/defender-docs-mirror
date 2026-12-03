@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Offboard Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-off-board-endpoints
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Describes how to offboard Linux servers from Microsoft Defender for Endpoint and optionally uninstall the agent.
 ms.service: defender-endpoint
 ms.subservice: linux
 ms.topic: article
-ms.author: sihamilt
-author: contributor-sh
 ms.reviewer: gopkr,  megphapriya
 audience: ITPro
 ms.localizationpriority: medium

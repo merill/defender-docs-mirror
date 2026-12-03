@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Software inventory in Microsoft Defender for Cloud shows software on your connected resources. Learn how to browse, query, and export it.
 ms.date: 2026-07-03T00:00:00.0000000Z

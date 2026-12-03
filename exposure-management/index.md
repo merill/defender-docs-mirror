@@ -3,9 +3,8 @@ layout: Landing
 title: Microsoft Security Exposure Management documentation - Microsoft Security Exposure Management | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/
 summary: Provides a unified view of security posture. Investigate security insights, identify critical assets, reduce attack surfaces and security risk.
-author: DebLanger
-ms.author: dlanger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: exposure-management
 breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public

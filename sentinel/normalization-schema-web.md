@@ -2,6 +2,8 @@
 layout: Conceptual
 title: The Advanced Security Information Model (ASIM) Web Session normalization schema reference | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-web
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,7 +19,6 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
@@ -25,8 +26,6 @@ ms.reviewer: ofshezaf
 description: This article displays the Microsoft Sentinel Web Session normalization schema.
 services: sentinel
 cloud: na
-ms.author: edbaynash
-author: EdB-MSFT
 ms.topic: reference
 ms.date: 2026-09-18T00:00:00.0000000Z
 locale: en-us

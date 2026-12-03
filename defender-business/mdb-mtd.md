@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Mobile Threat Defense Capabilities in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-mtd
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of mobile threat defense in Defender for Business. Learn what mobile threat defense includes and how to onboard devices.
-author: chrisda
-ms.author: chrisda
 ms.date: 2025-09-25T00:00:00.0000000Z
 ms.topic: article
 ms.service: defender-business

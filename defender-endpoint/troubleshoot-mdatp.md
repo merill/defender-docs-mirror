@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Troubleshoot Microsoft Defender for Endpoint service issues - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-mdatp
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Find solutions and workarounds to known issues such as server errors when trying to access the service.
 ms.service: defender-endpoint
 ms.subservice: onboard
-ms.author: chrisda
-author: chrisda
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

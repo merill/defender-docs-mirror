@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Investigate incident cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/investigate-incident-cases
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to investigate incident cases in the Microsoft Defender portal by reviewing the summary, attack story, alerts, assets, evidence, activities, and related artifacts.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-11-04T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance

@@ -2,20 +2,19 @@
 layout: Conceptual
 title: Tamper protection overview - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-overview
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 ms.reviewer: joshbregman, mattcall,  hayhov, gberecz, ksarens
 description: Learn how tamper protection prevents unauthorized changes on Windows and macOS devices and detects tampering on Linux devices in Preview.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2026-09-09T00:00:00.0000000Z
 ms.topic: overview
-ms.author: sihamilt
-author: contributor-sh
 ms.custom:
 - msecd-doc-authoring-1016
 - nextgen

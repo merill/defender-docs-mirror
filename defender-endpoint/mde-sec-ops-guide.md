@@ -2,20 +2,19 @@
 layout: Conceptual
 title: Security Operations Guide for Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-sec-ops-guide
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 ms.reviewer: joshbregman, mattcall,  hayhov
 description: A prescriptive playbook for SecOps personnel to manage Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2025-03-26T00:00:00.0000000Z
 ms.topic: concept-article
-ms.author: sihamilt
-author: contributor-sh
 ms.custom:
 - nextgen
 - admindeeplinkDEFENDER

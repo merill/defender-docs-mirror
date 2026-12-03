@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Data processing and residency - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/concept-data-processing
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
@@ -18,9 +20,6 @@ uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-author: limwainstein
-manager: bagol
-ms.author: lwainstein
 ms.subservice: device-builders
 description: Microsoft Defender for IoT data processing, and residency can occur in regions that are different than the IoT Hub's region.
 ms.date: 2023-01-12T00:00:00.0000000Z

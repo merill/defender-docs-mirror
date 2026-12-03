@@ -2,16 +2,15 @@
 layout: Conceptual
 title: What's new in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/whats-new
+author: shragar
+ms.author: shragar
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Lists the new features and functionality in Microsoft Defender XDR
 ms.service: defender-xdr
-ms.author: shragar
-author: shragar
 ms.localizationpriority: medium
 ms.date: 2026-11-16T00:00:00.0000000Z
 ms.collection:

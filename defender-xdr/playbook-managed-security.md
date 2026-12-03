@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Microsoft Defender portal implementation guide for Managed Security Service Providers (MSSPs) - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/playbook-managed-security
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Implementation guide for partners and SOC architects implementing Microsoft Defender portal with multitenant management capabilities.
 ms.service: defender-xdr
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-08-03T00:00:00.0000000Z
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1015

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Use tamper protection in audit mode for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to verify, test, and investigate tamper protection in audit mode for Microsoft Defender for Endpoint on supported Linux devices.
 ms.service: defender-endpoint
-ms.author: monaberdugo
-author: mberdugo
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -67,7 +66,7 @@ Audit mode provides visibility into tampering attempts through alerts and advanc
 
 Before you use tamper protection in audit mode, make sure your device meets the following requirements:
 
-- Defender for Endpoint version `101.26072.0004` (September 2026) or later from the Insiders-Slow ring.
+- Defender for Endpoint version `101.26102.0001` (Dec 2026) or later. Starting the first week of December 2026, tamper protection will be turned on by default gradually over two to three weeks for devices that meet the prerequisites.
 - Allow access to `https://config.edge.skype.com/config/v1`. For more information, see [Microsoft Defender for Endpoint streamlined connectivity URLs - commercial](streamlined-device-connectivity-urls-commercial#urls-used-for-core-functionality).
 - Tamper protection requires a Linux kernel that supports extended Berkeley Packet Filter (eBPF) with BPF Type Format (BTF). BTF provides the file and process context that Defender for Endpoint uses to detect tampering attempts. The following Linux distributions and kernel versions are supported:
 
@@ -113,9 +112,7 @@ Before you use tamper protection in audit mode, make sure your device meets the 
 
 ## Enable tamper protection in audit mode
 
-During Preview, tamper protection in audit mode is enabled by default. No configuration is required.
-
-The feature rolls out gradually over two weeks to eligible devices in the Insiders-Slow ring that meet the prerequisites.
+Tamper protection in audit mode is enabled by default. Customer configuration is not required.
 
 ## Verify audit mode enablement
 

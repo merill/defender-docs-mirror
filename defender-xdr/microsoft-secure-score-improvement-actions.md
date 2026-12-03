@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Assess your security posture through Microsoft Secure Score - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-improvement-actions
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Describes how to take action to improve your Microsoft Secure Score in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 f1.keywords:
 - NOCSH
-ms.author: guywild
-author: guywi-ms
 audience: ITPro
 ms.collection:
 - m365-security

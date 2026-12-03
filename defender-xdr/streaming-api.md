@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Stream Microsoft Defender XDR events - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/streaming-api
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to configure Microsoft Defender XDR to stream Advanced Hunting events to Event Hubs or Azure storage account
 ms.service: defender-xdr
-ms.author: edbaynash
-author: EdB-MSFT
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

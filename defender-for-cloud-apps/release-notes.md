@@ -7,7 +7,6 @@ feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: shragar
-manager: bagol
 ms.author: shragar
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps

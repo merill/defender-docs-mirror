@@ -2,20 +2,19 @@
 layout: Conceptual
 title: Microsoft Defender Antivirus compatibility with other security products - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how Microsoft Defender Antivirus works alongside non-Microsoft antivirus products on Windows devices, including active, passive, and disabled modes and how onboarding to Microsoft Defender for Endpoint affects protection capabilities.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
 ms.date: 2026-08-21T00:00:00.0000000Z
 ms.topic: how-to
-ms.author: sihamilt
-author: contributor-sh
 ms.custom:
 - msecd-doc-authoring-1016
 - nextgen

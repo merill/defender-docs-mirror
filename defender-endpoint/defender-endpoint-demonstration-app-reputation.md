@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Microsoft Defender for Endpoint SmartScreen app reputation demonstration - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-app-reputation
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Test how Microsoft Defender for Endpoint SmartScreen helps you identify phishing and malware websites
 ms.service: defender-endpoint
 ms.subservice: ngp
-ms.author: lwainstein
-author: limwainstein
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.collection:

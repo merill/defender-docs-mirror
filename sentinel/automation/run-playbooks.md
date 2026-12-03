@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Automate and Run Microsoft Sentinel Playbooks | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks
+author: guyshmeltzer
+ms.author: guyshmeltzer
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
 description: Learn how to run Microsoft Sentinel and Microsoft Defender playbooks, configure permissions, and review results for security investigations.
-ms.author: guyshmeltzer
-author: guyshmeltzer
 ms.topic: how-to
 ms.date: 2026-11-01T00:00:00.0000000Z
 ms.collection: usx-security

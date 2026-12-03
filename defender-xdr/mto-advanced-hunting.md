@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Advanced hunting in Microsoft Defender multitenant management - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-advanced-hunting
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about advanced hunting in Microsoft Defender multitenant management
 ms.service: defender-xdr
-author: poliveria
-ms.author: pauloliveria
 ms.collection:
 - m365-security
 - highpri

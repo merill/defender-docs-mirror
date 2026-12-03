@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel content hub catalog | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-solutions-catalog
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about domain specific solutions available in the content hub for Microsoft Sentinel and where to find the full list of solutions.
-author: EdB-MSFT
 ms.topic: reference
 ms.date: 2024-03-01T00:00:00.0000000Z
-ms.author: edbaynash
 locale: en-us
 document_id: 10f19a07-ce46-a6fe-eae7-519a43d4104a
 document_version_independent_id: ef2ac16b-88e5-c205-c1d1-beea5d505538

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Compare Microsoft Sentinel analytics rules and Microsoft Defender custom detections - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/compare-analytics-rules-custom-detections
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Compare the different features supported by Microsoft Sentinel analytics rules and Microsoft Defender custom detections.
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: nonutkev
 ms.topic: product-comparison
 ms.date: 2026-10-04T00:00:00.0000000Z
@@ -46,9 +45,11 @@ source_path: sentinel/compare-analytics-rules-custom-detections.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
 platformId: 696a73b8-dda0-ecdd-7f4f-90221bed1c72
 ---
 

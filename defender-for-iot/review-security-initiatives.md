@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Review security initiatives with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/review-security-initiatives
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Review OT and enterprise IoT security initiatives in the Defender portal to track exposure, prioritize findings, and validate security issues across your sites.
 ms.service: defender-for-iot
-author: limwainstein
-ms.author: lwainstein
 ms.localizationpriority: medium
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.topic: how-to

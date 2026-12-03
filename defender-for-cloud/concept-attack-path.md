@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how Security explorer and attack paths in Microsoft Defender for Cloud help you prioritize high-risk exposures and reduce exploitable paths across multicloud environments.
 ms.topic: concept-article

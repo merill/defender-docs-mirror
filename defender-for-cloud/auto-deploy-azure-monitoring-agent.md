@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn how Microsoft Defender for Cloud uses the Azure Monitor Agent (AMA) for Defender for SQL Servers on Machines and the free data ingestion benefit in Defender for Servers Plan 2.
 ms.topic: how-to

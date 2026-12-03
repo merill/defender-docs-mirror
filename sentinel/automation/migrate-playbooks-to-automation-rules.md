@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Migrate Microsoft Sentinel alert-trigger playbooks to automation rules | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/migrate-playbooks-to-automation-rules
+author: sshuster
+ms.author: sshuster
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
 description: Configure automation rules to run existing Microsoft Sentinel alert-trigger playbooks that were previously invoked directly by analytics rules.
 ms.topic: how-to
-ms.author: sshuster
-author: sshuster
 ms.date: 2026-11-12T00:00:00.0000000Z
 ms.collection: usx-security
 ai-usage: ai-assisted

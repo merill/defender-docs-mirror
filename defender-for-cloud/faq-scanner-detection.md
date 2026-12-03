@@ -10,9 +10,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Common questions about the integrated Microsoft Defender Vulnerability Management solution in Defender for Cloud.
 services: defender-for-cloud

@@ -2,15 +2,14 @@
 layout: Conceptual
 title: 'Custom detection rules with advanced hunting: Protecting SAP external OS commands (SAPXPG) - Microsoft Defender for Endpoint | Microsoft Learn'
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-sap-custom-detection-rules
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to use advanced hunting with Defender for Endpoint to safeguard the SAPXPG mechanism with SAP systems.
-author: chrisda
-ms.author: chrisda
 ms.date: 2025-05-20T00:00:00.0000000Z
 ms.topic: overview
 ms.service: defender-endpoint

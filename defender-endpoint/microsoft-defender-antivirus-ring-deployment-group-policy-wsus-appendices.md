@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Microsoft Defender Antivirus ring deployment appendices for Group Policy and WSUS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-wsus-appendices
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Supplemental information about security intelligence, engine, and platform updates for Microsoft Defender Antivirus Group Policy and WSUS ring deployments.
 ms.service: defender-endpoint
-ms.author: chrisda
-author: chrisda
 ms.reviewer: yongrhee
 ms.localizationpriority: high
 ms.collection:

@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Services for external organizations sending mail to Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/external-senders-microsoft-365-services
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: overview
 ms.localizationpriority: medium
 ms.assetid: 19fd3e0f-8dbf-4049-a810-2c8ee6cefd48

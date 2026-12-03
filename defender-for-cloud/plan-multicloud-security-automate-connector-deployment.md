@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Automate Defender for Cloud connector deployment to onboard AWS accounts and GCP projects at scale. Learn how to use the REST API to standardize workflows.
 ms.topic: how-to

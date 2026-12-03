@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel ASIM Agent Event normalization schema reference | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-agent
+author: derricklee
+ms.author: derricklee
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,17 +19,14 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
 description: Learn the Microsoft Sentinel ASIM Agent Event normalization schema to map agent telemetry, correlate activity, and investigate incidents faster.
-author: derricklee
 ms.topic: reference
 ai-usage: ai-assisted
 ms.date: 2026-09-16T00:00:00.0000000Z
-ms.author: derricklee
 ms.custom: msecd-doc-authoring-1012
 locale: en-us
 document_id: 48ffac41-8e05-f384-8fe0-6286800e7cf0

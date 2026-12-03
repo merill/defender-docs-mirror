@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Inventory Filters Overview - Defender EASM inventory filters overview | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/inventory-filters
+author: danielledennis
+ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
@@ -19,8 +21,6 @@ ms.suite: office
 adobe-target: true
 ms.service: defender-easm
 description: This article outlines the filter functionality available in Defender EASM to help you find specific subsets of inventory assets based on selected parameters.
-author: danielledennis
-ms.author: dandennis
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
@@ -40,8 +40,10 @@ item_type: Content
 source_path: easm/inventory-filters.md
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 platformId: 64d355a1-264d-2163-83b9-6ca671dcee93
 ---
 

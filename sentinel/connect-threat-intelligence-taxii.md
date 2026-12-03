@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Connect to STIX/TAXII threat intelligence feeds - Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-threat-intelligence-taxii
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to connect Microsoft Sentinel to STIX/TAXII threat intelligence feeds to import indicators and configure TAXII 2.1 export to share intelligence with external platforms.
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: yoninave
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z
@@ -45,8 +44,10 @@ item_type: Content
 source_path: sentinel/connect-threat-intelligence-taxii.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
 platformId: 888e6ee8-b24a-926e-52b8-ad680194832f
 ---
 

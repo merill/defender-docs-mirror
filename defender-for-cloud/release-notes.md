@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Learn about new, updated, and deprecated features in Microsoft Defender for Cloud, including preview releases, general availability updates, and upcoming changes.
 ms.topic: overview
@@ -184,7 +183,6 @@ Learn more about [on-demand malware scanning](on-demand-malware-scanning).
 | --- | --- | --- |
 | Sep 30, 2026 | Upcoming update | Upcoming billing updates for Defender for Servers |
 | September 29, 2026 | GA | Enhanced agent for Defender for SQL Servers on Machines is fully available in Azure Government cloud |
-| September 23, 2026 | Upcoming deprecation | Upcoming deprecation of the Machines should have a vulnerability assessment solution recommendation |
 | September 3, 2026 | GA | AWS GuardDuty coverage status is now shown on the S3 asset page |
 | September 3, 2026 | GA | General availability of Defender for Cosmos DB in Azure Government cloud |
 
@@ -259,16 +257,6 @@ The enhanced agent is now fully available for both resource-level and subscripti
 Note
 
 After the agent upgrade, your bill might increase if the enhanced agent protects additional SQL Server instances under your enabled Defender for SQL Servers on Machines plan. For billing information, review the [Defender for Cloud pricing page](https://azure.microsoft.com/pricing/details/defender-for-cloud/).
-
-### Upcoming deprecation of the Machines should have a vulnerability assessment solution recommendation
-
-September 23, 2026
-
-As part of the transition to individual recommendations, the **Machines should have a vulnerability assessment solution** recommendation will be deprecated on December 14, 2026.
-
-Customers should use individual recommendations in Microsoft Defender for Cloud to review and manage vulnerability assessment coverage.
-
-For more information, see [Transition from grouped to individual recommendations in Defender for Cloud](transition-grouped-individual-recommendations#microsoft-defender-for-servers).
 
 ### AWS GuardDuty coverage status is now shown on the S3 asset page
 

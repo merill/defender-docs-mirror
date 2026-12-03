@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Which Logs to Ingest directly into the Microsoft Sentinel data lake - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-log-ingestion-guidance
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn which log sources to ingest into the Microsoft Sentinel data lake tier versus the analytics tier based on detection, hunting, and cost needs.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: juliango
 ms.topic: concept-article
 ms.date: 2026-04-23T00:00:00.0000000Z

@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Configure Microsoft Defender Antivirus on Windows Server - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-windows-server-configure
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to enable and configure Microsoft Defender Antivirus on Windows Server 2016 and later as well as Azure Stack HCI OS version 23H2 and later.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
-ms.author: sihamilt
-author: contributor-sh
 ms.topic: how-to
 ms.date: 2026-06-25T00:00:00.0000000Z
 ms.custom: msecd-doc-authoring-1015

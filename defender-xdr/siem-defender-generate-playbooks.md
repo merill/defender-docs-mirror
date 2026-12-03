@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Generate playbooks using AI in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/siem-defender-generate-playbooks
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to generate playbooks from natural language for alert and incident case automation workflows in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-07-15T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance

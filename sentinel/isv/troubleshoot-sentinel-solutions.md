@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Troubleshoot solutions in Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/troubleshoot-sentinel-solutions
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,15 +19,12 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Troubleshoot Microsoft Sentinel data ingestion, analytics, packaging, and agent integration issues, and prepare information for Support.
 ms.topic: troubleshooting
 ms.date: 2025-09-17T00:00:00.0000000Z
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 locale: en-us
 document_id: 25e97f74-bcbe-4c05-7b7f-36150f1becc3

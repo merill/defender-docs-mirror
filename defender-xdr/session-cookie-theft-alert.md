@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Alert grading for session cookie theft alert - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/session-cookie-theft-alert
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Review, manage, and grade the session cookie theft alert as True Positive (TP) or False Positive (FP), and if there's TP, take recommended actions to remediate the attack and mitigate the security risks arising because of it.
 search.appverid: met150
 ms.service: defender-xdr
 f1.keywords:
 - NOCSH
-ms.author: guywild
-author: guywi-ms
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:

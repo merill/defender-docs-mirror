@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Defender for Office 365 ICES Vendor Ecosystem Integration Guide - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-ices-vendor-ecosystem
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Understand how the ICES Vendor Ecosystem enables Microsoft Defender for Office 365 to integrate with trusted non-Microsoft email security vendors.
-author: chrisda
-ms.author: chrisda
 ms.reviewer: aylamckorkle
 ms.service: defender-office-365
 ms.topic: article

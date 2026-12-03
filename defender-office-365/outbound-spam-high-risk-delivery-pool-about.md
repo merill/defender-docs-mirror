@@ -2,14 +2,13 @@
 layout: Conceptual
 title: Outbound delivery pools - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-high-risk-delivery-pool-about
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.assetid: ac11edd9-2da3-462d-8ea3-bbf9dbc6f948

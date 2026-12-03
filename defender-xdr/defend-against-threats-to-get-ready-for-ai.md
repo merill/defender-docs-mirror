@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Defend Against Threats - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defend-against-threats-to-get-ready-for-ai
+author: cjwoodling6
+ms.author: cjwoodling6
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Prepare for AI with Microsoft Defender. Learn five steps to deploy protection, disrupt attacks, respond to incidents, and strengthen your defenses.
-author: cjwoodling6
-ms.author: cjwoodling6
 ms.topic: how-to
 ms.service: defender-xdr
 ms.date: 2026-10-26T00:00:00.0000000Z

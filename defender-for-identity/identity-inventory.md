@@ -5,9 +5,8 @@ canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/identity-i
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: AbbyMSFT
-manager: bagol
-ms.author: abbyweisberg
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
 uhfHeaderId: MSDocsHeader-MicrosoftDefender

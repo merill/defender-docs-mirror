@@ -2,15 +2,14 @@
 layout: Conceptual
 title: AMSI demonstrations with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-demonstration-amsi
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Test AMSI detection in Microsoft Defender for Endpoint by using a benign sample. Learn how AMSI helps detect fileless and script-based threats and how to validate the engine safely.
-author: limwainstein
-ms.author: lwainstein
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.service: defender-endpoint

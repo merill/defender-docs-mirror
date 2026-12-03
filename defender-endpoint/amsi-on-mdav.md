@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Anti-malware Scan Interface Integration with Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/amsi-on-mdav
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Describes fileless malware and how Microsoft Defender Antivirus uses AMSI to protect against hidden threats.
-author: chrisda
-ms.author: chrisda
 ms.reviewer: yongrhee
 ms.date: 2026-05-11T00:00:00.0000000Z
 ms.topic: concept-article

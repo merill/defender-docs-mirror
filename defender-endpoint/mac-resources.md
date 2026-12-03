@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Resources for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-resources
+author: limwainstein
+ms.author: limwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to use Microsoft Defender for Endpoint commands on macOS, collect diagnostics, manage quarantine, enable autocompletion, and uninstall the app.
 ms.service: defender-endpoint
-author: limwainstein
-ms.author: limwainstein
 ms.reviewer: joshbregman
 ms.localizationpriority: medium
 ms.collection:

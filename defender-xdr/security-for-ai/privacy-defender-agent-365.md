@@ -2,20 +2,19 @@
 layout: Conceptual
 title: Data handling and privacy in Microsoft Defender as part of Agent 365 - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/privacy-defender-agent-365
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how Microsoft Defender handles customer data and supports your privacy requirements when delivered as part of Microsoft Agent 365.
 ms.service: microsoft-defender
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.date: 2026-05-03T00:00:00.0000000Z
 audience: Admin
-author: guywi-ms
-ms.author: guywild
 ms.reviewer: shimie
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012

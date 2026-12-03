@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Visualize custom graphs in Microsoft Sentinel graph (preview) | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/graph-visualization
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-graph
 search.appverid: met150
 description: Learn how to use Microsoft Sentinel graph to query, visualize, and interact with custom security graphs to gain new security insights.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: dandennis
 ms.date: 2026-08-07T00:00:00.0000000Z
 ms.topic: how-to

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Responding to ransomware attacks - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/playbook-responding-ransomware-m365-defender
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: This article provides a generalized playbook for responding to ransomware attacks.
 search.appverid: MET150
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: noriordan
 audience: ITPro
 ms.topic: concept-article

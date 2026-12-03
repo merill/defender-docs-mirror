@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Onboard devices using streamlined connectivity for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-device-connectivity
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to configure streamlined connectivity and onboard devices to Microsoft Defender for Endpoint by using consolidated domains or static IP ranges.
-ms.author: sihamilt
-author: contributor-sh
 ms.date: 2026-09-21T00:00:00.0000000Z
 ms.topic: how-to
 ms.service: defender-endpoint

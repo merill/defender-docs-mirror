@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Attack surface reduction events in Windows Event Viewer - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-windows-events
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Create custom views in Windows Event Viewer to review events from attack surface reduction rules, controlled folder access, exploit protection, and network protection.
-author: chrisda
-ms.author: chrisda
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.topic: how-to

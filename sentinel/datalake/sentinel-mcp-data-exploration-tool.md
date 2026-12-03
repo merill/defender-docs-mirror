@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Data Exploration Tool Collection in Microsoft Sentinel MCP Server - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-data-exploration-tool
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,16 +19,13 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn how to search tables, run KQL queries, analyze entities, and explore graphs by using the data exploration tools in the Microsoft Sentinel MCP server.
-author: poliveria
 ms.reviewer: macasgra
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z
-ms.author: pauloliveria
 ms.custom: msecd-doc-authoring-1016
 ai-usage: ai-assisted
 locale: en-us

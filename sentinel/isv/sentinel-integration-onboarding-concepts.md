@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel integration onboarding concepts | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-integration-onboarding-concepts
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Understand the onboarding concept introduced in Building Microsoft Sentinel Integrations.
-author: EdB-MSFT
-ms.author: edbaynash
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1012
 ms.date: 2026-05-20T00:00:00.0000000Z

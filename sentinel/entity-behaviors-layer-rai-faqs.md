@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Responsible AI FAQ for the Microsoft Sentinel UEBA behaviors layer | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/entity-behaviors-layer-rai-faqs
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,7 +19,6 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
@@ -26,8 +27,6 @@ ms.date: 2026-01-11T00:00:00.0000000Z
 ms.custom:
 - responsible-ai-faqs
 ms.topic: contributor-guide
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: mshechter
 locale: en-us
 document_id: ce1c8336-fa72-30dd-7c1d-20a32d928549

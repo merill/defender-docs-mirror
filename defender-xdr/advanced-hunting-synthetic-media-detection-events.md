@@ -2,17 +2,16 @@
 layout: Conceptual
 title: SyntheticMediaDetectionEvents table in the advanced hunting schema - Microsoft Defender | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-synthetic-media-detection-events
+author: poliveria
+ms.author: dhagarwal
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about the SyntheticMediaDetectionEvents table in the advanced hunting schema, which contains details about synthetic media (deepfake) detection events in Microsoft Teams.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
-ms.author: dhagarwal
-author: poliveria
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

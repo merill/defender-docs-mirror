@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Custom Graphs in Microsoft Sentinel Overview (Preview) | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/custom-graphs-overview
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn how custom graphs in Microsoft Sentinel help you model connected security data from Sentinel data lake and external sources to visualize attack paths, uncover hidden relationships, and improve investigations.
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: sourinpaul
 ms.date: 2026-08-07T00:00:00.0000000Z
 ms.topic: how-to

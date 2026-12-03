@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Add Advanced Conditions to Microsoft Sentinel Automation Rules | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/add-advanced-conditions-to-automation-rules
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article explains how to add complex, advanced "Or" conditions to automation rules in Microsoft Sentinel, for more effective triage of incidents.
 ms.topic: how-to
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: sshuster
 ms.date: 2026-07-01T00:00:00.0000000Z
 ms.collection: usx-security

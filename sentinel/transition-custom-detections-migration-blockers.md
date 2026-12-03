@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Troubleshoot Microsoft Sentinel analytics rule migration blockers | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-migration-blockers
+author: omerbinyamin
+ms.author: omerbinyamin
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Resolve blockers when migrating Microsoft Sentinel analytics rules to Microsoft Defender custom detections. Review report codes and validate changes safely.
-author: omerbinyamin
-ms.author: omerbinyamin
 ms.localizationpriority: high
 ms.collection: ms-security
 ms.topic: troubleshooting-general

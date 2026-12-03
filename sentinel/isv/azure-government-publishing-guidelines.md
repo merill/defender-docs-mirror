@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel CCF for Azure Government | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/azure-government-publishing-guidelines
+author: marjoriehahn
+ms.author: marjoriehahn
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn how to prepare Microsoft Sentinel CCF data connector solutions for Azure Government and enable availability in Partner Center.
-author: marjoriehahn
-ms.author: marjoriehahn
 ms.topic: how-to
 ms.date: 2026-09-28T00:00:00.0000000Z
 ms.custom: msecd-doc-authoring-1030
@@ -44,9 +43,11 @@ source_path: sentinel/isv/azure-government-publishing-guidelines.md
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/15545907-caea-48c1-a546-e84930c5b845
 - https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
+- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
 spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fd70c557-2c67-40b8-b517-cf047ce6d0c3
 - https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
+- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
 platformId: 4aa70138-3e70-07ef-a28e-69d0b1ae775a
 ---
 

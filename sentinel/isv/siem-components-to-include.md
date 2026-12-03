@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel components and patterns | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/siem-components-to-include
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article describes best practices for creating your own integrations with Microsoft Sentinel.
-author: EdB-MSFT
-ms.author: edbaynash
 ms.topic: concept-article
 ms.date: 2026-05-31T00:00:00.0000000Z
 ai-usage: ai-assisted

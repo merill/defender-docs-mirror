@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Troubleshoot outbound sending limits in Exchange Online - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-sending-limits-troubleshoot
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn about outbound sending limits in Exchange Online, how to monitor usage, and resolve blocked sending for users and organizations.
-author: chrisda
-ms.author: chrisda
 ms.date: 2026-05-26T00:00:00.0000000Z
 ms.topic: troubleshooting
 ms.service: defender-office-365

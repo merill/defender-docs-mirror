@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Data connector definitions reference for the Codeless Connector Framework - Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/data-connector-ui-definitions-reference
+author: EdB-MSFT
+ms.author: edbaynash
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article provides a supplemental reference for creating the connectorUIConfig JSON section for the Data Connector Definitions API as part of the Codeless Connector Framework.
 services: sentinel
-ms.author: edbaynash
-author: EdB-MSFT
 ms.reviewer: krishsa
 ms.topic: reference
 ms.date: 2023-11-13T00:00:00.0000000Z

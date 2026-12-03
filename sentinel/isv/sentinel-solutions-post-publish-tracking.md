@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Microsoft Sentinel Solution Lifecycle in Partner Center | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-solutions-post-publish-tracking
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Track your Microsoft Sentinel solution through each publishing phase in Partner Center—from automated validation to live availability in the content hub.
-ms.author: monaberdugo
-author: mberdugo
 ms.reviewer: rmoriarty
 ms.topic: concept-article
 ms.date: 2026-06-16T00:00:00.0000000Z
@@ -44,8 +43,10 @@ item_type: Content
 source_path: sentinel/isv/sentinel-solutions-post-publish-tracking.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
+- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
 platformId: de5f1c21-de84-1f28-7fca-6e134a84acd3
 ---
 

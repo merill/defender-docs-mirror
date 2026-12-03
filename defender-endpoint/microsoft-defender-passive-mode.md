@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Defender for Endpoint with Defender Antivirus in passive mode - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-passive-mode
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 ms.topic: article
 description: Understand how Defender Antivirus in passive mode works and when to use it.
 ms.service: defender-endpoint
-author: chrisda
-ms.author: chrisda
 ms.localizationpriority: high
 ms.collection:
 - m365-security

@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Access the Microsoft Defender XDR MSSP Customer Portal - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/access-mssp-portal
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how MSSPs access a customer tenant in Microsoft Defender XDR using a tenant-specific portal URL.
 ms.service: defender-endpoint
 ms.subservice: onboard
-ms.author: chrisda
-author: chrisda
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

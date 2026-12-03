@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Configure Dynamic Preview Rings for Microsoft Defender on mobile - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mobile-dynamic-preview-rings-configure
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to use Dynamic Preview Rings to enable preview features on the production Microsoft Defender mobile app for a selected group of users on Android and iOS.
 ms.service: defender-endpoint
-ms.author: painbar
-author: paulinbar
 ms.reviewer: smwasson
 ms.localizationpriority: medium
 ms.collection:

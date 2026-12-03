@@ -4,16 +4,15 @@ title: Microsoft Defender for Business Troubleshooting - Microsoft Defender for 
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-troubleshooting
 summary: >
   <p>Use this article as a guide to resolve issues you might encounter in Defender for Business.</p>
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Troubleshoot issues in Microsoft Defender for Business. See how to resolve problems with setup or device management.
 search.appverid: MET150
-author: chrisda
-ms.author: chrisda
 audience: Admin
 ms.topic: faq
 ms.service: defender-business

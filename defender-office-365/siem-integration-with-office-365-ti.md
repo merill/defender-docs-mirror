@@ -2,16 +2,15 @@
 layout: Conceptual
 title: SIEM integration with Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/siem-integration-with-office-365-ti
+author: denisebmsft
+ms.author: deniseb
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 f1.keywords:
 - NOCSH
-ms.author: deniseb
-author: denisebmsft
 audience: ITPro
 ms.topic: article
 ms.localizationpriority: low

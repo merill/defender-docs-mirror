@@ -2,9 +2,8 @@
 layout: Conceptual
 title: Work with attack paths in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/work-attack-paths-overview
-author: DebLanger
-ms.author: dlanger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: exposure-management
 breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public

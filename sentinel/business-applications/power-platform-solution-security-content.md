@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Security content reference for Microsoft Power Platform and Microsoft Dynamics 365 Customer Engagement and Microsoft Dynamics 365 Customer Engagement | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/business-applications/power-platform-solution-security-content
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,14 +19,11 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: mapankra
 description: Learn about the built-in security content provided by the Microsoft Sentinel solution for Power Platform.
-ms.author: monaberdugo
-author: mberdugo
 ms.topic: article
 ms.date: 2025-12-12T00:00:00.0000000Z
 ms.custom: sfi-ga-nochange

@@ -2,16 +2,15 @@
 layout: Conceptual
 title: IoT/OT security - protect enterprise IoT and OT assets - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/protect-against-iot-ot-threats
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how Defender for IoT detects and monitors IoT and OT devices to protect your environment against threats raised by IoT and OT devices.
 ms.service: defender-xdr
-ms.author: lwainstein
-author: limwainstein
 ms.localizationpriority: medium
 ms.topic: article
 ms.date: 2024-01-20T00:00:00.0000000Z

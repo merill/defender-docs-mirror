@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Visualize security impact with the unified security summary - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-summary-report
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to use the unified security summary in the Microsoft Defender portal to visualize your security impact and achievements.
 ms.service: defender-xdr
 ms.localizationpriority: medium
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.topic: how-to
 ms.collection:

@@ -2,6 +2,8 @@
 layout: Conceptual
 title: What's new in Microsoft Sentinel | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/whats-new
+author: oshezaf
+ms.author: ofshezaf
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn about the latest new features and announcement in Microsoft Sentinel from the past few months.
-author: oshezaf
-ms.author: ofshezaf
 ms.topic: concept-article
 ms.date: 2026-11-16T00:00:00.0000000Z
 ai-usage: ai-assisted

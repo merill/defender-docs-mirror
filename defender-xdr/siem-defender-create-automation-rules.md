@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Create automation rules with ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/siem-defender-create-automation-rules
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how to create, edit, and duplicate automation rules with ISOC in Microsoft Defender.
 ms.service: microsoft-defender
-author: guywi-ms
-ms.author: guywild
 ms.date: 2026-09-10T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance

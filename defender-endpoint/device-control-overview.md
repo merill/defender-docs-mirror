@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-overview
+author: limwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Get an overview of device control, including removable storage access control and device installation policies in Defender for Endpoint.
-author: limwainstein
-ms.author: lwainstein
 ms.date: 2024-08-28T00:00:00.0000000Z
 ms.topic: overview
 ms.service: defender-endpoint

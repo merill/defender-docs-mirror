@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Build Azure Logic Apps with Microsoft Sentinel MCP tools - Microsoft Security | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-logic-apps
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
 description: Learn how to use the Microsoft Sentinel entity analyzer MCP tool in Azure Logic Apps to enrich entities and automate verdicts.
-ms.author: pauloliveria
-author: poliveria
 ms.reviewer: macasgra
 ms.topic: how-to
 ms.date: 2026-07-01T00:00:00.0000000Z

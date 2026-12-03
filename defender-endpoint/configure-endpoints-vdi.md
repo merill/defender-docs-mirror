@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Onboard non-persistent VDI devices to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-vdi
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to onboard non-persistent virtual desktop infrastructure devices to Microsoft Defender for Endpoint and maintain VDI images.
 ms.service: defender-endpoint
-ms.author: sihamilt
-author: contributor-sh
 ms.reviewer: yonghree
 ms.localizationpriority: medium
 ms.collection:

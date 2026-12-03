@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Collect data from Cisco Secure Firewall devices with ASA or FTD connectors | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/cisco-ftd-firewall
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: Learn when to use the Microsoft Sentinel connectors for Cisco Secure Firewall devices running ASA or FTD, with links to the appropriate installation steps.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: noak
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.topic: how-to

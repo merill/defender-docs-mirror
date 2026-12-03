@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Host asset inventory filters in Microsoft Defender EASM - Defender EASM host asset filters | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/host-asset-filters
+author: danielledennis
+ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
@@ -19,8 +21,6 @@ ms.suite: office
 adobe-target: true
 ms.service: defender-easm
 description: This article outlines the filter functionality available in Microsoft Defender External Attack Surface Management for host assets specifically, including operators and applicable field values.
-author: danielledennis
-ms.author: dandennis
 ms.date: 2026-07-02T00:00:00.0000000Z
 ms.topic: how-to
 ai-usage: ai-assisted

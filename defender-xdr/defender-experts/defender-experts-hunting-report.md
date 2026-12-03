@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Understand the Defender Experts Hunting report in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-report
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 ms.reviewer: 
 description: The Defender Experts Hunting service publishes reports to help you understand all the threats the hunting service surfaced in your environment
 ms.service: defender-experts-for-hunting
-ms.author: pauloliveria
-author: poliveria
 ms.localizationpriority: medium
 ms.custom:
 - cx-ti

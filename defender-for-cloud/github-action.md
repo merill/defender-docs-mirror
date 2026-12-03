@@ -9,9 +9,8 @@ permissioned-type: public
 feedback_product_url: ''
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: ElazarK
-ms.author: elkrieger
-manager: orspodek
+author: noa-cafri-microsoft
+ms.author: noacafri
 ms.service: defender-for-cloud
 description: Configure the Microsoft Security DevOps GitHub action to run static analysis and security tools in your GitHub workflow.
 ms.date: 2026-07-03T00:00:00.0000000Z

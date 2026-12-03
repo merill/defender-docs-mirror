@@ -2,6 +2,8 @@
 layout: Conceptual
 title: Support for Microsoft Defender XDR connector data types in Microsoft Sentinel for different clouds (GCC environments) | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/microsoft-365-defender-cloud-support
+author: guywi-ms
+ms.author: guywild
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
@@ -17,13 +19,10 @@ recommendation_types:
 uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
-manager: orspodek
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 description: This article describes support for different Microsoft Defender XDR connector data types in Microsoft Sentinel across different clouds, including Commercial, GCC, GCC-High, and DoD.
-ms.author: guywild
-author: guywi-ms
 ms.reviewer: ofshezaf
 ms.topic: reference
 ms.date: 2023-02-01T00:00:00.0000000Z

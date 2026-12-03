@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Inventory delegated From addresses for outbound spam policies - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-delegated-from-addresses-inventory
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Use Exchange Online PowerShell to inventory Send As and Send on behalf permissions so you can map delegated From addresses to outbound spam policies.
-author: chrisda
-ms.author: chrisda
 ms.topic: how-to
 ms.service: defender-office-365
 ms.date: 2026-07-27T00:00:00.0000000Z

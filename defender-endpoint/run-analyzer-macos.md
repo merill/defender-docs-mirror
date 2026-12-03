@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Run the client analyzer on macOS - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/run-analyzer-macos
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to use the Defender for Endpoint Client Analyzer on Mac to identify health or performance issue causes.
-ms.author: chrisda
-author: chrisda
 ms.reviewer: joshbregman
 ms.service: defender-endpoint
 ms.subservice: macos

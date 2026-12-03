@@ -11,7 +11,6 @@ uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: CESANU
 ms.author: cesanu
-manager: orspodek
 ms.service: defender-for-cloud
 description: Learn about the requirements and prerequisites for data security posture management in Microsoft Defender for Cloud, including supported resources and regions.
 ms.topic: concept-article

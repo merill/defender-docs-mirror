@@ -2,14 +2,13 @@
 layout: Conceptual
 title: View Defender for Office 365 reports - Microsoft Defender for Office 365 | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/reports-defender-for-office-365
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
-author: chrisda
-ms.author: chrisda
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.assetid: e47e838c-d99e-4c0b-b9aa-e66c4fae902f

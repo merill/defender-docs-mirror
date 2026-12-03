@@ -2,15 +2,14 @@
 layout: Conceptual
 title: MSSP guide for Microsoft Defender Experts service - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mssp-guide
+author: poliveria
+ms.author: pauloliveria
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how Defender Experts services can work with another managed security service providers (MSSPs) in different scenarios.
-author: poliveria
-ms.author: pauloliveria
 ms.date: 2026-03-03T00:00:00.0000000Z
 ms.topic: article
 ms.service: defender-experts-for-xdr

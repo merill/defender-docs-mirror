@@ -2,17 +2,16 @@
 layout: Conceptual
 title: Schedule antivirus scans using PowerShell - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/schedule-antivirus-scans-powershell
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Use the Set-MpPreference PowerShell cmdlet to configure scheduled Microsoft Defender Antivirus scans, including scan timing, scan type, and CPU usage settings.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-author: chrisda
-ms.author: chrisda
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.date: 2026-08-21T00:00:00.0000000Z
 ms.reviewer: pauhijbr, ksarens

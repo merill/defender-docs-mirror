@@ -2,15 +2,14 @@
 layout: Conceptual
 title: Discover local AI agents with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents
+author: lwainstein
+ms.author: lwainstein
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Learn how to discover, view, and investigate local AI agents on Windows and macOS devices by using Microsoft Defender.
-author: lwainstein
-ms.author: lwainstein
 ms.service: defender-endpoint
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030

@@ -2,18 +2,17 @@
 layout: Conceptual
 title: Troubleshoot ASR rules - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-asr
+author: chrisda
+ms.author: chrisda
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Troubleshoot false positives, false negatives, and other issues with attack surface reduction (ASR) rules in Microsoft Defender Antivirus. Includes self-service diagnostic steps and guidance for collecting data before opening a support case.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 audience: ITPro
-author: chrisda
-ms.author: chrisda
 ms.date: 2026-07-17T00:00:00.0000000Z
 ms.reviewer: 
 ms.custom: asr, msecd-doc-authoring-1016

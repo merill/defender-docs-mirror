@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Microsoft Defender Unified RBAC Permissions | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/custom-permissions-details
+author: guyshmeltzer
+ms.author: guyshmeltzer
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn about Microsoft Defender unified RBAC permissions to configure roles for security operations, automation, and incident response.
 ms.service: defender-xdr
-ms.author: guyshmeltzer
-author: guyshmeltzer
 ms.localizationpriority: medium
 ms.collection:
 - m365-security

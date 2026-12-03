@@ -2,16 +2,15 @@
 layout: Conceptual
 title: Case management in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/siem-defender-case-management
+author: mberdugo
+ms.author: monaberdugo
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: orspodek
 description: Learn how case management in the Microsoft Defender portal helps security operations teams manage incident cases and generic cases with tasks, evidence, activity history, and workflow tracking.
 ms.service: microsoft-defender
-author: mberdugo
-ms.author: monaberdugo
 ms.date: 2026-08-19T00:00:00.0000000Z
 ms.collection:
 - M365-security-compliance

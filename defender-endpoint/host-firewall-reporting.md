@@ -2,19 +2,18 @@
 layout: Conceptual
 title: Host firewall reporting in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/host-firewall-reporting
+author: paulinbar
+ms.author: painbar
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
-manager: bagol
 description: Host and view firewall reporting in Microsoft Defender portal.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.date: 2025-12-18T00:00:00.0000000Z
 ms.topic: concept-article
-author: paulinbar
-ms.author: painbar
 ms.subservice: asr
 ms.collection:
 - m365-security

@@ -141,7 +141,7 @@ The following Linux server distributions are supported on servers and desktops:
 | openSUSE Leap | 15.6, 16.x | 15.6, 16.x |
 | Oracle Linux | 7.2+, 8.x, 9.x, 10.x | 8.x, 9.x, 10.x |
 | Amazon Linux | 2, 2023 | 2023 |
-| Fedora | 33–44 | 40–44 |
+| Fedora | 33–45 | 40–45 |
 | Rocky Linux | 8.7+, 9.2+, 10.x | 8.7+, 9.2+, 10.x |
 | Alma Linux | 8.4+, 9.2+, 10.x | 8.4+, 9.2+, 10.x |
 | Mariner | 2 | 2 |

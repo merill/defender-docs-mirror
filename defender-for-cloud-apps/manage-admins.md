@@ -12,11 +12,11 @@ ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
 description: Set up role-based administrator access for SaaS security in Microsoft Defender and understand how Microsoft Entra ID and Microsoft 365 roles affect permissions.
-ms.date: 2026-11-08T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 ms.topic: how-to
 ms.reviewer: Naama-Goldbart
 ms.custom:
-- msecd-doc-authoring-1016
+- msecd-doc-authoring-1032
 - sfi-ga-blocked
 - sfi-image-nochange
 ai-usage: ai-assisted
@@ -76,9 +76,9 @@ By default, the following Microsoft 365 and [Microsoft Entra ID](/en-us/azure/ac
 
 Note
 
-Virtually all app governance experiences are controlled by Microsoft Entra ID roles **only**. The only exception is the [OAuthAppInfo table in advanced hunting](/en-us/defender-xdr/advanced-hunting-oauthappinfo-table). [Unified RBAC permissions in Defender for Cloud Apps](/en-us/defender-xdr/compare-rbac-roles#map-microsoft-defender-for-cloud-apps-permissions-to-the-microsoft-defender-xdr-unified-rbac-permissions-preview) grant access to the app governance data in this specific table.
+App governance supports Microsoft Entra ID roles and [Microsoft Defender unified role-based access control (RBAC)](/en-us/defender-xdr/manage-rbac) (Preview). In addition to supported Microsoft Entra ID roles, you can use unified RBAC custom roles to grant access to app governance.
 
-In the [unified alerts and incidents experiences in Defender XDR](/en-us/defender-xdr/investigate-alerts), access to app governance data is controlled by Microsoft Entra ID **only**.
+[Unified RBAC permissions in Defender for Cloud Apps](/en-us/defender-xdr/compare-rbac-roles#map-microsoft-defender-for-cloud-apps-permissions-to-the-microsoft-defender-xdr-unified-rbac-permissions-preview) also grant access to app governance data in the [OAuthAppInfo table in advanced hunting](/en-us/defender-xdr/advanced-hunting-oauthappinfo-table) and the [unified alerts and incidents experiences in Defender XDR](/en-us/defender-xdr/investigate-alerts).
 
 For more information about permissions in app governance, see [App governance roles](app-governance-get-started#roles).
 

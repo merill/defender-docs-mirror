@@ -53,6 +53,13 @@ For recent releases of Microsoft Defender for Endpoint, including build numbers,
 
 Learn more about [Preview features](/en-us/defender-xdr/preview).
 
+## December 2026
+
+| Type | Feature | Preview/GA | Description |
+| --- | --- | --- | --- |
+| Feature | Microsoft Defender support for Linux Desktops | GA | **Microsoft Defender for Endpoint now extends support to Linux desktops .** All Linux distributions currently supported on servers are also supported on Linux desktops. Deployment methods and security capabilities remain consistent across both Linux servers and desktops. For details on licensing and supported distributions, see [prerequisites for Microsoft Defender on Linux](mde-linux-prerequisites#license-requirements)**Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and above** |
+| Feature | [Tamper protection in audit mode for Linux](tamper-protection-linux-audit-mode) | GA | Detects and alerts on unauthorized modifications to Defender configurations, files, directories, processes, and services, including attempts by root users. Tampering activity is surfaced through alerts, the device timeline, and Advanced Hunting without blocking the activity.**Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026.** |
+
 ## November 2026
 
 | Type | Feature | Preview/GA | Description |

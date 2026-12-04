@@ -88,19 +88,21 @@ Depending on your Microsoft Entra ID roles, you might see additional Microsoft E
 | Enable | Re-enables accounts that were previously disabled for the selected identity. | Active Directory, Microsoft Entra ID, Okta, CyberArk Identity, SailPoint Identity Security Cloud, Salesforce |
 | Revoke session | Revokes active sessions for the selected identity. | Microsoft Entra ID, Okta |
 | Mark as compromised | Marks all accounts linked to the selected identity as compromised in Microsoft Entra ID. | Microsoft Entra ID |
+| Reset risk | Resets the identity’s **Likelihood of compromise** to **None** in Microsoft Defender. It doesn’t resolve alerts or change the risk level of linked Microsoft Entra accounts. Resolve any open alerts contributing to the risk score before selecting **Reset risk** on the identity’s **Risk score** tab. | - |
 | Force password change | Forces a password change for one or more accounts linked to the selected identity. The user must change their password at next sign-in, which prevents further use of compromised credentials. | Active Directory, Microsoft Entra ID |
 
 ## Roles and permissions
 
 The following table lists the identity remediation actions supported by Defender and the roles required to initiate each action.
 
-| Remediation Action | Active Directory | Microsoft Entra ID | Okta, SailPoint, CyberArk | Supported SaaS apps |
-| --- | --- | --- | --- | --- |
-| Disable | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, User Administrator, Authentication Administrator, Privileged Authentication Administrator, Directory Writers, SOC Identity Responder, Security Operator | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, Security Administrator, Cloud App Security Administrator |
-| Enable | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, User Administrator, Authentication Administrator, Privileged Authentication Administrator, Directory Writers, SOC Identity Responder, Security Operator | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, Security Administrator, Cloud App Security Administrator |
-| Revoke session | N/A | Global Administrator, User Administrator, Authentication Administrator, Privileged Authentication Administrator, Directory Writers, Helpdesk Administrator, SOC Identity Responder, Security Operator | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | N/A |
-| Mark as compromised | N/A | Global Administrator, Security Administrator, Security Operator, SOC Identity Responder | N/A | N/A |
-| Force password change | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, Privileged Authentication Administrator, Authentication Administrator, User Administrator, Password Administrator, Helpdesk Administrator, SOC Identity Responder, Security Operator | N/A | N/A |
+| Remediation Action | Active Directory | Microsoft Entra ID | Okta, SailPoint, CyberArk | Supported SaaS apps | Microsoft Defender (Defender-only actions) |
+| --- | --- | --- | --- | --- | --- |
+| Disable | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, User Administrator, Authentication Administrator, Privileged Authentication Administrator, Directory Writers, SOC Identity Responder, Security Operator | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, Security Administrator, Cloud App Security Administrator | N/A |
+| Enable | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, User Administrator, Authentication Administrator, Privileged Authentication Administrator, Directory Writers, SOC Identity Responder, Security Operator | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, Security Administrator, Cloud App Security Administrator | N/A |
+| Revoke session | N/A | Global Administrator, User Administrator, Authentication Administrator, Privileged Authentication Administrator, Directory Writers, Helpdesk Administrator, SOC Identity Responder, Security Operator | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | N/A | N/A |
+| Mark as compromised | N/A | Global Administrator, Security Administrator, Security Operator, SOC Identity Responder | N/A | N/A | N/A |
+| Reset risk | N/A | N/A | N/A | N/A | When Defender for Identity is provisioned, the button is available to users with legacy Defender for Identity **User** or **Administrator** access, or with **Alerts (manage)** for Defender for Identity in unified RBAC. If you use a custom unified RBAC role, also grant **Response (manage)** to submit the action. |
+| Force password change | See [required permissions](/en-us/defender-for-identity/role-groups#required-permissions-defender-for-identity-in-microsoft-defender-xdr) | Global Administrator, Privileged Authentication Administrator, Authentication Administrator, User Administrator, Password Administrator, Helpdesk Administrator, SOC Identity Responder, Security Operator | N/A | N/A | N/A |
 
 Note
 
@@ -108,7 +110,9 @@ There are some limitations for Microsoft Entra ID when performing certain action
 
 ## Prerequisites
 
-To perform any of the supported actions, you need to:
+For **Reset risk**, use the **Risk score** tab on the identity page and the permissions listed in Roles and permissions. The sensor action-account requirement and **Action center** workflow described below don’t apply to **Reset risk**.
+
+To run an action that uses a connected identity source, you need to:
 
 - **Configure the account that Microsoft Defender for Identity uses to perform actions**: Make sure the **Automatically use the sensor's local system account** option is selected. In the [Microsoft Defender portal](https://security.microsoft.com), go to **Settings** &gt; **Identities** &gt; **Microsoft Defender for Identity** &gt; **Manage action accounts**. This setting is required if any of your sensors are v3.x. For more information, see [Manage action accounts](deploy/manage-action-accounts).
 - **Sign in to the Microsoft Defender portal with the required permissions**: For identity remediation actions, you'll need a custom role with **Response (manage)** permissions. For more information, see [Create custom roles with Microsoft Defender unified RBAC](/en-us/microsoft-365/security/defender/create-custom-rbac-roles). For details on the specific roles required for each action, see Roles and permissions.

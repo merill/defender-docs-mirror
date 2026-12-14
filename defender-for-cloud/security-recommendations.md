@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Security Recommendations - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about security recommendations in Microsoft Defender for Cloud to improve the security posture of your environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/security-recommendations
+platformId: bc6b0433-4001-adbc-a85d-9417f4b0a773
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about security recommendations in Microsoft Defender for Cloud to improve the security posture of your environments.
 ms.topic: concept-article
-ms.date: 2025-12-29T00:00:00.0000000Z
+ms.date: 2025-12-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: aaf1773f-79d1-b170-2930-0f7ed3825443
 document_version_independent_id: f9375ac8-bdea-e8dd-bf32-c30345b521d0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/security-recommendations.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/security-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/security-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: bc6b0433-4001-adbc-a85d-9417f4b0a773
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/security-recommendations.md
 ---
 
-# Security Recommendations - Microsoft Defender for Cloud | Microsoft Learn
+# Security Recommendations - Microsoft Defender for Cloud
 
 Security recommendations in Microsoft Defender for Cloud contain actionable guidance that helps you secure your resources and improve your security posture. Each recommendation provides detailed steps to address specific security issues identified in your cloud environments.
 

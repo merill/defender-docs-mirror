@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Production ring deployment using Group Policy and network share - Microsoft Defender for Endpoint | Microsoft Learn
+description: Microsoft Defender Antivirus is an enterprise endpoint security platform that helps defend against advanced persistent threats. This article provides information about how to use a ring deployment method to update your Microsoft Defender Antivirus clients using Group Policy over a network share.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-network-share
-author: chrisda
-ms.author: chrisda
+platformId: b93517fa-4a5b-1d02-45a6-200716e4b71d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender Antivirus is an enterprise endpoint security platform that helps defend against advanced persistent threats. This article provides information about how to use a ring deployment method to update your Microsoft Defender Antivirus clients using Group Policy over a network share.
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: high
@@ -21,32 +23,23 @@ ms.custom:
 - sfi-image-nochange
 ms.topic: install-set-up-deploy
 ms.subservice: ngp
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-20T00:00:00Z
 document_id: 9ed0e3fc-e98c-ac51-596c-351740af6f9e
 document_version_independent_id: 9ed0e3fc-e98c-ac51-596c-351740af6f9e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-network-share.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-antivirus-ring-deployment-group-policy-network-share
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-network-share.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b93517fa-4a5b-1d02-45a6-200716e4b71d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-network-share.md
 ---
 
-# Production ring deployment using Group Policy and network share - Microsoft Defender for Endpoint | Microsoft Learn
+# Production ring deployment using Group Policy and network share - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint is an enterprise endpoint security platform designed to help enterprise networks prevent, detect, investigate, and respond to advanced threats.
 

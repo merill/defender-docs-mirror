@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Configure local overrides for Microsoft Defender Antivirus settings - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure Group Policy local overrides and local administrator merge behavior for Microsoft Defender Antivirus settings on managed Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-local-policy-overrides-microsoft-defender-antivirus
-author: paulinbar
-ms.author: painbar
+platformId: 90cb2054-90fc-1d2d-2d56-11c196741c08
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure Group Policy local overrides and local administrator merge behavior for Microsoft Defender Antivirus settings on managed Windows devices.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
 ms.topic: how-to
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-09-02T00:00:00.0000000Z
+ms.date: 2026-09-02T00:00:00Z
 ms.reviewer: yongrhee
 ms.collection:
 - m365-security
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: b785cf51-decf-4746-104e-b9662d7f4572
 document_version_independent_id: b785cf51-decf-4746-104e-b9662d7f4572
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-local-policy-overrides-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-local-policy-overrides-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-local-policy-overrides-microsoft-defender-antivirus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 90cb2054-90fc-1d2d-2d56-11c196741c08
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-local-policy-overrides-microsoft-defender-antivirus.md
 ---
 
-# Configure local overrides for Microsoft Defender Antivirus settings - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure local overrides for Microsoft Defender Antivirus settings - Microsoft Defender for Endpoint
 
 By default, Microsoft Defender Antivirus settings that you deploy through a Group Policy Object (GPO) prevent users from changing those settings locally. However, some users might need to change settings on their own devices. For example, security researchers and threat investigators often need more control over individual settings.
 

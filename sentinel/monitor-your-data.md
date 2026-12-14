@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Visualize your Data by using Workbooks in Microsoft Sentinel | Microsoft Learn
+description: Create and customize Microsoft Sentinel workbooks to visualize and monitor security data using built-in templates or custom designs, with access managed through Azure RBAC.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/monitor-your-data
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 1ac455d6-d383-2f56-dada-863ca48b76e0
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Create and customize Microsoft Sentinel workbooks to visualize and monitor security data using built-in templates or custom designs, with access managed through Azure RBAC.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 660f62ae-bcdc-7c53-93a6-523097435bd1
 document_version_independent_id: 8526895c-7c4d-956f-0b0b-b2d955a110a5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/monitor-your-data.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/monitor-your-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/monitor-your-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: 1ac455d6-d383-2f56-dada-863ca48b76e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/monitor-your-data.md
 ---
 
-# Visualize your Data by using Workbooks in Microsoft Sentinel | Microsoft Learn
+# Visualize your Data by using Workbooks in Microsoft Sentinel
 
 After you connect your data sources to Microsoft Sentinel, visualize and monitor the data using workbooks in Microsoft Sentinel. Microsoft Sentinel workbooks are based on Azure Monitor workbooks, and add tables and charts with analytics for your logs and queries to the tools already available in Azure.
 

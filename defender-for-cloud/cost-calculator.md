@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Estimate costs with the Microsoft Defender for Cloud cost calculator - Microsoft Defender for Cloud | Microsoft Learn
+description: Discover how to use the Microsoft Defender for Cloud Cost Calculator to estimate your cloud security expenses.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/cost-calculator
+platformId: 879921ba-e374-469a-bed9-5ee10b5fcc6e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Discover how to use the Microsoft Defender for Cloud Cost Calculator to estimate your cloud security expenses.
 ms.topic: how-to
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 87169a31-665f-c763-e8f6-26fc37ecf82e
 document_version_independent_id: ef0b9f42-ada1-a4df-be39-e2d3672caf77
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/cost-calculator.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/cost-calculator
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/cost-calculator.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: 879921ba-e374-469a-bed9-5ee10b5fcc6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/cost-calculator.md
 ---
 
-# Estimate costs with the Microsoft Defender for Cloud cost calculator - Microsoft Defender for Cloud | Microsoft Learn
+# Estimate costs with the Microsoft Defender for Cloud cost calculator - Microsoft Defender for Cloud
 
 The Microsoft Defender for Cloud cost calculator helps you estimate potential costs for your cloud security needs. You can configure plans and environments and get a detailed cost breakdown, including applicable discounts.
 

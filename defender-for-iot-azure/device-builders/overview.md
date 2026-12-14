@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: What is Microsoft Defender for IoT for device builders? - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about how Microsoft Defender for IoT helps device builders to embed security into new IoT/OT devices.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/overview
-author: limwainstein
-ms.author: lwainstein
+platformId: dd5ca4d6-c605-2932-bee8-bd58caf65db3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn about how Microsoft Defender for IoT helps device builders to embed security into new IoT/OT devices.
 ms.topic: overview
-ms.date: 2024-04-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-17T00:00:00Z
 document_id: eaf42091-f905-049b-e3d5-16c334174f0b
 document_version_independent_id: 2b6916cd-651f-9c1e-cca7-acaad131e358
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/overview.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: dd5ca4d6-c605-2932-bee8-bd58caf65db3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/overview.md
 ---
 
-# What is Microsoft Defender for IoT for device builders? - Microsoft Defender for IoT | Microsoft Learn
+# What is Microsoft Defender for IoT for device builders? - Microsoft Defender for IoT
 
 For IoT implementers, security is a near-universal concern. IoT devices have unique needs for endpoint monitoring, security posture management, and threat detection – all with highly specific performance requirements.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint device discovery overview - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use endpoint discovery in Microsoft Defender XDR to find unmanaged devices in your network.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-discovery
-author: limwainstein
-ms.author: lwainstein
+platformId: ab6872b1-01bf-e876-de95-d8fe648a177a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use endpoint discovery in Microsoft Defender XDR to find unmanaged devices in your network.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -20,30 +22,23 @@ ms.collection:
 - tier1
 ms.custom: admindeeplinkDEFENDER
 ms.topic: concept-article
-ms.date: 2025-05-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-08T00:00:00Z
 document_id: 48d45311-12c1-61c9-4444-65a614703f62
 document_version_independent_id: 48d45311-12c1-61c9-4444-65a614703f62
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-discovery.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-discovery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: ab6872b1-01bf-e876-de95-d8fe648a177a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-discovery.md
 ---
 
-# Microsoft Defender for Endpoint device discovery overview - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint device discovery overview - Microsoft Defender for Endpoint
 
 In today's dynamic IT environments, many organizations struggle to get full visibility of all of their devices and assets. Device diversity, shadow IT, remote work, and rapid change create gaps that expose organizations to security risks.
 

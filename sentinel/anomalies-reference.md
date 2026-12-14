@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Anomalies detected by the Microsoft Sentinel machine learning engine | Microsoft Learn
+description: Learn about the anomalies detected by Microsoft Sentinel's machine learning engines.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/anomalies-reference
+platformId: 9cf5783b-62d9-1481-11a5-53ce70dbabe7
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: NoaGoren-Microsoft
 ms.author: noagoren
 breadcrumb_path: breadcrumb/toc.json
@@ -9,44 +13,34 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the anomalies detected by Microsoft Sentinel's machine learning engines.
 ms.reviewer: noak
 ms.topic: reference
-ms.date: 2026-05-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-07T00:00:00Z
 document_id: f1b9e704-7bb7-753f-5214-2525c953764c
 document_version_independent_id: 52c67e12-818d-55e2-1c64-e4a12f8a5c8f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/anomalies-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/anomalies-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/anomalies-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 9cf5783b-62d9-1481-11a5-53ce70dbabe7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/anomalies-reference.md
 ---
 
-# Anomalies detected by the Microsoft Sentinel machine learning engine | Microsoft Learn
+# Anomalies detected by the Microsoft Sentinel machine learning engine
 
 Microsoft Sentinel detects anomalies by analyzing the behavior of users in an environment over a period of time and constructing a baseline of legitimate activity. Once the baseline is established, any activity outside the normal parameters is considered anomalous and therefore suspicious.
 
@@ -661,6 +655,10 @@ Back to UEBA anomalies list | Back to top
 Back to UEBA anomalies list | Back to top
 
 ## Machine learning-based anomalies
+
+Important
+
+**Deprecation notice:** All machine learning-based anomalies listed in this section will be deprecated on January 1, 2027. UEBA anomalies aren't affected by this deprecation.
 
 Microsoft Sentinel's customizable, machine learning-based anomalies can identify anomalous behavior with analytics rule templates that can be put to work right out of the box. While anomalies don't necessarily indicate malicious or even suspicious behavior by themselves, they can be used to improve detections, investigations, and threat hunting.
 

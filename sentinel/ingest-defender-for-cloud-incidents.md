@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Ingest Microsoft Defender for Cloud Incidents with Microsoft Defender XDR Integration | Microsoft Learn
+description: Learn how using Microsoft Defender for Cloud's integration with Microsoft Defender XDR lets you ingest Microsoft Defender for Cloud incidents through Microsoft Defender XDR. This lets you add Defender for Cloud incidents to your Microsoft Sentinel incidents queue while seamlessly applying  Defender XDR's strengths to help investigate all your cloud workload security incidents.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/ingest-defender-for-cloud-incidents
-author: guywi-ms
-ms.author: guywild
+platformId: c44d415f-b5b7-f4e2-ce2a-7de5dafea7ee
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how using Microsoft Defender for Cloud's integration with Microsoft Defender XDR lets you ingest Microsoft Defender for Cloud incidents through Microsoft Defender XDR. This lets you add Defender for Cloud incidents to your Microsoft Sentinel incidents queue while seamlessly applying  Defender XDR's strengths to help investigate all your cloud workload security incidents.
 ms.reviewer: idpelleg
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 6ede689d-e39a-126e-92d5-88f2eb6946d0
 document_version_independent_id: 469bcce9-e4e5-5511-a890-159239fc82e4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/ingest-defender-for-cloud-incidents.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/ingest-defender-for-cloud-incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/ingest-defender-for-cloud-incidents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: c44d415f-b5b7-f4e2-ce2a-7de5dafea7ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/ingest-defender-for-cloud-incidents.md
 ---
 
-# Ingest Microsoft Defender for Cloud Incidents with Microsoft Defender XDR Integration | Microsoft Learn
+# Ingest Microsoft Defender for Cloud Incidents with Microsoft Defender XDR Integration
 
 Microsoft Defender for Cloud is now [integrated with Microsoft Defender XDR](/en-us/microsoft-365/security/defender/microsoft-365-security-center-defender-cloud), formerly known as Microsoft 365 Defender. This integration allows Defender XDR to collect alerts from Defender for Cloud and create Defender XDR incidents from them.
 

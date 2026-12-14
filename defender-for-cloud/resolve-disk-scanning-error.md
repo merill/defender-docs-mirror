@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Resolve Agentless Scan Errors for GCP VMs in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Troubleshoot missing agentless scan results for GCP VMs in Microsoft Defender for Cloud when the Compute Storage resource use restrictions policy blocks access.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/resolve-disk-scanning-error
+platformId: d4507244-c8c5-c4aa-400b-fbed0457b96f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Troubleshoot missing agentless scan results for GCP VMs in Microsoft Defender for Cloud when the Compute Storage resource use restrictions policy blocks access.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: d5a8d41f-71b8-b407-5e74-e7088bd79ba0
 document_version_independent_id: 9fadaf94-41f1-ab37-27f4-98d1d9177237
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/resolve-disk-scanning-error.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/resolve-disk-scanning-error
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/resolve-disk-scanning-error.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: d4507244-c8c5-c4aa-400b-fbed0457b96f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/resolve-disk-scanning-error.md
 ---
 
-# Resolve Agentless Scan Errors for GCP VMs in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Resolve Agentless Scan Errors for GCP VMs in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 After you connect your Google Cloud Platform (GCP) project to Microsoft Defender for Cloud, Defender for Cloud uses agentless machine scanning to identify vulnerabilities in your virtual machines (VMs). Defender for Cloud then provides security recommendations and alerts, along with guidance for remediation.
 

@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Secure IoT devices - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how integrating Microsoft Defender for Endpoint and Microsoft Defender for IoT's security content enhances your IoT network security.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/concept-enterprise
-author: limwainstein
-ms.author: lwainstein
+platformId: 88595ae6-df5a-080e-db7b-8ba9e7fff559
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how integrating Microsoft Defender for Endpoint and Microsoft Defender for IoT's security content enhances your IoT network security.
 ms.topic: concept-article
-ms.date: 2023-09-13T00:00:00.0000000Z
+ms.date: 2023-09-13T00:00:00Z
 ms.custom: enterprise-iot
-locale: en-us
 document_id: 35aa8050-2308-c1ac-1380-bee0cffc17d4
 document_version_independent_id: 05ee3b8f-b302-2abb-34cb-d7793804eb24
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/concept-enterprise.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/concept-enterprise
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/concept-enterprise.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 88595ae6-df5a-080e-db7b-8ba9e7fff559
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/concept-enterprise.md
 ---
 
-# Secure IoT devices - Microsoft Defender for IoT | Microsoft Learn
+# Secure IoT devices - Microsoft Defender for IoT
 
 The number of IoT devices continues to grow exponentially across enterprise networks, such as printers, Voice over Internet Protocol (VoIP) devices, smart TVs, and conferencing systems scattered around many office buildings.
 

@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Onboard Windows client devices to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Find out how to onboard Windows client devices to Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/onboard-client
+platformId: 6b2459d9-1b58-a57b-50cf-fb4fd0d7f1f2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Find out how to onboard Windows client devices to Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - m365-security
 - tier2
 ms.topic: install-set-up-deploy
 ms.subservice: onboard
-ms.date: 2025-11-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-17T00:00:00Z
 document_id: eff3e7ed-6894-dc4d-4d4e-1fe94ee9749c
 document_version_independent_id: eff3e7ed-6894-dc4d-4d4e-1fe94ee9749c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/onboard-client.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onboard-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/onboard-client.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 6b2459d9-1b58-a57b-50cf-fb4fd0d7f1f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/onboard-client.md
 ---
 
-# Onboard Windows client devices to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard Windows client devices to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 ## Overview of onboarding client devices
 

@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Defender for Endpoint archive - Microsoft Defender for Endpoint | Microsoft Learn
+description: See what features were available for Microsoft Defender for Endpoint in past releases.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/whats-new-mde-archive
-author: limwainstein
-ms.author: lwainstein
+platformId: 3163beef-6feb-2bf0-b10d-90973ad93d8c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: See what features were available for Microsoft Defender for Endpoint in past releases.
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
-ms.date: 2026-02-18T00:00:00.0000000Z
+ms.date: 2026-02-18T00:00:00Z
 ai-usage: ai-assisted
 ms.collection:
 - m365-security
 - tier1
 ms.topic: whats-new
-locale: en-us
 document_id: 918ce364-d327-d380-badc-b033eae3cb15
 document_version_independent_id: 918ce364-d327-d380-badc-b033eae3cb15
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/whats-new-mde-archive.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new-mde-archive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/whats-new-mde-archive.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 3163beef-6feb-2bf0-b10d-90973ad93d8c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/whats-new-mde-archive.md
 ---
 
-# What's new in Microsoft Defender for Endpoint archive - Microsoft Defender for Endpoint | Microsoft Learn
+# What's new in Microsoft Defender for Endpoint archive - Microsoft Defender for Endpoint
 
 The following features were in preview or generally available (GA) in Microsoft Defender for Endpoint in past releases.
 

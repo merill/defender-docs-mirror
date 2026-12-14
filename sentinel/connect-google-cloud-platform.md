@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Ingest Google Cloud Platform log data into Microsoft Sentinel | Microsoft Learn
+description: Ingest Google Cloud Platform (GCP) audit logs, Security Command Center findings, and Google Kubernetes Engine logs into Microsoft Sentinel using GCP Pub/Sub connectors for multicloud security monitoring.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-google-cloud-platform
-author: guywi-ms
-ms.author: guywild
+platformId: 737813a3-d844-f048-bcf6-43f375cc4d75
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Ingest Google Cloud Platform (GCP) audit logs, Security Command Center findings, and Google Kubernetes Engine logs into Microsoft Sentinel using GCP Pub/Sub connectors for multicloud security monitoring.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 18edf93b-e06d-1c7d-6f40-368aa8c40a5d
 document_version_independent_id: b3d3b7eb-d4d1-b1a7-e91b-afa1d4ecd0fd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/connect-google-cloud-platform.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/connect-google-cloud-platform
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/connect-google-cloud-platform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 737813a3-d844-f048-bcf6-43f375cc4d75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/connect-google-cloud-platform.md
 ---
 
-# Ingest Google Cloud Platform log data into Microsoft Sentinel | Microsoft Learn
+# Ingest Google Cloud Platform log data into Microsoft Sentinel
 
 Organizations are increasingly moving to multicloud architectures, whether by design or due to ongoing requirements. A growing number of these organizations use applications and store data on multiple public clouds, including the Google Cloud Platform (GCP).
 
@@ -61,6 +53,10 @@ With the **GCP Pub/Sub** connectors, based on our [Codeless Connector Framework 
 - The **Google Cloud Platform (GCP) Pub/Sub Audit Logs connector** collects audit trails of access to GCP resources. Analysts can monitor these logs to track resource access attempts and detect potential threats across the GCP environment.
 - The **Google Cloud Platform (GCP) Security Command Center connector** collects findings from Google Security Command Center, a robust security and risk management platform for Google Cloud. Analysts can view these findings to gain insights into the organization's security posture, including asset inventory and discovery, detections of vulnerabilities and threats, and risk mitigation and remediation.
 - The **Google Kubernetes Engine connector** collects Google Kubernetes Engine (GKE) Logs. Analysts can monitor these logs to track cluster activity, workload behavior, and security events, allowing analysts to monitor Kubernetes workloads, analyze performance, and detect potential threats across GKE clusters.
+
+Important
+
+Use a dedicated log routing sink, Pub/Sub topic, and Pub/Sub subscription for each connector. We recommend the Terraform scripts linked from each data connector page and in the [Azure-Sentinel repository](https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation). Before applying a script, compare the `name` value in their block with your existing GCP sinks/topics/subscriptions and Sentinel connector settings. If another data connector uses the same resource, choose an unused name for the new one.
 
 ## Prerequisites
 
@@ -246,7 +242,7 @@ Use the following steps to create the GCP Pub/Sub resources required for audit l
         ```bash
         mkdir {other-directory-name} && cd {other-directory-name} && touch auditlog.tf
         ```
-    3. Open *auditlog.tf* in the Cloud Shell editor and paste the contents of the script file into it.
+    3. Open *auditlog.tf* in the Cloud Shell editor and paste the contents of the script file into it. Check the filter values of the sink if they help ingest logs that you are interested in.
 2. Initialize Terraform in the new directory by typing the following command in the terminal:
 
     ```bash
@@ -270,7 +266,7 @@ When the output from the script is displayed, save the resources parameters for 
 Wait five minutes before proceeding to set up the GCP Pub/Sub connector in Microsoft Sentinel.
 
 # [Manual setup](#tab/manual)
-Use the following steps to manually configure GCP Pub/Sub resources for audit log collection.
+Use the following steps to manually configure GCP Pub/Sub resources for audit log collection, they can be reused for other GCP data connectors to collect other log types using GCP Pub/Sub. Please use a dedicated log routing sink, Pub/Sub topic, and Pub/Sub subscription for each Google Cloud data connector.
 
 #### Create a publishing topic
 
@@ -279,7 +275,7 @@ Use the [Google Cloud Platform Pub/Sub service](https://cloud.google.com/pubsub/
 Follow the instructions in the Google Cloud documentation to [**create a topic**](https://cloud.google.com/pubsub/docs/create-topic) for publishing logs to.
 
 - Choose a Topic ID that reflects the purpose of log collection for export to Microsoft Sentinel.
-- Add a default subscription.
+- Add a subscription in Pull mode (since Sentinel will pull messages) and descriptive name (e.g. sentinel-audit-sub for audit logs data connector), dedicate one topic per data connector. You can leave the default settings (ack deadline, retention) as is, or extend retention if you want messages to persist longer in case of downtime.
 - Use a **Google-managed encryption key** for encryption.
 
 #### Create a log sink
@@ -289,18 +285,20 @@ Use the [Google Cloud Platform Log Router service](https://cloud.google.com/logg
 **To collect logs for resources in the current project only:**
 
 1. Verify that your project is selected in the project selector.
-2. Follow the instructions in the Google Cloud documentation to [**set up a sink**](https://cloud.google.com/logging/docs/export/configure_export_v2#creating_sink) for collecting logs.
+2. Follow the instructions in the Google Cloud documentation to **[set up a sink](https://cloud.google.com/logging/docs/export/configure_export_v2#creating_sink)** for collecting logs.
 
-    - Choose a Name that reflects the purpose of log collection for export to Microsoft Sentinel.
+    - Choose a Name that reflects the purpose of log collection (log type, e.g. audit-logs-sentinel-sink) for export to Microsoft Sentinel.
     - Select "Cloud Pub/Sub topic" as the destination type, and choose the topic you created in the previous step.
+    - **Scope and filters:** Decide which logs to include. For Audit Logs, you might include ALL audit logs in the project (the sink can be set to include admin activity, data access, etc., by default for the whole project or even entire organization if created at org level). For other log types like VPC Flow Logs or DNS, you’d set an inclusion filter for those specific log names, take a look at filters in [terraform scripts](https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation) for reference, and customize the filter to fit into your interest.
 
 **To collect logs for resources throughout the entire organization:**
 
 1. Select your **organization** in the project selector.
-2. Follow the instructions in the Google Cloud documentation to [**set up a sink**](https://cloud.google.com/logging/docs/export/configure_export_v2#creating_sink) for collecting logs.
+2. Follow the instructions in the Google Cloud documentation to **[set up a sink](https://cloud.google.com/logging/docs/export/configure_export_v2#creating_sink)** for collecting logs. One sink per log type/data connector, as filters in the sink apply to all downstream dataflows, each destination/topic gets same logs. You don't want your GKE logs to come to VPN data connector.
 
-    - Choose a Name that reflects the purpose of log collection for export to Microsoft Sentinel.
+    - Choose a Name that reflects the purpose of log collection (log type, e.g. audit-logs-sentinel-sink) for export to Microsoft Sentinel.
     - Select "Cloud Pub/Sub topic" as the destination type, and choose the default "Use a Cloud Pub/Sub topic in a project".
+    - **Scope and filters:** Decide which logs to include. For Audit Logs, you might include ALL audit logs in the project (the sink can be set to include admin activity, data access, etc., by default for the whole project or even entire organization if created at org level). For other log types, you’d set an inclusion filter for those specific log names, take a look at filters in [terraform scripts](https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation) for reference, and customize the filter to fit into your interest.
     - Enter the destination in the following format: `pubsub.googleapis.com/projects/{PROJECT_ID}/topics/{TOPIC_ID}`.
 3. Under **Choose logs to include in the sink**, select **Include logs ingested by this organization and all child resources**.
 
@@ -406,11 +404,7 @@ Perform the following steps to install and connect the Security Command Center c
 5. Select the **Google Security Command Center** connector.
 6. In the details pane, select **Open connector page**.
 7. In the **Configuration** area, select **Add new collector**.
-
-    [![Screenshot of GCP connector configuration.](media/connect-google-cloud-platform/add-new-collector.png)](media/connect-google-cloud-platform/add-new-collector.png#lightbox)
 8. In the **Connect new collector** panel, type the resource parameters you created when you set up the GCP environment.
-
-    ![Screenshot of new collector side panel.](media/connect-google-cloud-platform/new-collector-dialog.png)
 9. Make sure that the values in all the fields match their counterparts in your GCP project (the values in the screenshot are samples, not literals), and select **Connect**.
 
 # [GKE Logs](#tab/gkelogs)
@@ -423,11 +417,7 @@ Perform the following steps to install and connect the Google Kubernetes Engine 
 5. Select the **Google Kubernetes Engine (via Codeless Connector Framework)** connector.
 6. In the details pane, select **Open connector page**.
 7. In the **Configuration** area, select **Add new collector**.
-
-    [![Screenshot of GCP connector configuration](media/connect-google-cloud-platform/add-new-collector.png)](media/connect-google-cloud-platform/add-new-collector.png#lightbox)
 8. In the **Connect new collector** panel, type the resource parameters you created when you set up the GCP environment.
-
-    ![Screenshot of new collector side panel.](media/connect-google-cloud-platform/new-collector-dialog.png)
 9. Make sure that the values in all the fields match their counterparts in your GCP project (the values in the screenshot are samples, not literals), and select **Connect**.
 
 ---
@@ -468,3 +458,24 @@ Use the following guidance to resolve common issues when setting up the GCP Pub/
 ```bash
 terraform import google_iam_workload_identity_pool.<POOL_RESOURCE_NAME> projects/<PROJECT_ID>/locations/global/workloadIdentityPools/<POOL_ID>
 ```
+
+1. **"HTTP 400: `invalid_grant` with `invalid_rapt`"** If Terraform reports `oauth2: cannot fetch token: 400 Bad Request` with `invalid_rapt`, refresh your credentials according to your organization's [Google Cloud reauthentication requirements](https://cloud.google.com/docs/authentication/reauthentication). For local Application Default Credentials, run `gcloud auth application-default login`. If `gcloud` is signed in with the account you intend to use for Terraform, the provider can use its short-lived access token directly. This does not bypass reauthentication requirements. **Option 1: Supply a token for one command (recommended).**
+
+```
+```bash
+GOOGLE_OAUTH_ACCESS_TOKEN=$(gcloud auth print-access-token) terraform plan
+```
+
+**Option 2: Export the token for several commands.**
+
+```bash
+unset GOOGLE_OAUTH_ACCESS_TOKEN
+GOOGLE_OAUTH_ACCESS_TOKEN=$(gcloud auth print-access-token) && export GOOGLE_OAUTH_ACCESS_TOKEN
+```
+
+Bypassing Terraform's Credential Fetcher: When you run terraform plan/apply normally, Terraform attempts to fetch its own fresh token using Google's SDK libraries. This independent fetch request triggers the Google API to demand a fresh re-authentication challenge (generating the invalid\_rapt error). Access Token carries the Verification: gcloud auth print-access-token extracts the actual, short-lived OAuth 2.0 token currently active in your Cloud Shell terminal. Because you already passed the security checks to open Cloud Shell, this token already has the valid RAPT status attached to it. By exporting GOOGLE\_OAUTH\_ACCESS\_TOKEN, you force the Google Terraform Provider to completely skip its normal authentication flow. It takes your pre-authenticated token and passes it directly to the GCP APIs, which accept it because it is already valid and verified.
+
+1. Seeing unwanted logs or Logs loss in Sentinel:
+
+    - Check if a subscription is shared across multiple data connectors, use a dedicated (log routing sink, Pub/Sub topic, subscription) combination for each Google Cloud data connector. When different connectors (e.g. GCP Pub/Sub Audit Logs and Google Kubernetes Engine (via Codeless Connector Framework) are two different connectors) share a subscription, they compete for messages rather than each receiving a copy. If one connector acknowledges a message intended for another, that message may be missing from your Sentinel logs. If your Log Router Sink is configured to write to one Pub/Sub Topic, you can attach multiple Subscriptions to that single topic. In this setup, if you use each subscription for different data connector, they receive the same logs that allowed by the filters in the same sink. A sink configured with filters only allow audit logs data should not be shared for other subscriptions that are used for other data connectors.
+    - Check the configuration of inclusion filter and exclusion filter in the Log Router Sink that you are using in Google Cloud for the data connector, preview logs and change it with Cloud Assist so you determine which logs are included in logs routing sink.

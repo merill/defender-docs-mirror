@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Data ingestion, retention, and billing for ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft security data and additional Microsoft and non-Microsoft security data are handled, retained, and billed with ISOC in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/integrated-security-operations-data-billing-retention
-author: mberdugo
+platformId: e0abdc18-4f42-d5b3-4f53-0202e91916db
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Karinschwabacher13
 ms.author: kschwabacher
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft security data and additional Microsoft and non-Microsoft security data are handled, retained, and billed with ISOC in Microsoft Defender.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -21,35 +23,24 @@ ms.collection:
 ms.topic: concept-article
 ms.service: microsoft-sentinel
 ai-usage: ai-assisted
-ms.date: 2026-11-24T00:00:00.0000000Z
+ms.date: 2026-11-24T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: a3018aa1-e3e0-007c-d45a-e48fa92f6945
 document_version_independent_id: a3018aa1-e3e0-007c-d45a-e48fa92f6945
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/integrated-security-operations-data-billing-retention.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: integrated-security-operations-data-billing-retention
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/integrated-security-operations-data-billing-retention.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: e0abdc18-4f42-d5b3-4f53-0202e91916db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/integrated-security-operations-data-billing-retention.md
 ---
 
-# Data ingestion, retention, and billing for ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Data ingestion, retention, and billing for ISOC in Microsoft Defender - Microsoft Defender XDR
 
 Integrated Security Operations Center (ISOC) in Microsoft Defender supports Microsoft security data and additional Microsoft and non-Microsoft security data.
 

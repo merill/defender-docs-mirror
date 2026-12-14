@@ -1,55 +1,48 @@
 ---
-layout: Conceptual
 title: Stop SAP data collection - Microsoft Sentinel | Microsoft Learn
+description: Learn how to stop Microsoft Sentinel from collecting data from your SAP applications when you use the agentless data connector.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/stop-collection
-author: mberdugo
-ms.author: monaberdugo
+platformId: e90da198-9b2c-c7e1-3a58-3572a6d3e84f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn how to stop Microsoft Sentinel from collecting data from your SAP applications when you use the agentless data connector.
 ms.topic: how-to
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ai-usage: ai-assisted
 ms.collection: usx-security
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 2188db19-5dfb-6599-ece6-3a23423ccd83
 document_version_independent_id: 23c95022-d8b8-1be4-9fec-efdb71974f2d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/stop-collection.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/stop-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/stop-collection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: e90da198-9b2c-c7e1-3a58-3572a6d3e84f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/stop-collection.md
 ---
 
-# Stop SAP data collection - Microsoft Sentinel | Microsoft Learn
+# Stop SAP data collection - Microsoft Sentinel
 
 There might be instances where you need to halt data collection from your SAP applications by the Microsoft Sentinel agentless data connector, whether for maintenance, troubleshooting, or other administrative reasons.
 

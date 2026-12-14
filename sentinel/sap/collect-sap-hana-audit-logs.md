@@ -1,55 +1,48 @@
 ---
-layout: Conceptual
 title: Collect SAP HANA audit logs in Microsoft Sentinel | Microsoft Learn
+description: Learn how to ingest SAP HANA audit logs into Microsoft Sentinel for customer-managed environments, with guidance relevant to security, infrastructure, and SAP BASIS teams.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/collect-sap-hana-audit-logs
-author: mberdugo
-ms.author: monaberdugo
+platformId: 85ad90f6-d6e4-7cc8-b39d-361cef01ba74
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn how to ingest SAP HANA audit logs into Microsoft Sentinel for customer-managed environments, with guidance relevant to security, infrastructure, and SAP BASIS teams.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: bdb82d26-8c09-004e-316b-0f5624803962
 document_version_independent_id: 1036d0bb-0a72-aabc-c4b5-3897f634c4b0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/collect-sap-hana-audit-logs.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/collect-sap-hana-audit-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/collect-sap-hana-audit-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 85ad90f6-d6e4-7cc8-b39d-361cef01ba74
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/collect-sap-hana-audit-logs.md
 ---
 
-# Collect SAP HANA audit logs in Microsoft Sentinel | Microsoft Learn
+# Collect SAP HANA audit logs in Microsoft Sentinel
 
 This article explains how to collect audit logs from your SAP HANA database in customer managed environments.
 

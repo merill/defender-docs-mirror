@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Configure spam filter policies - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to view, create, modify, and delete anti-spam policies in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-policies-configure
-author: chrisda
-ms.author: chrisda
+platformId: e87def41-ffd7-789c-fdc9-6467a7d3526e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: high
 ms.assetid: 316544cb-db1d-4c25-a5b9-c73bbcf53047
-ms.collection:
-- m365-security
+ms.collection: m365-security
 ms.custom:
 - msecd-doc-authoring-1016
 - sfi-ga-nochange
-description: Admins can learn how to view, create, modify, and delete anti-spam policies in Microsoft 365.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f5498273-c979-7cea-27c7-30fbeacc47bc
 document_version_independent_id: f5498273-c979-7cea-27c7-30fbeacc47bc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/anti-spam-policies-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anti-spam-policies-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/anti-spam-policies-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: e87def41-ffd7-789c-fdc9-6467a7d3526e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/anti-spam-policies-configure.md
 ---
 
-# Configure spam filter policies - Microsoft Defender for Office 365 | Microsoft Learn
+# Configure spam filter policies - Microsoft Defender for Office 365
 
 Tip
 

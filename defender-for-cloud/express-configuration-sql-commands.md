@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Express configuration PowerShell wrapper module - Microsoft Defender for Cloud | Microsoft Learn
+description: In this article, you can review the express configuration SQL vulnerability assessment PowerShell commands reference and copy example scripts to use in your environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/express-configuration-sql-commands
+platformId: 9d5acff3-db85-b3a7-8cbd-abbc5a7c2a0d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: In this article, you can review the express configuration SQL vulnerability assessment PowerShell commands reference and copy example scripts to use in your environments.
 ms.topic: sample
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 65f0affc-2679-1cbf-4628-321436450f31
 document_version_independent_id: 120a0853-fc2d-c8d0-7c88-5cb5d6a2bf20
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/express-configuration-sql-commands.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/express-configuration-sql-commands
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/express-configuration-sql-commands.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 9d5acff3-db85-b3a7-8cbd-abbc5a7c2a0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/express-configuration-sql-commands.md
 ---
 
-# Express configuration PowerShell wrapper module - Microsoft Defender for Cloud | Microsoft Learn
+# Express configuration PowerShell wrapper module - Microsoft Defender for Cloud
 
 Important
 

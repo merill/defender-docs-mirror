@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: IP address entity page in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: The IP address entity page in the Microsoft Defender portal helps you in your investigation of IP address entities that appear in incidents and alerts. The page has all the important information about each entity. If an alert or incident indicates that an IP address is the source or target of suspicious behavior, check and investigate the IP address.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/entity-page-ip
-author: guywi-ms
-ms.author: guywild
+platformId: 96da366c-3909-471a-796a-93c0f84c4589
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: The IP address entity page in the Microsoft Defender portal helps you in your investigation of IP address entities that appear in incidents and alerts. The page has all the important information about each entity. If an alert or incident indicates that an IP address is the source or target of suspicious behavior, check and investigate the IP address.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,35 +19,24 @@ ms.collection:
 - tier2
 - usx-security
 ms.topic: concept-article
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b7dc85be-dc32-652c-7272-bdb341d436ce
 document_version_independent_id: b7dc85be-dc32-652c-7272-bdb341d436ce
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/entity-page-ip.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: entity-page-ip
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/entity-page-ip.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 96da366c-3909-471a-796a-93c0f84c4589
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/entity-page-ip.md
 ---
 
-# IP address entity page in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# IP address entity page in Microsoft Defender - Microsoft Defender XDR
 
 The IP address entity page in the Microsoft Defender portal helps you examine possible communication between your devices and external internet protocol (IP) addresses.
 

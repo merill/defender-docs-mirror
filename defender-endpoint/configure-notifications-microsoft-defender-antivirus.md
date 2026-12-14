@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender Antivirus notifications - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure and customize both standard and other Microsoft Defender Antivirus notifications on endpoints.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-notifications-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: ca952074-f605-c1b7-3976-609740f207b0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure and customize both standard and other Microsoft Defender Antivirus notifications on endpoints.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
 ms.topic: how-to
 ms.custom: nextgen, msecd-doc-authoring-1015
-ms.date: 2026-08-12T00:00:00.0000000Z
+ms.date: 2026-08-12T00:00:00Z
 ms.reviewer: yongrhee
 ms.collection:
 - m365-security
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 479abc12-6b20-a687-1123-71c0d7e6e8e8
 document_version_independent_id: 479abc12-6b20-a687-1123-71c0d7e6e8e8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-notifications-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-notifications-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-notifications-microsoft-defender-antivirus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ca952074-f605-c1b7-3976-609740f207b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-notifications-microsoft-defender-antivirus.md
 ---
 
-# Configure Microsoft Defender Antivirus notifications - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender Antivirus notifications - Microsoft Defender for Endpoint
 
 This article explains how to configure Microsoft Defender Antivirus notifications on Windows endpoints, including threat-detection, scan-completion, and reboot-required notifications.
 

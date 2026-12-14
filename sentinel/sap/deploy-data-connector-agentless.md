@@ -1,59 +1,48 @@
 ---
-layout: Conceptual
 title: Connect Your SAP System to Microsoft Sentinel | Microsoft Learn
+description: Connect your SAP system to Microsoft Sentinel by configuring the agentless SAP data connector.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/deploy-data-connector-agentless
-author: mberdugo
+platformId: 44f7375b-69bf-e10b-5352-d7cd3aa1944b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
 ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Connect your SAP system to Microsoft Sentinel by configuring the agentless SAP data connector.
 ms.topic: how-to
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ms.collection: usx-security
 ms.custom: msecd-doc-authoring-1014 - devx-track-azurecli - sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 93849d0f-e120-fed3-9e86-35042e88d63f
 document_version_independent_id: b053475a-c1b5-0a59-0a27-c36fd7e15b58
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/deploy-data-connector-agentless.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/deploy-data-connector-agentless
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/deploy-data-connector-agentless.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 44f7375b-69bf-e10b-5352-d7cd3aa1944b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/deploy-data-connector-agentless.md
 ---
 
-# Connect Your SAP System to Microsoft Sentinel | Microsoft Learn
+# Connect Your SAP System to Microsoft Sentinel
 
 For the Microsoft Sentinel solution for SAP applications to operate correctly, you must first get your SAP data into Microsoft Sentinel. Do this by connecting the Microsoft Sentinel agentless data connector for SAP.
 

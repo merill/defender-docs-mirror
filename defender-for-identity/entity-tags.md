@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Entity tags in Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+description: Learn about when to use entity tags with Microsoft Defender for Identity and how to apply them in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/entity-tags
+platformId: 4829cf74-df4a-82c7-3880-42fc37990d3d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn about when to use entity tags with Microsoft Defender for Identity and how to apply them in Microsoft Defender XDR.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: LiorShapiraa
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 5853c03f-f14a-758b-7996-e26763aa2c81
 document_version_independent_id: 5853c03f-f14a-758b-7996-e26763aa2c81
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/entity-tags.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: entity-tags
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/entity-tags.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 4829cf74-df4a-82c7-3880-42fc37990d3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/entity-tags.md
 ---
 
-# Entity tags in Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+# Entity tags in Microsoft Defender for Identity - Microsoft Defender for Identity
 
 This article describes how to apply entity tags in Microsoft Defender for Identity. You can tag accounts as sensitive, as Exchange servers, or as honeytokens.
 

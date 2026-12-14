@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Take response actions on a file in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Take response actions on file-related alerts by stopping and quarantining a file or blocking a file and checking activity details.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/respond-file-alerts
-author: chrisda
-ms.author: chrisda
+platformId: 7874b5f6-7ddf-3bf8-b29e-e23a288dc87f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Take response actions on file-related alerts by stopping and quarantining a file or blocking a file and checking activity details.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: how-to
-ms.subservice: edr
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: ab3aacf2-5672-9b2a-f3ff-2a62a111c900
 document_version_independent_id: ab3aacf2-5672-9b2a-f3ff-2a62a111c900
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/respond-file-alerts.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: respond-file-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/respond-file-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 7874b5f6-7ddf-3bf8-b29e-e23a288dc87f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/respond-file-alerts.md
 ---
 
-# Take response actions on a file in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Take response actions on a file in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Important
 

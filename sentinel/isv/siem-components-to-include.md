@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel components and patterns | Microsoft Learn
+description: This article describes best practices for creating your own integrations with Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/siem-components-to-include
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: b301340a-893b-f323-c1c0-be6c72c9561e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article describes best practices for creating your own integrations with Microsoft Sentinel.
 ms.topic: concept-article
-ms.date: 2026-05-31T00:00:00.0000000Z
+ms.date: 2026-05-31T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 0338784d-0463-ab2e-6759-e89cf0f52f6f
 document_version_independent_id: d0704d45-5b82-bf19-3c20-f942e2a648c5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/siem-components-to-include.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/siem-components-to-include
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/siem-components-to-include.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: b301340a-893b-f323-c1c0-be6c72c9561e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/siem-components-to-include.md
 ---
 
-# Microsoft Sentinel components and patterns | Microsoft Learn
+# Microsoft Sentinel components and patterns
 
 This article discusses the different components of a Microsoft Sentinel SIEM solution and how they can work together to address important customer scenarios.
 

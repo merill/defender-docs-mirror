@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Troubleshoot AWS S3 connector issues - Microsoft Sentinel | Microsoft Learn
+description: Troubleshoot AWS S3 connector issues in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/aws-s3-troubleshoot
-author: guywi-ms
-ms.author: guywild
+platformId: 77911e70-3c1e-5a06-80dd-7b827fd2e38d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Troubleshoot AWS S3 connector issues in Microsoft Sentinel.
 ms.reviewer: noak
 ms.topic: troubleshooting
-ms.date: 2022-09-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-09-08T00:00:00Z
 document_id: bdbfc274-253e-09d5-e0db-80a7ccd57a86
 document_version_independent_id: ed1c1cfa-b670-0013-a31c-fa3bbb9e19fc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/aws-s3-troubleshoot.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/aws-s3-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/aws-s3-troubleshoot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 77911e70-3c1e-5a06-80dd-7b827fd2e38d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/aws-s3-troubleshoot.md
 ---
 
-# Troubleshoot AWS S3 connector issues - Microsoft Sentinel | Microsoft Learn
+# Troubleshoot AWS S3 connector issues - Microsoft Sentinel
 
 The Amazon Web Services (AWS) S3 connector allows you to ingest AWS service logs, collected in AWS S3 buckets, to Microsoft Sentinel. The types of logs we currently support are AWS CloudTrail, VPC Flow Logs, and AWS GuardDuty.
 

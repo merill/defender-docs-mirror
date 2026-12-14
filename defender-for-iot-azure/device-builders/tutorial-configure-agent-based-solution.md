@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender for IoT agent-based solution - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to configure the Microsoft Defender for IoT agent-based solution
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/tutorial-configure-agent-based-solution
-author: limwainstein
-ms.author: lwainstein
+platformId: 71df8deb-9ecb-3ee4-7990-e87aa005210b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn how to configure the Microsoft Defender for IoT agent-based solution
-ms.date: 2022-01-12T00:00:00.0000000Z
+ms.date: 2022-01-12T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 417babff-6259-0793-82fc-4c5c8ae719a6
 document_version_independent_id: 36f411cc-c171-e76b-1292-15439cb6b9b5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/tutorial-configure-agent-based-solution.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/tutorial-configure-agent-based-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/tutorial-configure-agent-based-solution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 71df8deb-9ecb-3ee4-7990-e87aa005210b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/tutorial-configure-agent-based-solution.md
 ---
 
-# Configure Microsoft Defender for IoT agent-based solution - Microsoft Defender for IoT | Microsoft Learn
+# Configure Microsoft Defender for IoT agent-based solution - Microsoft Defender for IoT
 
 This tutorial will help you learn how to configure the Microsoft Defender for IoT agent-based solution.
 

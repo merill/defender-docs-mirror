@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Device control policies in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about Device control policies in Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-policies
-author: limwainstein
-ms.author: lwainstein
+platformId: 95c4334b-c95d-2c2c-389d-9783b1ba2284
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about Device control policies in Defender for Endpoint
-ms.date: 2026-09-15T00:00:00.0000000Z
-ms.topic: overview
+ms.reviewer: joshbregman, ksarens
 ms.service: defender-endpoint
 ms.subservice: asr
+ms.date: 2026-09-15T00:00:00Z
+ms.topic: overview
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
-ms.custom:
-- partner-contribution
-ms.reviewer: joshbregman, ksarens
-locale: en-us
+ms.custom: partner-contribution
 document_id: 5e79f5b9-8d92-0527-a125-d85298609a80
 document_version_independent_id: 5e79f5b9-8d92-0527-a125-d85298609a80
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-control-policies.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-control-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-control-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 95c4334b-c95d-2c2c-389d-9783b1ba2284
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-control-policies.md
 ---
 
-# Device control policies in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Device control policies in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 This article describes device control policies, rules, entries, groups, and advanced conditions. Essentially, device control policies define access for a set of devices. The devices that are in scope are determined by a list of included device groups and a list of excluded device groups. A policy applies if the device is in all of the included device groups and none of the excluded device groups. If no policies apply, then the default enforcement is applied.
 

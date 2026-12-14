@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Antivirus full scan considerations and best practices - Microsoft Defender for Endpoint | Microsoft Learn
+description: Understand when and how to use full scans with Microsoft Defender Antivirus.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mdav-scan-best-practices
-author: chrisda
-ms.author: chrisda
+platformId: bf3a77a4-6288-963a-6d7e-25b408d8bf89
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Understand when and how to use full scans with Microsoft Defender Antivirus.
 ms.service: defender-endpoint
 ms.localizationpriority: high
-ms.date: 2025-10-20T00:00:00.0000000Z
+ms.date: 2025-10-20T00:00:00Z
 ms.topic: article
 ms.custom:
 - nextgen
@@ -23,29 +25,22 @@ ms.collection:
 - m365-security
 - tier2
 - mde-ngp
-locale: en-us
 document_id: dbab6325-35a3-755f-f3b0-1a191416a828
 document_version_independent_id: dbab6325-35a3-755f-f3b0-1a191416a828
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mdav-scan-best-practices.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdav-scan-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mdav-scan-best-practices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: bf3a77a4-6288-963a-6d7e-25b408d8bf89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mdav-scan-best-practices.md
 ---
 
-# Microsoft Defender Antivirus full scan considerations and best practices - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus full scan considerations and best practices - Microsoft Defender for Endpoint
 
 This article explains the considerations and best practices for running full antivirus scans with Microsoft Defender for Endpoint. This article outlines factors that impact scan performance and describes scenarios where increased resource consumption results in increased protection efficacy.
 

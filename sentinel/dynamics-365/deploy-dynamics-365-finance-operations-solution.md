@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Connect Microsoft Dynamics 365 Finance and Operations to Microsoft Sentinel | Microsoft Learn
+description: Learn how to deploy the Microsoft Sentinel solution for Business Applications with Microsoft Dynamics 365 Finance and Operations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/dynamics-365/deploy-dynamics-365-finance-operations-solution
-author: mberdugo
-ms.author: monaberdugo
+platformId: 370ed19d-e559-2fd3-6a39-376cc89b26db
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn how to deploy the Microsoft Sentinel solution for Business Applications with Microsoft Dynamics 365 Finance and Operations.
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: d66621b4-6448-9792-f854-0c5749d27590
 document_version_independent_id: 58df1ab1-95c0-87b4-81bf-aa306b2a74ca
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/dynamics-365/deploy-dynamics-365-finance-operations-solution.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/dynamics-365/deploy-dynamics-365-finance-operations-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/dynamics-365/deploy-dynamics-365-finance-operations-solution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/410e33a0-5420-48ba-a8e2-7fb3dc6a9163
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/437f62ae-23a5-4ffc-9ff2-ac42acc41d76
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 370ed19d-e559-2fd3-6a39-376cc89b26db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/dynamics-365/deploy-dynamics-365-finance-operations-solution.md
 ---
 
-# Connect Microsoft Dynamics 365 Finance and Operations to Microsoft Sentinel | Microsoft Learn
+# Connect Microsoft Dynamics 365 Finance and Operations to Microsoft Sentinel
 
 This article shows how to deploy Dynamics 365 Finance and Operations content in the Microsoft Sentinel solution for Business Applications. The solution helps monitor and protect your Dynamics 365 Finance and Operations system. It collects audit and activity logs and detects threats and suspicious actions. For more details, see the [Dynamics 365 Finance and Operations solution overview](dynamics-365-finance-operations-solution-overview).
 

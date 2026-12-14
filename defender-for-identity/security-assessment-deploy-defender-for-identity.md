@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Start your Defender for Identity deployment security assessment - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how the Start your Defender for Identity deployment assessment helps identify missing sensor installations on domain controllers and other eligible servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-assessment-deploy-defender-for-identity
+platformId: 99160197-8732-1b14-58e4-53e244625240
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how the Start your Defender for Identity deployment assessment helps identify missing sensor installations on domain controllers and other eligible servers.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: rlitinsky
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 73e1d68c-b3fb-128e-6b6e-26d40a4ba279
 document_version_independent_id: 73e1d68c-b3fb-128e-6b6e-26d40a4ba279
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/security-assessment-deploy-defender-for-identity.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-assessment-deploy-defender-for-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/security-assessment-deploy-defender-for-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 99160197-8732-1b14-58e4-53e244625240
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-assessment-deploy-defender-for-identity.md
 ---
 
-# Start your Defender for Identity deployment security assessment - Microsoft Defender for Identity | Microsoft Learn
+# Start your Defender for Identity deployment security assessment - Microsoft Defender for Identity
 
 This article describes the **Start your Defender for Identity deployment** security assessment, which encourages you to install sensors on domain controllers and other eligible servers. This assessment identifies servers in your environment that lack a Defender for Identity sensor and helps you understand the security risks of incomplete deployment. Use this guide to review the assessment findings in Microsoft Secure Score and take action to deploy sensors across your infrastructure.
 

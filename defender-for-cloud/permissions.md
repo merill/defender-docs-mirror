@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: User roles and permissions - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Microsoft Defender for Cloud uses role-based access control to assign permissions and identify permitted actions for each role.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/permissions
+platformId: 5ee2d4e6-de3a-5a5c-ea84-bd645390c691
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how Microsoft Defender for Cloud uses role-based access control to assign permissions and identify permitted actions for each role.
 ms.topic: limits-and-quotas
-ms.date: 2025-03-10T00:00:00.0000000Z
+ms.date: 2025-03-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5af3d173-bdc2-d461-8283-b446915277ed
 document_version_independent_id: e0430106-a3ed-5f41-7455-00a1b69b0519
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/permissions.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5ee2d4e6-de3a-5a5c-ea84-bd645390c691
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/permissions.md
 ---
 
-# User roles and permissions - Microsoft Defender for Cloud | Microsoft Learn
+# User roles and permissions - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud uses [Azure role-based access control (Azure Role-Based Access Control)](/en-us/azure/role-based-access-control/role-assignments-portal) to provide [built-in roles](/en-us/azure/role-based-access-control/built-in-roles). Assign these roles to users, groups, and services in Azure to give them access to resources according to the role's defined access.
 

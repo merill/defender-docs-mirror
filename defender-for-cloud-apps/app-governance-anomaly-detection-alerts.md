@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Investigate OAuth app threat detection alerts with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how to investigate threat detection alerts from app governance in Microsoft Defender XDR with Microsoft Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-anomaly-detection-alerts
+platformId: f2eb3b8d-96d7-cf47-2705-574122a4de11
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done, msecd-doc-authoring-1030
-description: Learn how to investigate threat detection alerts from app governance in Microsoft Defender XDR with Microsoft Defender for Cloud Apps.
 ms.reviewer: shragar
 ai-usage: ai-assisted
-locale: en-us
 document_id: 74ab0ba3-c801-3e1c-a89d-6ecefb5fe5f0
 document_version_independent_id: 74ab0ba3-c801-3e1c-a89d-6ecefb5fe5f0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-anomaly-detection-alerts.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-anomaly-detection-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-anomaly-detection-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f2eb3b8d-96d7-cf47-2705-574122a4de11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-anomaly-detection-alerts.md
 ---
 
-# Investigate OAuth app threat detection alerts with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Investigate OAuth app threat detection alerts with app governance - Microsoft Defender for Cloud Apps
 
 App governance provides security detections and alerts for malicious activities. This article lists details for each alert that can aid your investigation and remediation, including the conditions for triggering alerts. Since threat detections are nondeterministic by nature, they're only triggered when there's behavior that deviates from the norm.
 

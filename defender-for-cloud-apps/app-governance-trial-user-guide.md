@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Get started with app governance in Microsoft Defender for Cloud Apps in Microsoft Defender XDR. - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Step-by-step guide to help you quickly get started with app governance in Microsoft Defender for Cloud Apps and Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-trial-user-guide
+platformId: 6a167d81-ab48-28b2-65ec-7b2e6ce8b475
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: anandd512
 ms.author: andeshpande
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: quickstart
-description: Step-by-step guide to help you quickly get started with app governance in Microsoft Defender for Cloud Apps and Microsoft Defender XDR.
 ms.reviewer: shragar
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: b1299c13-7049-6349-5157-d73d3616a2df
 document_version_independent_id: b1299c13-7049-6349-5157-d73d3616a2df
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-trial-user-guide.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-trial-user-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-trial-user-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6a167d81-ab48-28b2-65ec-7b2e6ce8b475
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-trial-user-guide.md
 ---
 
-# Get started with app governance in Microsoft Defender for Cloud Apps in Microsoft Defender XDR. - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Get started with app governance in Microsoft Defender for Cloud Apps in Microsoft Defender XDR. - Microsoft Defender for Cloud Apps
 
 App governance provides SaaS security capabilities in Microsoft Defender to help you identify and respond to risky OAuth app behavior.
 

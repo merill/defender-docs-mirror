@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Identity sensor v2.x prerequisites - Microsoft Defender for Identity | Microsoft Learn
+description: Learn the prerequisites for installing the Microsoft Defender for Identity sensor v2.x on domain controllers and identity servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/prerequisites-sensor-version-2
+platformId: c304004a-dc1c-3f16-66c0-517afa2f5e9c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn the prerequisites for installing the Microsoft Defender for Identity sensor v2.x on domain controllers and identity servers.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.reviewer: rlitinsky
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: a31922aa-4d5a-2498-069b-6be52931a01d
 document_version_independent_id: a31922aa-4d5a-2498-069b-6be52931a01d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/deploy/prerequisites-sensor-version-2.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy/prerequisites-sensor-version-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/deploy/prerequisites-sensor-version-2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: c304004a-dc1c-3f16-66c0-517afa2f5e9c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/prerequisites-sensor-version-2.md
 ---
 
-# Microsoft Defender for Identity sensor v2.x prerequisites - Microsoft Defender for Identity | Microsoft Learn
+# Microsoft Defender for Identity sensor v2.x prerequisites - Microsoft Defender for Identity
 
 The Defender for Identity sensor v2.x has the following requirements. The v2.x sensor supports:
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Connect ServiceNow's ITSM module to Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to connect ServiceNow with Microsoft Defender for Cloud to protect Azure, hybrid, and multicloud machines.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/connect-servicenow
+platformId: 9ee6a01a-27ac-1307-229e-f5f15f51524b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to connect ServiceNow with Microsoft Defender for Cloud to protect Azure, hybrid, and multicloud machines.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 0f0e4d38-bdf6-99d8-a370-d2f6fbd3a27c
 document_version_independent_id: 46981caa-b81c-278a-add6-ef3ae4d6c4a6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/connect-servicenow.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/connect-servicenow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/connect-servicenow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 9ee6a01a-27ac-1307-229e-f5f15f51524b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/connect-servicenow.md
 ---
 
-# Connect ServiceNow's ITSM module to Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Connect ServiceNow's ITSM module to Defender for Cloud - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud integrates with ServiceNow IT Service Management (ITSM). This integration lets you connect your Defender for Cloud account to ServiceNow. You can use ServiceNow workflows to manage recommendations and prioritize remediation work. You can also create and view ServiceNow tickets for recommendations directly from Defender for Cloud.
 

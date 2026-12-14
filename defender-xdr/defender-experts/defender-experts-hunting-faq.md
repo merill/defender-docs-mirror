@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: FAQs related to Microsoft Defender Experts Hunting service - Microsoft Defender XDR | Microsoft Learn
+description: Frequently asked questions related to the Microsoft Defender Experts Hunting service
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-faq
-author: poliveria
-ms.author: pauloliveria
+platformId: 221e4ddf-a0ab-3e58-39cb-54c560b62004
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Frequently asked questions related to the Microsoft Defender Experts Hunting service
+ms.reviewer: ''
 ms.service: defender-experts-for-hunting
 ms.localizationpriority: medium
 ms.collection:
@@ -21,30 +23,23 @@ ms.topic: faq
 ms.custom:
 - cx-ti
 - cx-ean
-ms.date: 2025-06-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-27T00:00:00Z
 document_id: 60ab99bf-076d-6455-9cd4-824b067d40f3
 document_version_independent_id: 60ab99bf-076d-6455-9cd4-824b067d40f3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-hunting-faq.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-hunting-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-hunting-faq.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 221e4ddf-a0ab-3e58-39cb-54c560b62004
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-hunting-faq.md
 ---
 
-# FAQs related to Microsoft Defender Experts Hunting service - Microsoft Defender XDR | Microsoft Learn
+# FAQs related to Microsoft Defender Experts Hunting service - Microsoft Defender XDR
 
 **Applies to:**
 

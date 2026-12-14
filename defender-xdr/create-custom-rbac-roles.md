@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Create custom roles with Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR | Microsoft Learn
+description: Create custom roles in Microsoft Defender unified RBAC and assign specific permissions to users or groups for granular access to Microsoft Defender portal experiences.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/create-custom-rbac-roles
-author: mberdugo
-ms.author: monaberdugo
+platformId: 2976b715-427e-bfb1-c777-4702837cc518
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Create custom roles in Microsoft Defender unified RBAC and assign specific permissions to users or groups for granular access to Microsoft Defender portal experiences.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - tier3
 ms.custom: msecd-doc-authoring-1014
 ms.topic: how-to
-ms.date: 2026-11-26T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-11-26T00:00:00Z
+ms.reviewer: ''
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0f54d7c4-3348-d604-492f-244a5ae1acbb
 document_version_independent_id: 0f54d7c4-3348-d604-492f-244a5ae1acbb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/create-custom-rbac-roles.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-custom-rbac-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/create-custom-rbac-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 2976b715-427e-bfb1-c777-4702837cc518
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/create-custom-rbac-roles.md
 ---
 
-# Create custom roles with Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR | Microsoft Learn
+# Create custom roles with Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR
 
 This article describes how to create custom roles in Microsoft Defender unified role-based access control (RBAC). Microsoft Defender unified RBAC enables you to create custom roles with specific permissions and assign them to users or groups, allowing for granular control over access to Microsoft Defender portal experiences.
 

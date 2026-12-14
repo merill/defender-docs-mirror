@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Assign roles and permissions - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure permissions deploying Microsoft Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/prepare-deployment
-author: paulinbar
-ms.author: painbar
+platformId: b55b537e-33fb-5164-c8c0-a5f420a555d7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure permissions deploying Microsoft Defender for Endpoint
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -19,34 +22,24 @@ ms.collection:
 - highpri
 - tier1
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2025-01-28T00:00:00.0000000Z
+ms.date: 2025-01-28T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: e2dc5a37-0d93-94ca-57a7-0e718fc838ae
 document_version_independent_id: e2dc5a37-0d93-94ca-57a7-0e718fc838ae
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/prepare-deployment.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: prepare-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/prepare-deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b55b537e-33fb-5164-c8c0-a5f420a555d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/prepare-deployment.md
 ---
 
-# Assign roles and permissions - Microsoft Defender for Endpoint | Microsoft Learn
+# Assign roles and permissions - Microsoft Defender for Endpoint
 
 The next step when deploying Defender for Endpoint is to assign roles and permissions for the Defender for Endpoint deployment.
 

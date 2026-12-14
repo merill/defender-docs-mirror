@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Anti-malware Scan Interface Integration with Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: Describes fileless malware and how Microsoft Defender Antivirus uses AMSI to protect against hidden threats.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/amsi-on-mdav
-author: chrisda
-ms.author: chrisda
+platformId: 0f34033b-3837-4da3-058b-f5b301468b56
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Describes fileless malware and how Microsoft Defender Antivirus uses AMSI to protect against hidden threats.
 ms.reviewer: yongrhee
-ms.date: 2026-05-11T00:00:00.0000000Z
+ms.date: 2026-05-11T00:00:00Z
 ms.topic: concept-article
 ms.service: defender-endpoint
 ms.subservice: ngp
@@ -22,33 +24,22 @@ ms.collection:
 - m365-security
 - tier2
 ai-usage: ai-assisted
-locale: en-us
 document_id: e130dcc2-b9f7-4c3f-0ee0-b7de78e39377
 document_version_independent_id: e130dcc2-b9f7-4c3f-0ee0-b7de78e39377
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/amsi-on-mdav.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: amsi-on-mdav
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/amsi-on-mdav.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0f34033b-3837-4da3-058b-f5b301468b56
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/amsi-on-mdav.md
 ---
 
-# Anti-malware Scan Interface Integration with Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# Anti-malware Scan Interface Integration with Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint uses the anti-malware Scan Interface (AMSI) to enhance protection against fileless malware, dynamic script-based attacks, and other nontraditional cyber threats. This article describes the benefits of AMSI integration, the types of scripting languages it supports, and how to enable AMSI for improved security.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint release notes - Microsoft Defender for Endpoint | Microsoft Learn
+description: Find release details for Microsoft Defender for Endpoint on Windows, macOS, Linux, Android, and iOS from the past six months.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases
+platformId: 489b2a93-728e-0a40-5b05-d494dd07e66f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: Vjindal
 ms.author: vjindal
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Find release details for Microsoft Defender for Endpoint on Windows, macOS, Linux, Android, and iOS from the past six months.
 ms.topic: whats-new
 ms.service: defender-endpoint
 ms.reviewer: noamhadash,  yongrhee
 ms.localizationpriority: medium
-ms.date: 2026-10-23T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a82695da-2a19-ab7b-fd85-324ba1ae897f
 document_version_independent_id: a82695da-2a19-ab7b-fd85-324ba1ae897f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-endpoint-releases.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-endpoint-releases
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-endpoint-releases.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 489b2a93-728e-0a40-5b05-d494dd07e66f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-endpoint-releases.md
 ---
 
-# Microsoft Defender for Endpoint release notes - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint release notes - Microsoft Defender for Endpoint
 
 Find release details for Microsoft Defender for Endpoint on Windows, macOS, Linux, Android, and iOS from the past six months.
 
@@ -58,6 +49,9 @@ This table includes supported releases for all supported platforms in the past s
 
 | OS | Build | Month released | Details | Learn more |
 | --- | --- | --- | --- | --- |
+| Android | 1.0.9603.0104 | Dec 2026 | - Build: 1.0.9603.0104- Release: Dec 9, 2026 | Release details and updates |
+| macOS | 101.26102.0009 | December 2026 | - Release version: 20.126102.9.0- Engine version: 1.1.26100.9000- Signature version: 1.463.291.0 | Release details and updates |
+| Linux | 101.26102.0001 | December 2026 | - Release version: 30.126102.0001.0- Engine version: 1.1.26100.2000- Signature version: 1.461.37.0 | Release details and updates |
 | iOS | 1.1.83250101 | Nov 2026 | - Build: 1.1.83250101- Release: Nov 30, 2026 | Release details and updates |
 | Android | 1.0.9511.0102 | Nov 2026 | - Build: 1.0.9511.0102- Release: Nov 13, 2026 | Release details and updates |
 | iOS | 1.1.83150101 | Nov 2026 | - Build: 1.1.83150101- Release: Nov 18, 2026 | Release details and updates |
@@ -286,6 +280,28 @@ To share feedback, open Defender for Endpoint on macOS and go to **Help &gt; Sen
 To get latest features, configure your device for the Beta channel (formerly Insider-Fast) device.
 
 For known issues, see macOS known issues.
+
+### macOS | December-2026 | 101.26102.0009
+
+#### Versions
+
+| Release version | Engine version | Signature version |
+| --- | --- | --- |
+| 20.126102.9.0 | 1.1.26100.9000 | 1.463.291.0 |
+
+#### Enhancements and features
+
+| Feature area | Update summary |
+| --- | --- |
+| General | Antivirus: Expanded Behavior Monitoring and managed agent scanning capabilities, added support for scenario-scoped process exclusions, and improved scanning performance and reliability. |
+| General | EDR: Improved agent health reporting, network inspection coverage, process attribution, and service reliability. |
+| General | TVM: Expanded software inventory coverage for Node.js installations. |
+| Security for AI | Enhanced AI agent runtime protection with configurable network inspection controls and improved policy enforcement reliability. |
+| General | Management: Added support for dot-separated managed preference keys so administrators can distribute Microsoft Defender settings in multiple MDM profiles. |
+| General | Network Protection: Improved local-network connection reliability. |
+| UX | Improved keyboard accessibility and UI reliability in the Microsoft Defender app. |
+| Diagnostics | Improved Apple silicon compatibility for support utilities and automated diagnostic archive cleanup. |
+| General | Bug and performance fixes. |
 
 ### macOS | November-2026 | 101.26092.0012
 
@@ -668,22 +684,30 @@ To check your client expiration date, run the following command:
 
 `mdatp health --field product_expiration`
 
-The previous RHEL 6 exception for version `101.23082.0011` was time-bound through June 30, 2024 and is no longer active.
-
-Important
-
-Starting with version `101.24082.0004`, Defender for Endpoint on Linux no longer supports the `Auditd` event provider. We're transitioning completely to the more efficient eBPF technology. This change allows for better performance, reduced resource consumption, and overall improved stability. eBPF support is available since August 2023, and is fully integrated into all updates of Defender for Endpoint on Linux (version `101.23082.0006` and later). We strongly encourage you to adopt the eBPF build, as it provides significant enhancements over Auditd. If eBPF isn't supported on your machines, or if there are specific requirements to remain on Auditd, you have the following options:
-
-- Continue to use Defender for Endpoint on Linux build `101.24072.0000` with Auditd. This build continues to be supported for several months, so you have time to plan and execute your migration to eBPF.
-- If you are on versions later than `101.24072.0000`, Defender for Endpoint on Linux relies on `netlink` as a backup supplementary event provider. If a fallback occurs, all operations continue to flow seamlessly.
-- Review your current Defender for Endpoint on Linux deployment, and begin planning your migration to the eBPF-supported build. For more information on eBPF and how it works, see [Use eBPF-based sensor for Microsoft Defender for Endpoint on Linux](linux-support-ebpf).
-
 > 
 > If you have any concerns or need assistance during this transition, contact support.
 
 ### Linux known issues
 
 - **Intermittent issue during process scanning**: In version `101.26072.0004`, `wdavdaemon` might restart in rare cases while scanning running processes. The process recovers automatically, and no action is required. A fix will be available in an upcoming release. **Resolution**: Upgrade to platform version 101.26072.0005 or later.
+
+### Linux | December 2026 | 101.26102.0001
+
+#### Release details
+
+| Release version | Engine version | Signature version |
+| --- | --- | --- |
+| 30.126102.0001.0 | 1.1.26100.2000 | 1.461.37.0 |
+
+#### Enhancements and features
+
+| Feature area | Update summary |
+| --- | --- |
+| Network Visibility | Outbound connection events now include the destination domain name in the `RemoteUrl` column of the `DeviceNetworkEvents` table in advanced hunting. |
+| Vulnerability management | Defender for Endpoint now detects Magento Open Source installations on Linux devices. |
+| Security | Tamper protection in audit mode is now generally available (GA). Starting with this release, audit mode will be enabled by default, with a gradual rollout beginning in early December 2026. |
+| Bug fix | Fixed an issue where an interrupted package upgrade on Debian could uninstall Defender for Endpoint. |
+| General | Reliability and quality improvements. |
 
 ### Linux | November 12, 2026 | Update for version 101.26091.0003: new package dependencies
 
@@ -1043,13 +1067,27 @@ Fixed in platform version 101.26052.0011 and later. FIPS-enabled RHEL 8/9 device
 
 See the full list of [Android UX improvements](android-new-ux).
 
+### Android | Dec 2026 | Platform: 1.0.9603.0104
+
+#### Release details
+
+| Platform version | Release Date |
+| --- | --- |
+| 1.0.9603.0104 | Dec 9, 2026 |
+
+#### Enhancements and features
+
+| Feature Area | Update Summary |
+| --- | --- |
+| Bug fix | 1. Fixed trusted Wi-Fi/certificate management when location permission is not granted. 2. Fixed incorrect “device at risk” notifications for optional permissions. 3. Fixed Wi-Fi details to show the current network (SSID/BSSID) when internet is unavailable. 4. Fixed an issue that caused repeated sign-in prompts in Microsoft Defender on Android. 5. Fixed an issue where malware scanning could remain stuck at 0%, preventing scan progress. |
+
 ### Android | Nov 2026 | Platform: 1.0.9511.0102
 
 #### Release details
 
 | Platform version | Release Date |
 | --- | --- |
-| Android | Nov 13, 2026 |
+| 1.0.9511.0102 | Nov 13, 2026 |
 
 #### Enhancements and features
 
@@ -1064,7 +1102,7 @@ See the full list of [Android UX improvements](android-new-ux).
 
 | Platform version | Release Date |
 | --- | --- |
-| Android | Oct 30, 2026 |
+| 1.0.9428.0102 | Oct 30, 2026 |
 
 #### Enhancements and features
 

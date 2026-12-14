@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Investigate incidents and alerts in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Investigate Defender for IoT incidents and related alerts in the Defender portal, analyze evidence, and remediate security issues detected in your OT environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/investigate-threats
-author: limwainstein
-ms.author: lwainstein
+platformId: 7bf309ad-f827-e006-bb6e-83f7b57cc7cf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate Defender for IoT incidents and related alerts in the Defender portal, analyze evidence, and remediate security issues detected in your OT environment.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: b7a90896-f276-8e0a-b633-29868de3e76c
 document_version_independent_id: b7a90896-f276-8e0a-b633-29868de3e76c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/investigate-threats.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: investigate-threats
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/investigate-threats.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 7bf309ad-f827-e006-bb6e-83f7b57cc7cf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/investigate-threats.md
 ---
 
-# Investigate incidents and alerts in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Investigate incidents and alerts in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 Microsoft Defender for IoT in the Microsoft Defender portal displays incidents and alerts, which enhance your network security and operations with real-time details about events logged in your operational technology (OT) network.
 

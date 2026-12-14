@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: What's new archive - Microsoft Defender for Identity | Microsoft Learn
+description: This article lists Microsoft Defender for Identity release notes for versions and features released over 6 months ago.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/whats-new-archive
+platformId: db8bfb64-14ba-3534-ee51-2f2ff82847a6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: This article lists Microsoft Defender for Identity release notes for versions and features released over 6 months ago.
-ms.date: 2026-05-24T00:00:00.0000000Z
+ms.date: 2026-05-24T00:00:00Z
 ms.topic: reference
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c0e22954-0ed2-94ac-ca73-da5f398e989c
 document_version_independent_id: c0e22954-0ed2-94ac-ca73-da5f398e989c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/whats-new-archive.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new-archive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/whats-new-archive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: db8bfb64-14ba-3534-ee51-2f2ff82847a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/whats-new-archive.md
 ---
 
-# What's new archive - Microsoft Defender for Identity | Microsoft Learn
+# What's new archive - Microsoft Defender for Identity
 
 This article lists Microsoft Defender for Identity release notes for versions and features released over 6 months ago.
 
@@ -972,7 +967,7 @@ The identity **Timeline** tab now contains new and enhanced features! With the u
 
 Alert tuning, now available in Microsoft Defender XDR, allows you to adjust your alerts and optimize them. Alert tuning reduces false positives, allows your SOC teams to focus on high-priority alerts, and improves threat detection coverage across your system.
 
-In Microsoft Defender XDR, create rule conditions based on evidence types, and then apply your rule on any rule type that matches your conditions. For more information, see [Tune an alert](/en-us/microsoft-365/security/defender/investigate-alerts#public-preview-tune-an-alert).
+In Microsoft Defender XDR, create rule conditions based on evidence types, and then apply your rule on any rule type that matches your conditions. For more information, see [Tune an alert](/en-us/defender-xdr/alert-tuning).
 
 ## April 2023
 

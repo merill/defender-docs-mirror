@@ -1,16 +1,19 @@
 ---
-layout: Landing
 title: Microsoft Defender for Office 365 security documentation - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn about the robust security solutions in Defender for Office 365 to better protect your email and collaboration tools.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/
+platformId: f573bf11-1ca1-fd55-c409-14f80f6fb6ae
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: landing
 summary: Learn about the robust security solutions in Defender for Office 365 to better protect your email and collaboration tools.
-author: chrisda
-ms.author: chrisda
+schema: Landing
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the robust security solutions in Defender for Office 365 to better protect your email and collaboration tools.
 services: office-365-security-compliance
 ms.service: defender-office-365
 ms.topic: landing-page
@@ -18,28 +21,20 @@ ms.collection:
 - m365-security
 - essentials-navigation
 ms.custom: intro-hub-or-landing
-ms.date: 2024-01-19T00:00:00.0000000Z
+ms.date: 2024-01-19T00:00:00Z
 ms.localizationpriority: high
-locale: en-us
 document_id: 77bf844d-696b-a0b2-5719-c36202ddb1db
 document_version_independent_id: 77bf844d-696b-a0b2-5719-c36202ddb1db
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/index.yml
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: f573bf11-1ca1-fd55-c409-14f80f6fb6ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/index.yml
 ---
 
 # Microsoft Defender for Office 365 documentation

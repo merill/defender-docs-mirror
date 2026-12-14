@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Release device from isolation API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use this API to create calls related to release a device from isolation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/unisolate-machine
-author: paulinbar
-ms.author: painbar
+platformId: 1bf4b5e3-6e12-6c4a-6f63-721564ade88f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use this API to create calls related to release a device from isolation.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-13T00:00:00Z
 document_id: 5f1c5d6b-ea6b-89b1-38f7-9fd80acbba63
 document_version_independent_id: 5f1c5d6b-ea6b-89b1-38f7-9fd80acbba63
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/unisolate-machine.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/unisolate-machine
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/unisolate-machine.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 1bf4b5e3-6e12-6c4a-6f63-721564ade88f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/unisolate-machine.md
 ---
 
-# Release device from isolation API - Microsoft Defender for Endpoint | Microsoft Learn
+# Release device from isolation API - Microsoft Defender for Endpoint
 
 ## API description
 

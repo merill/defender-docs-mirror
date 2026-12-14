@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get Investigation object API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use this API to create calls related to get Investigation object
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-investigation-object
-author: paulinbar
-ms.author: painbar
+platformId: 5adc61af-2ffd-1e68-25a1-e9f38720f837
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use this API to create calls related to get Investigation object
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-11T00:00:00Z
 document_id: 81b2f725-c8b4-305f-5af9-4fb186f41cb2
 document_version_independent_id: 81b2f725-c8b4-305f-5af9-4fb186f41cb2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-investigation-object.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-investigation-object
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-investigation-object.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 5adc61af-2ffd-1e68-25a1-e9f38720f837
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-investigation-object.md
 ---
 
-# Get Investigation object API - Microsoft Defender for Endpoint | Microsoft Learn
+# Get Investigation object API - Microsoft Defender for Endpoint
 
 ## API description
 

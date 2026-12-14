@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Schedule antivirus scans using Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure scheduled Microsoft Defender Antivirus scans in Intune, including daily and weekly schedules, CPU usage, and catch-up scans for Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/schedule-antivirus-scans-intune
-author: chrisda
-ms.author: chrisda
+platformId: b9f776e9-da59-bd06-081f-e5bfdd53ff4c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure scheduled Microsoft Defender Antivirus scans in Intune, including daily and weekly schedules, CPU usage, and catch-up scans for Windows devices.
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.topic: how-to
@@ -18,37 +20,26 @@ ms.collection:
 - m365-security
 - tier2
 - mde-ngp
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.subservice: ngp
 ms.localizationpriority: medium
 ai-usage: ai-assisted
-locale: en-us
 document_id: 021f57c4-6cc8-e3c0-24ea-798c6e9c6d97
 document_version_independent_id: 021f57c4-6cc8-e3c0-24ea-798c6e9c6d97
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/schedule-antivirus-scans-intune.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: schedule-antivirus-scans-intune
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/schedule-antivirus-scans-intune.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b9f776e9-da59-bd06-081f-e5bfdd53ff4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/schedule-antivirus-scans-intune.md
 ---
 
-# Schedule antivirus scans using Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+# Schedule antivirus scans using Microsoft Intune - Microsoft Defender for Endpoint
 
 Security administrators can use Microsoft Intune to schedule Microsoft Defender Antivirus scans on managed Windows devices. This article explains how to create an antivirus policy, schedule daily and weekly scans, and configure CPU usage and catch-up scan settings. For guidance on choosing a scan type, see [About scheduled quick or full Microsoft Defender Antivirus scans](schedule-antivirus-scans).
 

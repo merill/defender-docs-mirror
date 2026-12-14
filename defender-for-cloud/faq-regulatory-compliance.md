@@ -1,46 +1,39 @@
 ---
-layout: FAQ
 title: Common questions -  regulatory compliance questions - Microsoft Defender for Cloud | Microsoft Learn
+description: Frequently asked general questions about regulatory compliance
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-regulatory-compliance
+platformId: 53f00ad1-b89d-b3f8-2d83-edcce5b06e61
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
 summary: ''
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Frequently asked general questions about regulatory compliance
 services: defender-for-cloud
 ms.topic: faq
-ms.date: 2025-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-18T00:00:00Z
 document_id: bc7e5cc2-006f-1f0a-cced-fc6925e70cfe
 document_version_independent_id: f5cdbd4c-9297-96f8-5567-15fad0930927
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-regulatory-compliance.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-regulatory-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-regulatory-compliance.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 53f00ad1-b89d-b3f8-2d83-edcce5b06e61
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-regulatory-compliance.yml
 ---
 
-# Common questions -  regulatory compliance questions - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions -  regulatory compliance questions - Microsoft Defender for Cloud
 
 ## How do I know which benchmark or standard to use?
 

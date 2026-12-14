@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Identity infrastructure - Microsoft Defender for Identity | Microsoft Learn
+description: Learn about Microsoft Defender for Identity security posture assessments for identity infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/identity-infrastructure
+platformId: c5344211-ef2a-d0b2-8ed7-87826abb2c73
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn about Microsoft Defender for Identity security posture assessments for identity infrastructure.
 ms.topic: article
-ms.date: 2025-09-10T00:00:00.0000000Z
+ms.date: 2025-09-10T00:00:00Z
 ms.reviewer: LiorShapiraa
-locale: en-us
 document_id: 2c78be4e-4a50-7a6c-6c74-d1cb87ba0045
 document_version_independent_id: 2c78be4e-4a50-7a6c-6c74-d1cb87ba0045
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/security-posture-assessments/identity-infrastructure.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-posture-assessments/identity-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/security-posture-assessments/identity-infrastructure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: c5344211-ef2a-d0b2-8ed7-87826abb2c73
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-posture-assessments/identity-infrastructure.md
 ---
 
-# Identity infrastructure - Microsoft Defender for Identity | Microsoft Learn
+# Identity infrastructure - Microsoft Defender for Identity
 
 Learn about Microsoft Defender for Identity security posture assessments for identity infrastructure.
 

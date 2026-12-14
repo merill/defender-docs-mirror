@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: On-premises users and roles for Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the on-premises user roles available for OT monitoring with Microsoft Defender for IoT network sensors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/roles-on-premises
-author: limwainstein
-ms.author: lwainstein
+platformId: 2eed8c17-b2ae-0a11-5539-18a5edb4426b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the on-premises user roles available for OT monitoring with Microsoft Defender for IoT network sensors.
-ms.date: 2023-12-19T00:00:00.0000000Z
+ms.date: 2023-12-19T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: a8ba49fc-0c23-cb00-51db-e29392eedbf0
 document_version_independent_id: 8428c53f-9b25-d9d3-5693-e72ad632991e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/roles-on-premises.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/roles-on-premises
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/roles-on-premises.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 2eed8c17-b2ae-0a11-5539-18a5edb4426b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/roles-on-premises.md
 ---
 
-# On-premises users and roles for Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# On-premises users and roles for Defender for IoT - Microsoft Defender for IoT
 
 When working with OT networks, Defender for IoT services and data is available from on-premises OT network sensors, in addition to Azure.
 

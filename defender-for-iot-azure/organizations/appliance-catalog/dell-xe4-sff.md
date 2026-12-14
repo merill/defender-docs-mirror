@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: DELL XE4 SFF for OT monitoring in SMB/ L500 deployments - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the DELL XE4 SFF appliance when used for OT monitoring with Microsoft Defender for IoT in SMB/ L500 deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/dell-xe4-sff
-author: limwainstein
-ms.author: lwainstein
+platformId: 4d324bfe-78db-8bf5-83e6-b379e20ad803
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the DELL XE4 SFF appliance when used for OT monitoring with Microsoft Defender for IoT in SMB/ L500 deployments.
-ms.date: 2024-02-25T00:00:00.0000000Z
+ms.date: 2024-02-25T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: f6ea3568-c5bc-5e56-8539-357e05f5f9fd
 document_version_independent_id: 363ebd14-d2d5-6a29-5ed3-127911e5b7e5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/appliance-catalog/dell-xe4-sff.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/appliance-catalog/dell-xe4-sff
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/appliance-catalog/dell-xe4-sff.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 4d324bfe-78db-8bf5-83e6-b379e20ad803
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/appliance-catalog/dell-xe4-sff.md
 ---
 
-# DELL XE4 SFF for OT monitoring in SMB/ L500 deployments - Microsoft Defender for IoT | Microsoft Learn
+# DELL XE4 SFF for OT monitoring in SMB/ L500 deployments - Microsoft Defender for IoT
 
 This article describes the **DELL XE4 SFF** appliance deployment and installation for OT sensors monitoring production lines.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Build queries using guided mode in Microsoft Defender advanced hunting - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to build queries in guided mode by combining different available filters and conditions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-query-builder
-author: poliveria
-ms.author: pauloliveria
+platformId: 1b92b6a1-5c3e-0139-9615-e23fc8baa017
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to build queries in guided mode by combining different available filters and conditions.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,31 +23,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 933aae97-1a77-beb7-8dd1-b334be948c3f
 document_version_independent_id: 933aae97-1a77-beb7-8dd1-b334be948c3f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-query-builder.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-query-builder
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-query-builder.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 1b92b6a1-5c3e-0139-9615-e23fc8baa017
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-query-builder.md
 ---
 
-# Build queries using guided mode in Microsoft Defender advanced hunting - Microsoft Defender XDR | Microsoft Learn
+# Build queries using guided mode in Microsoft Defender advanced hunting - Microsoft Defender XDR
 
 Important
 

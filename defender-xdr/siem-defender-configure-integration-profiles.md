@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Configure integration profiles for generated playbooks - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to configure integration profiles for generated playbooks in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/siem-defender-configure-integration-profiles
-author: guywi-ms
-ms.author: guywild
+platformId: 4100e613-6e07-39d7-2bd5-14e53e789602
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure integration profiles for generated playbooks in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,33 +22,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 29766b93-0d8a-8519-e93d-8a8a882bc590
 document_version_independent_id: 29766b93-0d8a-8519-e93d-8a8a882bc590
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/siem-defender-configure-integration-profiles.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: siem-defender-configure-integration-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/siem-defender-configure-integration-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 4100e613-6e07-39d7-2bd5-14e53e789602
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/siem-defender-configure-integration-profiles.md
 ---
 
-# Configure integration profiles for generated playbooks - Microsoft Defender XDR | Microsoft Learn
+# Configure integration profiles for generated playbooks - Microsoft Defender XDR
 
 Integration profiles define the API connection details used by generated playbooks. Configure integration profiles before you create or run generated playbooks that call Microsoft or third-party services.
 

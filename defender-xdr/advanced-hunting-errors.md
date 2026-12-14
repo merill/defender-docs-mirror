@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Handle errors in advanced hunting for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn about common advanced hunting errors in Microsoft Defender XDR, including syntax, timeout, throttling, and query size issues, and how to resolve them.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-errors
-author: poliveria
-ms.author: pauloliveria
+platformId: e6efcfff-f6ff-cd81-172c-d92988602779
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about common advanced hunting errors in Microsoft Defender XDR, including syntax, timeout, throttling, and query size issues, and how to resolve them.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,34 +23,23 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1012
 ms.topic: error-reference
-ms.date: 2026-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-18T00:00:00Z
 document_id: aac1be13-53e4-9ccd-9690-4bc4d7a24711
 document_version_independent_id: aac1be13-53e4-9ccd-9690-4bc4d7a24711
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-errors.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-errors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-errors.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/26e1a60c-4ce1-41de-b2d1-e5f3b7e68e6e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad3bd485-5ca9-4865-afde-baec02586899
-platformId: e6efcfff-f6ff-cd81-172c-d92988602779
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-errors.md
 ---
 
-# Handle errors in advanced hunting for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Handle errors in advanced hunting for Microsoft Defender XDR - Microsoft Defender XDR
 
 Advanced hunting displays errors to notify you about syntax mistakes and whenever queries reach [predefined quotas and usage parameters](advanced-hunting-limits). Use the following table to resolve or avoid errors.
 

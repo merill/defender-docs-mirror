@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Security recommendations for IoT Hub - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the concept of security recommendations and how they're used in the Defender for IoT Hub.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/concept-recommendations
-author: limwainstein
-ms.author: lwainstein
+platformId: 9e19f1fc-d790-7c8b-7cd8-2be7870ed235
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn about the concept of security recommendations and how they're used in the Defender for IoT Hub.
 ms.topic: reference
-ms.date: 2023-01-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-01-01T00:00:00Z
 document_id: 8e3f3f89-5ef5-1ce5-6b7c-bd254fa110b8
 document_version_independent_id: 60bdb194-84cc-a3fa-2823-ff264e103d68
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/concept-recommendations.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/concept-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/concept-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/816835a3-1c5d-4536-835c-4b59dc9c9d97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/15394aaa-986f-4800-91ed-a516bac17284
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a98c4e96-5248-4755-860b-6c76f1933f0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/208ef28a-da36-4c4d-b82e-a4702ac68c2e
-platformId: 9e19f1fc-d790-7c8b-7cd8-2be7870ed235
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/concept-recommendations.md
 ---
 
-# Security recommendations for IoT Hub - Microsoft Defender for IoT | Microsoft Learn
+# Security recommendations for IoT Hub - Microsoft Defender for IoT
 
 Defender for IoT scans your Azure resources and IoT devices and provides security recommendations to reduce your attack surface. Security recommendations are actionable and aim to aid customers in complying with security best practices.
 

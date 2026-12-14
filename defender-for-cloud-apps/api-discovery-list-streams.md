@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: List continuous reports - cloud discovery API - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article describes the list continuous reports request in the Defender for Cloud Apps cloud discovery API.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/api-discovery-list-streams
+platformId: 2aab8c8e-d113-ab61-a023-5941f7a1b5f6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article describes the list continuous reports request in the Defender for Cloud Apps cloud discovery API.
-ms.date: 2023-01-29T00:00:00.0000000Z
+ms.date: 2023-01-29T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: d4e0042e-2f08-5d0d-6363-d53f526be5ec
 document_version_independent_id: d4e0042e-2f08-5d0d-6363-d53f526be5ec
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/api-discovery-list-streams.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-discovery-list-streams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/api-discovery-list-streams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 2aab8c8e-d113-ab61-a023-5941f7a1b5f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/api-discovery-list-streams.md
 ---
 
-# List continuous reports - cloud discovery API - Microsoft Defender for Cloud Apps | Microsoft Learn
+# List continuous reports - cloud discovery API - Microsoft Defender for Cloud Apps
 
 Run the GET request to fetch a list of continuous reports.
 

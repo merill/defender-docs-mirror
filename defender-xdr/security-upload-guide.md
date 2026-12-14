@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Customize Copilot for your organization - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to upload your organization's specific guidelines to Microsoft Security Copilot to enhance guided response recommendations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-upload-guide
-author: guywi-ms
-ms.author: guywild
+platformId: 84d5d202-9983-3807-b9db-017461a2ccaf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to upload your organization's specific guidelines to Microsoft Security Copilot to enhance guided response recommendations.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,23 @@ ms.collection:
 - security-copilot
 - magic-ai-copilot
 ms.topic: install-set-up-deploy
-ms.date: 2025-11-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-18T00:00:00Z
 document_id: 6bc2c197-21eb-9551-cf96-df4fa5328e5c
 document_version_independent_id: 6bc2c197-21eb-9551-cf96-df4fa5328e5c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-upload-guide.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-upload-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-upload-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 84d5d202-9983-3807-b9db-017461a2ccaf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-upload-guide.md
 ---
 
-# Customize Copilot for your organization - Microsoft Defender XDR | Microsoft Learn
+# Customize Copilot for your organization - Microsoft Defender XDR
 
 [Microsoft Security Copilot](/en-us/security-copilot/microsoft-security-copilot) in the Microsoft Defender portal provides guided responses to support the response team in resolving incidents. Copilot in Defender uses AI and machine learning to contextualize an incident and learn from previous investigations to generate appropriate response actions.
 

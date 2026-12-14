@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: ServiceNow data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to the ServiceNow data connector in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/servicenow-data-connector
+platformId: 2ac4c556-4117-2503-2baa-b37c8404c896
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,35 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to the ServiceNow data connector in Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2025-10-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-23T00:00:00Z
 document_id: b42c0796-c501-e557-f6b5-10e0b319da48
 document_version_independent_id: b42c0796-c501-e557-f6b5-10e0b319da48
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/ServiceNow-data-connector.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: servicenow-data-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/ServiceNow-data-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 2ac4c556-4117-2503-2baa-b37c8404c896
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/ServiceNow-data-connector.md
 ---
 
-# ServiceNow data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# ServiceNow data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
 

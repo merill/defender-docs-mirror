@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Cloud discovery policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Get started with cloud discovery in Defender for Cloud Apps to gain visibility into Shadow IT and analyze cloud app usage across your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/policies-cloud-discovery
+platformId: ffdba3b9-9a53-f459-092a-e1c322df15c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Get started with cloud discovery in Defender for Cloud Apps to gain visibility into Shadow IT and analyze cloud app usage across your organization.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Mravela
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: f054563c-97c8-242e-b8f1-36fbd4e0bc8c
 document_version_independent_id: f054563c-97c8-242e-b8f1-36fbd4e0bc8c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/policies-cloud-discovery.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: policies-cloud-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/policies-cloud-discovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ffdba3b9-9a53-f459-092a-e1c322df15c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/policies-cloud-discovery.md
 ---
 
-# Cloud discovery policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Cloud discovery policies - Microsoft Defender for Cloud Apps
 
 This article provides an overview of how to get started using Defender for Cloud Apps to gain visibility across your organization into Shadow IT using cloud discovery.
 

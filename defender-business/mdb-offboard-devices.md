@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Offboard a Device from Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn about how to remove or offboard devices from Microsoft Defender for Business, as devices are replace or your business needs change.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-offboard-devices
-author: chrisda
-ms.author: chrisda
+platformId: e4057644-0565-0a31-a935-ff4df0839bf0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about how to remove or offboard devices from Microsoft Defender for Business, as devices are replace or your business needs change.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2026-04-25T00:00:00.0000000Z
+ms.date: 2026-04-25T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
 - m365-security
 - m365-initiative-defender-business
 - tier1
-locale: en-us
 document_id: 3c168950-b161-39db-3cf7-5e90b489a7ef
 document_version_independent_id: 3c168950-b161-39db-3cf7-5e90b489a7ef
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-offboard-devices.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-offboard-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-offboard-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: e4057644-0565-0a31-a935-ff4df0839bf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-offboard-devices.md
 ---
 
-# Offboard a Device from Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Offboard a Device from Microsoft Defender for Business - Microsoft Defender for Business
 
 As you replace or retire devices, or as your business needs change, you can offboard devices from Defender for Business. When you offboard a device, it stops sending data to Defender for Business. Its status changes to `Inactive` within seven days. You don't need to offboard devices that are already listed as `Inactive`.
 

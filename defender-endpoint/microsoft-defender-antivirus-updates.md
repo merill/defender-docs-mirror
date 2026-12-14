@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Antivirus security intelligence and product updates and support - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about security intelligence updates, platform updates, and engine updates for Microsoft Defender Antivirus, including rollback and support options.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-updates
-author: chrisda
-ms.author: chrisda
+platformId: 70a41e49-2d07-50c5-31d1-9cc2fbfc9225
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about security intelligence updates, platform updates, and engine updates for Microsoft Defender Antivirus, including rollback and support options.
 ms.service: defender-endpoint
 ms.localizationpriority: high
-ms.date: 2026-05-14T00:00:00.0000000Z
+ms.date: 2026-05-14T00:00:00Z
 ms.topic: reference
 ms.subservice: ngp
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: ad5e7a79-a1eb-6bb6-ef03-4a2aea5a3763
 document_version_independent_id: ad5e7a79-a1eb-6bb6-ef03-4a2aea5a3763
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-antivirus-updates.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-antivirus-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-antivirus-updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 70a41e49-2d07-50c5-31d1-9cc2fbfc9225
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-antivirus-updates.md
 ---
 
-# Microsoft Defender Antivirus security intelligence and product updates and support - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus security intelligence and product updates and support - Microsoft Defender for Endpoint
 
 Keeping Microsoft Defender Antivirus up to date is critical to ensure your devices are protected against new malware and attack techniques. Update your antivirus protection, even if Microsoft Defender Antivirus is running in [passive mode](microsoft-defender-antivirus-compatibility). You can find the latest engine, platform, and signature date in [Security intelligence updates for Microsoft Defender Antivirus and other Microsoft anti-malware](https://www.microsoft.com/wdsi/defenderupdates).
 

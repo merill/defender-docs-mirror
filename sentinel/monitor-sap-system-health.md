@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Monitor the health of the connection between Microsoft Sentinel and your SAP system | Microsoft Learn
+description: Use the SAP connector page and a dedicated alert rule template to keep track of your SAP systems' connectivity and performance.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/monitor-sap-system-health
-author: mberdugo
+platformId: 5a7bf2c3-c907-28e0-2483-bbe3eb250f68
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
 ms.author: mapankra
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Use the SAP connector page and a dedicated alert rule template to keep track of your SAP systems' connectivity and performance.
 ms.reviewer: mapankra
 ms.topic: how-to
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 7e21816f-6c23-5c40-70bd-0c0a2baf0619
 document_version_independent_id: 5d2adeb4-8348-643f-99a7-c5d1e5fd3f13
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/monitor-sap-system-health.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/monitor-sap-system-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/monitor-sap-system-health.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 5a7bf2c3-c907-28e0-2483-bbe3eb250f68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/monitor-sap-system-health.md
 ---
 
-# Monitor the health of the connection between Microsoft Sentinel and your SAP system | Microsoft Learn
+# Monitor the health of the connection between Microsoft Sentinel and your SAP system
 
 After you [deploy the SAP solution](sap/deployment-overview), you want to ensure proper functioning and performance of your SAP systems, and keep track of system role, connectivity, and log ingestion. This article describes how to look up system role and health from workspace tables and functions, and how to use a dedicated alert rule template to monitor the health of your SAP systems.
 

@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint Potentially unwanted applications (PUA) demonstration - Microsoft Defender for Endpoint | Microsoft Learn
+description: Demonstration to show how the Potentially Unwanted Applications (PUA) protection feature can identify and block PUAs from downloading and installing on endpoints.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-potentially-unwanted-applications
-author: limwainstein
-ms.author: lwainstein
+platformId: e8c36881-9bc3-4192-c146-9c7063b7be58
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Demonstration to show how the Potentially Unwanted Applications (PUA) protection feature can identify and block PUAs from downloading and installing on endpoints.
 ms.service: defender-endpoint
+ms.subservice: asr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - demo
 ms.topic: article
-ms.subservice: asr
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-20T00:00:00Z
 document_id: cce49e1e-a0ca-74b9-3f9e-ddeddbed7a41
 document_version_independent_id: cce49e1e-a0ca-74b9-3f9e-ddeddbed7a41
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-demonstration-potentially-unwanted-applications.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-demonstration-potentially-unwanted-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-demonstration-potentially-unwanted-applications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: e8c36881-9bc3-4192-c146-9c7063b7be58
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-demonstration-potentially-unwanted-applications.md
 ---
 
-# Microsoft Defender for Endpoint Potentially unwanted applications (PUA) demonstration - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint Potentially unwanted applications (PUA) demonstration - Microsoft Defender for Endpoint
 
 The Potentially Unwanted Applications (PUA) protection feature in Microsoft Defender Antivirus can identify and block PUAs from downloading and installing on endpoints in your network. These applications aren't considered viruses, malware, or other types of threats, but might perform actions on endpoints that adversely affect their performance or use.
 

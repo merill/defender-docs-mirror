@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Reduce costs for Microsoft Sentinel | Microsoft Learn
+description: Learn how to reduce costs for Microsoft Sentinel by using different methods in the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/billing-reduce-costs
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 155571a6-451d-1e00-611d-c5ffc42148bc
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to reduce costs for Microsoft Sentinel by using different methods in the Azure portal.
 ms.reviewer: daniha
 ms.custom: subject-cost-optimization
 ms.topic: article
-ms.date: 2025-06-14T00:00:00.0000000Z
+ms.date: 2025-06-14T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: 07f96d40-a294-8e56-11f5-189e9319d797
 document_version_independent_id: 08f7b331-b999-19d7-4568-100a3456407b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/billing-reduce-costs.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/billing-reduce-costs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/billing-reduce-costs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 155571a6-451d-1e00-611d-c5ffc42148bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/billing-reduce-costs.md
 ---
 
-# Reduce costs for Microsoft Sentinel | Microsoft Learn
+# Reduce costs for Microsoft Sentinel
 
 Costs for Microsoft Sentinel are only a portion of the monthly costs in your Azure bill. Although this article explains how to reduce costs for Microsoft Sentinel, you're billed for all Azure services and resources your Azure subscription uses, including Partner services.
 

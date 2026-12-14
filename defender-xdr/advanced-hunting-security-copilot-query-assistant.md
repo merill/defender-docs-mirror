@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot advanced hunting query assistant - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft Security Copilot Threat Hunting Assistant can help you generate a KQL query.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-security-copilot-query-assistant
-author: poliveria
-ms.author: pauloliveria
+platformId: c2f6a3dc-053d-4c5b-30a6-f8b9f260a985
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Security Copilot Threat Hunting Assistant can help you generate a KQL query.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -23,35 +25,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 296ea319-a839-9d79-9442-a2d7c318910c
 document_version_independent_id: 296ea319-a839-9d79-9442-a2d7c318910c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-security-copilot-query-assistant.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-security-copilot-query-assistant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-security-copilot-query-assistant.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: c2f6a3dc-053d-4c5b-30a6-f8b9f260a985
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-security-copilot-query-assistant.md
 ---
 
-# Microsoft Security Copilot advanced hunting query assistant - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Security Copilot advanced hunting query assistant - Microsoft Defender XDR
 
 [Microsoft Security Copilot in Microsoft Defender](security-copilot-in-microsoft-365-defender) includes a query assistant feature for advanced hunting.
 

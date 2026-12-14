@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Cloud asset inventory - Microsoft Defender for Cloud | Microsoft Learn
+description: Use the cloud asset inventory in Microsoft Defender for Cloud to view connected resources across Azure, AWS, and GCP, grouped by workload, criticality, coverage status, and risk signals.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/asset-inventory
+platformId: 99e253e0-3fba-b068-7b34-0364e0107bfa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 zone_pivot_group_filename: defender-for-cloud/zone-pivots/zone-pivot-groups.json
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Use the cloud asset inventory in Microsoft Defender for Cloud to view connected resources across Azure, AWS, and GCP, grouped by workload, criticality, coverage status, and risk signals.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: defender-portal-experience
-ms.custom: msecd-doc-authoring-1013
+ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2e1b83ec-50bd-3138-99ce-049be3c0d157
 document_version_independent_id: 5470d010-50af-1074-3b5c-5d4e3b3d2251
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/asset-inventory.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/asset-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/asset-inventory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3928677-9b71-43a6-875f-004dc4f98b65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6bbc70ca-58b2-4c69-8249-28ec92c08029
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 99e253e0-3fba-b068-7b34-0364e0107bfa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/asset-inventory.md
 ---
 
-# Cloud asset inventory - Microsoft Defender for Cloud | Microsoft Learn
+# Cloud asset inventory - Microsoft Defender for Cloud
 
 The asset inventory page of Microsoft Defender for Cloud shows the [security posture](concept-cloud-security-posture-management) of your connected resources. It gives you one view of cloud infrastructure across Azure, Amazon Web Services (AWS), and Google Cloud Platform (GCP). It groups assets by workload, criticality, and coverage status. It also combines health data, device actions, and risk signals in one place.
 
@@ -178,7 +169,7 @@ To access the software inventory, you need one of the following plans:
 
 - [Agentless machine scanning](concept-agentless-data-collection) from [Defender Cloud Security Posture Management (CSPM)](concept-cloud-security-posture-management).
 - [Agentless machine scanning](concept-agentless-data-collection) from [Defender for Servers P2](plan-defender-for-servers-select-plan).
-- [Microsoft Defender for Endpoint integration](integration-defender-for-endpoint) from [Defender for Servers](defender-for-servers-introduction).
+- [Defender for Endpoint protection](integration-defender-for-endpoint), included with [Defender for Servers P1 and P2](defender-for-servers-overview); the MDE sensor must be provisioned.
 
 ### Examples using Azure Resource Graph Explorer to access and explore software inventory data
 

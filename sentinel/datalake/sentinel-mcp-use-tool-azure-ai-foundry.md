@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Use a Microsoft Sentinel MCP Tool in Microsoft Foundry - Microsoft Security | Microsoft Learn
+description: Add Microsoft Sentinel MCP security tool collections or your own custom MCP tools to AI agents in Microsoft Foundry. Includes steps for app registration, authentication, and connecting tools.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-use-tool-azure-ai-foundry
-author: poliveria
-ms.author: pauloliveria
+platformId: 63eb3e3a-7853-d517-fd2b-706c1b04f468
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Add Microsoft Sentinel MCP security tool collections or your own custom MCP tools to AI agents in Microsoft Foundry. Includes steps for app registration, authentication, and connecting tools.
 ms.reviewer: macasgra
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 9c02d368-a3bf-7dac-cfd4-65834fbe44d5
 document_version_independent_id: 7a5ef275-51c0-4943-cc27-4a5ff82d5777
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-mcp-use-tool-azure-ai-foundry.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-mcp-use-tool-azure-ai-foundry
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-mcp-use-tool-azure-ai-foundry.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/de19c5b8-e208-412e-9238-db3f631dea5b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ea7bf5d6-7154-4ba9-8ebc-59117ccacd49
-platformId: 63eb3e3a-7853-d517-fd2b-706c1b04f468
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-mcp-use-tool-azure-ai-foundry.md
 ---
 
-# Use a Microsoft Sentinel MCP Tool in Microsoft Foundry - Microsoft Security | Microsoft Learn
+# Use a Microsoft Sentinel MCP Tool in Microsoft Foundry - Microsoft Security
 
 Important
 

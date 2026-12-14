@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Investigate Microsoft Defender for Endpoint files - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the investigation options to get details on files associated with alerts, behaviors, or events.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/investigate-files
-author: chrisda
-ms.author: chrisda
+platformId: c4c21225-c51a-7dca-fe4c-a3c38ec452c5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the investigation options to get details on files associated with alerts, behaviors, or events.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: concept-article
-ms.date: 2023-07-10T00:00:00.0000000Z
-ms.subservice: edr
-locale: en-us
+ms.date: 2023-07-10T00:00:00Z
 document_id: 3a745444-a843-b9fd-516c-238683b6d00d
 document_version_independent_id: 3a745444-a843-b9fd-516c-238683b6d00d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/investigate-files.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: investigate-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/investigate-files.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c4c21225-c51a-7dca-fe4c-a3c38ec452c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/investigate-files.md
 ---
 
-# Investigate Microsoft Defender for Endpoint files - Microsoft Defender for Endpoint | Microsoft Learn
+# Investigate Microsoft Defender for Endpoint files - Microsoft Defender for Endpoint
 
 Investigate the details of a file associated with a specific alert, behavior, or event to help determine if the file exhibits malicious activities, identify the attack motivation, and understand the potential scope of the breach.
 

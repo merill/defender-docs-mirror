@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Payloads in Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to create and manage payloads for Attack simulation training in Microsoft Defender for Office 365 Plan 2.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-payloads
-author: chrisda
-ms.author: chrisda
+platformId: 661f5121-b32d-a635-5c1c-a12867dfeeff
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.service: defender-office-365
 ms.localizationpriority: medium
@@ -16,36 +19,24 @@ ms.collection:
 - m365-security
 - tier2
 ms.custom: msecd-doc-authoring-1016
-description: Admins can learn how to create and manage payloads for Attack simulation training in Microsoft Defender for Office 365 Plan 2.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1d5680cc-fb87-3b21-ab15-4b1370d1778c
 document_version_independent_id: 1d5680cc-fb87-3b21-ab15-4b1370d1778c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/attack-simulation-training-payloads.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-simulation-training-payloads
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/attack-simulation-training-payloads.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 661f5121-b32d-a635-5c1c-a12867dfeeff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/attack-simulation-training-payloads.md
 ---
 
-# Payloads in Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+# Payloads in Attack simulation training - Microsoft Defender for Office 365
 
 Tip
 
@@ -59,7 +50,7 @@ To see the available payloads, open the Microsoft Defender portal at https://sec
 
 **Payloads** in the **Content library** tab has three tabs:
 
-- **Global payloads**: Contains the built-in, unmodifiable payloads. These payloads are based on real-world attacks that were observed in the Microsoft data centers. Although there's no specific release schedule, we typically average 30 to 40 new payloads every month.
+- **Global payloads**: Contains the built-in, unmodifiable payloads. These payloads are based on real-world attacks that were observed in the Microsoft data centers.
 - **Tenant payloads**: Contains the custom payloads that you created.
 - **MDO recommendations**: Payloads that are recommended by Defender for Office 365 as having considerable impact when used by attackers. The recommendations are based on identified campaigns and a high predicted compromise rate. This list is refreshed monthly. If there's no recent campaign activity in your organization (less than 60 days), the **MDO recommendations** tab might be empty.
 

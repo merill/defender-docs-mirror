@@ -1,50 +1,25 @@
 ---
-layout: FAQ
 title: Anti-spam protection FAQ - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can view frequently asked questions and answers about anti-spam protection in Microsoft 365 organizations with cloud mailboxes.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-protection-faq
-summary: >
-  <div class="TIP">
-
-  <p>Tip</p>
-
-  <p><em>Did you know you can try the features in Microsoft Defender for Office 365 Plan 2 for free?</em> Use the 90-day Defender for Office 365 trial at the <a href="https://security.microsoft.com/trialHorizontalHub?sku=MDO&amp;ref=DocsRef">Microsoft Defender portal trials hub</a>. Learn about who can sign up and trial terms on <a href="/defender-office-365/try-microsoft-defender-for-office-365">Try Microsoft Defender for Office 365</a>.</p>
-
-  </div>
-
-  <p><strong>Applies to</strong></p>
-
-  <ul>
-
-  <li><a href="eop-about">Built-in security features for all cloud mailboxes</a></li>
-
-  <li><a href="mdo-about#defender-for-office-365-plan-1-vs-plan-2-cheat-sheet">Microsoft Defender for Office 365 Plan 1 and Plan 2</a></li>
-
-  <li><a href="/defender-xdr/microsoft-365-defender">Microsoft Defender XDR</a></li>
-
-  </ul>
-
-  <p>This article provides frequently asked questions and answers about anti-spam protection for Microsoft 365 organizations with cloud mailboxes.</p>
-
-  <p>For questions and answers about the quarantine, see <a href="quarantine-faq">Quarantine FAQ</a>.</p>
-
-  <p>For questions and answers about anti-malware protection, see <a href="anti-malware-protection-faq">Frequently asked questions: Anti-malware protection</a>.</p>
-
-  <p>For questions and answers about anti-spoofing protection, see <a href="anti-phishing-protection-spoofing-faq">Anti-spoofing protection FAQ</a>.</p>
-author: chrisda
-ms.author: chrisda
+platformId: b3d6c91e-5f43-907e-68a8-bcdd41ba5b7d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: "<div class=\"TIP\">\n<p>Tip</p>\n<p><em>Did you know you can try the features in Microsoft Defender for Office 365 Plan 2 for free?</em> Use the 90-day Defender for Office 365 trial at the <a href=\"https://security.microsoft.com/trialHorizontalHub?sku=MDO&amp;ref=DocsRef\">Microsoft Defender portal trials hub</a>. Learn about who can sign up and trial terms on <a href=\"/defender-office-365/try-microsoft-defender-for-office-365\">Try Microsoft Defender for Office 365</a>.</p>\n</div>\n<p><strong>Applies to</strong></p>\n<ul>\n<li><a href=\"eop-about\">Built-in security features for all cloud mailboxes</a></li>\n<li><a href=\"mdo-about#defender-for-office-365-plan-1-vs-plan-2-cheat-sheet\">Microsoft Defender for Office 365 Plan 1 and Plan 2</a></li>\n<li><a href=\"/defender-xdr/microsoft-365-defender\">Microsoft Defender XDR</a></li>\n</ul>\n<p>This article provides frequently asked questions and answers about anti-spam protection for Microsoft 365 organizations with cloud mailboxes.</p>\n<p>For questions and answers about the quarantine, see <a href=\"quarantine-faq\">Quarantine FAQ</a>.</p>\n<p>For questions and answers about anti-malware protection, see <a href=\"anti-malware-protection-faq\">Frequently asked questions: Anti-malware protection</a>.</p>\n<p>For questions and answers about anti-spoofing protection, see <a href=\"anti-phishing-protection-spoofing-faq\">Anti-spoofing protection FAQ</a>.</p>"
+schema: FAQ
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-07-24T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2026-07-24T00:00:00Z
+f1.keywords: NOCSH
 audience: ITPro
 ms.article: faq
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: c534a35d-b121-45da-9d0a-ce738ce51fce
 ms.collection:
 - m365-security
@@ -52,36 +27,23 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - msecd-doc-authoring-1015
-description: Admins can view frequently asked questions and answers about anti-spam protection in Microsoft 365 organizations with cloud mailboxes.
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5fb697a6-bb3b-8ffa-b0ba-ca0b9728ad7b
 document_version_independent_id: 5fb697a6-bb3b-8ffa-b0ba-ca0b9728ad7b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/anti-spam-protection-faq.yml
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anti-spam-protection-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/anti-spam-protection-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: b3d6c91e-5f43-907e-68a8-bcdd41ba5b7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/anti-spam-protection-faq.yml
 ---
 
-# Anti-spam protection FAQ - Microsoft Defender for Office 365 | Microsoft Learn
+# Anti-spam protection FAQ - Microsoft Defender for Office 365
 
 Tip
 

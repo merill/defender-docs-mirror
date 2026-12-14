@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Access with user context - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how to create an application to get programmatic access to Defender for Cloud Apps on behalf of a user.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/api-authentication-user
+platformId: 40c40d0b-61cd-bada-8692-da45013af3f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Learn how to create an application to get programmatic access to Defender for Cloud Apps on behalf of a user.
-ms.date: 2023-01-29T00:00:00.0000000Z
+ms.date: 2023-01-29T00:00:00Z
 ms.topic: reference
 ms.custom:
 - sfi-image-nochange
 - sfi-ropc-nochange
-locale: en-us
 document_id: d1362688-23cd-5605-58c1-af265e606b58
 document_version_independent_id: d1362688-23cd-5605-58c1-af265e606b58
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/api-authentication-user.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-authentication-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/api-authentication-user.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 40c40d0b-61cd-bada-8692-da45013af3f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/api-authentication-user.md
 ---
 
-# Access with user context - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Access with user context - Microsoft Defender for Cloud Apps
 
 This page describes how to create an application to get programmatic access to Defender for Cloud Apps on behalf of a user.
 

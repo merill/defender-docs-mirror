@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Manage Microsoft Defender for Endpoint suppression rules - Microsoft Defender for Endpoint | Microsoft Learn
+description: You might need to prevent alerts from appearing in the portal by using suppression rules. Learn how to manage your suppression rules in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-suppression-rules
-author: limwainstein
-ms.author: lwainstein
+platformId: ec5e47e1-e6c3-7242-87fa-b9a4f8b599bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: You might need to prevent alerts from appearing in the portal by using suppression rules. Learn how to manage your suppression rules in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.subservice: edr
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 60030c9d-ba37-0325-095a-3437d2f2d666
 document_version_independent_id: 60030c9d-ba37-0325-095a-3437d2f2d666
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/manage-suppression-rules.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-suppression-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/manage-suppression-rules.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: ec5e47e1-e6c3-7242-87fa-b9a4f8b599bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/manage-suppression-rules.md
 ---
 
-# Manage Microsoft Defender for Endpoint suppression rules - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage Microsoft Defender for Endpoint suppression rules - Microsoft Defender for Endpoint
 
 There might be scenarios where you need to suppress alerts from appearing in the portal. You can create suppression rules for specific alerts that are known to be innocuous such as known tools or processes in your organization. For more information on how to suppress alerts, see [Suppress alerts](/en-us/defender-xdr/investigate-alerts?toc=/defender-endpoint/toc.json&amp;bc=/defender-endpoint/breadcrumb/toc.json#manage-alerts).
 

@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Detect and remediate illicit consent grants - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to detect, confirm, and remediate illicit consent grant attacks in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-illicit-consent-grants
-author: chrisda
-ms.author: chrisda
+platformId: 7aa3ec61-cd7a-b408-f224-f77bf2fb3967
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.collection:
 - tier2
 - m365-security
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.localizationpriority: medium
-description: Learn how to detect, confirm, and remediate illicit consent grant attacks in Microsoft 365.
 ms.custom:
 - seo-marvel-apr2020
 - no-azure-ad-ps-ref
@@ -23,33 +25,22 @@ ms.custom:
 - msecd-doc-authoring-1016
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3cba544a-3e84-88a3-9e69-aa2605ad9e30
 document_version_independent_id: 3cba544a-3e84-88a3-9e69-aa2605ad9e30
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/detect-and-remediate-illicit-consent-grants.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: detect-and-remediate-illicit-consent-grants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/detect-and-remediate-illicit-consent-grants.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 7aa3ec61-cd7a-b408-f224-f77bf2fb3967
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/detect-and-remediate-illicit-consent-grants.md
 ---
 
-# Detect and remediate illicit consent grants - Microsoft Defender for Office 365 | Microsoft Learn
+# Detect and remediate illicit consent grants - Microsoft Defender for Office 365
 
 Tip
 

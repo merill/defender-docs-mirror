@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Client behavioral blocking - Microsoft Defender for Endpoint | Microsoft Learn
+description: Client behavioral blocking is part of behavioral blocking and containment capabilities at Microsoft Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/client-behavioral-blocking
-author: limwainstein
-ms.author: lwainstein
+platformId: f3b9e1c0-8540-9aec-9b80-4e32cb28b917
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Client behavioral blocking is part of behavioral blocking and containment capabilities at Microsoft Defender for Endpoint
 ms.reviewer: shwetaj
 ms.topic: concept-article
 ms.service: defender-endpoint
@@ -21,32 +23,23 @@ ms.custom:
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2025-04-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-25T00:00:00Z
 document_id: 918d6c47-5a98-8fcb-2a88-b8db35ee7dfb
 document_version_independent_id: 918d6c47-5a98-8fcb-2a88-b8db35ee7dfb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/client-behavioral-blocking.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: client-behavioral-blocking
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/client-behavioral-blocking.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: f3b9e1c0-8540-9aec-9b80-4e32cb28b917
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/client-behavioral-blocking.md
 ---
 
-# Client behavioral blocking - Microsoft Defender for Endpoint | Microsoft Learn
+# Client behavioral blocking - Microsoft Defender for Endpoint
 
 **Platform**
 

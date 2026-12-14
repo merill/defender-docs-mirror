@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Fix unhealthy sensors in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Fix device sensors that are reporting as misconfigured or inactive so that the service receives data from the device.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/fix-unhealthy-sensors
-author: limwainstein
-ms.author: lwainstein
+platformId: 14315dfd-828e-31f3-65bb-77b3bebcbeba
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Fix device sensors that are reporting as misconfigured or inactive so that the service receives data from the device.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - ngp
 ms.topic: article
-ms.date: 2025-03-25T00:00:00.0000000Z
-ms.subservice: onboard
-locale: en-us
+ms.date: 2025-03-25T00:00:00Z
 document_id: 42d41a22-67e8-0504-54ef-530729eb8bc7
 document_version_independent_id: 42d41a22-67e8-0504-54ef-530729eb8bc7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/fix-unhealthy-sensors.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fix-unhealthy-sensors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/fix-unhealthy-sensors.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 14315dfd-828e-31f3-65bb-77b3bebcbeba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/fix-unhealthy-sensors.md
 ---
 
-# Fix unhealthy sensors in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Fix unhealthy sensors in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Devices can be categorized as misconfigured or inactive are flagged for different reasons. This article provides information about why a device might be categorized as inactive or misconfigured.
 

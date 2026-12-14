@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Why do I need Microsoft Defender for Office 365? - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how Microsoft Defender for Office 365 protects email and collaboration from phishing, malware, and business email compromise with Plan 1 and Plan 2 features.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-about
-author: chrisda
-ms.author: chrisda
+platformId: c3795c9f-3861-b200-e174-0a30e112596e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: overview
 ms.localizationpriority: high
 ms.assetid: e100fe7c-f2a1-4b7d-9e08-622330b83653
@@ -22,35 +25,25 @@ ms.custom:
 - intro-overview
 - curated-apr-2023
 - msecd-doc-authoring-1012
-description: Learn how Microsoft Defender for Office 365 protects email and collaboration from phishing, malware, and business email compromise with Plan 1 and Plan 2 features.
 ms.service: defender-office-365
 adobe-target: true
-ms.date: 2026-05-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-21T00:00:00Z
 document_id: b7c4e675-73f4-390f-7c03-ef03b0855ac6
 document_version_independent_id: b7c4e675-73f4-390f-7c03-ef03b0855ac6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: c3795c9f-3861-b200-e174-0a30e112596e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-about.md
 ---
 
-# Why do I need Microsoft Defender for Office 365? - Microsoft Defender for Office 365 | Microsoft Learn
+# Why do I need Microsoft Defender for Office 365? - Microsoft Defender for Office 365
 
 Tip
 

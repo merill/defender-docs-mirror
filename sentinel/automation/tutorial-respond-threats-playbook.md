@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: Use a Microsoft Sentinel playbook to stop potentially compromised users | Microsoft Learn
+description: Learn how to use Microsoft Sentinel playbooks and automation rules to automate a sample incident response and remediate security threats.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/tutorial-respond-threats-playbook
-author: mberdugo
-ms.author: monaberdugo
+platformId: b8e951f2-09aa-736f-41cc-59fb96b4aa7a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
-description: Learn how to use Microsoft Sentinel playbooks and automation rules to automate a sample incident response and remediate security threats.
 ms.topic: concept-article
-ms.date: 2024-05-01T00:00:00.0000000Z
+ms.date: 2024-05-01T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: dc9ff6f0-4832-12a3-62c4-a84cd2c48a8d
 document_version_independent_id: aa1683de-2d93-a36b-5ef2-06f7c8a3793f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/automation/tutorial-respond-threats-playbook.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/automation/tutorial-respond-threats-playbook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/automation/tutorial-respond-threats-playbook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-platformId: b8e951f2-09aa-736f-41cc-59fb96b4aa7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/automation/tutorial-respond-threats-playbook.md
 ---
 
-# Use a Microsoft Sentinel playbook to stop potentially compromised users | Microsoft Learn
+# Use a Microsoft Sentinel playbook to stop potentially compromised users
 
 This article describes a sample scenario of how you can use a playbook and automation rule to automate incident response and remediate security threats. Automation rules help you triage incidents in Microsoft Sentinel, and are also used to run playbooks in response to incidents or alerts. For more information, see [Automation in Microsoft Sentinel: Security orchestration, automation, and response (SOAR)](automation).
 

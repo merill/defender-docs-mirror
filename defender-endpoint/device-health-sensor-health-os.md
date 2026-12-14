@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Device health sensor health and OS report in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the Sensor health and OS device health report in Microsoft Defender for Endpoint to monitor sensor health, antivirus status, OS platforms, and Windows version trends.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-health-sensor-health-os
-author: limwainstein
-ms.author: lwainstein
+platformId: 0e0d81e0-e8a7-c6b5-2a61-06a363663882
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the Sensor health and OS device health report in Microsoft Defender for Endpoint to monitor sensor health, antivirus status, OS platforms, and Windows version trends.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
@@ -21,33 +23,22 @@ ms.subservice: ngp
 ms.reviewer: mkaminska
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: bbd10119-1597-e3eb-96cd-244cf45adf0a
 document_version_independent_id: bbd10119-1597-e3eb-96cd-244cf45adf0a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-health-sensor-health-os.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-health-sensor-health-os
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-health-sensor-health-os.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 0e0d81e0-e8a7-c6b5-2a61-06a363663882
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-health-sensor-health-os.md
 ---
 
-# Device health sensor health and OS report in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Device health sensor health and OS report in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 The Device Health report provides information about the devices in your organization. The report includes trending information showing the sensor health state, antivirus status, OS platforms, Windows 10 versions, and Microsoft Defender Antivirus update versions.
 

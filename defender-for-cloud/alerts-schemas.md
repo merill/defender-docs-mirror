@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Alerts schema - Microsoft Defender for Cloud | Microsoft Learn
+description: This article describes the different schemas used by Microsoft Defender for Cloud for security alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-schemas
+platformId: 59af38a2-34b8-8fc9-1f44-7b8b64655b00
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article describes the different schemas used by Microsoft Defender for Cloud for security alerts.
 ms.topic: concept-article
-ms.date: 2025-05-18T00:00:00.0000000Z
+ms.date: 2025-05-18T00:00:00Z
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: f61760da-cdff-499d-7539-181e0ca001e6
 document_version_independent_id: 65ff17ce-73a7-696a-9924-10dc8695f9ec
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/alerts-schemas.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/alerts-schemas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/alerts-schemas.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 59af38a2-34b8-8fc9-1f44-7b8b64655b00
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/alerts-schemas.md
 ---
 
-# Alerts schema - Microsoft Defender for Cloud | Microsoft Learn
+# Alerts schema - Microsoft Defender for Cloud
 
 Defender for Cloud provides alerts that help you identify, understand, and respond to security threats. Alerts are generated when Defender for Cloud detects suspicious activity or a security-related issue in your environment. You can view these alerts in the Defender for Cloud portal, or you can export them to external tools for further analysis and response.
 

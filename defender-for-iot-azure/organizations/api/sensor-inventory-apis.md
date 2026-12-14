@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Inventory management API reference for OT monitoring sensors - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the device management REST APIs supported for Microsoft Defender for IoT OT monitoring sensors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/api/sensor-inventory-apis
-author: limwainstein
-ms.author: lwainstein
+platformId: c9b12069-b150-5461-a15f-40392f065807
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the device management REST APIs supported for Microsoft Defender for IoT OT monitoring sensors.
-ms.date: 2022-06-27T00:00:00.0000000Z
+ms.date: 2022-06-27T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 665a058d-bd4a-8aa8-005a-528d7c4be0af
 document_version_independent_id: fbfd0333-da46-52e1-aa30-c21e1f9ab29a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/api/sensor-inventory-apis.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/api/sensor-inventory-apis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/api/sensor-inventory-apis.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: c9b12069-b150-5461-a15f-40392f065807
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/api/sensor-inventory-apis.md
 ---
 
-# Inventory management API reference for OT monitoring sensors - Microsoft Defender for IoT | Microsoft Learn
+# Inventory management API reference for OT monitoring sensors - Microsoft Defender for IoT
 
 This article lists the device inventory management APIs supported for Defender for IoT OT sensors.
 

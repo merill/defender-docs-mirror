@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Deploy the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity | Microsoft Learn
+description: Learn the requirements and configuration steps to deploy the Defender for Identity sensor v3.x on eligible identity-role servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/deploy-sensor-v3
+platformId: 1d6f7caa-98cc-b973-667d-5b1673c51a02
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn the requirements and configuration steps to deploy the Defender for Identity sensor v3.x on eligible identity-role servers.
-ms.date: 2026-12-01T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1015
 ms.reviewer: rlitinsky
 ai-usage: ai-assisted
-locale: en-us
 document_id: 60ad0205-4282-3e44-50b4-e24f83a8bfab
 document_version_independent_id: 60ad0205-4282-3e44-50b4-e24f83a8bfab
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/deploy/deploy-sensor-v3.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy/deploy-sensor-v3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/deploy/deploy-sensor-v3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 1d6f7caa-98cc-b973-667d-5b1673c51a02
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/deploy-sensor-v3.md
 ---
 
-# Deploy the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity | Microsoft Learn
+# Deploy the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity
 
 Deploy the Defender for Identity sensor v3.x on eligible domain controllers and AD FS, AD CS, or Microsoft Entra Connect servers that aren't domain controllers. Complete the prerequisite checks before activation, then configure auditing and identity settings.
 

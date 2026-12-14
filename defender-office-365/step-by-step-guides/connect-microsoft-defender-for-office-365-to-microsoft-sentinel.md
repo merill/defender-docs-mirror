@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Connect Microsoft Defender for Office 365 to Microsoft Sentinel - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to connect Microsoft Defender for Office 365 data to Microsoft Sentinel. Ingest incidents, alerts, and other Defender XDR data for unified investigation and advanced hunting.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/connect-microsoft-defender-for-office-365-to-microsoft-sentinel
-author: chrisda
-ms.author: chrisda
+platformId: 753408e0-8fa1-7966-81c5-f9504daeea2c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to connect Microsoft Defender for Office 365 data to Microsoft Sentinel. Ingest incidents, alerts, and other Defender XDR data for unified investigation and advanced hunting.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: ed2863c2-5a3f-25ad-529c-eac2e48ac2c4
 document_version_independent_id: ed2863c2-5a3f-25ad-529c-eac2e48ac2c4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/connect-microsoft-defender-for-office-365-to-microsoft-sentinel.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/connect-microsoft-defender-for-office-365-to-microsoft-sentinel
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/connect-microsoft-defender-for-office-365-to-microsoft-sentinel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 753408e0-8fa1-7966-81c5-f9504daeea2c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/connect-microsoft-defender-for-office-365-to-microsoft-sentinel.md
 ---
 
-# Connect Microsoft Defender for Office 365 to Microsoft Sentinel - Microsoft Defender for Office 365 | Microsoft Learn
+# Connect Microsoft Defender for Office 365 to Microsoft Sentinel - Microsoft Defender for Office 365
 
 This article walks you through connecting Microsoft Defender for Office 365 to Microsoft Sentinel by using the Microsoft Defender XDR data connector. This includes incidents and data from the rest of the Microsoft Defender suite.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Agentless container posture in Defender CSPM - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how agentless container posture offers discovery, visibility, and vulnerability assessment for containers without installing a sensor on your machines.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-agentless-containers
+platformId: b0d873e0-7c65-41a6-10c9-5560ee541cd3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how agentless container posture offers discovery, visibility, and vulnerability assessment for containers without installing a sensor on your machines.
 ms.topic: concept-article
-ms.date: 2026-05-18T00:00:00.0000000Z
+ms.date: 2026-05-18T00:00:00Z
 ms.custom: template-concept
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7ed26540-c6c0-ec37-3968-5cbfd6d4d0b4
 document_version_independent_id: 333295df-7438-e1bf-4429-27f3b8b57b94
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/concept-agentless-containers.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/concept-agentless-containers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/concept-agentless-containers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: b0d873e0-7c65-41a6-10c9-5560ee541cd3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/concept-agentless-containers.md
 ---
 
-# Agentless container posture in Defender CSPM - Microsoft Defender for Cloud | Microsoft Learn
+# Agentless container posture in Defender CSPM - Microsoft Defender for Cloud
 
 The Defender for Cloud Security Posture Management (CSPM) plan in Defender for Cloud provides container posture capabilities for Azure, AWS, and GCP. For requirements and support, see the [Containers support matrix in Defender for Cloud](support-matrix-defender-for-containers).
 

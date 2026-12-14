@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Requirements for Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Microsoft Defender for Business prerequisites cover subscriptions, user accounts, browsers, and client operating systems. Confirm you meet each one before setup.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-requirements
-author: chrisda
-ms.author: chrisda
+platformId: 57fb0a7b-91ee-c3ba-941a-2856314cb60c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender for Business prerequisites cover subscriptions, user accounts, browsers, and client operating systems. Confirm you meet each one before setup.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2025-09-11T00:00:00.0000000Z
+ms.date: 2025-09-11T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
@@ -21,29 +23,22 @@ ms.collection:
 - m365solution-mdb-setup
 - highpri
 - tier1
-locale: en-us
 document_id: 68a0527e-4627-39c1-2859-713e250d07a7
 document_version_independent_id: 68a0527e-4627-39c1-2859-713e250d07a7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-requirements.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-platformId: 57fb0a7b-91ee-c3ba-941a-2856314cb60c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-requirements.md
 ---
 
-# Requirements for Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Requirements for Microsoft Defender for Business - Microsoft Defender for Business
 
 This article describes the requirements for Defender for Business.
 

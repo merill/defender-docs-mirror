@@ -1,49 +1,44 @@
 ---
-layout: Conceptual
 title: Behavioral blocking and containment - Microsoft Defender for Endpoint | Microsoft Learn
+description: Explore behavioral blocking and containment capabilities in Microsoft Defender for Endpoint that identify and stop threats based on behaviors and process trees.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/behavioral-blocking-containment
-author: limwainstein
-ms.author: lwainstein
+platformId: b4fe7e0c-7f84-eada-db5b-eec0055931da
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Explore behavioral blocking and containment capabilities in Microsoft Defender for Endpoint that identify and stop threats based on behaviors and process trees.
 ms.reviewer: shwetaj
-ms.topic: concept-article
 ms.service: defender-endpoint
 ms.subservice: edr
+ms.topic: concept-article
 ms.localizationpriority: medium
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1012
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2026-05-06T00:00:00.0000000Z
+ms.date: 2026-05-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5447816f-bab1-75cc-5669-ca3edc04806a
 document_version_independent_id: 5447816f-bab1-75cc-5669-ca3edc04806a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/behavioral-blocking-containment.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: behavioral-blocking-containment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/behavioral-blocking-containment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: b4fe7e0c-7f84-eada-db5b-eec0055931da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/behavioral-blocking-containment.md
 ---
 
-# Behavioral blocking and containment - Microsoft Defender for Endpoint | Microsoft Learn
+# Behavioral blocking and containment - Microsoft Defender for Endpoint
 
 ## What is behavioral blocking and containment?
 

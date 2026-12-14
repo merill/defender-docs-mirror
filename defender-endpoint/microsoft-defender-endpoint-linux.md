@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how Microsoft Defender for Endpoint on Linux protects servers with next-gen antivirus, EDR, and vulnerability management.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-linux
+platformId: 72a9eeb9-4920-4146-155f-6761abad9b23
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: gopkr,  megphapriya
-description: Learn how Microsoft Defender for Endpoint on Linux protects servers with next-gen antivirus, EDR, and vulnerability management.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -21,34 +23,23 @@ ms.topic: article
 ms.subservice: linux
 search.appverid: met150
 ai-usage: ai-assisted
-ms.date: 2026-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-18T00:00:00Z
 document_id: f1cddfc6-07af-eccb-f191-ca50b2c31976
 document_version_independent_id: f1cddfc6-07af-eccb-f191-ca50b2c31976
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-endpoint-linux.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-endpoint-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-endpoint-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 72a9eeb9-4920-4146-155f-6761abad9b23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-endpoint-linux.md
 ---
 
-# Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint on Linux protects Linux server workloads in on-premises, cloud, and hybrid environments. It helps you prevent, detect, investigate, and respond to advanced threats with unified visibility through the Microsoft Defender portal.
 

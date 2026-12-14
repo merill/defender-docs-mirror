@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Protect your Egnyte environment (Preview) - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Connect Egnyte to Microsoft Defender for Cloud Apps by using the API connector to gain visibility into user activity and detect anomalous behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-egnyte
+platformId: 4c915f11-1df3-db3a-8346-83359b05879a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Connect Egnyte to Microsoft Defender for Cloud Apps by using the API connector to gain visibility into user activity and detect anomalous behavior.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.reviewer: amitmishaeli
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: AmitMishaeli
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 74c853e9-a815-76c3-a423-c3e48f6d9334
 document_version_independent_id: 74c853e9-a815-76c3-a423-c3e48f6d9334
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-egnyte.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: protect-egnyte
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/protect-egnyte.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4c915f11-1df3-db3a-8346-83359b05879a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/protect-egnyte.md
 ---
 
-# Protect your Egnyte environment (Preview) - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Protect your Egnyte environment (Preview) - Microsoft Defender for Cloud Apps
 
 Egnyte is a cloud platform for file sharing and data governance. Cloud tools like Egnyte help teams work together, but they can also expose critical assets to threats. You need to monitor Egnyte so that bad actors or careless insiders can't leak sensitive data.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Submit files for analysis by Microsoft - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to submit files to Microsoft for malware analysis, how to track your submissions, and dispute detections.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/submission-guide
-author: poliveria
-ms.author: pauloliveria
+platformId: 9d4e0bdb-8312-4b38-b67c-945de69c91ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to submit files to Microsoft for malware analysis, how to track your submissions, and dispute detections.
 ms.service: defender-xdr
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - m365-security
 - tier2
 ms.topic: faq
-ms.date: 2024-05-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-05-10T00:00:00Z
 document_id: 8693c798-6079-7fb6-3084-ecadbd003442
 document_version_independent_id: 8693c798-6079-7fb6-3084-ecadbd003442
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/submission-guide.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: submission-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/submission-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 9d4e0bdb-8312-4b38-b67c-945de69c91ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/submission-guide.md
 ---
 
-# Submit files for analysis by Microsoft - Microsoft Defender XDR | Microsoft Learn
+# Submit files for analysis by Microsoft - Microsoft Defender XDR
 
 If you have a file that you suspect might be malware or is being incorrectly detected, you can submit it to us for analysis. This page has answers to some common questions about submitting a file for analysis.
 

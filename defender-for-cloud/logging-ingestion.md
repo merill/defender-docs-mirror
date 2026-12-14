@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Integrate GCP cloud logging - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to ingest Google Cloud Platform (GCP) Cloud Logging into Microsoft Defender for Cloud using Pub/Sub.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/logging-ingestion
+platformId: ec644092-541c-8462-9525-386f747a034e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to ingest Google Cloud Platform (GCP) Cloud Logging into Microsoft Defender for Cloud using Pub/Sub.
 ms.topic: install-set-up-deploy
-ms.date: 2026-01-18T00:00:00.0000000Z
+ms.date: 2026-01-18T00:00:00Z
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 243aeebe-2b9f-9ff3-af1e-a4918aaccf7c
 document_version_independent_id: 96d25470-3d2a-bd7b-11f0-ad5c6453972b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/logging-ingestion.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/logging-ingestion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/logging-ingestion.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: ec644092-541c-8462-9525-386f747a034e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/logging-ingestion.md
 ---
 
-# Integrate GCP cloud logging - Microsoft Defender for Cloud | Microsoft Learn
+# Integrate GCP cloud logging - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud can collect activity logs from Google Cloud Platform (GCP) by ingesting Cloud Logging data through Pub/Sub. These logs provide activity context used by Cloud Infrastructure Entitlement Management (CIEM) in Defender for Cloud, including risk-based recommendations and attack path analysis across your Google Cloud environments.
 

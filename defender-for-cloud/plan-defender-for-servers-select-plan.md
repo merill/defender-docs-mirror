@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Select a Defender for Servers plan - Microsoft Defender for Cloud | Microsoft Learn
+description: This article helps you understand which Defender for Servers plan to deploy in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan
+platformId: 47886230-d974-301c-0bb7-0970343fb922
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: This article helps you understand which Defender for Servers plan to deploy in Microsoft Defender for Cloud.
 ms.topic: concept-article
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 37037d89-8567-b057-4ab7-5b4b8394a69a
 document_version_independent_id: 102f436d-0352-dfb6-5084-4779159dcb14
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/plan-defender-for-servers-select-plan.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/plan-defender-for-servers-select-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/plan-defender-for-servers-select-plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 47886230-d974-301c-0bb7-0970343fb922
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/plan-defender-for-servers-select-plan.md
 ---
 
-# Select a Defender for Servers plan - Microsoft Defender for Cloud | Microsoft Learn
+# Select a Defender for Servers plan - Microsoft Defender for Cloud
 
 This article helps you understand which [Defender for Servers plan](defender-for-servers-overview) to deploy in Microsoft Defender for Cloud.
 
@@ -53,7 +48,7 @@ This article is the *third* in the Defender for Servers planning guide. Before y
 
 Defender for Servers offers two paid plans:
 
-- **Defender for Servers Plan 1** is entry-level, and focuses on the endpoint detection and response (EDR) capabilities provided by the Defender for Endpoint integration with Defender for Cloud.
+- **Defender for Servers Plan 1** includes Microsoft Defender for Endpoint Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), including endpoint detection and response (EDR). In Defender, the endpoint-protection setting controls MDE sensor provisioning and access to endpoint data.
 - **Defender for Servers Plan 2** provides the same features as Plan 1, and more:
 
     - [Agentless scanning](concept-agentless-data-collection) for machine posture scanning, vulnerability assessment, threat protection, malware scanning, and secrets scanning.

@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: View or Edit Policies in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn how to view, edit, create, and delete cybersecurity policies in Defender for Business. Protect your devices with security policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-view-edit-create-policies
-author: chrisda
-ms.author: chrisda
+platformId: 14f8ab5f-daa1-3904-150b-a74786c98073
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to view, edit, create, and delete cybersecurity policies in Defender for Business. Protect your devices with security policies.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2026-06-10T00:00:00.0000000Z
+ms.date: 2026-06-10T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
 - m365-security
 - m365-initiative-defender-business
 - tier1
-locale: en-us
 document_id: 172e7a90-cf87-080e-e065-a7ed1ff14785
 document_version_independent_id: 172e7a90-cf87-080e-e065-a7ed1ff14785
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-view-edit-create-policies.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-view-edit-create-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-view-edit-create-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 14f8ab5f-daa1-3904-150b-a74786c98073
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-view-edit-create-policies.md
 ---
 
-# View or Edit Policies in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# View or Edit Policies in Microsoft Defender for Business - Microsoft Defender for Business
 
 In Defender for Business, you configure security settings through policies that are applied to devices. To help simplify your setup and configuration experience, Defender for Business includes several preconfigured policies. These policies help protect your company's devices as soon as you onboard them. You can also create other types of policies. For more information, see [Set up, review, and edit your security policies and settings in Microsoft Defender for Business](mdb-configure-security-settings).
 

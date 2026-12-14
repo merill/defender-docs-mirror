@@ -1,8 +1,13 @@
 ---
-layout: Hub
 title: Microsoft Defender products and services - Microsoft Defender | Microsoft Learn
+description: Explore the Microsoft Defender products and services available for your business or organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender/
+platformId: b5c2be95-05e3-db64-3831-0757f1049884
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: hub
 summary: Explore the Microsoft Defender products and services available for your business or organization.
+schema: Hub
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.reviewer: aroland
@@ -11,32 +16,22 @@ breadcrumb_path: /defender/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Explore the Microsoft Defender products and services available for your business or organization.
 ms.topic: hub-page
 ms.collection: m365-security-compliance
 ms.custom: intro-hub-or-landing
-ms.date: 2024-03-20T00:00:00.0000000Z
+ms.date: 2024-03-20T00:00:00Z
 ms.localizationpriority: high
-locale: en-us
 document_id: 07679f0f-08d4-f35c-dcdf-3373b1821892
 document_version_independent_id: 07679f0f-08d4-f35c-dcdf-3373b1821892
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender/index.yml
 site_name: Docs
 depot_name: Learn.defender
-page_type: hub
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: b5c2be95-05e3-db64-3831-0757f1049884
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender/index.yml
 ---
 
 # Microsoft Defender products and services

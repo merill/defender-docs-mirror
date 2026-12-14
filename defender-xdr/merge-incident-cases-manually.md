@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Merge incident cases manually in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to manually merge incident cases in the Microsoft Defender portal when related incident cases should be investigated as a single case.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/merge-incident-cases-manually
-author: guywi-ms
-ms.author: guywild
+platformId: a2b4370a-541c-bedd-efd5-7083b024e79c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yluxenburg
+ms.author: yluxenburg
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to manually merge incident cases in the Microsoft Defender portal when related incident cases should be investigated as a single case.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,31 +22,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 86b31e29-ceb7-2c02-d751-1bb07d6dabb7
 document_version_independent_id: 86b31e29-ceb7-2c02-d751-1bb07d6dabb7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/merge-incident-cases-manually.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: merge-incident-cases-manually
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/merge-incident-cases-manually.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: a2b4370a-541c-bedd-efd5-7083b024e79c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/merge-incident-cases-manually.md
 ---
 
-# Merge incident cases manually in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Merge incident cases manually in the Microsoft Defender portal - Microsoft Defender XDR
 
 Incident cases are automatically created and correlated in the Microsoft Defender portal when suspicious activity is detected. Sometimes, related incident cases aren't merged automatically, or you might decide that multiple incident cases should be investigated as a single case.
 

@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: What is Microsoft Sentinel graph? - Microsoft Security | Microsoft Learn
+description: Learn how Microsoft Sentinel graph enables multi-modal security analytics through graph-based representation of security data, providing deep insights into digital environments and attack paths.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-graph-overview
-author: mberdugo
-ms.author: monaberdugo
+platformId: cdfc568e-a8d5-c68a-3139-5fca765479bc
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn how Microsoft Sentinel graph enables multi-modal security analytics through graph-based representation of security data, providing deep insights into digital environments and attack paths.
 ms.reviewer: rmoriarty
 ms.topic: overview
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 825a3fce-1fab-ce7e-d7e5-3f0abf5b6422
 document_version_independent_id: 8fa4851f-4cdd-e86e-1f42-74fd61117180
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-graph-overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-graph-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-graph-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: cdfc568e-a8d5-c68a-3139-5fca765479bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-graph-overview.md
 ---
 
-# What is Microsoft Sentinel graph? - Microsoft Security | Microsoft Learn
+# What is Microsoft Sentinel graph? - Microsoft Security
 
 Microsoft Sentinel graph is a unified graph analytics capability within Microsoft Sentinel that powers graph-based experiences across security, compliance, identity, and the Microsoft Security ecosystem - empowering security teams to model, analyze, and visualize complex relationships across their digital estate.
 

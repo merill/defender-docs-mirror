@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: View your identity coverage and maturity - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use the Coverage and maturity page in Microsoft Defender to check your identity protection status and close coverage gaps in your environments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/identity-security/coverage-maturity
-author: AbbyMSFT
-ms.author: chrisda
+platformId: 740ef8ef-3a64-babf-7c14-5f4c4e5e641e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: martin77s
+ms.author: maschvar
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Coverage and maturity page in Microsoft Defender to check your identity protection status and close coverage gaps in your environments.
-ms.date: 2026-09-16T00:00:00.0000000Z
+ms.date: 2026-09-16T00:00:00Z
 ms.topic: how-to
 ms.reviewer: maelgami
 ai-usage: ai-assisted
 ms.service: defender-xdr
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 51ed3f8c-afbc-42a8-ace5-f495fb2f5de1
 document_version_independent_id: 51ed3f8c-afbc-42a8-ace5-f495fb2f5de1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/identity-security/coverage-maturity.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-security/coverage-maturity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/identity-security/coverage-maturity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 740ef8ef-3a64-babf-7c14-5f4c4e5e641e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/identity-security/coverage-maturity.md
 ---
 
-# View your identity coverage and maturity - Microsoft Defender XDR | Microsoft Learn
+# View your identity coverage and maturity - Microsoft Defender XDR
 
 The Microsoft Defender **Coverage and maturity** page shows how well your identities are protected in your on-premises, cloud, SaaS, and partner environments.
 

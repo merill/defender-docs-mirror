@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Optimize Costs with a Prepurchase Plan - Microsoft Sentinel | Microsoft Learn
+description: Learn how to save costs and buy a Microsoft Sentinel prepurchase plan
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/billing-pre-purchase-plan
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: c8a7da06-db1e-9367-6e60-64b86ed5f497
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to save costs and buy a Microsoft Sentinel prepurchase plan
 ms.reviewer: daniha
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 74197c4e-7d65-2076-3bf5-e392cc1f2a4a
 document_version_independent_id: ce40137c-6367-6893-d52f-38670f95c892
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/billing-pre-purchase-plan.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/billing-pre-purchase-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/billing-pre-purchase-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: c8a7da06-db1e-9367-6e60-64b86ed5f497
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/billing-pre-purchase-plan.md
 ---
 
-# Optimize Costs with a Prepurchase Plan - Microsoft Sentinel | Microsoft Learn
+# Optimize Costs with a Prepurchase Plan - Microsoft Sentinel
 
 Save on your Microsoft Sentinel analytics tier costs when you buy a pre-purchase plan. Pre-purchase plans are commit units (CUs) bought at discounted tiers in your purchasing currency for a specific product. The more you buy, the greater the discount. Purchased CUs pay down qualifying costs in US dollars (USD). So, if Microsoft Sentinel generates a retail cost of $100, then 100 Microsoft Sentinel CUs (SCUs) are consumed.
 

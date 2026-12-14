@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Understand threat intelligence concepts in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Create custom threat alerts for your organization and learn the concepts around threat intelligence in Microsoft Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/threat-indicator-concepts
-author: limwainstein
-ms.author: lwainstein
+platformId: fca2b71a-594b-8231-a19e-e7a6e26aba42
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Create custom threat alerts for your organization and learn the concepts around threat intelligence in Microsoft Defender for Endpoint
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - mde-edr
 ms.topic: concept-article
-ms.subservice: edr
-ms.date: 2024-09-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-21T00:00:00Z
 document_id: b621b86f-3926-45f7-8faf-e3854eb10f9b
 document_version_independent_id: b621b86f-3926-45f7-8faf-e3854eb10f9b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/threat-indicator-concepts.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: threat-indicator-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/threat-indicator-concepts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: fca2b71a-594b-8231-a19e-e7a6e26aba42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/threat-indicator-concepts.md
 ---
 
-# Understand threat intelligence concepts in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Understand threat intelligence concepts in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Note
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Production ring deployment using Group Policy and Microsoft Update (MU) - Microsoft Defender for Endpoint | Microsoft Learn
+description: Microsoft Defender Antivirus is an enterprise endpoint security platform that helps defend against advanced persistent threats. This article provides information about how to use a ring deployment method to update your Microsoft Defender Antivirus clients using Group Policy and Microsoft Update (MU).
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-microsoft-update
-author: chrisda
-ms.author: chrisda
+platformId: 9b3bae04-e8a7-9e56-2c56-d45c5fe4a544
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender Antivirus is an enterprise endpoint security platform that helps defend against advanced persistent threats. This article provides information about how to use a ring deployment method to update your Microsoft Defender Antivirus clients using Group Policy and Microsoft Update (MU).
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: high
@@ -22,32 +24,23 @@ ms.custom:
 - sfi-image-nochange
 ms.topic: install-set-up-deploy
 ms.subservice: ngp
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-20T00:00:00Z
 document_id: e4f8e487-7c7d-aab9-7fc4-8a0843b4420c
 document_version_independent_id: e4f8e487-7c7d-aab9-7fc4-8a0843b4420c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-microsoft-update.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-antivirus-ring-deployment-group-policy-microsoft-update
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-microsoft-update.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9b3bae04-e8a7-9e56-2c56-d45c5fe4a544
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-antivirus-ring-deployment-group-policy-microsoft-update.md
 ---
 
-# Production ring deployment using Group Policy and Microsoft Update (MU) - Microsoft Defender for Endpoint | Microsoft Learn
+# Production ring deployment using Group Policy and Microsoft Update (MU) - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint is an enterprise endpoint security platform designed to help enterprise networks prevent, detect, investigate, and respond to advanced threats.
 

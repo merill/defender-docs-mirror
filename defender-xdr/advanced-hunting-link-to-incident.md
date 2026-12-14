@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Link query results to an incident - Microsoft Defender XDR | Microsoft Learn
+description: Use the link to incident feature in Microsoft Defender XDR to attach advanced hunting query results to a new or existing incident for richer investigation context.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-link-to-incident
-author: poliveria
-ms.author: pauloliveria
+platformId: a4d218cd-a071-ad21-5392-7f2cfc7e0557
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the link to incident feature in Microsoft Defender XDR to attach advanced hunting query results to a new or existing incident for richer investigation context.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -22,33 +24,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2a6b7e0c-9679-7406-b1d7-dc7bbe1c4e70
 document_version_independent_id: 2a6b7e0c-9679-7406-b1d7-dc7bbe1c4e70
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-link-to-incident.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-link-to-incident
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-link-to-incident.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a4d218cd-a071-ad21-5392-7f2cfc7e0557
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-link-to-incident.md
 ---
 
-# Link query results to an incident - Microsoft Defender XDR | Microsoft Learn
+# Link query results to an incident - Microsoft Defender XDR
 
 Use the link to incident feature to add advanced hunting query results to a new or existing incident. This feature helps you capture records from advanced hunting activities, including behavior-based results, to create richer incident context.
 

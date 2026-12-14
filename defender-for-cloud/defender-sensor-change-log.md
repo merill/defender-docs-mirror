@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Defender Sensor for Defender for Containers Changelog - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the version history and updates for the Defender sensor in Microsoft Defender for Containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-sensor-change-log
+platformId: 98e82ee6-a65f-0e14-34ab-06fc584820cd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Learn about the version history and updates for the Defender sensor in Microsoft Defender for Containers.
 ms.topic: reference
-ms.date: 2026-04-29T00:00:00.0000000Z
+ms.date: 2026-04-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 35a3a39d-1072-837b-be70-8349d88b285e
 document_version_independent_id: 0ad25d86-ee58-1e52-93ce-abe06866d91e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-sensor-change-log.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-sensor-change-log
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-sensor-change-log.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-platformId: 98e82ee6-a65f-0e14-34ab-06fc584820cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-sensor-change-log.md
 ---
 
-# Defender Sensor for Defender for Containers Changelog - Microsoft Defender for Cloud | Microsoft Learn
+# Defender Sensor for Defender for Containers Changelog - Microsoft Defender for Cloud
 
 The Sensor for Microsoft Defender for Containers release notes provides a detailed version history of sensor updates. Each version includes new features, improvements, and fixes to enhance functionality. Use this changelog to stay informed about the latest updates and plan your deployments accordingly.
 

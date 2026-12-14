@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: The Email entity page in Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about the Email entity page in Microsoft Defender for Office 365. This page shows many details about email messages. For example, email headers, threat detection details, the latest and original delivery locations, delivery actions, and IDs (for example, the Network message ID and the associated Alert ID).
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-email-entity-page
+platformId: 79d0964d-427f-8469-d597-2821a7ecda40
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: ajaj-shaikh
 ms.author: ajajshaikh
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-04-16T00:00:00.0000000Z
+ms.date: 2026-04-16T00:00:00Z
 ms.topic: article
 ms.service: defender-office-365
 ms.localizationpriority: medium
@@ -17,36 +20,23 @@ ms.collection:
 - m365-security
 - tier1
 - highpri
-ms.custom:
-- sfi-image-nochange
-description: Admins can learn about the Email entity page in Microsoft Defender for Office 365. This page shows many details about email messages. For example, email headers, threat detection details, the latest and original delivery locations, delivery actions, and IDs (for example, the Network message ID and the associated Alert ID).
-locale: en-us
+ms.custom: sfi-image-nochange
 document_id: 71105895-790f-e0a4-099e-c8656c72f389
 document_version_independent_id: 71105895-790f-e0a4-099e-c8656c72f389
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-email-entity-page.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-email-entity-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-email-entity-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 79d0964d-427f-8469-d597-2821a7ecda40
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-email-entity-page.md
 ---
 
-# The Email entity page in Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# The Email entity page in Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 

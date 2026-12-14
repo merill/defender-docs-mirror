@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Implications - remove Microsoft Sentinel from workspace | Microsoft Learn
+description: Learn about the impact of removing a Microsoft Sentinel instance from a Log Analytics workspace in the Azure or Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/offboard-implications
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: e2e0c09b-ab3a-3ef2-8816-c4a898619652
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the impact of removing a Microsoft Sentinel instance from a Log Analytics workspace in the Azure or Defender portal.
 ms.topic: concept-article
-ms.date: 2025-02-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-06T00:00:00Z
 document_id: f2dd6a43-d85d-efc1-f5a5-09696b9d4039
 document_version_independent_id: d9b7b600-062d-784d-5636-6518b6b433e4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/offboard-implications.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/offboard-implications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/offboard-implications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: e2e0c09b-ab3a-3ef2-8816-c4a898619652
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/offboard-implications.md
 ---
 
-# Implications - remove Microsoft Sentinel from workspace | Microsoft Learn
+# Implications - remove Microsoft Sentinel from workspace
 
 If you decide that you no longer want to use your Microsoft Sentinel instance associated with a Log Analytics workspace, remove Microsoft Sentinel from the workspace. But before you do, consider the implications described in this article.
 

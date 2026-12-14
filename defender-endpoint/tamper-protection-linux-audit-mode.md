@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Use tamper protection in audit mode for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to verify, test, and investigate tamper protection in audit mode for Microsoft Defender for Endpoint on supported Linux devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode
-author: mberdugo
-ms.author: monaberdugo
+platformId: 2a16484e-c30e-c967-2c7f-818b7c1f6b73
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to verify, test, and investigate tamper protection in audit mode for Microsoft Defender for Endpoint on supported Linux devices.
 ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: how-to
-ms.subservice: linux
-ms.date: 2026-09-09T00:00:00.0000000Z
+ms.date: 2026-09-09T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: c6d07e33-3117-014e-23c5-ee0b78399ea0
 document_version_independent_id: c6d07e33-3117-014e-23c5-ee0b78399ea0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/tamper-protection-linux-audit-mode.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tamper-protection-linux-audit-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/tamper-protection-linux-audit-mode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 2a16484e-c30e-c967-2c7f-818b7c1f6b73
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/tamper-protection-linux-audit-mode.md
 ---
 
-# Use tamper protection in audit mode for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
-
-Important
-
-Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+# Use tamper protection in audit mode for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 Tamper protection in audit mode for Microsoft Defender for Endpoint on Linux detects unauthorized modifications to Defender for Endpoint assets, including configuration files, directories, processes, and services. It detects changes made by any user, including the root user, and generates alerts without blocking the activity.
 
@@ -66,7 +57,7 @@ Audit mode provides visibility into tampering attempts through alerts and advanc
 
 Before you use tamper protection in audit mode, make sure your device meets the following requirements:
 
-- Defender for Endpoint version `101.26102.0001` (Dec 2026) or later. Starting the first week of December 2026, tamper protection will be turned on by default gradually over two to three weeks for devices that meet the prerequisites.
+- Defender for Endpoint version `101.26102.0001` (Dec 2026) or later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026..
 - Allow access to `https://config.edge.skype.com/config/v1`. For more information, see [Microsoft Defender for Endpoint streamlined connectivity URLs - commercial](streamlined-device-connectivity-urls-commercial#urls-used-for-core-functionality).
 - Tamper protection requires a Linux kernel that supports extended Berkeley Packet Filter (eBPF) with BPF Type Format (BTF). BTF provides the file and process context that Defender for Endpoint uses to detect tampering attempts. The following Linux distributions and kernel versions are supported:
 
@@ -156,5 +147,7 @@ sudo vim /etc/opt/microsoft/mdatp/managed/mdatp_managed.json
 ```
 
 Modify and save the file. The attempt generates a tampering alert in the Microsoft Defender portal. The alert includes information about the initiating process and target file.
+
+## Tune alerts for legitimate tampering activity
 
 To reduce alert noise from known and approved activity, see [Tune alerts for legitimate tampering activity](tamper-protection-overview#tune-alerts-for-legitimate-tampering-activity).

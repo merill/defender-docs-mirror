@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Contact Microsoft Defender support - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to contact Microsoft Defender support via the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/contact-defender-support
-author: guywi-ms
-ms.author: guywild
+platformId: 0f14f8c5-6aec-d577-9c36-1375605cb7af
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to contact Microsoft Defender support via the Defender portal.
 ms.topic: how-to
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ms.service: defender-xdr
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: 5789c454-2bcc-cab4-c891-8dec6ca6f8ee
 document_version_independent_id: 5789c454-2bcc-cab4-c891-8dec6ca6f8ee
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/contact-defender-support.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: contact-defender-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/contact-defender-support.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0f14f8c5-6aec-d577-9c36-1375605cb7af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/contact-defender-support.md
 ---
 
-# Contact Microsoft Defender support - Microsoft Defender XDR | Microsoft Learn
+# Contact Microsoft Defender support - Microsoft Defender XDR
 
 Microsoft Defender support process is designed to help you find solutions to common problems and submit support cases to the Microsoft support team. This article explains how to access the support widget in the Defender portal, review suggested self-help articles, and open a service request when you need direct assistance.
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Spam confidence level - Microsoft Defender for Office 365 | Microsoft Learn
+description: The spam confidence level (SCL) is a value that anti-spam filtering stamps on messages in Microsoft 365. Learn what SCL values mean in cloud organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-spam-confidence-level-scl-about
-author: chrisda
-ms.author: chrisda
+platformId: 87864dfc-3f26-1a37-1714-f90ccd987b15
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
 ms.localizationpriority: medium
 ms.assetid: 34681000-0022-4b92-b38a-e32b3ed96bf6
@@ -18,37 +21,25 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - msecd-doc-authoring-1015
-description: The spam confidence level (SCL) is a value that anti-spam filtering stamps on messages in Microsoft 365. Learn what SCL values mean in cloud organizations.
 ms.service: defender-office-365
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4cc4ea03-31cf-2489-4143-c5c1a0739f91
 document_version_independent_id: 4cc4ea03-31cf-2489-4143-c5c1a0739f91
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/anti-spam-spam-confidence-level-scl-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anti-spam-spam-confidence-level-scl-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/anti-spam-spam-confidence-level-scl-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 87864dfc-3f26-1a37-1714-f90ccd987b15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/anti-spam-spam-confidence-level-scl-about.md
 ---
 
-# Spam confidence level - Microsoft Defender for Office 365 | Microsoft Learn
+# Spam confidence level - Microsoft Defender for Office 365
 
 Historically, the spam confidence level (SCL) helped indicate whether spam filtering considered a message good or bad, or whether filtering was skipped on the message. Spam filtering stamps the SCL value (-1, or 0 to 9) on messages in the `X-Forefront-Antispam-Report` header. An SCL value of 5 or higher generally indicates the message is considered bad.
 

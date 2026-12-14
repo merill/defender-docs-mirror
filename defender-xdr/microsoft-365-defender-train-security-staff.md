@@ -1,18 +1,19 @@
 ---
-layout: Conceptual
 title: Train your security staff for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Get to the key training resources for quick ramp-up of your security staff.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender-train-security-staff
-author: guywi-ms
-ms.author: guywild
+platformId: eb917a35-b0d6-0399-7da1-f1692259d30c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get to the key training resources for quick ramp-up of your security staff.
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -22,32 +23,23 @@ ms.topic: concept-article
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2024-07-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-09T00:00:00Z
 document_id: d0c983dd-86b4-fa8c-1c18-c60907362a33
 document_version_independent_id: d0c983dd-86b4-fa8c-1c18-c60907362a33
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-365-defender-train-security-staff.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-365-defender-train-security-staff
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-365-defender-train-security-staff.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: eb917a35-b0d6-0399-7da1-f1692259d30c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-365-defender-train-security-staff.md
 ---
 
-# Train your security staff for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Train your security staff for Microsoft Defender XDR - Microsoft Defender XDR
 
 **Applies to:**
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Critical assets protection (Preview) - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to identify and protect your critical assets in Microsoft Defender for Cloud with Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/critical-assets-protection
+platformId: 436305e3-0c3c-039f-b1eb-f39436dde966
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to identify and protect your critical assets in Microsoft Defender for Cloud with Microsoft Security Exposure Management.
 ms.topic: concept-article
-ms.date: 2025-05-18T00:00:00.0000000Z
+ms.date: 2025-05-18T00:00:00Z
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: f77b8015-2615-de8a-c00e-47abf9da0258
 document_version_independent_id: 6ba51854-7070-213e-7c3e-904ce2849d1b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/critical-assets-protection.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/critical-assets-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/critical-assets-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 436305e3-0c3c-039f-b1eb-f39436dde966
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/critical-assets-protection.md
 ---
 
-# Critical assets protection (Preview) - Microsoft Defender for Cloud | Microsoft Learn
+# Critical assets protection (Preview) - Microsoft Defender for Cloud
 
 Critical assets protection enables security administrators to automatically tag the "crown jewel" resources that are most critical to their organizations, allowing Defender for Cloud to provide them with the highest level of protection and prioritize security issues on these assets above anything else.
 

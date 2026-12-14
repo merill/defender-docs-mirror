@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Archive of what's new in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: A description of what's new and changed in Microsoft Defender for Cloud from six months ago and earlier.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes-archive
+platformId: d6635594-ec16-5ba0-da8e-d68d37fbfbd3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: A description of what's new and changed in Microsoft Defender for Cloud from six months ago and earlier.
 ms.topic: reference
-ms.date: 2026-06-03T00:00:00.0000000Z
+ms.date: 2026-06-03T00:00:00Z
 ms.custom: sfi-ga-nochange, sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: a2c408dd-7155-8d4e-5184-eceea7dad502
 document_version_independent_id: 18ccfad6-fcc7-554b-04c7-21024170766a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/release-notes-archive.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/release-notes-archive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/release-notes-archive.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d6635594-ec16-5ba0-da8e-d68d37fbfbd3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/release-notes-archive.md
 ---
 
-# Archive of what's new in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Archive of what's new in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This page provides you with information about features, fixes, and deprecations that are older than six months. For the latest updates, read [What's new in Defender for Cloud?](release-notes).
 

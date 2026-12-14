@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Turn on network protection - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure and verify Microsoft Defender Antivirus network protection on Windows devices by using supported management tools.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/enable-network-protection
-author: paulinbar
-ms.author: painbar
+platformId: 68ed54c0-3984-87b9-0036-653fd8df58c9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure and verify Microsoft Defender Antivirus network protection on Windows devices by using supported management tools.
-ms.service: defender-endpoint
-ms.localizationpriority: medium
-ms.date: 2026-09-02T00:00:00.0000000Z
-ms.topic: how-to
 ms.reviewer: tdoucett
+ms.service: defender-endpoint
 ms.subservice: asr
+ms.localizationpriority: medium
+ms.date: 2026-09-02T00:00:00Z
+ms.topic: how-to
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 1cb92240-7ac9-b8e2-677c-9f99d0fc95a5
 document_version_independent_id: 1cb92240-7ac9-b8e2-677c-9f99d0fc95a5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/enable-network-protection.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enable-network-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/enable-network-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 68ed54c0-3984-87b9-0036-653fd8df58c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/enable-network-protection.md
 ---
 
-# Turn on network protection - Microsoft Defender for Endpoint | Microsoft Learn
+# Turn on network protection - Microsoft Defender for Endpoint
 
 [Network protection](network-protection) helps prevent apps from connecting to dangerous domains that might host phishing scams, exploits, and other malicious content on the internet. Security administrators can configure network protection by using Microsoft Intune, the Microsoft Defender portal, mobile device management (MDM), Microsoft Configuration Manager, Group Policy, or PowerShell.
 

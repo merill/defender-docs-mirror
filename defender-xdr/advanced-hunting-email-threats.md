@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Advanced hunting example for Microsoft Defender for Office 365 - Microsoft Defender XDR | Microsoft Learn
+description: Get started searching for email threats using advanced hunting
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-email-threats
-author: poliveria
-ms.author: pauloliveria
+platformId: 55b78f16-2e10-bada-f121-ddc4e4a8afaf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get started searching for email threats using advanced hunting
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-28T00:00:00Z
 document_id: 438bab80-38c5-1eb5-d4e4-321697728d77
 document_version_independent_id: 438bab80-38c5-1eb5-d4e4-321697728d77
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-email-threats.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-email-threats
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-email-threats.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 55b78f16-2e10-bada-f121-ddc4e4a8afaf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-email-threats.md
 ---
 
-# Advanced hunting example for Microsoft Defender for Office 365 - Microsoft Defender XDR | Microsoft Learn
+# Advanced hunting example for Microsoft Defender for Office 365 - Microsoft Defender XDR
 
 Want to get started searching for email threats using advanced hunting? Try these steps:
 

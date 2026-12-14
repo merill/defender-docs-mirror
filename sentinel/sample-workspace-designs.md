@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Sample Microsoft Sentinel workspace designs | Microsoft Learn
+description: Learn from samples of Microsoft Sentinel architecture designs with multiple tenants, clouds or regions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sample-workspace-designs
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 60e29d2a-3b0a-4983-9f85-452b665922bc
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn from samples of Microsoft Sentinel architecture designs with multiple tenants, clouds or regions.
 ms.topic: best-practice
-ms.date: 2024-08-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-08-27T00:00:00Z
 document_id: 0d1ff748-7d15-7381-dea6-938781bbba27
 document_version_independent_id: 57ce1af5-2227-ab8d-b089-a1816f2d3746
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sample-workspace-designs.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/sample-workspace-designs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sample-workspace-designs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 60e29d2a-3b0a-4983-9f85-452b665922bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sample-workspace-designs.md
 ---
 
-# Sample Microsoft Sentinel workspace designs | Microsoft Learn
+# Sample Microsoft Sentinel workspace designs
 
 This article describes suggested Log Analytics workspace designs for organizations with the following sample requirements:
 

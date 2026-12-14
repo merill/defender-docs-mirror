@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: What is Microsoft Defender Experts MDR? - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft Defender Experts MDR Plan 1 and Plan 2 deliver managed detection and response, and find out which plan fits your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-overview
+platformId: 4da87388-d829-cbc4-f32c-3e2199a17970
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: mmacy-msft
 ms.author: marshmacy
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn how Microsoft Defender Experts MDR Plan 1 and Plan 2 deliver managed detection and response, and find out which plan fits your environment.
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,31 +24,24 @@ ms.custom:
 - cx-ti
 - cx-dex
 - msecd-doc-authoring-1018
-ms.date: 2026-07-29T00:00:00.0000000Z
+ms.date: 2026-07-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6818eada-e86d-df26-328e-edb8b066d90f
 document_version_independent_id: 6818eada-e86d-df26-328e-edb8b066d90f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mdr-overview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mdr-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mdr-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4da87388-d829-cbc4-f32c-3e2199a17970
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mdr-overview.md
 ---
 
-# What is Microsoft Defender Experts MDR? - Microsoft Defender XDR | Microsoft Learn
+# What is Microsoft Defender Experts MDR? - Microsoft Defender XDR
 
 **Applies to:**
 

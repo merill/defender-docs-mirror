@@ -1,37 +1,19 @@
 ---
-layout: FAQ
 title: Troubleshoot Microsoft Defender Antivirus while migrating from a non-Microsoft solution - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot common errors when migrating to Microsoft Defender Antivirus.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus-when-migrating
-summary: >
-  <p><strong>Applies to:</strong></p>
-
-  <ul>
-
-  <li><a href="microsoft-defender-endpoint">Microsoft Defender for Endpoint Plan 1</a></li>
-
-  <li><a href="microsoft-defender-endpoint">Microsoft Defender for Endpoint Plan 2</a></li>
-
-  <li><a href="https://www.microsoft.com/windows/comprehensive-security">Microsoft Defender Antivirus</a></li>
-
-  </ul>
-
-  <p><strong>Platforms</strong></p>
-
-  <ul>
-
-  <li>Windows</li>
-
-  </ul>
-
-  <p>Use this article to resolve issues while migrating from a non-Microsoft security solution to Microsoft Defender Antivirus.</p>
-author: chrisda
-ms.author: chrisda
+platformId: 21d052e6-ed8d-be31-6ce1-a348b021102a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: "<p><strong>Applies to:</strong></p>\n<ul>\n<li><a href=\"microsoft-defender-endpoint\">Microsoft Defender for Endpoint Plan 1</a></li>\n<li><a href=\"microsoft-defender-endpoint\">Microsoft Defender for Endpoint Plan 2</a></li>\n<li><a href=\"https://www.microsoft.com/windows/comprehensive-security\">Microsoft Defender Antivirus</a></li>\n</ul>\n<p><strong>Platforms</strong></p>\n<ul>\n<li>Windows</li>\n</ul>\n<p>Use this article to resolve issues while migrating from a non-Microsoft security solution to Microsoft Defender Antivirus.</p>"
+schema: FAQ
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot common errors when migrating to Microsoft Defender Antivirus.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: faq
@@ -43,32 +25,22 @@ ms.collection:
 - tier1
 - mde-ngp
 search.appverid: met150
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: e05a91dd-9a34-6f7b-7714-355016157ada
 document_version_independent_id: e05a91dd-9a34-6f7b-7714-355016157ada
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-microsoft-defender-antivirus-when-migrating.yml
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-microsoft-defender-antivirus-when-migrating
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-microsoft-defender-antivirus-when-migrating.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 21d052e6-ed8d-be31-6ce1-a348b021102a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-microsoft-defender-antivirus-when-migrating.yml
 ---
 
-# Troubleshoot Microsoft Defender Antivirus while migrating from a non-Microsoft solution - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot Microsoft Defender Antivirus while migrating from a non-Microsoft solution - Microsoft Defender for Endpoint
 
 **Applies to:**
 

@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: The Advanced Security Information Model (ASIM) Device Entity reference | Microsoft Learn
+description: This article displays the Microsoft Sentinel Device Entity schema.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-entity-device
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: b3a934dd-1a76-98ce-e5c8-c1bd8ff4bd6b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article displays the Microsoft Sentinel Device Entity schema.
 ms.topic: reference
-ms.date: 2025-07-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-18T00:00:00Z
 document_id: 33326f62-c7ca-5f7c-31f7-63b6ae7debec
 document_version_independent_id: 0c322b51-d09c-155f-2b37-883e4ca73d62
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-entity-device.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-entity-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-entity-device.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b3a934dd-1a76-98ce-e5c8-c1bd8ff4bd6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-entity-device.md
 ---
 
-# The Advanced Security Information Model (ASIM) Device Entity reference | Microsoft Learn
+# The Advanced Security Information Model (ASIM) Device Entity reference
 
 Devices, or hosts, are the common terms used for the systems that take part in the event. The `Dvc` prefix is used to designate the primary device on which the event occurs. Some events, such as network sessions, have source and destination devices, designated by the prefix `Src` and `Dst`. In such a case, the `Dvc` prefix is used for the device reporting the event, which might be the source, destination, or a monitoring device.
 

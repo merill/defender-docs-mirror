@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Remove yourself from the blocked senders list and address 5.7.511 Access denied errors - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to resolve 5.7.606-649 Access denied, banned sending IP errors, and what to do for 5.7.511 Access denied, banned sender errors for sending mail to Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/external-senders-use-the-delist-portal-to-unblock-yourself
-author: chrisda
-ms.author: chrisda
+platformId: 3166772f-fcb2-5fc1-b783-ef3a6b2855d4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2024-06-10T00:00:00.0000000Z
+ms.date: 2024-06-10T00:00:00Z
 ms.topic: troubleshooting
 ms.localizationpriority: medium
 ms.assetid: 0bcecdd4-3343-4cc0-9e58-e19d4de515e8
@@ -19,33 +22,23 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - sfi-image-nochange
-description: Learn how to resolve 5.7.606-649 Access denied, banned sending IP errors, and what to do for 5.7.511 Access denied, banned sender errors for sending mail to Microsoft 365.
 ms.service: defender-office-365
-locale: en-us
 document_id: 8cd3890b-28d2-32f1-9a78-00d02bd876cf
 document_version_independent_id: 8cd3890b-28d2-32f1-9a78-00d02bd876cf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/external-senders-use-the-delist-portal-to-unblock-yourself.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-senders-use-the-delist-portal-to-unblock-yourself
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/external-senders-use-the-delist-portal-to-unblock-yourself.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 3166772f-fcb2-5fc1-b783-ef3a6b2855d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/external-senders-use-the-delist-portal-to-unblock-yourself.md
 ---
 
-# Remove yourself from the blocked senders list and address 5.7.511 Access denied errors - Microsoft Defender for Office 365 | Microsoft Learn
+# Remove yourself from the blocked senders list and address 5.7.511 Access denied errors - Microsoft Defender for Office 365
 
 As an email sender from outside Microsoft 365, are you getting an **Access denied** error message when you try to send email to recipients in Microsoft 365? If your legitimate email is blocked, you can use the procedures in this article to remove the block and allow your mail to be delivered to Microsoft 365 recipients.
 

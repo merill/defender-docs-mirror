@@ -1,72 +1,63 @@
 ---
-layout: Conceptual
 title: Overview of Defender for Servers in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Get an overview of Defender for Servers, including its security features, included endpoint protection, and deployment options.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-servers-overview
+platformId: b32e1954-ae08-7ff0-467c-e7ce02fcbfca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Get an overview of the Defender for Servers plan in Microsoft Defender for Cloud, including its features and integration with other Defender services.
 ms.topic: concept-article
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: c44b3adb-a9ba-817f-a5cf-393b496a2c8e
 document_version_independent_id: b84a2037-410b-dea7-4b8b-644fcf3f732e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-servers-overview.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-servers-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-servers-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: b32e1954-ae08-7ff0-467c-e7ce02fcbfca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-servers-overview.md
 ---
 
-# Overview of Defender for Servers in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of Defender for Servers in Defender for Cloud - Microsoft Defender for Cloud
 
 The Defender for Servers plan in Microsoft Defender for Cloud reduces security risk and exposure for machines in your organization. It provides recommendations to improve and remediate security posture. Defender for Servers also protects machines against real-time security threats and attacks.
 
 Note
 
-Defender for Servers no longer uses the Log Analytics agent or Azure Monitor Agent (AMA) for most plan features. [Agentless machine scanning](concept-agentless-data-collection) and the [integration with Microsoft Defender for Endpoint](integration-defender-for-endpoint) replace these agents for those features. AMA remains a supported collection method for the [500-MB data ingestion benefit](data-ingestion-benefit).
+Defender for Servers no longer uses the Log Analytics agent (MMA) or Azure Monitor Agent (AMA) for most plan features. [Agentless machine scanning](concept-agentless-data-collection) and Microsoft Defender for Endpoint capabilities replace these agents for those features. AMA remains a supported collection method for the [500-MB data ingestion benefit](data-ingestion-benefit).
 
 ## Benefits
 
 Defender for Servers offers several security benefits.
 
-- **Protect multicloud and on-premises machines**: Defender for Servers protects Windows and Linux machines in multicloud environments (Azure, Amazon Web Services (AWS), Google Cloud Platform (GCP)) and on-premises.
+- **Protect multicloud and on-premises servers**: Defender for Servers protects Windows and Linux server operating systems in multicloud environments (Azure, Amazon Web Services (AWS), Google Cloud Platform (GCP)) and on-premises.
 - **Centralize management and reporting**: Defender for Cloud offers a single view of monitored resources, including machines protected by Defender for Servers. Filter, sort, and cross-reference data to understand, investigate, and analyze machine security.
-- **Integrate with Defender services**: Defender for Servers integrates with security capabilities provided by Defender for Endpoint and Microsoft Defender Vulnerability Management.
+- **Included endpoint protection**: Defender for Servers P1 and P2 include Microsoft Defender for Endpoint (MDE) protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). Defender provisions the MDE sensor on these systems when prerequisites are met.
 - **Improve posture and reduce risk**: Defender for Servers assesses the security posture of machines against compliance standards and provides security recommendations to remediate and improve security posture.
 - **Benefit from agentless scanning**: Defender for Servers Plan 2 provides agentless machine scanning. Without an agent on endpoints, scan software inventory, assess machines for vulnerabilities, scan for machine secrets, and detect malware threats.
 - **Protect against threats in near real-time**: Defender for Servers identifies and analyzes real-time threats and issues security alerts as needed.
 - **Get intelligent threat detection**: Defender for Cloud evaluates events and detects threats using advanced security analytics and machine-learning technologies with multiple threat intelligence sources, including the [Microsoft Security Response Center (MSRC)](https://www.microsoft.com/msrc).
 
-## Defender for Endpoint integration
+## Defender for Endpoint protection
 
-Defender for Endpoint and Defender for Vulnerability Management integrate into Defender for Cloud.
+Defender for Servers P1 and P2 include Defender for Endpoint Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). If a covered server already has Defender for Endpoint Plan 1, it receives Plan 2 capabilities through the included Plan 2 entitlement. The endpoint-protection setting controls sensor provisioning and access to MDE data.
 
-This integration allows Defender for Servers to use the endpoint detection and response (EDR) capabilities of Defender for Endpoint. It also enables vulnerability scanning, software inventory, and premium features provided by Defender for Vulnerability Management.
-
-[Learn more](integration-defender-for-endpoint) about the integration.
+For details about provisioning and data access, see [Defender for Endpoint in Defender for Servers](integration-defender-for-endpoint).
 
 ## Managed detection and response with Defender Experts for Servers
 
@@ -90,7 +81,7 @@ Learn how to [enable Defender Experts for Servers](/en-us/defender-xdr/get-start
 
 Defender for Servers offers two plans:
 
-- **Defender for Servers Plan 1 (P1)** is entry-level and focuses on the EDR capabilities provided by the Defender for Endpoint integration.
+- **Defender for Servers Plan 1 (P1)** is entry-level and focuses on EDR capabilities provided by the included Defender for Endpoint protection.
 - **Defender for Servers Plan 2 (P2)** provides the same features as Plan 1 and other capabilities.
 
 ## Plan pricing
@@ -108,7 +99,7 @@ For a comparison of AWS and GCP coverage by plan, see the [multicloud workload p
 | Feature | Plan 1 (P1) | Plan 2 (P2) | Cloud availability |
 | --- | --- | --- | --- |
 | **Multicloud and hybrid support** | ![](media/icons/yes-icon.png) Yes | ![](media/icons/yes-icon.png) Yes | Protects Virtual Machines (VMs) on Azure, AWS and GCP VMs, and on-premises machines that are connected to Microsoft Defender for Cloud.  Review Defender for Servers [support and requirements](support-matrix-defender-for-servers). |
-| **Defender for Endpoint automatic onboarding** | ![](media/icons/yes-icon.png) Yes | ![](media/icons/yes-icon.png) Yes |  |
+| **Defender for Endpoint automatic onboarding** | ![](media/icons/yes-icon.png) Yes | ![](media/icons/yes-icon.png) Yes | [Supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning) are eligible. Following the November 2026 billing policy update, Windows workstation operating systems, including AVD, aren't automatically onboarded through Defender for Servers. See [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems) and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy). |
 | [Defender for Endpoint EDR](integration-defender-for-endpoint) | ![](media/icons/yes-icon.png) Yes | ![](media/icons/yes-icon.png) Yes | Azure, AWS, and GCP |
 | **Attack surface reduction** | ![](media/icons/yes-icon.png) Yes | ![](media/icons/yes-icon.png) Yes | Azure, AWS, and GCP |
 | **Next-generation protection** | ![](media/icons/yes-icon.png) Yes | ![](media/icons/yes-icon.png) Yes | Azure, AWS, and GCP |
@@ -153,7 +144,7 @@ You should [enable Defender for Servers](tutorial-enable-servers-plan) at the su
 After you enable a Defender for Servers plan, the following rules apply:
 
 - **Trial period**: A 30-day trial period begins. You can't stop, pause, or extend this trial period. To enjoy the full 30-day trial, plan ahead to meet your evaluation goals.
-- **Endpoint protection**: Microsoft Defender for Endpoint extension is automatically installed on all supported machines connected to Microsoft Defender for Cloud. Disable automatic provisioning if needed.
+- **Endpoint protection**: Microsoft Defender for Endpoint is automatically provisioned on [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning) connected to Defender. Windows workstation operating systems, including AVD, require a separate onboarding method and appropriate licensing. See [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems) and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy), or disable automatic provisioning if needed.
 - **Vulnerability assessment**: Microsoft Defender Vulnerability Management is enabled by default on machines with the Microsoft Defender for Endpoint extension installed.
 - **Agentless scanning**: [Agentless scanning](concept-agentless-data-collection) is enabled by default when you enable Defender for Servers Plan 2.
 - **OS configuration assessment**: When you enable Defender for Servers Plan 2, Microsoft Defender for Cloud [assesses operation system configuration settings](operating-system-misconfiguration) against compute security baselines in Microsoft Cloud Security Benchmark. To use this feature, machines must run the Azure Machine Configuration extension. [Learn more](security-baseline-guest-configuration) about setting up the extension.

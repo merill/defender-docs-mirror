@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: DeviceBaselineComplianceProfiles table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the baseline profiles used for monitoring device baseline compliance in the DeviceBaselineComplianceProfiles table in the advanced hunting schema.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicebaselinecomplianceprofiles-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 9443e8c0-f3e8-92e1-7a63-af6099634c6b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the baseline profiles used for monitoring device baseline compliance in the DeviceBaselineComplianceProfiles table in the advanced hunting schema.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-28T00:00:00Z
 document_id: f949dd4b-1663-8de2-e89f-f36a9d2c7344
 document_version_independent_id: f949dd4b-1663-8de2-e89f-f36a9d2c7344
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-devicebaselinecomplianceprofiles-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-devicebaselinecomplianceprofiles-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-devicebaselinecomplianceprofiles-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 9443e8c0-f3e8-92e1-7a63-af6099634c6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-devicebaselinecomplianceprofiles-table.md
 ---
 
-# DeviceBaselineComplianceProfiles table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# DeviceBaselineComplianceProfiles table in the advanced hunting schema - Microsoft Defender XDR
 
 Important
 

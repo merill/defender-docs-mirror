@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Sensitive data threat detection in Defender for Storage - Microsoft Defender for Cloud | Microsoft Learn
+description: Understand how Microsoft Defender for Storage detects and protects sensitive data from exposure, enhancing your organization's data security.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-data-sensitivity
+platformId: 714aefc5-c588-17b5-c828-41ae995261ef
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Understand how Microsoft Defender for Storage detects and protects sensitive data from exposure, enhancing your organization's data security.
-ms.date: 2025-07-01T00:00:00.0000000Z
+ms.date: 2025-07-01T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: c5eb68ab-7ad0-8cba-a060-64f143c396f4
 document_version_independent_id: fd912924-b166-cc10-bc13-8480486b199e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-storage-data-sensitivity.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-storage-data-sensitivity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-storage-data-sensitivity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 714aefc5-c588-17b5-c828-41ae995261ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-storage-data-sensitivity.md
 ---
 
-# Sensitive data threat detection in Defender for Storage - Microsoft Defender for Cloud | Microsoft Learn
+# Sensitive data threat detection in Defender for Storage - Microsoft Defender for Cloud
 
 Sensitive data threat detection helps you prioritize and examine security alerts efficiently. It considers the sensitivity of the data at risk, leading to better detection and prevention of data breaches. This capability helps security teams reduce the likelihood of data breaches by quickly identifying and addressing the most significant risks. It also enhances sensitive data protection by detecting exposure events and suspicious activities on resources containing sensitive data.
 

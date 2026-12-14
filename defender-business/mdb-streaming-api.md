@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Use the Streaming API with Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Use the Defender for Business streaming API to send device, network, and sign-in events to Microsoft Sentinel, Event Hubs, or Azure Storage.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-streaming-api
-author: chrisda
-ms.author: chrisda
+platformId: 59c9a31b-b191-3c57-2d09-26480cb3484e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the Defender for Business streaming API to send device, network, and sign-in events to Microsoft Sentinel, Event Hubs, or Azure Storage.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.service: microsoft-365-security
 ms.localizationpriority: medium
@@ -23,33 +25,22 @@ ms.collection:
 ms.reviewer: davidb, nehabha, efratka
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 485951d1-4cd8-0e49-6034-fdc74926e554
 document_version_independent_id: 485951d1-4cd8-0e49-6034-fdc74926e554
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-streaming-api.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-streaming-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-streaming-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-platformId: 59c9a31b-b191-3c57-2d09-26480cb3484e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-streaming-api.md
 ---
 
-# Use the Streaming API with Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Use the Streaming API with Microsoft Defender for Business - Microsoft Defender for Business
 
 If your organization has a Security Operations Center (SOC), you can use the [Microsoft Defender for Endpoint streaming API](/en-us/defender-endpoint/api/raw-data-export) with [Defender for Business](mdb-overview) and [Microsoft 365 Business Premium](/en-us/microsoft-365/business-premium/m365bp-overview). The Microsoft Defender for Endpoint streaming API enables you to stream data, such as device file, registry, network, sign-in events, and more to one of the following services:
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Graph icons and visualizations in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the different icons used in graph nodes and edges when visualizing attack paths, blast radius, and entity relationships in Microsoft Defender
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/understand-graph-icons
-author: poliveria
-ms.author: pauloliveria
+platformId: b18527db-1103-0c4d-e75b-a3f91aa3511e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the different icons used in graph nodes and edges when visualizing attack paths, blast radius, and entity relationships in Microsoft Defender
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -21,34 +23,23 @@ ms.custom:
 - cx-ah
 - seo-marvel-apr2020
 ms.topic: overview
-ms.date: 2025-09-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-30T00:00:00Z
 document_id: c7f8f379-d5f9-5b5a-9fa4-9bceff2e5b55
 document_version_independent_id: c7f8f379-d5f9-5b5a-9fa4-9bceff2e5b55
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/understand-graph-icons.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: understand-graph-icons
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/understand-graph-icons.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: b18527db-1103-0c4d-e75b-a3f91aa3511e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/understand-graph-icons.md
 ---
 
-# Graph icons and visualizations in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Graph icons and visualizations in Microsoft Defender - Microsoft Defender XDR
 
 Microsoft Defender use interactive graphs to visualize attack paths, [blast radius](investigate-incidents#view-blast-radius-graphs), and relationships between entities in your environment. These visualizations provide a bird’s eye view of a possible threat or attack, letting you and your security operations (SOC) team to investigate and [hunt](advanced-hunting-graph) them quickly.
 

@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: MSSP guide for Microsoft Defender Experts service - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Defender Experts services can work with another managed security service providers (MSSPs) in different scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mssp-guide
-author: poliveria
-ms.author: pauloliveria
+platformId: 2c54f57d-4e15-db0a-5e98-7185fbcba753
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Defender Experts services can work with another managed security service providers (MSSPs) in different scenarios.
-ms.date: 2026-03-03T00:00:00.0000000Z
+ms.date: 2026-03-03T00:00:00Z
 ms.topic: article
 ms.service: defender-experts-for-xdr
-ms.custom:
-- sfi-ga-nochange
-locale: en-us
+ms.custom: sfi-ga-nochange
 document_id: a7f95016-a0a5-a379-957c-8ff588f7e1c6
 document_version_independent_id: a7f95016-a0a5-a379-957c-8ff588f7e1c6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mssp-guide.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mssp-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mssp-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 2c54f57d-4e15-db0a-5e98-7185fbcba753
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mssp-guide.md
 ---
 
-# MSSP guide for Microsoft Defender Experts service - Microsoft Defender XDR | Microsoft Learn
+# MSSP guide for Microsoft Defender Experts service - Microsoft Defender XDR
 
 **Applies to:**
 

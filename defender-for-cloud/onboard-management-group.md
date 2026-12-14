@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Onboard a Management Group to Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to use a supplied Azure Policy definition to enable Microsoft Defender for Cloud for all the subscriptions in a management group.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboard-management-group
+platformId: 3119948b-2ba2-823e-04bf-3545cd53cf25
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to use a supplied Azure Policy definition to enable Microsoft Defender for Cloud for all the subscriptions in a management group.
 ms.topic: how-to
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 75ca6720-966a-440e-396f-6afca92bc304
 document_version_independent_id: b6ca2db4-1c9a-d331-914d-9edfe53a3937
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/onboard-management-group.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/onboard-management-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/onboard-management-group.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-platformId: 3119948b-2ba2-823e-04bf-3545cd53cf25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/onboard-management-group.md
 ---
 
-# Onboard a Management Group to Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Onboard a Management Group to Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 ## Overview
 

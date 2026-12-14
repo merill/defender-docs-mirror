@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Set up enterprise IoT security - Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Enable enterprise IoT security for your IoT devices, using added security value in Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/eiot-defender-for-endpoint
-author: limwainstein
-ms.author: lwainstein
+platformId: 4bc2ea4f-dcff-2972-8861-31b41e211716
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Enable enterprise IoT security for your IoT devices, using added security value in Microsoft Defender for IoT.
 ms.topic: quickstart
-ms.date: 2023-09-13T00:00:00.0000000Z
+ms.date: 2023-09-13T00:00:00Z
 ms.custom:
 - enterprise-iot
 - sfi-image-nochange
-locale: en-us
 document_id: 1969c9cb-dbb5-b977-bc38-fa7e9dc6493d
 document_version_independent_id: 98e243e4-39c6-2343-d1dd-99c584a166ee
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/eiot-defender-for-endpoint.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/eiot-defender-for-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/eiot-defender-for-endpoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4bc2ea4f-dcff-2972-8861-31b41e211716
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/eiot-defender-for-endpoint.md
 ---
 
-# Set up enterprise IoT security - Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Set up enterprise IoT security - Defender for IoT - Microsoft Defender for IoT
 
 This article describes how [Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/) customers can enable enterprise IoT security for their IoT devices, using added security value in Microsoft Defender for IoT.
 

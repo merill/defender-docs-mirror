@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Check for SAP security controls with Microsoft Sentinel | Microsoft Learn
+description: Learn about the SAP - Security Audit Controls workbook, used to monitor and track security control framework compliance across your SAP systems.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-audit-controls-workbook
-author: mberdugo
-ms.author: monaberdugo
+platformId: 518f9b33-af04-3637-f54a-9e2175fe979a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn about the SAP - Security Audit Controls workbook, used to monitor and track security control framework compliance across your SAP systems.
 ms.topic: concept-article
-ms.date: 2024-07-04T00:00:00.0000000Z
+ms.date: 2024-07-04T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: 3a988ccb-3f85-7c15-573e-6b71e375915a
 document_version_independent_id: d0aa2c90-ce8b-3eed-88de-53d90a3c9eec
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/sap-audit-controls-workbook.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/sap-audit-controls-workbook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/sap-audit-controls-workbook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 518f9b33-af04-3637-f54a-9e2175fe979a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/sap-audit-controls-workbook.md
 ---
 
-# Check for SAP security controls with Microsoft Sentinel | Microsoft Learn
+# Check for SAP security controls with Microsoft Sentinel
 
 This article describes how you can use the *SAP - Security Audit Controls* workbook to monitor and track security control framework compliance across your SAP systems, including the following functionality:
 

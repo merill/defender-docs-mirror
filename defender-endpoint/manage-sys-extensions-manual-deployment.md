@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Manage system extensions using the manual methods of deployment - Microsoft Defender for Endpoint | Microsoft Learn
+description: Manually approve system extensions, grant Accessibility and Full Disk Access permissions, and enable notifications for Microsoft Defender for Endpoint on macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-sys-extensions-manual-deployment
-author: paulinbar
-ms.author: painbar
+platformId: db334099-f21c-1813-15c7-7612bac7337c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Manually approve system extensions, grant Accessibility and Full Disk Access permissions, and enable notifications for Microsoft Defender for Endpoint on macOS.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.subservice: onboard
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 759a8517-ff2a-ea36-b416-30f3ee7c071f
 document_version_independent_id: 759a8517-ff2a-ea36-b416-30f3ee7c071f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/manage-sys-extensions-manual-deployment.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-sys-extensions-manual-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/manage-sys-extensions-manual-deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: db334099-f21c-1813-15c7-7612bac7337c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/manage-sys-extensions-manual-deployment.md
 ---
 
-# Manage system extensions using the manual methods of deployment - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage system extensions using the manual methods of deployment - Microsoft Defender for Endpoint
 
 When you deploy Microsoft Defender for Endpoint on macOS without a mobile device management (MDM) solution, you must manually approve system extensions and grant the required permissions. This article walks macOS administrators through approving system extensions, granting Accessibility and Full Disk Access permissions, enabling notifications, and verifying a healthy deployment state.
 

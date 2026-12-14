@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Simulate Alerts for SQL Servers on Machines - Microsoft Defender for Cloud | Microsoft Learn
+description: Simulate alerts for SQL servers on machines to safely validate your Defender for Cloud detection and response workflows. Learn how to run and verify test alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/simulate-alerts-sql-machines
+platformId: 6e0267be-ffbe-fecd-2e13-4adff4d31e1b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Simulate alerts for SQL servers on machines to safely validate your Defender for Cloud detection and response workflows. Learn how to run and verify test alerts.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 94d92be4-8294-e427-f617-4f05e9174b52
 document_version_independent_id: 214862ba-39bc-8e92-5222-88aabea460a5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/simulate-alerts-sql-machines.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/simulate-alerts-sql-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/simulate-alerts-sql-machines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 6e0267be-ffbe-fecd-2e13-4adff4d31e1b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/simulate-alerts-sql-machines.md
 ---
 
-# Simulate Alerts for SQL Servers on Machines - Microsoft Defender for Cloud | Microsoft Learn
+# Simulate Alerts for SQL Servers on Machines - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud provides a SQL alert simulation feature that helps organizations and security teams validate deployments and test detection, response, and automation workflows without creating actual security risks.
 

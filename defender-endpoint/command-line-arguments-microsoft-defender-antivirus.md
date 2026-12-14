@@ -1,49 +1,44 @@
 ---
-layout: Conceptual
 title: Use the command line to manage Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use MpCmdRun to run Microsoft Defender Antivirus scans and configure other options like next-generation protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/command-line-arguments-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: 2ad1731d-708b-f036-0746-a97fb5340fe9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use MpCmdRun to run Microsoft Defender Antivirus scans and configure other options like next-generation protection.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1012
 ms.reviewer: ksarens
-ms.date: 2026-06-09T00:00:00.0000000Z
+ms.date: 2026-06-09T00:00:00Z
 ms.subservice: ngp
 ms.topic: reference
 ms.collection:
 - m365-security
 - tier3
 - mde-ngp
-locale: en-us
 document_id: e000eed4-1df0-d8d4-37fa-e35a395ffb45
 document_version_independent_id: e000eed4-1df0-d8d4-37fa-e35a395ffb45
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/command-line-arguments-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: command-line-arguments-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/command-line-arguments-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 2ad1731d-708b-f036-0746-a97fb5340fe9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/command-line-arguments-microsoft-defender-antivirus.md
 ---
 
-# Use the command line to manage Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# Use the command line to manage Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 Use the MpCmdRun.exe command-line tool to run scans, manage security intelligence updates, and configure Microsoft Defender Antivirus. MpCmdRun is useful for automation in scripts and scheduled tasks.
 

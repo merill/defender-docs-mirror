@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: List of Microsoft Sentinel Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+description: This article lists Advanced Security Information Model (ASIM) parsers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-parsers-list
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: f0d4b803-2365-93eb-480d-0e58a6bf1ae3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article lists Advanced Security Information Model (ASIM) parsers.
 ms.topic: reference
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 359873a1-56e3-33cb-bb05-d57cb8277b90
 document_version_independent_id: 2f824408-b725-e53d-b632-5a3f4b09ca0b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-parsers-list.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-parsers-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-parsers-list.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: f0d4b803-2365-93eb-480d-0e58a6bf1ae3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-parsers-list.md
 ---
 
-# List of Microsoft Sentinel Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+# List of Microsoft Sentinel Advanced Security Information Model (ASIM) parsers
 
 Advanced Security Information Model (ASIM) parsers normalize security event data from different sources. The following tables list source-specific filtering parsers from the [Microsoft Sentinel GitHub repository](https://github.com/Azure/Azure-Sentinel/tree/master/Parsers). Select a source name to view its query-time parser definition. The **Query Time Parser** column uses the `EquivalentBuiltInParser` name specified in that definition.
 

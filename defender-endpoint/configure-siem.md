@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Migrate from the MDE SIEM API to the Microsoft Defender XDR alerts API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to ingest incidents and alerts, and integrate SIEM tools.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-siem
-author: paulinbar
-ms.author: painbar
+platformId: ee8b3ea1-facb-49d1-986f-3de8e7e5f025
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to ingest incidents and alerts, and integrate SIEM tools.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: upgrade-and-migration-article
-ms.date: 2024-09-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-21T00:00:00Z
 document_id: f7353a53-0067-900b-d423-f3213cd3b1b4
 document_version_independent_id: f7353a53-0067-900b-d423-f3213cd3b1b4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-siem.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-siem
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-siem.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: ee8b3ea1-facb-49d1-986f-3de8e7e5f025
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-siem.md
 ---
 
-# Migrate from the MDE SIEM API to the Microsoft Defender XDR alerts API - Microsoft Defender for Endpoint | Microsoft Learn
+# Migrate from the MDE SIEM API to the Microsoft Defender XDR alerts API - Microsoft Defender for Endpoint
 
 ## Use the new Microsoft Defender XDR API for all your alerts
 

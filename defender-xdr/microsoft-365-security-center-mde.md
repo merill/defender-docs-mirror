@@ -1,20 +1,21 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Get an overview of what to expect when running Microsoft Defender for Endpoint in the Microsoft Defender portal
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-security-center-mde
-author: guywi-ms
-ms.author: guywild
+platformId: 910afe62-bb75-01ae-4e97-150f6500bfa8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of what to expect when running Microsoft Defender for Endpoint in the Microsoft Defender portal
 ms.service: defender-xdr
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-ms.date: 2024-10-16T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2024-10-16T00:00:00Z
 audience: ITPro
 ms.topic: article
 search.appverid:
@@ -24,31 +25,22 @@ ms.collection:
 - m365-security
 - tier2
 ms.custom: admindeeplinkDEFENDER
-locale: en-us
 document_id: 564dac6b-81d3-ffdf-1054-5aeebbe4f14c
 document_version_independent_id: 564dac6b-81d3-ffdf-1054-5aeebbe4f14c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-365-security-center-mde.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-365-security-center-mde
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-365-security-center-mde.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 910afe62-bb75-01ae-4e97-150f6500bfa8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-365-security-center-mde.md
 ---
 
-# Microsoft Defender for Endpoint in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender for Endpoint in the Microsoft Defender portal - Microsoft Defender XDR
 
 [Microsoft Defender for Endpoint](/en-us/defender-endpoint/microsoft-defender-endpoint) is part of the Microsoft Defender portal, delivering a unified experience for security teams to manage incidents and alerts, hunt for threats, and automate investigations and responses. The Microsoft Defender portal (https://security.microsoft.com) combines security capabilities that protect assets, and detect, investigate, and respond to threats.
 

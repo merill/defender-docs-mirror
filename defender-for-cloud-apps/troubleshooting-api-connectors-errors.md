@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Troubleshoot App connector errors - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article provides a list of API App connector error messages as well as resolution recommendations for each.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/troubleshooting-api-connectors-errors
+platformId: 2995afba-d54c-8aa3-b531-9310c27a4248
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article provides a list of API App connector error messages as well as resolution recommendations for each.
-ms.date: 2023-01-29T00:00:00.0000000Z
+ms.date: 2023-01-29T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 3a619ed9-b499-9968-830b-4f1dd54512ef
 document_version_independent_id: 3a619ed9-b499-9968-830b-4f1dd54512ef
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/troubleshooting-api-connectors-errors.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshooting-api-connectors-errors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/troubleshooting-api-connectors-errors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 2995afba-d54c-8aa3-b531-9310c27a4248
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/troubleshooting-api-connectors-errors.md
 ---
 
-# Troubleshoot App connector errors - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Troubleshoot App connector errors - Microsoft Defender for Cloud Apps
 
 This article provides a list of API App connector error messages and resolution recommendations for each error.
 

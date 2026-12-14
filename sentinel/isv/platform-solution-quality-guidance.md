@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel platform solution quality guidelines | Microsoft Learn
+description: Learn quality guidance for Microsoft Sentinel platform solutions that use the data lake, graph, notebook jobs, MCP tools, and Security Copilot experiences.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/platform-solution-quality-guidance
-author: mberdugo
-ms.author: monaberdugo
+platformId: 08a64e34-7784-0a18-94dc-3838878ed927
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn quality guidance for Microsoft Sentinel platform solutions that use the data lake, graph, notebook jobs, MCP tools, and Security Copilot experiences.
 ms.reviewer: smarapareddy
 ms.topic: best-practice
-ms.date: 2026-05-25T00:00:00.0000000Z
+ms.date: 2026-05-25T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
-locale: en-us
 document_id: 135a81b3-7ae1-8dd4-0a08-dbdea9e4bad9
 document_version_independent_id: 740b9b19-ed6e-8ff4-ee5e-94f5fc565496
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/platform-solution-quality-guidance.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/platform-solution-quality-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/platform-solution-quality-guidance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-platformId: 08a64e34-7784-0a18-94dc-3838878ed927
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/platform-solution-quality-guidance.md
 ---
 
-# Microsoft Sentinel platform solution quality guidelines | Microsoft Learn
+# Microsoft Sentinel platform solution quality guidelines
 
 Use these guidelines to build platform solutions that rely on Microsoft Sentinel data lake, graph, notebook jobs, Model Context Protocol (MCP) tools, and Microsoft Security Copilot integrations.
 

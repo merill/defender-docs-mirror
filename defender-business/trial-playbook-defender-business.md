@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Business Trial User Guide - Microsoft Defender for Business | Microsoft Learn
+description: Make the most of your Defender for Business trial with this guide. Get set up quickly and get started using your new security capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/trial-playbook-defender-business
-author: chrisda
-ms.author: chrisda
+platformId: ee3d0f9c-0a9b-eb0c-c935-171bd714c438
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.collection:
 - m365-security
 - tier1
 - essentials-get-started
 ms.localizationpriority: high
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.service: defender-business
-description: Make the most of your Defender for Business trial with this guide. Get set up quickly and get started using your new security capabilities.
 ms.custom: trial-playbook, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 615a5455-df5e-42ed-b4c8-f8ef3794be85
 document_version_independent_id: 615a5455-df5e-42ed-b4c8-f8ef3794be85
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/trial-playbook-defender-business.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: trial-playbook-defender-business
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/trial-playbook-defender-business.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ee3d0f9c-0a9b-eb0c-c935-171bd714c438
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/trial-playbook-defender-business.md
 ---
 
-# Microsoft Defender for Business Trial User Guide - Microsoft Defender for Business | Microsoft Learn
+# Microsoft Defender for Business Trial User Guide - Microsoft Defender for Business
 
 This guide walks you through setting up your trial subscription, onboarding devices, configuring security policies, and using key features like next-generation protection, endpoint detection and response, and vulnerability management.
 

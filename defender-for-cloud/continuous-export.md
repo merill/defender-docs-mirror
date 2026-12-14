@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Set up continuous export in the Azure portal - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to set up continuous export of Microsoft Defender for Cloud security alerts and recommendations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/continuous-export
+platformId: f7623d76-1f9e-3c35-1f4f-a8e86f81b4ef
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to set up continuous export of Microsoft Defender for Cloud security alerts and recommendations.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 176c2ed3-b942-1ba5-ce1b-996bebfe3b0e
 document_version_independent_id: 4ce99e65-ae8f-f0ce-72d5-561251a76708
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/continuous-export.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/continuous-export
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/continuous-export.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: f7623d76-1f9e-3c35-1f4f-a8e86f81b4ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/continuous-export.md
 ---
 
-# Set up continuous export in the Azure portal - Microsoft Defender for Cloud | Microsoft Learn
+# Set up continuous export in the Azure portal - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud generates security alerts and recommendations. You can export this data to Log Analytics in Azure Monitor, to Azure Event Hubs, or to another Security Information and Event Management (SIEM), Security Orchestration Automated Response (SOAR), or IT classic [deployment model solution](export-to-siem). You can stream data as it's generated, or you can send scheduled snapshots of new data.
 

@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Use Watchlists to Correlate and Enrich Event Data in Microsoft Sentinel | Microsoft Learn
+description: Learn how to use watchlists in Microsoft Sentinel to correlate and enrich event data, reduce alert fatigue, and respond to threats. Understand key scenarios, limitations, and query patterns for watchlist integration.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/watchlists
-author: guywi-ms
-ms.author: guywild
+platformId: 75805309-be63-3cd2-9496-e893daf02fe8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to use watchlists in Microsoft Sentinel to correlate and enrich event data, reduce alert fatigue, and respond to threats. Understand key scenarios, limitations, and query patterns for watchlist integration.
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2026-06-23T00:00:00.0000000Z
+ms.date: 2026-06-23T00:00:00Z
 ai-usage: ai-assisted
 ms.collection: usx-security
-locale: en-us
 document_id: 95cc7750-7a36-bf1b-e083-9447b49a4555
 document_version_independent_id: 53f21171-bd34-1b1e-7819-6e4538a3ac37
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/watchlists.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/watchlists
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/watchlists.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 75805309-be63-3cd2-9496-e893daf02fe8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/watchlists.md
 ---
 
-# Use Watchlists to Correlate and Enrich Event Data in Microsoft Sentinel | Microsoft Learn
+# Use Watchlists to Correlate and Enrich Event Data in Microsoft Sentinel
 
 Watchlists in Microsoft Sentinel help security analysts efficiently correlate and enrich event data. They give you a flexible way to manage reference data, like lists of high-value assets or terminated employees. Integrate watchlists into your detection rules, threat hunting, and response workflows to reduce alert fatigue and respond to threats faster. This article explains how to use watchlists in Microsoft Sentinel, outlines key scenarios and limitations, and gives guidance on creating and querying watchlists to enhance your security operations.
 

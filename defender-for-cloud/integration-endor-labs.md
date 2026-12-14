@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Overview of Endor Labs integration - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how integrating Endor Labs with Microsoft Defender for Cloud enhances vulnerability analysis by identifying exploitable open-source vulnerabilities from code to runtime.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/integration-endor-labs
+platformId: f683dc5c-6e56-4294-38b5-ea4a77032beb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how integrating Endor Labs with Microsoft Defender for Cloud enhances vulnerability analysis by identifying exploitable open-source vulnerabilities from code to runtime.
 ms.topic: overview
-ms.date: 2025-12-28T00:00:00.0000000Z
+ms.date: 2025-12-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8d6c98be-cc73-6271-af93-cdfacf5fc351
 document_version_independent_id: b7de1869-c293-0016-ab8c-ceb854da9f13
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/integration-endor-labs.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/integration-endor-labs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/integration-endor-labs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: f683dc5c-6e56-4294-38b5-ea4a77032beb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/integration-endor-labs.md
 ---
 
-# Overview of Endor Labs integration - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of Endor Labs integration - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud integrates with Endor Labs to enhance vulnerability analysis by adding reachability-based Software Composition Analysis (SCA), helping security teams focus on open-source vulnerabilities that are exploitable within an application’s execution flow.
 

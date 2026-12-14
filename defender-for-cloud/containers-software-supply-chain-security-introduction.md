@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Container software supply chain security with Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Defender for Containers helps assess container images, associate vulnerability findings with images, and enforce deployment controls for Kubernetes workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/containers-software-supply-chain-security-introduction
+platformId: e096fdff-7f1a-e6bf-c8c1-61342cc542ba
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Learn how Defender for Containers helps assess container images, associate vulnerability findings with images, and enforce deployment controls for Kubernetes workloads.
 ms.topic: concept-article
-ms.date: 2026-05-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-31T00:00:00Z
 document_id: 26372bcb-7127-d613-40b3-fd6dadc059f5
 document_version_independent_id: 0a33d29f-3269-102d-d003-c35c87f6594d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/containers-software-supply-chain-security-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/containers-software-supply-chain-security-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/containers-software-supply-chain-security-introduction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: e096fdff-7f1a-e6bf-c8c1-61342cc542ba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/containers-software-supply-chain-security-introduction.md
 ---
 
-# Container software supply chain security with Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+# Container software supply chain security with Defender for Containers - Microsoft Defender for Cloud
 
 Container software supply chain security helps reduce the risk of deploying vulnerable or untrusted container images into production environments.
 

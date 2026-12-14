@@ -1,49 +1,46 @@
 ---
-layout: Conceptual
 title: Codename MDASH Overview - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how Codename MDASH - Agentic code scanner uses a multi-model agentic AI system to detect code vulnerabilities with depth and accuracy beyond traditional static analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/ai-code-security-overview
-author: noa-cafri-microsoft
-ms.author: noacafri
+platformId: 6d5f27a3-33e0-add4-6dcb-2be45daa36f6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
+author: jbrotsos
+ms.author: jamesbrotsos
 ms.service: exposure-management
 breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how Codename MDASH - Agentic code scanner uses a multi-model agentic AI system to detect code vulnerabilities with depth and accuracy beyond traditional static analysis.
 ms.topic: overview
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ms.custom: references_regions
 ai-usage: ai-assisted
-locale: en-us
 document_id: ee356523-3eea-a8c5-0f64-8d29c4dc3c7d
 document_version_independent_id: ee356523-3eea-a8c5-0f64-8d29c4dc3c7d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/ai-code-security-overview.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai-code-security-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/ai-code-security-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6d5f27a3-33e0-add4-6dcb-2be45daa36f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/ai-code-security-overview.md
 ---
 
-# Codename MDASH Overview - Microsoft Security Exposure Management | Microsoft Learn
+# Codename MDASH Overview - Microsoft Security Exposure Management
 
 Codename MDASH is an agentic code scanner within Microsoft Defender that uses a multi-model agentic AI system to assist security and engineering teams detect and fix code vulnerabilities with unprecedented depth and accuracy.
+
+## Licensing requirements
+
+To use codename MDASH during preview, your organization must have a plan that provides access to Microsoft Defender XDR. For the complete list of eligible plans, see [Microsoft Defender XDR licensing requirements](/en-us/defender-xdr/prerequisites#licensing-requirements).
+
+Meeting the licensing requirement does not automatically grant access to codename MDASH. Customers must also meet Microsoft’s customer eligibility requirements and receive approval to participate in the preview.
 
 ## How it works
 

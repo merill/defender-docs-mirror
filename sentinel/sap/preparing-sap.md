@@ -1,55 +1,48 @@
 ---
-layout: Conceptual
 title: Configure your SAP system for the Microsoft Sentinel solution - Microsoft Sentinel | Microsoft Learn
+description: Learn about extra preparations required in your SAP system to connect Microsoft Sentinel to your SAP system.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/preparing-sap
-author: mberdugo
-ms.author: monaberdugo
+platformId: d76c51d2-152f-fb8f-74e0-535d1460f91c
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn about extra preparations required in your SAP system to connect Microsoft Sentinel to your SAP system.
 ms.topic: how-to
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 46c6a389-105c-90fa-46d6-dca5ba7e94a1
 document_version_independent_id: 85947a4c-c342-d5bd-43dd-ddb66cf30d67
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/preparing-sap.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/preparing-sap
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/preparing-sap.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: d76c51d2-152f-fb8f-74e0-535d1460f91c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/preparing-sap.md
 ---
 
-# Configure your SAP system for the Microsoft Sentinel solution - Microsoft Sentinel | Microsoft Learn
+# Configure your SAP system for the Microsoft Sentinel solution - Microsoft Sentinel
 
 This article describes how to prepare your SAP environment for connecting to the SAP data connector. Before you begin, make sure you've reviewed the [prerequisites for deploying the Microsoft Sentinel solution for SAP applications](prerequisites-for-deploying-sap-continuous-threat-monitoring).
 

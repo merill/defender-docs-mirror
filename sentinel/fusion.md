@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Advanced multistage attack detection in Microsoft Sentinel | Microsoft Learn
+description: Use Fusion technology in Microsoft Sentinel to reduce alert fatigue and create actionable incidents that are based on advanced multistage attack detection.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/fusion
-author: guywi-ms
-ms.author: guywild
+platformId: aa44b5ec-f2e5-d797-223d-bb2cdf4691c3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Use Fusion technology in Microsoft Sentinel to reduce alert fatigue and create actionable incidents that are based on advanced multistage attack detection.
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2024-11-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-26T00:00:00Z
 document_id: 00866ed7-92de-5bcc-0812-d6a3167e8a30
 document_version_independent_id: 9e1f54b8-9ab7-ed03-97a7-2f5fa96e6b7e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/fusion.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/fusion
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/fusion.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: aa44b5ec-f2e5-d797-223d-bb2cdf4691c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/fusion.md
 ---
 
-# Advanced multistage attack detection in Microsoft Sentinel | Microsoft Learn
+# Advanced multistage attack detection in Microsoft Sentinel
 
 Important
 

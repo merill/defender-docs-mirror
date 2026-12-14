@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get incident API - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use the Get incidents API to get a single incident in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/api-get-incident
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 37ff4bde-0184-7a09-8b1b-83f11d2d04c5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Get incidents API to get a single incident in Microsoft Defender XDR.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,32 +20,23 @@ ms.collection:
 - must-keep
 ms.topic: reference
 ms.custom: api
-ms.date: 2025-04-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-15T00:00:00Z
 document_id: ba7b0f58-51a5-096f-20ac-fae0e887ce04
 document_version_independent_id: ba7b0f58-51a5-096f-20ac-fae0e887ce04
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/api-get-incident.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-get-incident
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/api-get-incident.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 37ff4bde-0184-7a09-8b1b-83f11d2d04c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/api-get-incident.md
 ---
 
-# Get incident API - Microsoft Defender XDR | Microsoft Learn
+# Get incident API - Microsoft Defender XDR
 
 Note
 

@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Syslog and CEF AMA connectors - Microsoft Sentinel | Microsoft Learn
+description: Learn how Microsoft Sentinel collects Syslog and Common Event Format (CEF) messages with the Azure Monitor Agent.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/cef-syslog-ama-overview
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 7b652432-6cb9-c9e1-d002-d50bda35ed08
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how Microsoft Sentinel collects Syslog and Common Event Format (CEF) messages with the Azure Monitor Agent.
 ms.reviewer: krishsa
 ms.topic: concept-article
 ms.custom: linux-related-content
-ms.date: 2025-07-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-29T00:00:00Z
 document_id: 6564bf90-752f-ad20-d940-5609496d53e7
 document_version_independent_id: f3a0fe2e-012b-d8f9-5a41-862273ea4c5f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/cef-syslog-ama-overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/cef-syslog-ama-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/cef-syslog-ama-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 7b652432-6cb9-c9e1-d002-d50bda35ed08
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/cef-syslog-ama-overview.md
 ---
 
-# Syslog and CEF AMA connectors - Microsoft Sentinel | Microsoft Learn
+# Syslog and CEF AMA connectors - Microsoft Sentinel
 
 The Syslog via AMA and Common Event Format (CEF) via AMA data connectors for Microsoft Sentinel filter and ingest Syslog messages, including messages in Common Event Format (CEF), from Linux machines and from network and security devices and appliances. These connectors install the Azure Monitor Agent (AMA) on any Linux machine from which you want to collect Syslog and/or CEF messages. This machine could be the originator of the messages, or it could be a forwarder that collects messages from other machines, such as network or security devices and appliances. The connector sends the agents instructions based on [Data Collection Rules (DCRs)](/en-us/azure/azure-monitor/essentials/data-collection-rule-overview) that you define. DCRs specify the systems to monitor and the types of logs or messages to collect. They define filters to apply to the messages before they're ingested, for better performance and more efficient querying and analysis.
 

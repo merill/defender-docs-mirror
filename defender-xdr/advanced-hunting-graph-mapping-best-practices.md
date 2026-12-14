@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Best practices for graph mapping in advanced hunting - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to prepare advanced hunting query results and map them to nodes and edges to build a readable, well-enriched graph in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-graph-mapping-best-practices
-author: poliveria
-ms.author: pauloliveria
+platformId: 7642298c-50bf-7159-4c97-98b68fd51bcf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to prepare advanced hunting query results and map them to nodes and edges to build a readable, well-enriched graph in Microsoft Defender.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,35 +22,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: best-practice
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7885bb9b-9bfb-8564-f307-8eed0c4c9c1d
 document_version_independent_id: 7885bb9b-9bfb-8564-f307-8eed0c4c9c1d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-graph-mapping-best-practices.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-graph-mapping-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-graph-mapping-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 7642298c-50bf-7159-4c97-98b68fd51bcf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-graph-mapping-best-practices.md
 ---
 
-# Best practices for graph mapping in advanced hunting - Microsoft Defender XDR | Microsoft Learn
+# Best practices for graph mapping in advanced hunting - Microsoft Defender XDR
 
 Important
 

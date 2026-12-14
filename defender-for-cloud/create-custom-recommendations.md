@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Create custom standards and recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to create custom security standards and recommendations in Microsoft Defender for Cloud across Azure, AWS, and GCP with KQL queries and Azure Policy.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/create-custom-recommendations
+platformId: fe2a1b34-7015-c630-4f49-3c77c81213ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to create custom security standards and recommendations in Microsoft Defender for Cloud across Azure, AWS, and GCP with KQL queries and Azure Policy.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 04785260-d76b-a86b-268e-be053695c6d0
 document_version_independent_id: 45f3ad78-968b-a6fc-67c7-cd685c94e01f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/create-custom-recommendations.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/create-custom-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/create-custom-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: fe2a1b34-7015-c630-4f49-3c77c81213ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/create-custom-recommendations.md
 ---
 
-# Create custom standards and recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Create custom standards and recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 [Security recommendations](security-policy-concept) in Microsoft Defender for Cloud help you improve and harden your security posture. Recommendations are based on assessments against [security standards](security-policy-concept) defined for Azure subscriptions, Amazon Web Services (AWS) accounts, and Google Cloud Platform (GCP) projects that have Defender for Cloud enabled.
 

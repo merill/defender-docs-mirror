@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manage sites for Microsoft Defender for IoT in the Microsoft Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to manage site information in the Site security page, including updating device site associations, editing or deleting sites, and adding device groups in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/manage-sites
-author: limwainstein
-ms.author: lwainstein
+platformId: 055096e8-0673-a73a-a157-014a9d9b1984
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to manage site information in the Site security page, including updating device site associations, editing or deleting sites, and adding device groups in the Microsoft Defender portal.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: c1fefcec-7a37-9041-c8e2-7f271a7646f3
 document_version_independent_id: c1fefcec-7a37-9041-c8e2-7f271a7646f3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/manage-sites.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-sites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/manage-sites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 055096e8-0673-a73a-a157-014a9d9b1984
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/manage-sites.md
 ---
 
-# Manage sites for Microsoft Defender for IoT in the Microsoft Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Manage sites for Microsoft Defender for IoT in the Microsoft Defender portal - Microsoft Defender for IoT
 
 Microsoft Defender for IoT in the Microsoft Defender portal includes the **Site security** page, which allows you to see the up-to-date security state of your production sites. Learn more about the [site security benefits and use cases](site-security-overview) or how to [monitor site security](monitor-site-security).
 

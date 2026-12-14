@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Windows event forwarding - Microsoft Defender for Identity | Microsoft Learn
+description: Learn about Microsoft Defender for Identity's support for configuring Windows event forwarding.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-event-forwarding
+platformId: 87c77b6c-92a5-5ed9-df3a-80118289ff7c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn about Microsoft Defender for Identity's support for configuring Windows event forwarding.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: rlitinsky
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9b9b211d-5a28-356f-83cc-cf44ccdc7c84
 document_version_independent_id: 9b9b211d-5a28-356f-83cc-cf44ccdc7c84
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/deploy/configure-event-forwarding.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy/configure-event-forwarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/deploy/configure-event-forwarding.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 87c77b6c-92a5-5ed9-df3a-80118289ff7c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-event-forwarding.md
 ---
 
-# Configure Windows event forwarding - Microsoft Defender for Identity | Microsoft Learn
+# Configure Windows event forwarding - Microsoft Defender for Identity
 
 This article describes an example of how to configure Windows event forwarding to your Microsoft Defender for Identity standalone sensor. Event forwarding is one method for enhancing your detection abilities with extra Windows events that aren't available from the domain controller network. For more information, see [Configure Windows event auditing](configure-windows-event-collection).
 

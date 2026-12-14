@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Automation levels in automated investigation and remediation - Microsoft Defender for Endpoint | Microsoft Learn
+description: Get an overview of automation levels and how they work in Microsoft Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/automation-levels
-author: chrisda
-ms.author: chrisda
+platformId: 2e604ed7-dd49-948b-501c-300b64151fb7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of automation levels and how they work in Microsoft Defender for Endpoint
 ms.service: defender-endpoint
 ms.subservice: edr
 ms.localizationpriority: medium
-ms.date: 2025-04-04T00:00:00.0000000Z
+ms.date: 2025-04-04T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
 - mde-edr
 ms.topic: article
 ms.custom: AIR
-locale: en-us
 document_id: 8ce370b3-9431-a7f5-5bdf-8fe6b400ba4c
 document_version_independent_id: 8ce370b3-9431-a7f5-5bdf-8fe6b400ba4c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/automation-levels.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: automation-levels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/automation-levels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 2e604ed7-dd49-948b-501c-300b64151fb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/automation-levels.md
 ---
 
-# Automation levels in automated investigation and remediation - Microsoft Defender for Endpoint | Microsoft Learn
+# Automation levels in automated investigation and remediation - Microsoft Defender for Endpoint
 
 Automated investigation and remediation (AIR) capabilities in Microsoft Defender for Business are preconfigured and aren't configurable. In Microsoft Defender for Endpoint, you can configure AIR to one of several levels of automation. Your automation level affects whether remediation actions following AIR investigations are taken automatically or only upon approval.
 

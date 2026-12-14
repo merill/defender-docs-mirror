@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Responding to ransomware attacks - Microsoft Defender XDR | Microsoft Learn
+description: This article provides a generalized playbook for responding to ransomware attacks.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/playbook-responding-ransomware-m365-defender
-author: poliveria
-ms.author: pauloliveria
+platformId: 849dff35-6bbd-fc94-ff26-30cbb0bfc125
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: This article provides a generalized playbook for responding to ransomware attacks.
 search.appverid: MET150
 ms.reviewer: noriordan
 audience: ITPro
 ms.topic: concept-article
-ms.date: 2022-05-30T00:00:00.0000000Z
+ms.date: 2022-05-30T00:00:00Z
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,33 +24,22 @@ ms.collection:
 - tier1
 ms.custom: cx-rw
 f1.keywords: NOCSH
-locale: en-us
 document_id: f18a1397-a1f1-424a-28b0-cc93272377dd
 document_version_independent_id: f18a1397-a1f1-424a-28b0-cc93272377dd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/playbook-responding-ransomware-m365-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: playbook-responding-ransomware-m365-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/playbook-responding-ransomware-m365-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 849dff35-6bbd-fc94-ff26-30cbb0bfc125
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/playbook-responding-ransomware-m365-defender.md
 ---
 
-# Responding to ransomware attacks - Microsoft Defender XDR | Microsoft Learn
+# Responding to ransomware attacks - Microsoft Defender XDR
 
 Note
 

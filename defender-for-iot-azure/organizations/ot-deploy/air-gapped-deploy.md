@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: Hybrid or air-gapped deployment path for sensor management - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about additional steps involved in deploying Microsoft Defender for IoT in a hybrid or air-gapped environment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/ot-deploy/air-gapped-deploy
-author: limwainstein
-ms.author: lwainstein
+platformId: 5237aa7b-1b55-15ce-2a60-4d3dc8c4c921
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about additional steps involved in deploying Microsoft Defender for IoT in a hybrid or air-gapped environment.
 ms.topic: install-set-up-deploy
-ms.date: 2023-09-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-19T00:00:00Z
 document_id: 854150ed-ebd0-d3e7-d08d-a4eed33e14ce
 document_version_independent_id: 7c1243a2-6a0c-bd3e-53e9-6c7060a1aff7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/ot-deploy/air-gapped-deploy.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/ot-deploy/air-gapped-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/ot-deploy/air-gapped-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 5237aa7b-1b55-15ce-2a60-4d3dc8c4c921
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/ot-deploy/air-gapped-deploy.md
 ---
 
-# Hybrid or air-gapped deployment path for sensor management - Microsoft Defender for IoT | Microsoft Learn
+# Hybrid or air-gapped deployment path for sensor management - Microsoft Defender for IoT
 
 Microsoft Defender for IoT helps organizations achieve and maintain compliance of their OT environment by providing a comprehensive solution for threat detection and management, including coverage across parallel networks. Defender for IoT supports organizations across the industrial, energy, and utility fields, and compliance organizations like NERC CIP or IEC62443.
 

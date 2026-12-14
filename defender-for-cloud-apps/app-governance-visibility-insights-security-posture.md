@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Determine your OAuth app security posture with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Determine your app security posture with app governance in Microsoft Defender XDR with Microsoft Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-visibility-insights-security-posture
+platformId: af8e90cb-594c-d8c7-a222-0f524e1323fd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: anandd512
 ms.author: andeshpande
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 ms.topic: concept-article
-description: Determine your app security posture with app governance in Microsoft Defender XDR with Microsoft Defender for Cloud Apps.
 ms.reviewer: shragar
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: f50a505b-4331-25c5-2bfc-70a70e7a5ae1
 document_version_independent_id: f50a505b-4331-25c5-2bfc-70a70e7a5ae1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-visibility-insights-security-posture.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-visibility-insights-security-posture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-visibility-insights-security-posture.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: af8e90cb-594c-d8c7-a222-0f524e1323fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-visibility-insights-security-posture.md
 ---
 
-# Determine your OAuth app security posture with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Determine your OAuth app security posture with app governance - Microsoft Defender for Cloud Apps
 
 The cards on the **App governance &gt; Overview** page show security posture data.
 

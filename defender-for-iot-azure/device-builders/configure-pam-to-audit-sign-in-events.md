@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Configure Pluggable Authentication Modules (PAM) to Audit Sign-in Events (Preview) - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to configure Pluggable Authentication Modules (PAM) to audit sign-in events when syslog isn't configured for your device.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/configure-pam-to-audit-sign-in-events
-author: limwainstein
-ms.author: lwainstein
+platformId: ef94eae4-f82a-b1f4-9006-22e8dd08673a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn how to configure Pluggable Authentication Modules (PAM) to audit sign-in events when syslog isn't configured for your device.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: f238b383-fb4b-0d10-58bf-bff105ee7fe2
 document_version_independent_id: a2d748f2-7a68-d02f-3c37-dc57df29df16
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/configure-pam-to-audit-sign-in-events.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/configure-pam-to-audit-sign-in-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/configure-pam-to-audit-sign-in-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: ef94eae4-f82a-b1f4-9006-22e8dd08673a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/configure-pam-to-audit-sign-in-events.md
 ---
 
-# Configure Pluggable Authentication Modules (PAM) to Audit Sign-in Events (Preview) - Microsoft Defender for IoT | Microsoft Learn
+# Configure Pluggable Authentication Modules (PAM) to Audit Sign-in Events (Preview) - Microsoft Defender for IoT
 
 This article provides a sample process for configuring Pluggable Authentication Modules (PAM) to audit SSH, Telnet, and terminal sign-in events on an unmodified Ubuntu 20.04 or 18.04 installation.
 

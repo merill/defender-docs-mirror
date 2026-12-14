@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Visualize Microsoft Defender for IoT Data with Azure Monitor Workbooks - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to view and create Azure Monitor workbooks for Defender for IoT data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/workbooks
-author: limwainstein
-ms.author: lwainstein
+platformId: b9a25369-d795-3ff8-2a20-c609927fe43c
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to view and create Azure Monitor workbooks for Defender for IoT data.
 ms.topic: how-to
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: 0570f85e-8c1e-de4a-5736-67f128e9a881
 document_version_independent_id: 091e5ce1-50d4-5aae-9c32-11f6f8e936be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/workbooks.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/workbooks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/workbooks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3928677-9b71-43a6-875f-004dc4f98b65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6bbc70ca-58b2-4c69-8249-28ec92c08029
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: b9a25369-d795-3ff8-2a20-c609927fe43c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/workbooks.md
 ---
 
-# Visualize Microsoft Defender for IoT Data with Azure Monitor Workbooks - Microsoft Defender for IoT | Microsoft Learn
+# Visualize Microsoft Defender for IoT Data with Azure Monitor Workbooks - Microsoft Defender for IoT
 
 ## Overview
 

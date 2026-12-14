@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Troubleshoot the Microsoft Sentinel solution for SAP applications agentless data connector | Microsoft Learn
+description: Learn how to troubleshoot specific issues that might occur in your Microsoft Sentinel solution for SAP applications agentless data connector deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-deploy-troubleshoot
-author: mberdugo
+platformId: 68904cdb-308c-2c44-fdec-c62872ad562b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
 ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn how to troubleshoot specific issues that might occur in your Microsoft Sentinel solution for SAP applications agentless data connector deployment.
 ms.topic: troubleshooting
-ms.date: 2026-10-26T00:00:00.0000000Z
+ms.date: 2026-10-26T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
-locale: en-us
 document_id: d393aa5f-db11-d4ee-1fc8-408b39b8bede
 document_version_independent_id: e8062a78-e8ac-4c8c-2365-6ac88d2885c1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/sap-deploy-troubleshoot.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/sap-deploy-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/sap-deploy-troubleshoot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 68904cdb-308c-2c44-fdec-c62872ad562b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/sap-deploy-troubleshoot.md
 ---
 
-# Troubleshoot the Microsoft Sentinel solution for SAP applications agentless data connector | Microsoft Learn
+# Troubleshoot the Microsoft Sentinel solution for SAP applications agentless data connector
 
 Trace problems from Microsoft Sentinel through SAP Cloud Integration and SAP Cloud Connector to the SAP system. Start with the affected SAP system ID (SID), the UTC time range, and the SAP Cloud Integration message processing log.
 

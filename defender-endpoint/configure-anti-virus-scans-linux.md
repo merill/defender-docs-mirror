@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Configure and run antivirus scans with Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Describes how to set up and run antivirus scans using Microsoft Defender for Endpoint on Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-anti-virus-scans-linux
-author: paulinbar
-ms.author: painbar
+platformId: 08dd8b41-0c5d-8a93-ee2c-7ef8251b528f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Describes how to set up and run antivirus scans using Microsoft Defender for Endpoint on Linux.
+ms.reviewer: gopkr, lakshmyav
 ms.service: defender-endpoint
-ms.reviewer: gopkr; meghapriya; lakshmyav
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: how-to
-ms.subservice: linux
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: b8271a35-7e8a-d39d-de85-0ffdf0d91e27
 document_version_independent_id: b8271a35-7e8a-d39d-de85-0ffdf0d91e27
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-anti-virus-scans-linux.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-anti-virus-scans-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-anti-virus-scans-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 08dd8b41-0c5d-8a93-ee2c-7ef8251b528f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-anti-virus-scans-linux.md
 ---
 
-# Configure and run antivirus scans with Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure and run antivirus scans with Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint on Linux offers robust antivirus scanning capabilities to help identify and mitigate malicious files on your system. You can run these scans on-demand or schedule them at regular intervals, ensuring continuous protection and peace of mind. Three ways of running the scans are supported:
 

@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Configure SaaS security admin access in Microsoft Defender - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Set up role-based administrator access for SaaS security in Microsoft Defender and understand how Microsoft Entra ID and Microsoft 365 roles affect permissions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/manage-admins
+platformId: 9b9b9bfc-e2b3-6150-4e73-59369de1bfc6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Set up role-based administrator access for SaaS security in Microsoft Defender and understand how Microsoft Entra ID and Microsoft 365 roles affect permissions.
-ms.date: 2026-12-03T00:00:00.0000000Z
+ms.reviewer: ngoldbart
+ms.date: 2026-12-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Naama-Goldbart
 ms.custom:
 - msecd-doc-authoring-1032
 - sfi-ga-blocked
 - sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4c36e7a7-9036-cba2-291d-01356224910d
 document_version_independent_id: 4c36e7a7-9036-cba2-291d-01356224910d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/manage-admins.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-admins
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/manage-admins.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 9b9b9bfc-e2b3-6150-4e73-59369de1bfc6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/manage-admins.md
 ---
 
-# Configure SaaS security admin access in Microsoft Defender - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Configure SaaS security admin access in Microsoft Defender - Microsoft Defender for Cloud Apps
 
 SaaS security capabilities in Microsoft Defender support role-based access control. This article provides instructions for setting access to Microsoft Defender for Cloud Apps for your admins. For more information about assigning administrator roles, see the articles for [Microsoft Entra ID](/en-us/azure/active-directory/roles/permissions-reference) and [Microsoft 365](/en-us/microsoft-365/admin/add-users/assign-admin-roles).
 

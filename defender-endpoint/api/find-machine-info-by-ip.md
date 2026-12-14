@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Find device information by internal IP API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use this API to create calls related to finding a device entry around a specific timestamp by internal IP.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/find-machine-info-by-ip
-author: paulinbar
-ms.author: painbar
+platformId: b8a1ecf1-43ae-e447-70ff-cd8478a4b4a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use this API to create calls related to finding a device entry around a specific timestamp by internal IP.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.custom: api
 ms.subservice: reference
-ms.date: 2025-12-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-11T00:00:00Z
 document_id: e923139a-d873-d2e1-92aa-4e23dc896940
 document_version_independent_id: e923139a-d873-d2e1-92aa-4e23dc896940
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/find-machine-info-by-ip.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/find-machine-info-by-ip
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/find-machine-info-by-ip.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: b8a1ecf1-43ae-e447-70ff-cd8478a4b4a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/find-machine-info-by-ip.md
 ---
 
-# Find device information by internal IP API - Microsoft Defender for Endpoint | Microsoft Learn
+# Find device information by internal IP API - Microsoft Defender for Endpoint
 
 Find a device by internal IP.
 

@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: GCP data connector reference for the Codeless Connector Framework - Microsoft Sentinel | Microsoft Learn
+description: This article provides reference JSON fields and properties for creating the GCP data connector type and its data connection rules as part of the Codeless Connector Framework.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/data-connection-rules-reference-gcp
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 31c04151-6320-e3e7-3cc0-12925801433a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article provides reference JSON fields and properties for creating the GCP data connector type and its data connection rules as part of the Codeless Connector Framework.
 services: sentinel
 ms.reviewer: krishsa
 ms.topic: reference
-ms.date: 2024-09-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-30T00:00:00Z
 document_id: 34ee5f4a-897a-9b33-de5f-b56dce3b7a88
 document_version_independent_id: ff31394e-3b3c-ed64-136e-2d938f0c51b7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/data-connection-rules-reference-gcp.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/data-connection-rules-reference-gcp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/data-connection-rules-reference-gcp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 31c04151-6320-e3e7-3cc0-12925801433a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/data-connection-rules-reference-gcp.md
 ---
 
-# GCP data connector reference for the Codeless Connector Framework - Microsoft Sentinel | Microsoft Learn
+# GCP data connector reference for the Codeless Connector Framework - Microsoft Sentinel
 
 To create a Google Cloud Platform (GCP) data connector with the Codeless Connector Framework (CCF), use this reference as a supplement to the [Microsoft Sentinel REST API for Data Connectors](/en-us/rest/api/securityinsights/data-connectors/create-or-update?view=rest-securityinsights-2024-01-01-preview&amp;tabs=HTTP#gcpdataconnector&amp;preserve-view=true) docs.
 

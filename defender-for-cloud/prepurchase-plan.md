@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Optimize Microsoft Defender for Cloud Costs with a Pre-purchase Plan - Microsoft Defender for Cloud | Microsoft Learn
+description: Save on Microsoft Defender for Cloud by prepurchasing one-year Defender Cloud Units (DCUs). Learn how prepaid units are applied during the purchase term.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/prepurchase-plan
+platformId: a4a38c64-83cf-d129-86d5-308d3946967f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Save on Microsoft Defender for Cloud by prepurchasing one-year Defender Cloud Units (DCUs). Learn how prepaid units are applied during the purchase term.
 ms.topic: how-to
 ms.reviewer: liuyizhu
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 6d93d578-fdaa-dfef-6fa4-86f9e9329df5
 document_version_independent_id: 093b9865-7e23-ffd4-0306-57140574b5af
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/prepurchase-plan.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/prepurchase-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/prepurchase-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a4a38c64-83cf-d129-86d5-308d3946967f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/prepurchase-plan.md
 ---
 
-# Optimize Microsoft Defender for Cloud Costs with a Pre-purchase Plan - Microsoft Defender for Cloud | Microsoft Learn
+# Optimize Microsoft Defender for Cloud Costs with a Pre-purchase Plan - Microsoft Defender for Cloud
 
 You can save on your Microsoft Defender for Cloud costs when you [pre-purchase Microsoft Defender for Cloud commit units (DCU) for one year](https://azure.microsoft.com/pricing/details/defender-for-cloud/#pricing). You can use the prepurchased DCUs at any time during the purchase term. Unlike virtual machines (VMs), the prepurchased units don't expire on an hourly basis. You can use them at any time during the term of the purchase.
 

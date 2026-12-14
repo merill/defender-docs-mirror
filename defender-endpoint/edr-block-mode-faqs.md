@@ -1,25 +1,19 @@
 ---
-layout: FAQ
 title: Endpoint detection and response (EDR) in block mode frequently asked questions (FAQ) - Microsoft Defender for Endpoint | Microsoft Learn
+description: Find answers to frequently asked questions about endpoint detection and response (EDR) in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/edr-block-mode-faqs
-summary: >
-  <p><strong>Applies to:</strong></p>
-
-  <ul>
-
-  <li><a href="microsoft-defender-endpoint">Microsoft Defender for Endpoint Plan 2</a></li>
-
-  <li><a href="/defender-xdr">Microsoft Defender XDR</a></li>
-
-  </ul>
-author: paulinbar
-ms.author: painbar
+platformId: dd803ad3-e0b3-dd6d-b1d5-da3780912265
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: "<p><strong>Applies to:</strong></p>\n<ul>\n<li><a href=\"microsoft-defender-endpoint\">Microsoft Defender for Endpoint Plan 2</a></li>\n<li><a href=\"/defender-xdr\">Microsoft Defender XDR</a></li>\n</ul>"
+schema: FAQ
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Find answers to frequently asked questions about endpoint detection and response (EDR) in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
@@ -30,32 +24,22 @@ ms.custom:
 - partner-contribution
 ms.topic: faq
 ms.collection: m365-security
-ms.date: 2025-05-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-22T00:00:00Z
 document_id: 32b89ad7-b326-db75-f38c-9f619072873e
 document_version_independent_id: 32b89ad7-b326-db75-f38c-9f619072873e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/edr-block-mode-faqs.yml
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edr-block-mode-faqs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/edr-block-mode-faqs.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: dd803ad3-e0b3-dd6d-b1d5-da3780912265
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/edr-block-mode-faqs.yml
 ---
 
-# Endpoint detection and response (EDR) in block mode frequently asked questions (FAQ) - Microsoft Defender for Endpoint | Microsoft Learn
+# Endpoint detection and response (EDR) in block mode frequently asked questions (FAQ) - Microsoft Defender for Endpoint
 
 **Applies to:**
 

@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Transition from Report Message or the Report Phishing add-ins - Microsoft Defender for Office 365 | Microsoft Learn
+description: Migrate from the Report Message and Report Phishing add-ins to the built-in Report button in Outlook, including removal steps, user scoping, and deprecation guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/submissions-users-report-message-add-in-configure
-author: chrisda
-ms.author: chrisda
+platformId: 008add6b-5ee3-f44f-eb43-a66f01c7187c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: tzeelamelzer
+ms.author: tzeelamelzer
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: dhagarwal
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.localizationpriority: medium
 ms.assetid: 4250c4bc-6102-420b-9e0a-a95064837676
 ms.collection:
 - m365-security
 - tier2
-description: Migrate from the Report Message and Report Phishing add-ins to the built-in Report button in Outlook, including removal steps, user scoping, and deprecation guidance.
 ms.service: defender-office-365
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 18a38582-55af-c1ad-a2d7-309165d0a460
 document_version_independent_id: 18a38582-55af-c1ad-a2d7-309165d0a460
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/submissions-users-report-message-add-in-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: submissions-users-report-message-add-in-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/submissions-users-report-message-add-in-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 008add6b-5ee3-f44f-eb43-a66f01c7187c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/submissions-users-report-message-add-in-configure.md
 ---
 
-# Transition from Report Message or the Report Phishing add-ins - Microsoft Defender for Office 365 | Microsoft Learn
+# Transition from Report Message or the Report Phishing add-ins - Microsoft Defender for Office 365
 
 Tip
 

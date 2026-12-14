@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Evaluate Microsoft Defender Antivirus using PowerShell - Microsoft Defender for Endpoint | Microsoft Learn
+description: Businesses of all sizes can use this guide to evaluate and test the protection offered by Microsoft Defender Antivirus in Windows using PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-using-powershell
-author: chrisda
-ms.author: chrisda
+platformId: 9906bd3d-1919-c090-ed56-ec4df4719d26
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Businesses of all sizes can use this guide to evaluate and test the protection offered by Microsoft Defender Antivirus in Windows using PowerShell.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.reviewer: yongrhee
 ms.subservice: ngp
 ms.collection:
@@ -22,33 +24,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1905b8e0-4e36-f7ce-6324-1ef941453f36
 document_version_independent_id: 1905b8e0-4e36-f7ce-6324-1ef941453f36
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-antivirus-using-powershell.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-antivirus-using-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-antivirus-using-powershell.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9906bd3d-1919-c090-ed56-ec4df4719d26
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-antivirus-using-powershell.md
 ---
 
-# Evaluate Microsoft Defender Antivirus using PowerShell - Microsoft Defender for Endpoint | Microsoft Learn
+# Evaluate Microsoft Defender Antivirus using PowerShell - Microsoft Defender for Endpoint
 
 In Windows 10 or later and Windows Server 2016 or later, you can use the next-generation protection features in Microsoft Defender Antivirus with exploit protection.
 

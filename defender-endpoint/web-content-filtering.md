@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Web content filtering in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use web content filtering in Microsoft Defender for Endpoint to track and regulate access to websites based on their content categories.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/web-content-filtering
-author: limwainstein
-ms.author: lwainstein
+platformId: 3f38cb39-c23f-f0bd-0c83-859859de86a3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use web content filtering in Microsoft Defender for Endpoint to track and regulate access to websites based on their content categories.
 ms.service: defender-endpoint
-ms.reviewer: ericlaw
+ms.subservice: asr
 ms.localizationpriority: medium
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1015
 ms.topic: how-to
-ms.subservice: asr
 ai-usage: ai-assisted
-locale: en-us
 document_id: a49219ec-b35a-6411-30d5-fb91ec78dbd2
 document_version_independent_id: a49219ec-b35a-6411-30d5-fb91ec78dbd2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/web-content-filtering.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: web-content-filtering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/web-content-filtering.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 3f38cb39-c23f-f0bd-0c83-859859de86a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/web-content-filtering.md
 ---
 
-# Web content filtering in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Web content filtering in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Web content filtering is part of [web protection](web-protection-overview) in Microsoft Defender for Endpoint and Microsoft Defender for Business. Use web content filtering to track and regulate access to websites based on their content categories. Websites that aren't malicious might still be unsuitable because of compliance requirements, bandwidth usage, or other concerns.
 

@@ -1,44 +1,38 @@
 ---
-layout: FAQ
 title: Microsoft Defender for Identity frequently asked questions - Microsoft Defender for Identity | Microsoft Learn
+description: Provides a list of frequently asked questions about Microsoft Defender for Identity and the associated answers
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/technical-faq
-summary: >
-  <p>This article provides a list of frequently asked questions and answers about Microsoft Defender for Identity divided into the following categories:</p>
+platformId: 1a4fb64f-5fda-ff05-c8a6-2394416c67fd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>This article provides a list of frequently asked questions and answers about Microsoft Defender for Identity divided into the following categories:</p>
+schema: FAQ
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Provides a list of frequently asked questions about Microsoft Defender for Identity and the associated answers
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: e97ffd97-fe32-11a6-80d9-7dd69b100b38
 document_version_independent_id: e97ffd97-fe32-11a6-80d9-7dd69b100b38
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/technical-faq.yml
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: technical-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/technical-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 1a4fb64f-5fda-ff05-c8a6-2394416c67fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/technical-faq.yml
 ---
 
-# Microsoft Defender for Identity frequently asked questions - Microsoft Defender for Identity | Microsoft Learn
+# Microsoft Defender for Identity frequently asked questions - Microsoft Defender for Identity
 
 This article provides a list of frequently asked questions and answers about Microsoft Defender for Identity divided into the following categories:
 

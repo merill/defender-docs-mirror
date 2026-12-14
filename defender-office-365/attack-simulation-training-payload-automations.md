@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Payload automations for Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to use payload automations (payload harvesting) to collect and launch automated simulations for Attack simulation training in Microsoft Defender for Office 365 Plan 2.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-payload-automations
-author: chrisda
-ms.author: chrisda
+platformId: 146c31be-2979-6553-8d6e-b29b1eaa3ef0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-description: Admins can learn how to use payload automations (payload harvesting) to collect and launch automated simulations for Attack simulation training in Microsoft Defender for Office 365 Plan 2.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 639177f8-bbd6-0928-43c7-9256a84760e1
 document_version_independent_id: 639177f8-bbd6-0928-43c7-9256a84760e1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/attack-simulation-training-payload-automations.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-simulation-training-payload-automations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/attack-simulation-training-payload-automations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 146c31be-2979-6553-8d6e-b29b1eaa3ef0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/attack-simulation-training-payload-automations.md
 ---
 
-# Payload automations for Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+# Payload automations for Attack simulation training - Microsoft Defender for Office 365
 
 Tip
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Manage cloud security plans in the Defender portal - Microsoft Defender for Cloud | Microsoft Learn
+description: Configure cloud security plan coverage across connected Azure environments in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/manage-plans-defender-portal
+platformId: 0acf74e9-c242-43c0-67d4-822921ae7c1e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: kerencarmeli80
+ms.author: kerencarmeli
 ms.service: defender-for-cloud
-description: Configure cloud security plan coverage across connected Azure environments in the Microsoft Defender portal.
 ms.topic: how-to
-ms.date: 2026-10-19T00:00:00.0000000Z
+ms.date: 2026-10-19T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 851f6eb1-aead-c68c-f89b-b907266de41a
 document_version_independent_id: 35971eb8-ad82-7c7e-315f-70370afbd314
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-portal/manage-plans-defender-portal.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-portal/manage-plans-defender-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-portal/manage-plans-defender-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 0acf74e9-c242-43c0-67d4-822921ae7c1e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-portal/manage-plans-defender-portal.md
 ---
 
-# Manage cloud security plans in the Defender portal - Microsoft Defender for Cloud | Microsoft Learn
+# Manage cloud security plans in the Defender portal - Microsoft Defender for Cloud
 
 Important
 

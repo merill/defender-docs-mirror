@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Manage the live response file library in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use Microsoft Defender for Endpoint to configure libraries for live response.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-libraries-live-response
-author: limwainstein
-ms.author: lwainstein
+platformId: 7c4a4041-de5b-4774-6d3e-abcfdb09f1f1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Microsoft Defender for Endpoint to configure libraries for live response.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 841c6967-6846-b53f-3c99-e8500153ee00
 document_version_independent_id: 841c6967-6846-b53f-3c99-e8500153ee00
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-libraries-live-response.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-libraries-live-response
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-libraries-live-response.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 7c4a4041-de5b-4774-6d3e-abcfdb09f1f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-libraries-live-response.md
 ---
 
-# Manage the live response file library in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage the live response file library in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 The **Library management** page in the Microsoft Defender portal allows you to manage files used during Microsoft Defender for Endpoint live response sessions. You can also add, view, and delete files in the library, instead of uploading them during a live response session.
 

@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Onboard Windows devices to Microsoft Defender for Endpoint with Configuration Manager - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use Microsoft Configuration Manager to onboard, monitor, and offboard supported Windows devices in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-sccm
-author: paulinbar
-ms.author: painbar
+platformId: bb97da67-6779-f160-8311-88d6b1af459a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Microsoft Configuration Manager to onboard, monitor, and offboard supported Windows devices in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -20,36 +23,24 @@ ms.custom:
 - admindeeplinkDEFENDER
 - msecd-doc-authoring-1015
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 75181c25-9f4a-f130-c36f-ecda794840f6
 document_version_independent_id: 75181c25-9f4a-f130-c36f-ecda794840f6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-endpoints-sccm.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-endpoints-sccm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-endpoints-sccm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: bb97da67-6779-f160-8311-88d6b1af459a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-endpoints-sccm.md
 ---
 
-# Onboard Windows devices to Microsoft Defender for Endpoint with Configuration Manager - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard Windows devices to Microsoft Defender for Endpoint with Configuration Manager - Microsoft Defender for Endpoint
 
 You can use Microsoft Configuration Manager current branch to onboard and monitor supported Windows client and Windows Server devices in Microsoft Defender for Endpoint. The Configuration Manager documentation contains the detailed console procedures. This article provides Defender-specific package selections, verification guidance, and offboarding behavior.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Discover generative AI workloads - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to use the cloud security explorer to determine which AI workloads and models are running in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/identify-ai-workload-model
+platformId: b6fb4cef-12fc-2580-5e00-62bc12ac4e95
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to use the cloud security explorer to determine which AI workloads and models are running in your environment.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3bbadbbf-b591-5874-87b9-ad4699737256
 document_version_independent_id: 29ef2648-cd5d-2f25-94f0-dc104d2fadac
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/identify-ai-workload-model.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/identify-ai-workload-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/identify-ai-workload-model.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: b6fb4cef-12fc-2580-5e00-62bc12ac4e95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/identify-ai-workload-model.md
 ---
 
-# Discover generative AI workloads - Microsoft Defender for Cloud | Microsoft Learn
+# Discover generative AI workloads - Microsoft Defender for Cloud
 
 The Defender Cloud Security Posture Management (CSPM) plan in Microsoft Defender for Cloud provides a comprehensive view of your organization's AI Bill of Materials (AI BOM). The instructions in this article explain how to use the cloud security explorer to identify the AI workloads and models that are running in your environment. With the cloud security explorer query results, you can assess the security posture of the scanned AI workloads.
 

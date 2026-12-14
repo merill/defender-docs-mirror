@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Schedule antivirus scans using Group Policy - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use Group Policy to set up antivirus scans
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/schedule-antivirus-scans-group-policy
-author: chrisda
-ms.author: chrisda
+platformId: b9a49c24-c31f-52a5-a2dc-963e5e0edb51
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Group Policy to set up antivirus scans
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.reviewer: pauhijbr, ksarens
 ms.subservice: ngp
 ms.topic: how-to
@@ -22,29 +24,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 275028f0-0b7f-7567-b66c-a1a9363b51f1
 document_version_independent_id: 275028f0-0b7f-7567-b66c-a1a9363b51f1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/schedule-antivirus-scans-group-policy.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: schedule-antivirus-scans-group-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/schedule-antivirus-scans-group-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b9a49c24-c31f-52a5-a2dc-963e5e0edb51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/schedule-antivirus-scans-group-policy.md
 ---
 
-# Schedule antivirus scans using Group Policy - Microsoft Defender for Endpoint | Microsoft Learn
+# Schedule antivirus scans using Group Policy - Microsoft Defender for Endpoint
 
 This article describes how to configure scheduled scans using Group Policy. Use Group Policy when you manage Windows endpoints in an Active Directory domain and want centralized control over scan timing, frequency, and CPU usage. The settings covered include daily and weekly scan schedules, CPU throttling, randomization, and remediation scans. To learn more about scheduling scans and about scan types, see [About scheduled quick or full Microsoft Defender Antivirus scans](schedule-antivirus-scans).
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: List machines API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use the List machines API to retrieve a collection of machines that have communicated with Microsoft Defender for Endpoint cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-machines
-author: paulinbar
-ms.author: painbar
+platformId: a0a4cc50-f35b-4050-44b2-6f1874743d64
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the List machines API to retrieve a collection of machines that have communicated with Microsoft Defender for Endpoint cloud.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: reference
@@ -19,30 +21,23 @@ ms.collection:
 - must-keep
 ms.subservice: reference
 ms.custom: api
-ms.date: 2026-06-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-28T00:00:00Z
 document_id: ce8128a9-d304-d687-fc58-963875dba352
 document_version_independent_id: ce8128a9-d304-d687-fc58-963875dba352
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-machines.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-machines.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a0a4cc50-f35b-4050-44b2-6f1874743d64
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-machines.md
 ---
 
-# List machines API - Microsoft Defender for Endpoint | Microsoft Learn
+# List machines API - Microsoft Defender for Endpoint
 
 ## API description
 

@@ -1,19 +1,22 @@
 ---
-layout: Landing
 title: Microsoft Defender for Business documentation - Microsoft Defender for Business | Microsoft Learn
+description: Defender for Business is a cybersecurity solution for small and medium-sized businesses to protect devices, such as computers, tablets, and phones. Protect devices with enterprise-grade security at an affordable price. Try or by Defender for Business today!
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/
+platformId: 6f73e2ef-965f-4a01-2c1d-942c998d8cca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: landing
 summary: Simple, comprehensive endpoint security to help you protect your small or medium-sized business, so you can focus on what matters. Protect your computers, tablets, and phones with enterprise-grade security at an affordable price. Defender for Business is available as a standalone subscription or as part of Microsoft 365 Business Premium. See what's new at https://aka.ms/cybersecuritysmb.
-author: chrisda
-ms.author: chrisda
+schema: Landing
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Defender for Business is a cybersecurity solution for small and medium-sized businesses to protect devices, such as computers, tablets, and phones. Protect devices with enterprise-grade security at an affordable price. Try or by Defender for Business today!
 ms.service: defender-business
 ms.topic: landing-page
-ms.date: 2023-09-07T00:00:00.0000000Z
+ms.date: 2023-09-07T00:00:00Z
 ms.collection:
 - SMB
 - m365-security
@@ -21,26 +24,18 @@ ms.collection:
 - tier1
 - essentials-navigation
 ms.custom: intro-hub-or-landing
-locale: en-us
 document_id: 172616aa-0b0c-dafd-1e55-71adef5e6e48
 document_version_independent_id: 172616aa-0b0c-dafd-1e55-71adef5e6e48
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/index.yml
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-platformId: 6f73e2ef-965f-4a01-2c1d-942c998d8cca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/index.yml
 ---
 
 # Microsoft Defender for Business

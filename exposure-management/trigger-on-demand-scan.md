@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Trigger an on-demand agentic scan - Microsoft Security Exposure Management | Microsoft Learn
+description: Trigger a remote on-demand agentic code scan for a GitHub repository that you've onboarded through the GitHub connector in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/trigger-on-demand-scan
+platformId: 14f49abe-def4-5c04-db51-7ebd0c94f9fa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,38 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Trigger a remote on-demand agentic code scan for a GitHub repository that you've onboarded through the GitHub connector in Microsoft Defender.
 ms.topic: how-to
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 18077ac3-fc2b-2770-9069-503aa57324f1
 document_version_independent_id: 18077ac3-fc2b-2770-9069-503aa57324f1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/trigger-on-demand-scan.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: trigger-on-demand-scan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/trigger-on-demand-scan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-platformId: 14f49abe-def4-5c04-db51-7ebd0c94f9fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/trigger-on-demand-scan.md
 ---
 
-# Trigger an on-demand agentic scan - Microsoft Security Exposure Management | Microsoft Learn
+# Trigger an on-demand agentic scan - Microsoft Security Exposure Management
 
 After activating the SCM connector, the ability to trigger an on-demand agentic code scan for onboarded repositories.
 

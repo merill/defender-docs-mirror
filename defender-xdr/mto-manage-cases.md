@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: View and manage cases across multiple tenants in the Microsoft Defender multitenant portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use the Microsoft Defender multitenant portal to manage cases across multiple tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-manage-cases
-author: mberdugo
-ms.author: monaberdugo
+platformId: 431b6cde-6d9f-abc0-ca32-a71585121d75
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Microsoft Defender multitenant portal to manage cases across multiple tenants.
 ms.service: defender-xdr
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
 - usx-security
 ms.topic: article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4cbffe79-74c0-2a70-ec19-ead04413ffb2
 document_version_independent_id: 4cbffe79-74c0-2a70-ec19-ead04413ffb2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-manage-cases.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-manage-cases
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-manage-cases.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 431b6cde-6d9f-abc0-ca32-a71585121d75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-manage-cases.md
 ---
 
-# View and manage cases across multiple tenants in the Microsoft Defender multitenant portal - Microsoft Defender XDR | Microsoft Learn
+# View and manage cases across multiple tenants in the Microsoft Defender multitenant portal - Microsoft Defender XDR
 
 Case management in the [**Microsoft Defender multitenant portal**](https://mto.security.microsoft.com) allows you to view and manage security operations (SecOps) cases from multiple tenants in a single view. Case management supports multiple case types, including incident cases and generic cases.
 

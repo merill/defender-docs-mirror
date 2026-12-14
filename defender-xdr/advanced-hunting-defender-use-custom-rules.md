@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use Microsoft Sentinel custom functions in advanced hunting in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use Microsoft Sentinel functions, saved queries, and custom rules in advanced hunting in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-defender-use-custom-rules
-author: poliveria
-ms.author: pauloliveria
+platformId: 8a8fdee8-4193-8cde-4bb9-17b897190f7d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Microsoft Sentinel functions, saved queries, and custom rules in advanced hunting in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -23,35 +25,24 @@ ms.custom:
 - msecd-doc-authoring-1014
 - cx-ti
 - cx-ah
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 61bc7fb5-9446-8353-0ae0-e25ea2216522
 document_version_independent_id: 61bc7fb5-9446-8353-0ae0-e25ea2216522
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-defender-use-custom-rules.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-defender-use-custom-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-defender-use-custom-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 8a8fdee8-4193-8cde-4bb9-17b897190f7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-defender-use-custom-rules.md
 ---
 
-# Use Microsoft Sentinel custom functions in advanced hunting in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Use Microsoft Sentinel custom functions in advanced hunting in Microsoft Defender - Microsoft Defender XDR
 
 This article explains how to use Microsoft Sentinel functions, saved queries, and custom rules in advanced hunting in the Microsoft Defender portal.
 

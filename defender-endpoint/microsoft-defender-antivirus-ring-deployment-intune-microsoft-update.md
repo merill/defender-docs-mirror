@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender Antivirus updates in rings - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to modify Microsoft Intune antivirus policies to deploy Microsoft Defender Antivirus updates in pilot and production rings.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-ring-deployment-intune-microsoft-update
-author: chrisda
-ms.author: chrisda
+platformId: ad4ef43a-0856-33dc-d586-3df14d3d11af
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to modify Microsoft Intune antivirus policies to deploy Microsoft Defender Antivirus updates in pilot and production rings.
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: high
@@ -23,35 +25,24 @@ ms.custom:
 - msecd-doc-authoring-1015
 ms.topic: how-to
 ms.subservice: ngp
-ms.date: 2026-09-09T00:00:00.0000000Z
+ms.date: 2026-09-09T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2bd308e0-55c5-d936-531c-195cb4f83590
 document_version_independent_id: 2bd308e0-55c5-d936-531c-195cb4f83590
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-antivirus-ring-deployment-intune-microsoft-update.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-antivirus-ring-deployment-intune-microsoft-update
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-antivirus-ring-deployment-intune-microsoft-update.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: ad4ef43a-0856-33dc-d586-3df14d3d11af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-antivirus-ring-deployment-intune-microsoft-update.md
 ---
 
-# Deploy Microsoft Defender Antivirus updates in rings - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy Microsoft Defender Antivirus updates in rings - Microsoft Defender for Endpoint
 
 Use deployment rings to validate Microsoft Defender Antivirus engine, platform, and security intelligence updates on pilot devices before broader production deployment. The procedures modify existing endpoint security **Antivirus** policies in Microsoft Intune for devices that get updates directly from Microsoft Update.
 

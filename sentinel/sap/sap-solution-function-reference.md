@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel solution for SAP applications - function reference | Microsoft Learn
+description: Learn about the functions available from the Microsoft Sentinel solution for SAP applications.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-solution-function-reference
-author: mberdugo
-ms.author: monaberdugo
+platformId: 905bf204-1493-8c3f-49c1-3588c1ff4b7b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn about the functions available from the Microsoft Sentinel solution for SAP applications.
 ms.topic: reference
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ai-usage: ai-assisted
 ms.collection: usx-security
-locale: en-us
 document_id: 950bcf0b-469c-a558-354b-9c495c3942fc
 document_version_independent_id: b0f01b7d-941c-b08f-5e9f-18e16a72ad77
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/sap-solution-function-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/sap-solution-function-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/sap-solution-function-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 905bf204-1493-8c3f-49c1-3588c1ff4b7b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/sap-solution-function-reference.md
 ---
 
-# Microsoft Sentinel solution for SAP applications - function reference | Microsoft Learn
+# Microsoft Sentinel solution for SAP applications - function reference
 
 This article describes a selection of functions that are available in your workspace after you install a Microsoft Sentinel solution for SAP applications. Discover more functions by browsing in Microsoft Sentinel and loading the function code.
 

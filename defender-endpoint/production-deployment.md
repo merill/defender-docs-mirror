@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Prepare to deploy Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to set up the deployment for Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/production-deployment
-author: paulinbar
-ms.author: painbar
+platformId: f2d80f5f-eee4-8912-f734-7af76dfa2f6e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to set up the deployment for Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -20,34 +23,24 @@ ms.collection:
 - tier1
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.subservice: onboard
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 68fc48f8-fa8b-1227-ed98-2cd8477b4cbc
 document_version_independent_id: 68fc48f8-fa8b-1227-ed98-2cd8477b4cbc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/production-deployment.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: production-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/production-deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: f2d80f5f-eee4-8912-f734-7af76dfa2f6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/production-deployment.md
 ---
 
-# Prepare to deploy Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Prepare to deploy Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 The first step when deploying Microsoft Defender for Endpoint is to set up your Defender for Endpoint environment.
 

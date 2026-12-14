@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel solutions for SAP overview | Microsoft Learn
+description: Learn how Microsoft Sentinel solutions address threats in SAP applications, SAP BTP, and partner integrations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/solution-overview
-author: mberdugo
-ms.author: monaberdugo
+platformId: 32f4a907-b278-0f5c-9354-23fa9b22a19e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn how Microsoft Sentinel solutions address threats in SAP applications, SAP BTP, and partner integrations.
 ms.topic: overview
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-08-13T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1c9d0078-d309-fe1a-08d2-37e31830b795
 document_version_independent_id: 63b922b0-48d3-93b9-d046-0cfd6fffbf8f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/solution-overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/solution-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/solution-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 32f4a907-b278-0f5c-9354-23fa9b22a19e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/solution-overview.md
 ---
 
-# Microsoft Sentinel solutions for SAP overview | Microsoft Learn
+# Microsoft Sentinel solutions for SAP overview
 
 SAP systems pose a unique security challenge, as they handle sensitive information, are a prime target for attackers, and traditionally provide little visibility for security operations teams.
 

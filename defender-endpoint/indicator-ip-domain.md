@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Create indicators for IPs and URLs/domains - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to create custom indicators in Microsoft Defender for Endpoint to allow, block, or warn on specific IP addresses, URLs, and domains using SmartScreen and network protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/indicator-ip-domain
-author: limwainstein
-ms.author: lwainstein
+platformId: 78f4b82b-8e10-16ed-9981-a7e2d637efb2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: ericlaw
-description: Learn how to create custom indicators in Microsoft Defender for Endpoint to allow, block, or warn on specific IP addresses, URLs, and domains using SmartScreen and network protection.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-- -asr
+- "-asr"
 ms.topic: how-to
-ms.subservice: 
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.subservice: ''
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 36adc2af-c157-8962-48ac-f82f5d53272e
 document_version_independent_id: 36adc2af-c157-8962-48ac-f82f5d53272e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/indicator-ip-domain.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: indicator-ip-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/indicator-ip-domain.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 78f4b82b-8e10-16ed-9981-a7e2d637efb2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/indicator-ip-domain.md
 ---
 
-# Create indicators for IPs and URLs/domains - Microsoft Defender for Endpoint | Microsoft Learn
+# Create indicators for IPs and URLs/domains - Microsoft Defender for Endpoint
 
 ## Overview
 

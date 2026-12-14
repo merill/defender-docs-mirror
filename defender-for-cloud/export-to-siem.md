@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Stream Alerts to Monitoring Solutions - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to stream your Microsoft Defender for Cloud security alerts to Microsoft Sentinel, SIEMs, SOAR, or ITSM solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/export-to-siem
+platformId: 30caf917-5c37-828b-cc5b-71f8c88876d9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to stream your Microsoft Defender for Cloud security alerts to Microsoft Sentinel, SIEMs, SOAR, or ITSM solutions.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 1a23bfde-bd0d-04ef-4a02-6b2e84298a88
 document_version_independent_id: 424cba51-48ff-8151-5037-320e7a03db1f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/export-to-siem.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/export-to-siem
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/export-to-siem.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 30caf917-5c37-828b-cc5b-71f8c88876d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/export-to-siem.md
 ---
 
-# Stream Alerts to Monitoring Solutions - Microsoft Defender for Cloud | Microsoft Learn
+# Stream Alerts to Monitoring Solutions - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud can stream security alerts into various Security Information and Event Management (SIEM), Security Orchestration Automated Response (SOAR), and IT Service Management (ITSM) solutions. Security alerts are generated when threats are detected on your resources. Defender for Cloud prioritizes and lists the alerts on the Alerts page, along with information needed to quickly investigate the problem. Detailed steps are provided to assist you to remediate the detected threat. All alerts data is retained for 90 days.
 

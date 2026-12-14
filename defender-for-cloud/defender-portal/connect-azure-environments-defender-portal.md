@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Connect Azure environments in the Defender portal - Microsoft Defender for Cloud | Microsoft Learn
+description: Connect Azure subscriptions and management groups to Microsoft Defender for Cloud in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/connect-azure-environments-defender-portal
+platformId: 85e9e219-7658-c2e7-6219-7f6e125faf85
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: kerencarmeli80
+ms.author: kerencarmeli
 ms.service: defender-for-cloud
-description: Connect Azure subscriptions and management groups to Microsoft Defender for Cloud in the Microsoft Defender portal.
 ms.topic: how-to
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d4e5c7b8-90a1-0371-765c-7a6d54084dc2
 document_version_independent_id: 7f064a24-1e44-bf83-f66e-f10ccd581415
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-portal/connect-azure-environments-defender-portal.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-portal/connect-azure-environments-defender-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-portal/connect-azure-environments-defender-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 85e9e219-7658-c2e7-6219-7f6e125faf85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-portal/connect-azure-environments-defender-portal.md
 ---
 
-# Connect Azure environments in the Defender portal - Microsoft Defender for Cloud | Microsoft Learn
+# Connect Azure environments in the Defender portal - Microsoft Defender for Cloud
 
 Important
 

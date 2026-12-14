@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Manage incident case tasks in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create and manage tasks for incident cases in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-incident-case-tasks
-author: guywi-ms
-ms.author: guywild
+platformId: d6f29a13-391e-8984-e123-49cbdb3a70b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yluxenburg
+ms.author: yluxenburg
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create and manage tasks for incident cases in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,29 +22,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0171450e-19f7-9def-642e-5dd64c241009
 document_version_independent_id: 0171450e-19f7-9def-642e-5dd64c241009
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/manage-incident-case-tasks.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-incident-case-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/manage-incident-case-tasks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d6f29a13-391e-8984-e123-49cbdb3a70b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/manage-incident-case-tasks.md
 ---
 
-# Manage incident case tasks in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Manage incident case tasks in the Microsoft Defender portal - Microsoft Defender XDR
 
 Use tasks in the Microsoft Defender portal to break incident response work into actionable items, assign ownership, track progress, and document outcomes.
 

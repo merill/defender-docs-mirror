@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Alerts for Defender for APIs - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists the security alerts for Defender for APIs visible in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-defender-for-apis
+platformId: 2eb2b226-c1b7-c345-b218-878be1ac1bd6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists the security alerts for Defender for APIs visible in Microsoft Defender for Cloud.
 ms.topic: reference
 ms.custom: linux-related-content
-ms.date: 2024-06-03T00:00:00.0000000Z
+ms.date: 2024-06-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5bb9a995-7178-f2bb-890a-f8a32158bee7
 document_version_independent_id: 2a7fd07d-b544-b06b-f4e6-ff5761291cf0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/alerts-defender-for-apis.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/alerts-defender-for-apis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/alerts-defender-for-apis.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 2eb2b226-c1b7-c345-b218-878be1ac1bd6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/alerts-defender-for-apis.md
 ---
 
-# Alerts for Defender for APIs - Microsoft Defender for Cloud | Microsoft Learn
+# Alerts for Defender for APIs - Microsoft Defender for Cloud
 
 This article lists the security alerts you might get for Defender for APIs from Microsoft Defender for Cloud and any Microsoft Defender plans you enabled. The alerts shown in your environment depend on the resources and services you're protecting, and your customized configuration.
 

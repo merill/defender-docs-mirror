@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Visit the Action center to see remediation actions - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the action center to view details and results following an automated investigation
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/auto-investigation-action-center
-author: chrisda
-ms.author: chrisda
+platformId: 82943d8b-b01e-5e0c-0f6e-eb160795058d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the action center to view details and results following an automated investigation
+ms.reviewer: ramarom, evaldm, isco, mabraitm, chriggs
 ms.service: defender-endpoint
 ms.subservice: edr
 ms.localizationpriority: medium
@@ -19,34 +22,24 @@ ms.collection:
 - mde-edr
 ms.custom: msecd-doc-authoring-1016 - admindeeplinkDEFENDER - sfi-image-nochange
 ms.topic: how-to
-ms.reviewer: ramarom, evaldm, isco, mabraitm, chriggs
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 14931acd-c32f-86e1-9287-3b383e3b8c78
 document_version_independent_id: 14931acd-c32f-86e1-9287-3b383e3b8c78
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/auto-investigation-action-center.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: auto-investigation-action-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/auto-investigation-action-center.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 82943d8b-b01e-5e0c-0f6e-eb160795058d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/auto-investigation-action-center.md
 ---
 
-# Visit the Action center to see remediation actions - Microsoft Defender for Endpoint | Microsoft Learn
+# Visit the Action center to see remediation actions - Microsoft Defender for Endpoint
 
 This article explains how to use the Action center in Microsoft Defender for Endpoint to review pending and completed remediation actions, approve actions when required, and understand action status.
 

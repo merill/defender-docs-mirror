@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Automated investigation and response in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Get an overview of automated investigation and response capabilities, also called self-healing, in Microsoft Defender XDR
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-autoir
-author: guywi-ms
-ms.author: guywild
+platformId: 90d2be49-1e16-d187-d125-4e9f5e912878
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of automated investigation and response capabilities, also called self-healing, in Microsoft Defender XDR
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.date: 2025-04-28T00:00:00.0000000Z
+ms.date: 2025-04-28T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 ms.topic: overview
 ms.custom: autoir
 ms.reviewer: evaldm, isco
-locale: en-us
 document_id: c8f56099-1b2a-824a-b259-a75abbf79ff8
 document_version_independent_id: c8f56099-1b2a-824a-b259-a75abbf79ff8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-autoir.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-autoir
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-autoir.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 90d2be49-1e16-d187-d125-4e9f5e912878
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-autoir.md
 ---
 
-# Automated investigation and response in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Automated investigation and response in Microsoft Defender XDR - Microsoft Defender XDR
 
 If your organization is using [Microsoft Defender XDR](microsoft-365-defender), your security operations team receives an alert within the Microsoft Defender portal whenever a malicious or suspicious activity or artifact is detected. Given the seemingly never-ending flow of threats that can come in, security teams often face the challenge of addressing the high volume of alerts. Fortunately, Microsoft Defender XDR includes automated investigation and response (AIR) capabilities that can help your security operations team address threats more efficiently and effectively.
 

@@ -1,52 +1,46 @@
 ---
-layout: FAQ
 title: Microsoft Defender for Business Frequently Asked Questions - Microsoft Defender for Business | Microsoft Learn
+description: Get answers to questions about Defender for Business, a cybersecurity solution for small and medium sized businesses.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-faq
-summary: >
-  <p>Use this article to get answers to questions you might have about Defender for Business.</p>
-author: chrisda
-ms.author: chrisda
+platformId: 30067397-a51b-3d5a-34d1-184dbcd30dbb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Use this article to get answers to questions you might have about Defender for Business.</p>
+schema: FAQ
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get answers to questions about Defender for Business, a cybersecurity solution for small and medium sized businesses.
 search.appverid: MET150
 audience: Admin
 ms.topic: faq
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2026-06-10T00:00:00.0000000Z
+ms.date: 2026-06-10T00:00:00Z
 ms.reviewer: efratka, nehabha
 f1.keywords: NOCSH
 ms.collection:
 - SMB
 - m365-security
 - tier1
-locale: en-us
 document_id: bff2aa2f-6800-4408-da7c-29803588fd3d
 document_version_independent_id: bff2aa2f-6800-4408-da7c-29803588fd3d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-faq.yml
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-platformId: 30067397-a51b-3d5a-34d1-184dbcd30dbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-faq.yml
 ---
 
-# Microsoft Defender for Business Frequently Asked Questions - Microsoft Defender for Business | Microsoft Learn
+# Microsoft Defender for Business Frequently Asked Questions - Microsoft Defender for Business
 
 Use this article to get answers to questions you might have about Defender for Business.
 

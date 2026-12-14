@@ -1,59 +1,49 @@
 ---
-layout: Conceptual
-title: Advanced Security Information Model (ASIM) workspace deployed parsers - Microsoft Sentinel | Microsoft Learn
+title: Advanced Security Information Model (ASIM) workspace deployed query time parsers - Microsoft Sentinel | Microsoft Learn
+description: This article explains how to manage and use workspace deployed Advanced Security Information Model (ASIM) parsers
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-about-workspace-parsers
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 84d759c6-9204-e861-6af0-47e6459aa2f6
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article explains how to manage and use workspace deployed Advanced Security Information Model (ASIM) parsers
 ms.topic: concept-article
-ms.date: 2026-10-07T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f21b0388-f96a-6e57-9aa1-a0e4db6d5a46
 document_version_independent_id: a87cb520-6d3a-c625-e806-4e1fa552c300
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-about-workspace-parsers.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-about-workspace-parsers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-about-workspace-parsers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-platformId: 84d759c6-9204-e861-6af0-47e6459aa2f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-about-workspace-parsers.md
 ---
 
-# Advanced Security Information Model (ASIM) workspace deployed parsers - Microsoft Sentinel | Microsoft Learn
+# Advanced Security Information Model (ASIM) workspace deployed query time parsers - Microsoft Sentinel
 
-Workspace deployed Advanced Security Information Model (ASIM) parsers are used to support developing and modifying ASIM parsers.
+Workspace deployed Advanced Security Information Model (ASIM) query-time parsers are used to support developing and modifying ASIM parsers.
 
 ## Deploy workspace parsers
 

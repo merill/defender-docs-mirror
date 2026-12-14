@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Data tables in the Microsoft Defender advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the tables in the advanced hunting schema to understand the data you can run threat hunting queries on.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables
-author: poliveria
-ms.author: pauloliveria
+platformId: dc25ecc3-7937-c18f-2325-c792835e763b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the tables in the advanced hunting schema to understand the data you can run threat hunting queries on.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,35 +23,24 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1030
 ms.topic: reference
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5ea94a55-ae13-98b1-1ded-bee037019f7a
 document_version_independent_id: 5ea94a55-ae13-98b1-1ded-bee037019f7a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-schema-tables.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-schema-tables
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-schema-tables.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: dc25ecc3-7937-c18f-2325-c792835e763b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-schema-tables.md
 ---
 
-# Data tables in the Microsoft Defender advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# Data tables in the Microsoft Defender advanced hunting schema - Microsoft Defender XDR
 
 Important
 

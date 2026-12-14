@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: RestApiPoller data connector reference for the Codeless Connector Framework - Microsoft Sentinel | Microsoft Learn
+description: This article provides reference JSON fields and properties to create the RestApiPoller data connector type and its data connection rules for the Codeless Connector Framework.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/data-connector-connection-rules-reference
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: cabedd09-3ea5-2fcd-4c46-7fb3dde732f9
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article provides reference JSON fields and properties to create the RestApiPoller data connector type and its data connection rules for the Codeless Connector Framework.
 services: sentinel
 ms.reviewer: krishsa
 ms.topic: reference
-ms.date: 2024-09-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-30T00:00:00Z
 document_id: 38863447-bd8e-e87d-56b5-8164d2227aaa
 document_version_independent_id: 12a933ac-fc5b-fe6c-86ee-b63ebfb9a2a5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/data-connector-connection-rules-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/data-connector-connection-rules-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/data-connector-connection-rules-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: cabedd09-3ea5-2fcd-4c46-7fb3dde732f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/data-connector-connection-rules-reference.md
 ---
 
-# RestApiPoller data connector reference for the Codeless Connector Framework - Microsoft Sentinel | Microsoft Learn
+# RestApiPoller data connector reference for the Codeless Connector Framework - Microsoft Sentinel
 
 You can create a `RestApiPoller` data connector with the Codeless Connector Framework (CCF) by using this article as a supplement to the [Microsoft Sentinel REST API for data connectors](/en-us/rest/api/securityinsights/data-connectors) docs.
 

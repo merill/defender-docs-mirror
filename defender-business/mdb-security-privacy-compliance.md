@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Security, Privacy, and Compliance - Microsoft Defender for Business | Microsoft Learn
+description: Microsoft Defender for Business uses defense in depth and security hardening to protect your devices. Explore our security, privacy, and compliance commitments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-security-privacy-compliance
-author: chrisda
-ms.author: chrisda
+platformId: 22daccbe-fbc9-47d3-f979-8bf62d26648e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender for Business uses defense in depth and security hardening to protect your devices. Explore our security, privacy, and compliance commitments.
 ms.topic: overview
 ms.service: defender-business
-ms.date: 2024-05-31T00:00:00.0000000Z
+ms.date: 2024-05-31T00:00:00Z
 ms.localizationpriority: medium
 ms.reviewer: nehabha
 ms.collection:
 - essentials-security
 - essentials-privacy
 - essentials-compliance
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: afde9cd9-6276-2efc-2cda-c879afa83e9b
 document_version_independent_id: afde9cd9-6276-2efc-2cda-c879afa83e9b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-security-privacy-compliance.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-security-privacy-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-security-privacy-compliance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-platformId: 22daccbe-fbc9-47d3-f979-8bf62d26648e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-security-privacy-compliance.md
 ---
 
-# Security, Privacy, and Compliance - Microsoft Defender for Business | Microsoft Learn
+# Security, Privacy, and Compliance - Microsoft Defender for Business
 
 At Microsoft, we're committed to security, privacy, and compliance in Defender for Business. Your administrators and security teams can use the information in this article to see the steps we take to keep your organization and data secure.
 

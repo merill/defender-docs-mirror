@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: What is Microsoft Defender for Business? - Microsoft Defender for Business | Microsoft Learn
+description: Learn about Microsoft Defender for Business, which is a cybersecurity solution for small and medium sized businesses.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-overview
-author: chrisda
-ms.author: chrisda
+platformId: a317732f-11ef-596f-f1b6-623350d5a056
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about Microsoft Defender for Business, which is a cybersecurity solution for small and medium sized businesses.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2025-08-27T00:00:00.0000000Z
+ms.date: 2025-08-27T00:00:00Z
 ms.reviewer: yaelbenari, efratka, nehabha
 ms.collection:
 - SMB
@@ -22,29 +24,22 @@ ms.collection:
 - tier1
 - essentials-overview
 ms.custom: intro-overview
-locale: en-us
 document_id: 75049d1c-b8fd-f3aa-8bc0-710905e9bd25
 document_version_independent_id: 75049d1c-b8fd-f3aa-8bc0-710905e9bd25
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-overview.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-platformId: a317732f-11ef-596f-f1b6-623350d5a056
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-overview.md
 ---
 
-# What is Microsoft Defender for Business? - Microsoft Defender for Business | Microsoft Learn
+# What is Microsoft Defender for Business? - Microsoft Defender for Business
 
 Microsoft Defender for Business is an endpoint security solution based on [Microsoft Defender for Endpoint](/en-us/defender-endpoint/microsoft-defender-endpoint). Defender for Business is designed for small and medium sized business up to 300 users, and offers protection from ransomware, malware, phishing, and other threats on devices.
 

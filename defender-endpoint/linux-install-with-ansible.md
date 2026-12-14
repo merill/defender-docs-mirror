@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender for Endpoint on Linux with Ansible - Microsoft Defender for Endpoint | Microsoft Learn
+description: Describes how to deploy Microsoft Defender for Endpoint on Linux using Ansible.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-install-with-ansible
-author: paulinbar
-ms.author: painbar
+platformId: 93c4bc42-f530-b823-34f8-c6afefad298b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: gopkr
-description: Describes how to deploy Microsoft Defender for Endpoint on Linux using Ansible.
 ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: install-set-up-deploy
-ms.subservice: linux
-ms.date: 2026-05-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-21T00:00:00Z
 document_id: 19388987-c231-23f9-dbe7-6fb56a5f196e
 document_version_independent_id: 19388987-c231-23f9-dbe7-6fb56a5f196e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-install-with-ansible.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-install-with-ansible
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-install-with-ansible.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 93c4bc42-f530-b823-34f8-c6afefad298b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-install-with-ansible.md
 ---
 
-# Deploy Microsoft Defender for Endpoint on Linux with Ansible - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy Microsoft Defender for Endpoint on Linux with Ansible - Microsoft Defender for Endpoint
 
 You can deploy [Defender for Endpoint on Linux](microsoft-defender-endpoint-linux) by using a variety of tools and methods. This article describes how to deploy Defender for Endpoint on Linux using Ansible. To use another method, refer to the Related content section.
 

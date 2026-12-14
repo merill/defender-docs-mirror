@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Create custom Microsoft Defender XDR reports using Microsoft Graph security API and Power BI - Microsoft Defender XDR | Microsoft Learn
+description: Build custom Microsoft Defender XDR reports in Power BI by using Microsoft Graph security API data. Learn how to import, filter, and parameterize security data to create a SOC efficiency dashboard.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-xdr-custom-reports
-author: poliveria
-ms.author: pauloliveria
+platformId: 4d14e999-765a-8058-9299-865de1b8ccad
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Build custom Microsoft Defender XDR reports in Power BI by using Microsoft Graph security API data. Learn how to import, filter, and parameterize security data to create a SOC efficiency dashboard.
 ms.service: defender-xdr
 ms.sitesec: library
 ms.pagetype: security
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - m365-security
 - tier2
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 1fde1f23-03da-b651-3a7d-965ef5c22a5a
 document_version_independent_id: 1fde1f23-03da-b651-3a7d-965ef5c22a5a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-xdr-custom-reports.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-xdr-custom-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-xdr-custom-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 4d14e999-765a-8058-9299-865de1b8ccad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-xdr-custom-reports.md
 ---
 
-# Create custom Microsoft Defender XDR reports using Microsoft Graph security API and Power BI - Microsoft Defender XDR | Microsoft Learn
+# Create custom Microsoft Defender XDR reports using Microsoft Graph security API and Power BI - Microsoft Defender XDR
 
 Empowering security professionals to visualize their data enables them to quickly recognize complex patterns, anomalies, and trends that might otherwise be lurking underneath the noise. With visualizations, SOC teams can rapidly identify threats, make informed decisions, and communicate insights effectively across the organization.
 

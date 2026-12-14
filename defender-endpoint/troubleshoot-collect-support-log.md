@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Collect support logs in Microsoft Defender for Endpoint using live response - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to collect logs using live response to troubleshoot Microsoft Defender for Endpoint issues
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-collect-support-log
-author: chrisda
-ms.author: chrisda
+platformId: 6410953e-80ba-f560-6b41-08a61bd92eef
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to collect logs using live response to troubleshoot Microsoft Defender for Endpoint issues
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-edr
 ms.topic: troubleshooting
-ms.subservice: edr
-ms.date: 2025-07-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-04T00:00:00Z
 document_id: 4a0799b4-8ed7-4320-6b91-21986c3d2c98
 document_version_independent_id: 4a0799b4-8ed7-4320-6b91-21986c3d2c98
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-collect-support-log.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-collect-support-log
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-collect-support-log.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6410953e-80ba-f560-6b41-08a61bd92eef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-collect-support-log.md
 ---
 
-# Collect support logs in Microsoft Defender for Endpoint using live response - Microsoft Defender for Endpoint | Microsoft Learn
+# Collect support logs in Microsoft Defender for Endpoint using live response - Microsoft Defender for Endpoint
 
 When contacting support, you might be asked to provide the output package of the Microsoft Defender for Endpoint Client Analyzer tool.
 

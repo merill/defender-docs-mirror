@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Defender EASM Overview | Microsoft Learn
+description: Learn how Microsoft Defender External Attack Surface Management (Defender EASM) continuously discovers and maps your digital attack surface to give you an external view of your online infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/overview
+platformId: 8151d83d-72f4-6e63-9a07-c88344ca2c01
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,44 +13,32 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Learn how Microsoft Defender External Attack Surface Management (Defender EASM) continuously discovers and maps your digital attack surface to give you an external view of your online infrastructure.
-ms.date: 2024-02-27T00:00:00.0000000Z
+ms.date: 2024-02-27T00:00:00Z
 ms.topic: overview
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 9eda5bfe-a694-12c2-8749-a23a5e752808
 document_version_independent_id: 141a3304-702a-265a-4abe-1e100f6ddc01
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/overview.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 8151d83d-72f4-6e63-9a07-c88344ca2c01
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/overview.md
 ---
 
-# Defender EASM Overview | Microsoft Learn
+# Defender EASM Overview
 
 Microsoft Defender External Attack Surface Management (Defender EASM) continuously discovers and maps your digital attack surface to give you an external view of your online infrastructure.
 

@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Defender Antivirus Security intelligence not getting updated - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to troubleshoot Microsoft Defender Antivirus Security intelligence not getting updated.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-security-intelligence-not-updated
-author: chrisda
-ms.author: chrisda
+platformId: eb91b58c-2066-ca80-7eea-be53db815a9a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to troubleshoot Microsoft Defender Antivirus Security intelligence not getting updated.
-ms.date: 2025-01-10T00:00:00.0000000Z
+ms.date: 2025-01-10T00:00:00Z
 ms.topic: troubleshooting
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
-ms.collection: 
+ms.collection: ''
 ms.custom:
 - partner-contribution
 - sfi-image-nochange
-ms.reviewer: 
-locale: en-us
+ms.reviewer: ''
 document_id: d7f3f9fb-fba6-eac6-6294-d0c1bbe8d303
 document_version_independent_id: d7f3f9fb-fba6-eac6-6294-d0c1bbe8d303
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-security-intelligence-not-updated.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-security-intelligence-not-updated
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-security-intelligence-not-updated.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: eb91b58c-2066-ca80-7eea-be53db815a9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-security-intelligence-not-updated.md
 ---
 
-# Troubleshoot Microsoft Defender Antivirus Security intelligence not getting updated - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot Microsoft Defender Antivirus Security intelligence not getting updated - Microsoft Defender for Endpoint
 
 ## Symptom
 

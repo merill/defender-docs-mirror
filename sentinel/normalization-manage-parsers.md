@@ -1,60 +1,54 @@
 ---
-layout: Conceptual
-title: Manage Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+title: Manage query time Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+description: This article explains how to manage Advanced Security Information Model (ASIM) parsers, add a customer parser, and replace a built-in parser.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-parsers
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 017f459e-4c86-4ac3-7125-a42b7e7ada5d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article explains how to manage Advanced Security Information Model (ASIM) parsers, add a customer parser, and replace a built-in parser.
 ms.topic: how-to
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 51c10057-a777-a549-4a46-b50bdc860256
 document_version_independent_id: fadaa816-bf27-4210-18d4-b87427a8d5f9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-manage-parsers.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-manage-parsers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-manage-parsers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 017f459e-4c86-4ac3-7125-a42b7e7ada5d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-manage-parsers.md
 ---
 
-# Manage Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+# Manage query time Advanced Security Information Model (ASIM) parsers
 
 Advanced Security Information Model (ASIM) users use *unifying parsers* instead of table names in their queries, to view data in a normalized format and get all the data relevant to the schema in a single query. Each unifying parser uses multiple source-specific parsers that handle each source's specific details.
 
 To understand how parsers fit within the ASIM architecture, refer to the [ASIM components section in the ASIM architecture diagram](normalization#asim-components).
+
+For more information on managing intest time normalization parsers, refer to [managing ingest time ASIM parsers](normalization-manage-ingest-time-parsers).
 
 You may need to manage the source-specific parsers used by each unifying parser to:
 
@@ -152,9 +146,10 @@ To pin a built-in, source-specific parser to a specific version and prevent auto
 2. Add an exception for the built-in parser. For example, when you want to entirely opt out from automatic updates, and therefore exclude a large number of built-in parsers, add:
 
 - A record with `Any` as the `SourceSpecificParser` field, to exclude all parsers for the `CallerContext`.
-- A record for `Any` in the CallerContext and the `SourceSpecificParser` fields to exclude all built-in parsers.
 
-For details on excluding built-in parsers using the watchlist, see the Use a modified version of a built-in parser section.
+    - A record for `Any` in the CallerContext and the `SourceSpecificParser` fields to exclude all built-in parsers.
+
+    For details on excluding built-in parsers using the watchlist, see the Use a modified version of a built-in parser section.
 
 ## Configure the sources relevant to a source-specific parser
 

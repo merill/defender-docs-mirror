@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Overview of Defender for Open-Source Relational Databases - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the benefits and features of Microsoft Defender for Open-Source Relational Databases such as PostgreSQL and MySQL.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-databases-introduction
+platformId: 87047ecf-1e73-c976-c79a-d6934abc160e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Learn about the benefits and features of Microsoft Defender for Open-Source Relational Databases such as PostgreSQL and MySQL.
-ms.date: 2026-08-10T00:00:00.0000000Z
+ms.date: 2026-08-10T00:00:00Z
 ms.topic: overview
 ms.custom:
 - sfi-image-nochange
 - msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3e5c0ce7-eafb-5125-ca15-5085387a1b04
 document_version_independent_id: 01db2ae2-d7aa-f58f-7ecb-1e59a6412f12
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-databases-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-databases-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-databases-introduction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 87047ecf-1e73-c976-c79a-d6934abc160e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-databases-introduction.md
 ---
 
-# Overview of Defender for Open-Source Relational Databases - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of Defender for Open-Source Relational Databases - Microsoft Defender for Cloud
 
 In Microsoft Defender for Cloud, the *Defender for Open-Source Relational Databases* plan within Defender for Databases detects anomalous activities that indicate unusual and potentially harmful attempts to access or exploit databases. With this plan, you can address potential threats to databases without the need to be a security expert or manage advanced security-monitoring systems.
 

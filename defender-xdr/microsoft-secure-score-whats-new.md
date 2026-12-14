@@ -1,18 +1,19 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Secure Score - Microsoft Defender XDR | Microsoft Learn
+description: Describes changes to Microsoft Secure Score in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-whats-new
-author: guywi-ms
-ms.author: guywild
+platformId: 99887cbe-4e7d-9ab1-9ca2-8ebc11052c2d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Describes changes to Microsoft Secure Score in the Microsoft Defender portal.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.service: defender-xdr
 audience: ITPro
 ms.collection:
@@ -22,31 +23,24 @@ ms.topic: whats-new
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2024-02-19T00:00:00.0000000Z
+ms.date: 2024-02-19T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 49f52c69-c804-3d26-4ed3-2bc742d52691
 document_version_independent_id: 49f52c69-c804-3d26-4ed3-2bc742d52691
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-secure-score-whats-new.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-secure-score-whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-secure-score-whats-new.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-platformId: 99887cbe-4e7d-9ab1-9ca2-8ebc11052c2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-secure-score-whats-new.md
 ---
 
-# What's new in Microsoft Secure Score - Microsoft Defender XDR | Microsoft Learn
+# What's new in Microsoft Secure Score - Microsoft Defender XDR
 
 To make Microsoft Secure Score a better representative of your security posture, we continue to add new features and improvement actions.
 

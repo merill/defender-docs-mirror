@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Overview of Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint | Microsoft Learn
+description: Get an overview of Defender for Endpoint Plan 1. Learn about the features and capabilities included in this endpoint protection subscription.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-plan-1
-author: paulinbar
-ms.author: painbar
+platformId: 1a0d6f87-e75d-7e6b-03bf-37df36a58038
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of Defender for Endpoint Plan 1. Learn about the features and capabilities included in this endpoint protection subscription.
-ms.topic: overview
+ms.reviewer: shlomiakirav
 ms.service: defender-endpoint
 ms.subservice: onboard
+ms.topic: overview
 ms.localizationpriority: medium
-ms.date: 2026-07-28T00:00:00.0000000Z
-ms.reviewer: shlomiakirav
+ms.date: 2026-07-28T00:00:00Z
 ms.collection:
 - m365-security
 - tier1
 ms.custom: intro-overview
-locale: en-us
 document_id: 039a8d99-1411-cd3a-91ec-677104d78b1f
 document_version_independent_id: 039a8d99-1411-cd3a-91ec-677104d78b1f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-plan-1.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-plan-1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-plan-1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 1a0d6f87-e75d-7e6b-03bf-37df36a58038
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-plan-1.md
 ---
 
-# Overview of Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint | Microsoft Learn
+# Overview of Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint is an enterprise endpoint security platform designed to help organizations to prevent, detect, investigate, and respond to advanced threats. Defender for Endpoint is now available in two plans:
 

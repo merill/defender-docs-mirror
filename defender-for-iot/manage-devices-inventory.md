@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Discover and manage devices in the device inventory for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Use the device inventory in Microsoft Defender for IoT to find OT devices, filter and explore inventory data, investigate device details, and manage device site associations in the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/manage-devices-inventory
-author: limwainstein
-ms.author: lwainstein
+platformId: 1b079808-6018-8fde-5a49-85c2a7767abc
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the device inventory in Microsoft Defender for IoT to find OT devices, filter and explore inventory data, investigate device details, and manage device site associations in the Defender portal.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: a2017b74-35e4-84ae-412a-8b2e8d6498c1
 document_version_independent_id: a2017b74-35e4-84ae-412a-8b2e8d6498c1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/manage-devices-inventory.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-devices-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/manage-devices-inventory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 1b079808-6018-8fde-5a49-85c2a7767abc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/manage-devices-inventory.md
 ---
 
-# Discover and manage devices in the device inventory for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Discover and manage devices in the device inventory for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 Microsoft Defender for IoT in the Microsoft Defender portal includes the device inventory, which helps you identify details about specific OT devices. Gathering details about your devices helps your teams proactively investigate vulnerabilities that can compromise your most critical assets. This article describes how to discover and manage your devices in the device inventory. You can filter data in the inventory, explore the inventory, investigate device details, and more. Before you start, review the prerequisites.
 

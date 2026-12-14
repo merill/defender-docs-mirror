@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Defender for Endpoint with Defender Antivirus in passive mode - Microsoft Defender for Endpoint | Microsoft Learn
+description: Understand how Defender Antivirus in passive mode works and when to use it.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-passive-mode
-author: chrisda
-ms.author: chrisda
+platformId: 0b544d83-6645-a3d5-13ab-794757322f40
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
-description: Understand how Defender Antivirus in passive mode works and when to use it.
 ms.service: defender-endpoint
 ms.localizationpriority: high
 ms.collection:
@@ -18,32 +20,23 @@ ms.collection:
 - tier1
 - mde-ngp
 ms.subservice: ngp
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: 28069ee4-0b3a-9939-99f0-69087fa97acb
 document_version_independent_id: 28069ee4-0b3a-9939-99f0-69087fa97acb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-passive-mode.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-passive-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-passive-mode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 0b544d83-6645-a3d5-13ab-794757322f40
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-passive-mode.md
 ---
 
-# Defender for Endpoint with Defender Antivirus in passive mode - Microsoft Defender for Endpoint | Microsoft Learn
+# Defender for Endpoint with Defender Antivirus in passive mode - Microsoft Defender for Endpoint
 
 Important
 

@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Review the results of Microsoft Defender Antivirus scans - Microsoft Defender for Endpoint | Microsoft Learn
+description: Review Microsoft Defender Antivirus scan results and detected threats using the Microsoft Defender portal, Intune, Configuration Manager, PowerShell, WMI, or the Windows Security app.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/review-scan-results-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: c74111b4-88e2-bf85-6609-b81551c3fce1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Review Microsoft Defender Antivirus scan results and detected threats using the Microsoft Defender portal, Intune, Configuration Manager, PowerShell, WMI, or the Windows Security app.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.reviewer: yongrhee
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.subservice: ngp
 ms.topic: how-to
 ms.collection:
@@ -22,33 +24,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: a9b67e3f-7bc9-f00f-6bd4-2fe8b9fc3966
 document_version_independent_id: a9b67e3f-7bc9-f00f-6bd4-2fe8b9fc3966
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/review-scan-results-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: review-scan-results-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/review-scan-results-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: c74111b4-88e2-bf85-6609-b81551c3fce1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/review-scan-results-microsoft-defender-antivirus.md
 ---
 
-# Review the results of Microsoft Defender Antivirus scans - Microsoft Defender for Endpoint | Microsoft Learn
+# Review the results of Microsoft Defender Antivirus scans - Microsoft Defender for Endpoint
 
 After a Microsoft Defender Antivirus scan completes, whether it's an [on-demand scan](run-scan-microsoft-defender-antivirus) or [scheduled antivirus scan](schedule-antivirus-scans), the results are recorded and you can view the results. This article explains how to review scan results, including detected threats and their details, using the Microsoft Defender portal, Microsoft Intune, Configuration Manager, PowerShell, or Windows Management Instrumentation (WMI).
 

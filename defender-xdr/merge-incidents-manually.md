@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Merge incidents manually in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to merge two or more incidents into a single incident in the Microsoft Defender portal, to help you investigate incidents more efficiently and effectively and resolve them more quickly and accurately.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/merge-incidents-manually
-author: guywi-ms
-ms.author: guywild
+platformId: 28c326ac-3a07-0ff3-ee57-a38d13cefbc2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to merge two or more incidents into a single incident in the Microsoft Defender portal, to help you investigate incidents more efficiently and effectively and resolve them more quickly and accurately.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,25 @@ ms.collection:
 - usx-security
 - sentinel-only
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 91de55aa-48ed-e995-97a0-7d02ad0e761b
 document_version_independent_id: 91de55aa-48ed-e995-97a0-7d02ad0e761b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/merge-incidents-manually.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: merge-incidents-manually
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/merge-incidents-manually.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 28c326ac-3a07-0ff3-ee57-a38d13cefbc2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/merge-incidents-manually.md
 ---
 
-# Merge incidents manually in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR | Microsoft Learn
+# Merge incidents manually in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR
 
 Note
 

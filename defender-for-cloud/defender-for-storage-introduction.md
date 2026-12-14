@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: What is Microsoft Defender for Storage - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the benefits, features, and security capabilities of Microsoft Defender for Storage to protect your data and workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction
+platformId: 1399ea82-efbd-7fd7-a933-94a51e1b643a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Learn about the benefits, features, and security capabilities of Microsoft Defender for Storage to protect your data and workloads.
-ms.date: 2026-06-28T00:00:00.0000000Z
+ms.date: 2026-06-28T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: 21373c0d-4cd2-21da-8613-51897c2cf9a7
 document_version_independent_id: bcebeef7-a99b-2c41-8c03-56890863b15f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-storage-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-storage-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-storage-introduction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 1399ea82-efbd-7fd7-a933-94a51e1b643a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-storage-introduction.md
 ---
 
-# What is Microsoft Defender for Storage - Microsoft Defender for Cloud | Microsoft Learn
+# What is Microsoft Defender for Storage - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud provides an Azure-native layer of security intelligence that identifies potential threats to your storage accounts with the Defender for Storage plan.
 

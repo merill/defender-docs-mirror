@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Notebook examples for querying the Microsoft Sentinel data lake - Microsoft Security | Microsoft Learn
+description: This article provides sample code snippets for querying the Microsoft Sentinel data lake using Jupyter notebooks, demonstrating how to access and analyze security data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/notebook-examples
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 1d746195-3271-978d-95ba-6340eac55333
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: This article provides sample code snippets for querying the Microsoft Sentinel data lake using Jupyter notebooks, demonstrating how to access and analyze security data.
 ms.reviewer: zeinam
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 9c054d84-92d1-7772-a1cd-97cfc9b81ea0
 document_version_independent_id: 84923346-af51-a4c4-21de-843319fc9b76
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/notebook-examples.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/notebook-examples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/notebook-examples.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-platformId: 1d746195-3271-978d-95ba-6340eac55333
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/notebook-examples.md
 ---
 
-# Notebook examples for querying the Microsoft Sentinel data lake - Microsoft Security | Microsoft Learn
+# Notebook examples for querying the Microsoft Sentinel data lake - Microsoft Security
 
 This article provides code snippets that show how to query the Microsoft Sentinel data lake using Jupyter notebooks. The examples cover data from tables such as Microsoft Entra ID sign-in logs, group details, and device network events. Each snippet is designed to run in a Jupyter notebook in Visual Studio Code with the Microsoft Sentinel extension.
 

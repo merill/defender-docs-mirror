@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Modify Defender for Servers plan settings in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to configure settings in the Defender for Servers plan in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-servers-coverage
+platformId: ffc7740c-4515-c003-7bd3-ff9919d1061f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Learn how to configure settings in the Defender for Servers plan in Microsoft Defender for Cloud.
 ms.topic: install-set-up-deploy
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
+ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: fc264d3c-93a0-957a-38ea-d3e95f26af98
 document_version_independent_id: d6bdf8e4-241f-87e0-2029-230bb92a4fe7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/configure-servers-coverage.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/configure-servers-coverage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/configure-servers-coverage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ffc7740c-4515-c003-7bd3-ff9919d1061f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/configure-servers-coverage.md
 ---
 
-# Modify Defender for Servers plan settings in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Modify Defender for Servers plan settings in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 After [deploying the Defender for Servers plan](tutorial-enable-servers-plan) in Microsoft Defender for Cloud, you can check which machines are protected by the plan, and configure plan settings as needed.
 
@@ -70,6 +64,6 @@ Some features are turned on by default when you enable Defender for Servers. You
     | **Feature** | **Details** | **Modify plan** |
     | --- | --- | --- |
     | **Vulnerability assessment** | When you enable Defender for Servers Plan 1 (P1) or Plan 2 (P2), [vulnerability scanning](auto-deploy-vulnerability-assessment) is enabled by default. | [Manually configure](deploy-vulnerability-assessment-defender-vulnerability-management) vulnerability scanning settings. |
-    | **Endpoint protection**. | When you enable Defender for Servers Plan 1 (P1) or 2 (P2), Defender for Endpoint is integrated by default. Protection features from Defender for Endpoint are available. Automatic provisioning of the Defender for Endpoint agent on connected machines is enabled. | [Turn endpoint protection on and off](enable-defender-for-endpoint) in a plan. |
+    | **Endpoint protection** | Defender for Servers Plan 1 (P1) and Plan 2 (P2) include Microsoft Defender for Endpoint (MDE) protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). The endpoint-protection setting controls MDE provisioning. Windows workstation operating systems aren't automatically onboarded through Defender for Servers; use the appropriate MDE workstation onboarding method and license. See [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems) and the [billing policy change](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy). | [Turn endpoint protection on and off](enable-defender-for-endpoint) in a plan. |
     | **Agentless scanning** | [Agentless scanning](concept-agentless-data-collection) provides a number of scanning capabilities. It's enabled by default when Defender for Servers Plan 2 (or the Defender Cloud Security Posture Management (CSPM) plan) is turned on. | [Turn agentless scanning on and off](enable-agentless-scanning-vms), and [exclude machines from agentless scanning](exclude-machines-agentless-scanning). |
     | **File integrity monitoring** | When you enable Defender for Servers Plan 2, you can turn on file integrity monitoring. It's not turned on by default | [Learn about](file-integrity-monitoring-compare-baselines) and [enable](file-integrity-monitoring-enable-defender-endpoint) file integrity monitoring |

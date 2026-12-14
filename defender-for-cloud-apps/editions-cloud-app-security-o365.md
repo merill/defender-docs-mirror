@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Differences between Defender for Cloud Apps and Office 365 Cloud App Security - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article describes the differences between Defender for Cloud Apps and Office 365 Cloud App Security.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/editions-cloud-app-security-o365
+platformId: 10f93176-d70d-ec6a-e289-357f7fcdb72d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article describes the differences between Defender for Cloud Apps and Office 365 Cloud App Security.
-ms.date: 2024-11-18T00:00:00.0000000Z
+ms.date: 2024-11-18T00:00:00Z
 ms.topic: overview
 ms.review: AmitMishaeli
-locale: en-us
 document_id: 4e790736-5d22-b657-1a20-63c16a09613b
 document_version_independent_id: 4e790736-5d22-b657-1a20-63c16a09613b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/editions-cloud-app-security-o365.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: editions-cloud-app-security-o365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/editions-cloud-app-security-o365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 10f93176-d70d-ec6a-e289-357f7fcdb72d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/editions-cloud-app-security-o365.md
 ---
 
-# Differences between Defender for Cloud Apps and Office 365 Cloud App Security - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Differences between Defender for Cloud Apps and Office 365 Cloud App Security - Microsoft Defender for Cloud Apps
 
 This article describes the differences between Defender for Cloud Apps and Office 365 Cloud App Security.
 

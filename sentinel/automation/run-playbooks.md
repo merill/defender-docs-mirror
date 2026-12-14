@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Automate and Run Microsoft Sentinel Playbooks | Microsoft Learn
+description: Learn how to run Microsoft Sentinel and Microsoft Defender playbooks, configure permissions, and review results for security investigations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/run-playbooks
+platformId: 5b1e0c92-618f-a617-919a-2dea7d0396cc
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: guyshmeltzer
 ms.author: guyshmeltzer
 breadcrumb_path: ../breadcrumb/toc.json
@@ -9,51 +13,37 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
-description: Learn how to run Microsoft Sentinel and Microsoft Defender playbooks, configure permissions, and review results for security investigations.
 ms.topic: how-to
-ms.date: 2026-11-01T00:00:00.0000000Z
+ms.date: 2026-11-01T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: a37eabcb-35e3-d257-8b1a-9ed19319b488
 document_version_independent_id: 3508a767-2ee2-16ba-e489-d2ccba7b64d6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/automation/run-playbooks.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/automation/run-playbooks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/automation/run-playbooks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-platformId: 5b1e0c92-618f-a617-919a-2dea7d0396cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/automation/run-playbooks.md
 ---
 
-# Automate and Run Microsoft Sentinel Playbooks | Microsoft Learn
+# Automate and Run Microsoft Sentinel Playbooks
 
 Use automation rules to run playbooks automatically when a case, incident, or alert matches the rule's trigger and conditions. You can also run playbooks manually on demand in response to cases, incidents, alerts, or entities, without an automation rule.
 

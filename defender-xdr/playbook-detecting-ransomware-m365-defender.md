@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Detecting human-operated ransomware attacks with Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: This article describes proactive detection of new or ongoing human-operated ransomware attacks with the Microsoft Defender portal
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/playbook-detecting-ransomware-m365-defender
-author: poliveria
-ms.author: pauloliveria
+platformId: 1be1b852-bec0-e268-6cb7-7cf7929c2a6e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: This article describes proactive detection of new or ongoing human-operated ransomware attacks with the Microsoft Defender portal
 search.appverid: MET150
 ms.reviewer: noriordan
 audience: ITPro
 ms.topic: article
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,33 +24,22 @@ ms.collection:
 - tier1
 ms.custom: cx-rw
 f1.keywords: NOCSH
-locale: en-us
 document_id: d3f8f894-2a29-5035-dd7c-5397b48f0a7b
 document_version_independent_id: d3f8f894-2a29-5035-dd7c-5397b48f0a7b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/playbook-detecting-ransomware-m365-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: playbook-detecting-ransomware-m365-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/playbook-detecting-ransomware-m365-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 1be1b852-bec0-e268-6cb7-7cf7929c2a6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/playbook-detecting-ransomware-m365-defender.md
 ---
 
-# Detecting human-operated ransomware attacks with Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Detecting human-operated ransomware attacks with Microsoft Defender - Microsoft Defender XDR
 
 Note
 

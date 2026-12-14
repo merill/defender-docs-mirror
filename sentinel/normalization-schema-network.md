@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: The Advanced Security Information Model (ASIM) Network Session normalization schema reference | Microsoft Learn
+description: This article displays the Microsoft Sentinel Network Session normalization schema.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-network
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 71163367-a2e8-36ec-1491-952b00467dd8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article displays the Microsoft Sentinel Network Session normalization schema.
 ms.topic: reference
-ms.date: 2026-09-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-16T00:00:00Z
 document_id: 6ef6b794-19a9-3df4-5ceb-67e032666185
 document_version_independent_id: 0a8b25e3-85d5-679d-2be5-42f8327a818f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-schema-network.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-schema-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-schema-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 71163367-a2e8-36ec-1491-952b00467dd8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-schema-network.md
 ---
 
-# The Advanced Security Information Model (ASIM) Network Session normalization schema reference | Microsoft Learn
+# The Advanced Security Information Model (ASIM) Network Session normalization schema reference
 
 The Microsoft Sentinel Network Session normalization schema represents an IP network activity, such as network connections and network sessions. Such events are reported, for example, by operating systems, routers, firewalls, and intrusion prevention systems.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Zero Trust with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Microsoft Defender XDR contributes to a strong Zero Trust strategy and architecture.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/zero-trust-with-microsoft-365-defender
-author: guywi-ms
-ms.author: guywild
+platformId: 1df4a4f0-d383-62cc-cdc7-1adf3639b31c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender XDR contributes to a strong Zero Trust strategy and architecture.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,36 +20,27 @@ ms.collection:
 - essentials-privacy
 - essentials-security
 - essentials-compliance
-ms.custom: 
+ms.custom: ''
 ms.topic: get-started
 adobe-target: true
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: ba8f3f64-9817-3b0a-c181-fbc31a1ef58e
 document_version_independent_id: ba8f3f64-9817-3b0a-c181-fbc31a1ef58e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/zero-trust-with-microsoft-365-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: zero-trust-with-microsoft-365-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/zero-trust-with-microsoft-365-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 1df4a4f0-d383-62cc-cdc7-1adf3639b31c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/zero-trust-with-microsoft-365-defender.md
 ---
 
-# Zero Trust with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Zero Trust with Microsoft Defender XDR - Microsoft Defender XDR
 
 **Applies to:**
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure delegated access with governance relationships for multitenant organizations - Microsoft Defender XDR | Microsoft Learn
+description: Configure governance relationships in the Microsoft Defender portal to delegate access across customer or organizational tenants for multitenant organizations and MSSPs.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/governance-relationships
+platformId: 1087a778-401e-27ff-376f-84f1ed565c37
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: Saggiehaim
 ms.author: saggiehaim
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure governance relationships in the Microsoft Defender portal to delegate access across customer or organizational tenants for multitenant organizations and MSSPs.
 ms.service: defender-xdr
 ms.topic: how-to
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 8f5bb649-0f11-bd89-9ba3-511c35b4d62e
 document_version_independent_id: 8f5bb649-0f11-bd89-9ba3-511c35b4d62e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/governance-relationships.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: governance-relationships
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/governance-relationships.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 1087a778-401e-27ff-376f-84f1ed565c37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/governance-relationships.md
 ---
 
-# Configure delegated access with governance relationships for multitenant organizations - Microsoft Defender XDR | Microsoft Learn
+# Configure delegated access with governance relationships for multitenant organizations - Microsoft Defender XDR
 
 This article explains how to configure governance relationships for multitenant organizations and managed security service providers (MSSPs) to manage delegated access to customer tenants through the Microsoft Defender portal.
 

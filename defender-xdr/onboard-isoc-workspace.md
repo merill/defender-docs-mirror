@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Create an ISOC workspace in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create an ISOC workspace in the Microsoft Defender portal for Integrated Security Operations Center (ISOC) capabilities that require a workspace.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/onboard-isoc-workspace
+platformId: 3c927217-7087-4c29-9f05-9e3aa5f2b7b7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: CelesteDG
 ms.author: CelesteD
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create an ISOC workspace in the Microsoft Defender portal for Integrated Security Operations Center (ISOC) capabilities that require a workspace.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -22,35 +24,24 @@ ms.collection:
 ms.topic: how-to
 ms.service: microsoft-sentinel
 ai-usage: ai-assisted
-ms.date: 2026-10-26T00:00:00.0000000Z
+ms.date: 2026-10-26T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: d4cd8f9f-a172-c40e-e447-98402fd7e6eb
 document_version_independent_id: d4cd8f9f-a172-c40e-e447-98402fd7e6eb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/onboard-isoc-workspace.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onboard-isoc-workspace
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/onboard-isoc-workspace.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 3c927217-7087-4c29-9f05-9e3aa5f2b7b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/onboard-isoc-workspace.md
 ---
 
-# Create an ISOC workspace in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Create an ISOC workspace in the Microsoft Defender portal - Microsoft Defender XDR
 
 Use this procedure to create an Integrated Security Operations Center (ISOC) workspace in the Microsoft Defender portal for capabilities that require a workspace.
 

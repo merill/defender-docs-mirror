@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get MachineAction object API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use the Get MachineAction API to retrieve a specific Machine Action by its ID in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-machineaction-object
-author: paulinbar
-ms.author: painbar
+platformId: 8850655f-e38d-fe47-8f50-0e79d6edb0d4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Get MachineAction API to retrieve a specific Machine Action by its ID in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-13T00:00:00Z
 document_id: e8117548-1ca5-7f62-6fa4-3917a6fe5da9
 document_version_independent_id: e8117548-1ca5-7f62-6fa4-3917a6fe5da9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-machineaction-object.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-machineaction-object
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-machineaction-object.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8850655f-e38d-fe47-8f50-0e79d6edb0d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-machineaction-object.md
 ---
 
-# Get MachineAction object API - Microsoft Defender for Endpoint | Microsoft Learn
+# Get MachineAction object API - Microsoft Defender for Endpoint
 
 ## API description
 

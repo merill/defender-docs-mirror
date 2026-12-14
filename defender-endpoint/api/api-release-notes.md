@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint API release notes - Microsoft Defender for Endpoint | Microsoft Learn
+description: Release notes for updates made to the Microsoft Defender for Endpoint set of APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/api-release-notes
-author: paulinbar
-ms.author: painbar
+platformId: 825d3dc8-b466-8230-6aa8-ed66ee7f32d1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Release notes for updates made to the Microsoft Defender for Endpoint set of APIs.
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
@@ -19,30 +21,23 @@ ms.collection:
 - must-keep
 ms.topic: reference
 ms.custom: api
-ms.date: 2025-03-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-21T00:00:00Z
 document_id: 640db06a-3369-1afd-2dea-dacc052919bb
 document_version_independent_id: 640db06a-3369-1afd-2dea-dacc052919bb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/api-release-notes.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/api-release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/api-release-notes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 825d3dc8-b466-8230-6aa8-ed66ee7f32d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/api-release-notes.md
 ---
 
-# Microsoft Defender for Endpoint API release notes - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint API release notes - Microsoft Defender for Endpoint
 
 The following information lists the updates made to the Microsoft Defender for Endpoint APIs and the dates they were made.
 

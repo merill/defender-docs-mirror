@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Run live response commands on a device - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to run a sequence of live response commands on a device.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/run-live-response
-author: paulinbar
-ms.author: painbar
+platformId: 3378c379-2d52-50f4-603a-0c202c89a74d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to run a sequence of live response commands on a device.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,34 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-12-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-31T00:00:00Z
 document_id: b4401b01-f376-47a7-5f09-e4adc66af0b7
 document_version_independent_id: b4401b01-f376-47a7-5f09-e4adc66af0b7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/run-live-response.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/run-live-response
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/run-live-response.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 3378c379-2d52-50f4-603a-0c202c89a74d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/run-live-response.md
 ---
 
-# Run live response commands on a device - Microsoft Defender for Endpoint | Microsoft Learn
+# Run live response commands on a device - Microsoft Defender for Endpoint
 
 Important
 

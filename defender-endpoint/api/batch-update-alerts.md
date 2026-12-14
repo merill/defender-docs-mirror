@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Batch Update alert entities API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to update Microsoft Defender for Endpoint alerts in a batch by using this API. You can update the status, determination, classification, and assignedTo properties.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/batch-update-alerts
-author: paulinbar
-ms.author: painbar
+platformId: 30e33b04-48cd-f360-d610-53947744d6c7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to update Microsoft Defender for Endpoint alerts in a batch by using this API. You can update the status, determination, classification, and assignedTo properties.
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
@@ -19,32 +21,23 @@ ms.collection:
 - must-keep
 ms.topic: reference
 ms.custom: api
-ms.date: 2025-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-11T00:00:00Z
 document_id: 77b9e805-0b65-2925-3f5f-65d2987b1197
 document_version_independent_id: 77b9e805-0b65-2925-3f5f-65d2987b1197
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/batch-update-alerts.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/batch-update-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/batch-update-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 30e33b04-48cd-f360-d610-53947744d6c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/batch-update-alerts.md
 ---
 
-# Batch Update alert entities API - Microsoft Defender for Endpoint | Microsoft Learn
+# Batch Update alert entities API - Microsoft Defender for Endpoint
 
 ## API description
 

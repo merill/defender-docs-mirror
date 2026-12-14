@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Resolve email false positives in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to resolve false positives in Microsoft Defender for Office 365 when legitimate emails are blocked, quarantined, or delivered to Junk Email.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/how-to-handle-false-positives-in-microsoft-defender-for-office-365
-author: chrisda
-ms.author: chrisda
+platformId: fbaffb89-5485-d562-f91b-9328f1d687e9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to resolve false positives in Microsoft Defender for Office 365 when legitimate emails are blocked, quarantined, or delivered to Junk Email.
 ms.service: defender-office-365
 ai-usage: ai-assisted
 ms.localizationpriority: medium
@@ -19,34 +21,23 @@ ms.collection:
 - tier3
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1016
-ms.date: 2026-08-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-03T00:00:00Z
 document_id: 7bf413e0-c19f-a093-d9a9-15352e972f01
 document_version_independent_id: 7bf413e0-c19f-a093-d9a9-15352e972f01
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/how-to-handle-false-positives-in-microsoft-defender-for-office-365.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/how-to-handle-false-positives-in-microsoft-defender-for-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/how-to-handle-false-positives-in-microsoft-defender-for-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: fbaffb89-5485-d562-f91b-9328f1d687e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/how-to-handle-false-positives-in-microsoft-defender-for-office-365.md
 ---
 
-# Resolve email false positives in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Resolve email false positives in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Microsoft Defender for Office 365 helps you identify and fix false positives — legitimate business emails that are mistakenly blocked as threats. Use this guide to understand *why* legitimate emails were blocked, resolve the issue, and prevent similar situations in the future.
 

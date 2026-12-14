@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Ingest Microsoft Defender for Cloud alerts into Microsoft Sentinel | Microsoft Learn
+description: Connect Microsoft Defender for Cloud alerts to Microsoft Sentinel using subscription-based or tenant-based connectors, and configure alert synchronization between the services.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-defender-for-cloud
-author: guywi-ms
-ms.author: guywild
+platformId: 585d5628-2e65-ab0a-a554-0cd118165099
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Connect Microsoft Defender for Cloud alerts to Microsoft Sentinel using subscription-based or tenant-based connectors, and configure alert synchronization between the services.
 ms.reviewer: idpelleg
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 0553cf81-6976-c1c2-9d21-5776f381c9ed
 document_version_independent_id: bbc33ec4-5fad-53cb-679b-e59d4a99a3dd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/connect-defender-for-cloud.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/connect-defender-for-cloud
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/connect-defender-for-cloud.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 585d5628-2e65-ab0a-a554-0cd118165099
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/connect-defender-for-cloud.md
 ---
 
-# Ingest Microsoft Defender for Cloud alerts into Microsoft Sentinel | Microsoft Learn
+# Ingest Microsoft Defender for Cloud alerts into Microsoft Sentinel
 
 [Microsoft Defender for Cloud](/en-us/azure/defender-for-cloud/)'s integrated cloud workload protections allow you to detect and quickly respond to threats across hybrid and multicloud workloads. The **Microsoft Defender for Cloud** connector allows you to ingest [security alerts from Defender for Cloud](/en-us/azure/defender-for-cloud/alerts-reference) into Microsoft Sentinel, so you can view, analyze, and respond to Defender alerts, and the incidents they generate, in a broader organizational threat context.
 

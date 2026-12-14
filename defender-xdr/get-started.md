@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Get started with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn what steps you need to take to get started with Microsoft Defender XDR
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/get-started
-author: guywi-ms
-ms.author: guywild
+platformId: 761933c5-5935-9db5-a765-a77d427826ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn what steps you need to take to get started with Microsoft Defender XDR
+ms.reviewer: ''
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,30 +24,23 @@ ms.collection:
 - essentials-get-started
 ms.custom: intro-get-started
 ms.topic: get-started
-ms.date: 2024-04-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-10T00:00:00Z
 document_id: 11382406-37c2-239a-e3b7-9c4860033069
 document_version_independent_id: 11382406-37c2-239a-e3b7-9c4860033069
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/get-started.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 761933c5-5935-9db5-a765-a77d427826ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/get-started.md
 ---
 
-# Get started with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Get started with Microsoft Defender XDR - Microsoft Defender XDR
 
 **Applies to:**
 

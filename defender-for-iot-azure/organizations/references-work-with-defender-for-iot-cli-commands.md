@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: CLI command users and access for OT monitoring - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the users supported for the Microsoft Defender for IoT CLI commands and how to access the CLI.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/references-work-with-defender-for-iot-cli-commands
-author: limwainstein
-ms.author: lwainstein
+platformId: 2aa15f51-b3e7-9fb2-b5cd-a545ab5abcea
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the users supported for the Microsoft Defender for IoT CLI commands and how to access the CLI.
-ms.date: 2023-12-19T00:00:00.0000000Z
+ms.date: 2023-12-19T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: dc3edb4e-8123-b4a3-34b6-6e1f072063cb
 document_version_independent_id: 4b7ab735-4cd4-eb6f-71e8-d626d49064a5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/references-work-with-defender-for-iot-cli-commands.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/references-work-with-defender-for-iot-cli-commands
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/references-work-with-defender-for-iot-cli-commands.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 2aa15f51-b3e7-9fb2-b5cd-a545ab5abcea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/references-work-with-defender-for-iot-cli-commands.md
 ---
 
-# CLI command users and access for OT monitoring - Microsoft Defender for IoT | Microsoft Learn
+# CLI command users and access for OT monitoring - Microsoft Defender for IoT
 
 This article provides an introduction to the Microsoft Defender for IoT command line interface (CLI). The CLI is a text-based user interface that allows you to access your OT sensors for advanced configuration, troubleshooting, and support.
 

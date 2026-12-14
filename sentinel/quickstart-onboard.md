@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Onboard to Microsoft Sentinel | Microsoft Learn
+description: In this quickstart, you enable Microsoft Sentinel, and set up data connectors to monitor and protect your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/quickstart-onboard
-author: guywi-ms
-ms.author: guywild
+platformId: 78a9c34b-0f03-7f32-5fc6-eb6946768ae3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: In this quickstart, you enable Microsoft Sentinel, and set up data connectors to monitor and protect your environment.
 ms.reviewer: soulisabag
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: references_regions, mode-other, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: bacad1e2-c50b-0d73-4055-9820778939c1
 document_version_independent_id: afbc5d98-2415-321c-72ae-8b23f0e0f5f2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/quickstart-onboard.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/quickstart-onboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/quickstart-onboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 78a9c34b-0f03-7f32-5fc6-eb6946768ae3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/quickstart-onboard.md
 ---
 
-# Onboard to Microsoft Sentinel | Microsoft Learn
+# Onboard to Microsoft Sentinel
 
 In this quickstart, you'll enable Microsoft Sentinel and install a solution from the content hub. Then, you'll set up a data connector to start ingesting data into Microsoft Sentinel. Before you begin, make sure you meet the prerequisites, including an active Azure subscription and the required permissions.
 

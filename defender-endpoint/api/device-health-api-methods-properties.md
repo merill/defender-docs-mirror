@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Antivirus export device antivirus health details API methods and properties - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to export a list of Microsoft Defender Antivirus device health details.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/device-health-api-methods-properties
-author: paulinbar
-ms.author: painbar
+platformId: 72a34953-a197-dee1-7c83-6564f46943fd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to export a list of Microsoft Defender Antivirus device health details.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2025-11-11T00:00:00.0000000Z
+ms.date: 2025-11-11T00:00:00Z
 ms.reviewr: mkaminska
 ms.collection:
 - m365-security
@@ -21,33 +23,22 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-locale: en-us
 document_id: e10ab58c-7e85-ae7b-5339-6aaa80ae2981
 document_version_independent_id: e10ab58c-7e85-ae7b-5339-6aaa80ae2981
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/device-health-api-methods-properties.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/device-health-api-methods-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/device-health-api-methods-properties.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: 72a34953-a197-dee1-7c83-6564f46943fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/device-health-api-methods-properties.md
 ---
 
-# Microsoft Defender Antivirus export device antivirus health details API methods and properties - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus export device antivirus health details API methods and properties - Microsoft Defender for Endpoint
 
 Important
 

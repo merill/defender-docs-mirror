@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: How to search the audit logs for actions performed by Defender Experts - Microsoft Defender XDR | Microsoft Learn
+description: As a tenant administrator, you can use Microsoft Purview to search the audit logs for the actions Microsoft Defender Experts did in your tenant to perform their investigations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-auditing
-author: poliveria
-ms.author: pauloliveria
+platformId: a27c1faa-e779-ae77-cdc5-310e41010045
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: As a tenant administrator, you can use Microsoft Purview to search the audit logs for the actions Microsoft Defender Experts did in your tenant to perform their investigations.
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,33 +24,24 @@ ms.custom:
 - msecd-doc-authoring-1014
 - cx-ti
 - cx-dex
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0e3bb43d-ca4b-ba13-2461-306fb4cbd6d1
 document_version_independent_id: 0e3bb43d-ca4b-ba13-2461-306fb4cbd6d1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mdr-auditing.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mdr-auditing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mdr-auditing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: a27c1faa-e779-ae77-cdc5-310e41010045
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mdr-auditing.md
 ---
 
-# How to search the audit logs for actions performed by Defender Experts - Microsoft Defender XDR | Microsoft Learn
+# How to search the audit logs for actions performed by Defender Experts - Microsoft Defender XDR
 
 **Applies to:**
 

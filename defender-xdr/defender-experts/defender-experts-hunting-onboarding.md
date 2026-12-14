@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Subscribe to Microsoft Defender Experts Hunting - Microsoft Defender XDR | Microsoft Learn
+description: If you're new to Microsoft Defender and Defender Experts Hunting, this is how you onboard, receive, and set up Defender Experts Notifications.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-onboarding
-author: poliveria
-ms.author: pauloliveria
+platformId: 404987ba-bde8-cf6b-5bbd-da9c08387f69
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: If you're new to Microsoft Defender and Defender Experts Hunting, this is how you onboard, receive, and set up Defender Experts Notifications.
+ms.reviewer: ''
 ms.service: defender-experts-for-hunting
 ms.localizationpriority: medium
 ms.collection:
@@ -24,30 +26,23 @@ ms.custom:
 - cx-ean
 - msecd-doc-authoring-1012
 ai-usage: ai-assisted
-ms.date: 2026-06-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-16T00:00:00Z
 document_id: aa46ba23-70e3-c38c-8ab0-54fc29201fd8
 document_version_independent_id: aa46ba23-70e3-c38c-8ab0-54fc29201fd8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-hunting-onboarding.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-hunting-onboarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-hunting-onboarding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 404987ba-bde8-cf6b-5bbd-da9c08387f69
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-hunting-onboarding.md
 ---
 
-# Subscribe to Microsoft Defender Experts Hunting - Microsoft Defender XDR | Microsoft Learn
+# Subscribe to Microsoft Defender Experts Hunting - Microsoft Defender XDR
 
 **Applies to:**
 

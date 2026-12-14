@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Advanced hunting query best practices in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to construct fast, efficient, and error-free threat hunting queries with advanced hunting in Microsoft Defender XDR. Optimize performance and avoid errors.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-best-practices
-author: poliveria
-ms.author: pauloliveria
+platformId: a5d8e410-72ea-eca9-519f-70071623729a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to construct fast, efficient, and error-free threat hunting queries with advanced hunting in Microsoft Defender XDR. Optimize performance and avoid errors.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,34 +23,23 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1012
 ms.topic: best-practice
-ms.date: 2026-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-18T00:00:00Z
 document_id: a4fe2d29-6161-8fef-b9b2-1fa1da8a1d99
 document_version_independent_id: a4fe2d29-6161-8fef-b9b2-1fa1da8a1d99
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-best-practices.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-best-practices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: a5d8e410-72ea-eca9-519f-70071623729a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-best-practices.md
 ---
 
-# Advanced hunting query best practices in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Advanced hunting query best practices in Microsoft Defender XDR - Microsoft Defender XDR
 
 Get results faster and avoid timeouts while running complex queries by optimizing your queries. For guidance on improving query performance:
 

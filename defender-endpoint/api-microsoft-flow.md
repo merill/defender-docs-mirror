@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Use the Microsoft Defender for Endpoint Power Automate connector to create event-triggered flows - Microsoft Defender for Endpoint | Microsoft Learn
+description: Create Power Automate flows with the Microsoft Defender for Endpoint connector to trigger automated security workflows when events or alerts occur in your tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api-microsoft-flow
-author: paulinbar
-ms.author: painbar
+platformId: 698dc812-bfa9-9717-da4d-704b8acc955b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Create Power Automate flows with the Microsoft Defender for Endpoint connector to trigger automated security workflows when events or alerts occur in your tenant.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
@@ -18,34 +20,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 7a920b29-0e75-8435-540a-e17c5113d138
 document_version_independent_id: 7a920b29-0e75-8435-540a-e17c5113d138
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api-microsoft-flow.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-microsoft-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api-microsoft-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 698dc812-bfa9-9717-da4d-704b8acc955b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api-microsoft-flow.md
 ---
 
-# Use the Microsoft Defender for Endpoint Power Automate connector to create event-triggered flows - Microsoft Defender for Endpoint | Microsoft Learn
+# Use the Microsoft Defender for Endpoint Power Automate connector to create event-triggered flows - Microsoft Defender for Endpoint
 
 Automating security procedures is a standard requirement for every modern Security Operations Center (SOC). For SOC teams to operate in the most efficient way, automation is a must. Use Microsoft Power Automate to help you create automated workflows and build an end-to-end procedure automation within a few minutes. Microsoft Power Automate supports different connectors that were built exactly for automating security workflows.
 

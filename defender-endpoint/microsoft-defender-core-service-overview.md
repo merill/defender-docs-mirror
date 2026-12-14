@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Core service overview - Microsoft Defender for Endpoint | Microsoft Learn
+description: Get an overview of Microsoft Defender Core service.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-core-service-overview
-author: paulinbar
-ms.author: painbar
+platformId: 0432a9d5-7a1e-8039-e684-d14c1e31d016
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of Microsoft Defender Core service.
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.topic: overview
-ms.date: 2026-01-08T00:00:00.0000000Z
+ms.date: 2026-01-08T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-locale: en-us
 document_id: fc67a03a-4af2-196f-c948-48d3c8ba8056
 document_version_independent_id: fc67a03a-4af2-196f-c948-48d3c8ba8056
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-core-service-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-core-service-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-core-service-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0432a9d5-7a1e-8039-e684-d14c1e31d016
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-core-service-overview.md
 ---
 
-# Microsoft Defender Core service overview - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Core service overview - Microsoft Defender for Endpoint
 
 To enhance your endpoint security experience, Microsoft is releasing the Microsoft Defender Core service to help with stability and performance of Microsoft Defender Antivirus. Microsoft Defender Core service is included in Microsoft Defender Antivirus, so it's available wherever Microsoft Defender Antivirus is included. For example:
 

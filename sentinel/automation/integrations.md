@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Automation integrations in Microsoft Sentinel | Microsoft Learn
+description: Learn how out-of-the-box automation integrations help you connect Microsoft Sentinel to first-party and third-party services for automated security response.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/integrations
-author: mberdugo
-ms.author: monaberdugo
+platformId: dab28831-cf70-abe9-9b7c-e94b80eacdf8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
-description: Learn how out-of-the-box automation integrations help you connect Microsoft Sentinel to first-party and third-party services for automated security response.
 ms.topic: concept-article
-ms.date: 2026-05-19T00:00:00.0000000Z
+ms.date: 2026-05-19T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
-locale: en-us
 document_id: 649be8ed-7e6d-a454-3517-3f91f671f635
 document_version_independent_id: 807e52e0-982b-5d04-2ca7-22abc4fab3d7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/automation/integrations.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/automation/integrations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/automation/integrations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: dab28831-cf70-abe9-9b7c-e94b80eacdf8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/automation/integrations.md
 ---
 
-# Automation integrations in Microsoft Sentinel | Microsoft Learn
+# Automation integrations in Microsoft Sentinel
 
 Automation integrations introduce a centralized catalog of prebuilt integrations for Microsoft and third-party apps, so you can select a provider, configure it with simple authentication, and use it in your playbooks without custom setup.
 

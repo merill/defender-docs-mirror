@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Export non product code software inventory assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+description: Returns a table with an entry for every unique combination of DeviceId, SoftwareVendor, SoftwareName, SoftwareVersion for software that doesn't have a Common Platform Enumeration (CPE)
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-non-cpe-software-inventory
-author: paulinbar
-ms.author: painbar
+platformId: f791ab68-fc48-4a4c-bde6-249f8c59249c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Returns a table with an entry for every unique combination of DeviceId, SoftwareVendor, SoftwareName, SoftwareVersion for software that doesn't have a Common Platform Enumeration (CPE)
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-04T00:00:00Z
 document_id: 8e445bcb-8515-ef45-5dcc-df33220c7eb6
 document_version_independent_id: 8e445bcb-8515-ef45-5dcc-df33220c7eb6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-assessment-non-cpe-software-inventory.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-assessment-non-cpe-software-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-assessment-non-cpe-software-inventory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: f791ab68-fc48-4a4c-bde6-249f8c59249c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-assessment-non-cpe-software-inventory.md
 ---
 
-# Export non product code software inventory assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+# Export non product code software inventory assessment per device - Microsoft Defender for Endpoint
 
 This API returns all the data for installed software that doesn't have a [Common Platform Enumeration(CPE)](https://nvd.nist.gov/products/cpe), on a per-device basis. The information returned by this API, along with the information returned by the [Export software inventory assessment](get-assessment-non-cpe-software-inventory) API, for software that does have a CPE gives you full visibility into the software installed across your organization and the devices it's installed on.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Enhanced workload protection features in Defender for Servers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the enhanced capabilities available in Defender for Servers, for VMs that are located in Amazon Web Service and Google Cloud Platform, and on-premises.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-twelve
+platformId: dc9ef426-0392-191c-ad5e-2ac479f36292
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the enhanced capabilities available in Defender for Servers, for VMs that are located in Amazon Web Service and Google Cloud Platform, and on-premises.
 ms.topic: reference
-ms.date: 2025-10-05T00:00:00.0000000Z
+ms.date: 2025-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c3e40ea7-5151-080f-5ee9-0efe56272b52
 document_version_independent_id: ae11b235-496b-fa17-0261-c06bc1e3e127
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-twelve.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-twelve
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-twelve.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: dc9ef426-0392-191c-ad5e-2ac479f36292
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-twelve.md
 ---
 
-# Enhanced workload protection features in Defender for Servers - Microsoft Defender for Cloud | Microsoft Learn
+# Enhanced workload protection features in Defender for Servers - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the Field, Netta Norman joins Yuri Diogenes to discuss the enhanced capabilities of Defender for Servers. They explore how it protects VMs in Amazon Web Service (AWS), Google Cloud Platform (GCP), and on-premises environments.
 

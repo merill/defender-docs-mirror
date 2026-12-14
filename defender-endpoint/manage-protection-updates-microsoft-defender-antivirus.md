@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Manage how and where Microsoft Defender Antivirus receives updates - Microsoft Defender for Endpoint | Microsoft Learn
+description: Manage the fallback order for how Microsoft Defender Antivirus receives protection updates.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-protection-updates-microsoft-defender-antivirus
+platformId: 4540fa77-61b1-a02b-8a82-2e5afc909c54
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Manage the fallback order for how Microsoft Defender Antivirus receives protection updates.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
-ms.reviewer: 
+ms.reviewer: ''
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.subservice: ngp
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2026-08-12T00:00:00.0000000Z
+ms.date: 2026-08-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4c18cf00-6a5c-fa5d-c060-cabb056c6279
 document_version_independent_id: 4c18cf00-6a5c-fa5d-c060-cabb056c6279
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/manage-protection-updates-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-protection-updates-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/manage-protection-updates-microsoft-defender-antivirus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 4540fa77-61b1-a02b-8a82-2e5afc909c54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/manage-protection-updates-microsoft-defender-antivirus.md
 ---
 
-# Manage how and where Microsoft Defender Antivirus receives updates - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage how and where Microsoft Defender Antivirus receives updates - Microsoft Defender for Endpoint
 
 Keeping your antivirus protection up to date is critical. There are two components to managing protection updates for Microsoft Defender Antivirus:
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Upload files to the live response library - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to upload a file to the live response library.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/upload-library
-author: paulinbar
-ms.author: painbar
+platformId: 4c5cb046-66c9-bc17-8342-eddedfd66b25
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to upload a file to the live response library.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-12-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-11T00:00:00Z
 document_id: 4b8defd1-208a-bb84-f5af-71a1c2218326
 document_version_independent_id: 4b8defd1-208a-bb84-f5af-71a1c2218326
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/upload-library.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/upload-library
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/upload-library.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4c5cb046-66c9-bc17-8342-eddedfd66b25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/upload-library.md
 ---
 
-# Upload files to the live response library - Microsoft Defender for Endpoint | Microsoft Learn
+# Upload files to the live response library - Microsoft Defender for Endpoint
 
 Important
 

@@ -1,50 +1,42 @@
 ---
-layout: Conceptual
 title: Troubleshooting mail sent to Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: This article provides troubleshooting information for issues with sending email to inboxes in Microsoft 365 & best practices for bulk mailing to Microsoft 365 customers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/external-senders-mail-flow-troubleshooting
-author: chrisda
-ms.author: chrisda
+platformId: 03727a14-1c17-a0ed-13b9-972c8a002e16
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: troubleshooting
 ms.localizationpriority: medium
 ms.assetid: f4caa4e1-e414-4b21-8822-31c08064c059
 ms.collection:
 - m365-security
 - tier3
-ms.custom:
-- seo-marvel-apr2020
-description: This article provides troubleshooting information for issues with sending email to inboxes in Microsoft 365 & best practices for bulk mailing to Microsoft 365 customers.
+ms.custom: seo-marvel-apr2020
 ms.service: defender-office-365
-ms.date: 2023-06-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-06-15T00:00:00Z
 document_id: 2f53d52d-7614-1a53-35b9-48ae2c4ae639
 document_version_independent_id: 2f53d52d-7614-1a53-35b9-48ae2c4ae639
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/external-senders-mail-flow-troubleshooting.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-senders-mail-flow-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/external-senders-mail-flow-troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 03727a14-1c17-a0ed-13b9-972c8a002e16
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/external-senders-mail-flow-troubleshooting.md
 ---
 
-# Troubleshooting mail sent to Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Troubleshooting mail sent to Microsoft 365 - Microsoft Defender for Office 365
 
 Tip
 

@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: 'Microsoft Sentinel Migration: Update SOC and Analyst Processes | Microsoft Learn'
+description: Learn how to update your SOC and analyst processes as part of your migration to Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/migration-security-operations-center-processes
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 27937398-905f-e85c-1eb3-9cfba8a5e80b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to update your SOC and analyst processes as part of your migration to Microsoft Sentinel.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 4cfbfa49-6b39-1a71-82f7-5284b24c0b08
 document_version_independent_id: ac7383b9-d873-d4c2-95b8-bb47af5acfd6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/migration-security-operations-center-processes.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/migration-security-operations-center-processes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/migration-security-operations-center-processes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 27937398-905f-e85c-1eb3-9cfba8a5e80b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/migration-security-operations-center-processes.md
 ---
 
-# Microsoft Sentinel Migration: Update SOC and Analyst Processes | Microsoft Learn
+# Microsoft Sentinel Migration: Update SOC and Analyst Processes
 
 A security operations center (SOC) is a centralized function within an organization that integrates people, processes, and technology. A SOC implements the organization's overall cybersecurity framework. The SOC collaborates the organizational efforts to monitor, alert, prevent, detect, analyze, and respond to cybersecurity incidents. SOC teams, led by a SOC manager, may include incident responders, SOC analysts at levels 1, 2, and 3, threat hunters, and incident response managers.
 

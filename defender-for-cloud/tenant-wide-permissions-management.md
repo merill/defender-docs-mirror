@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Grant and Request Tenant-wide Permissions - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Global Administrators can grant or request the Azure permissions needed to view organization-wide information in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/tenant-wide-permissions-management
+platformId: c29170d0-720c-f0d1-8f76-8ccca43b15b2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how Global Administrators can grant or request the Azure permissions needed to view organization-wide information in Microsoft Defender for Cloud.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-ga-nochange, sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0a185ed0-5585-3b3d-1eed-b0b3a05a3065
 document_version_independent_id: c1fbdf6a-fe33-69ca-0fea-4a4b04c301a8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/tenant-wide-permissions-management.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/tenant-wide-permissions-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/tenant-wide-permissions-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: c29170d0-720c-f0d1-8f76-8ccca43b15b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/tenant-wide-permissions-management.md
 ---
 
-# Grant and Request Tenant-wide Permissions - Microsoft Defender for Cloud | Microsoft Learn
+# Grant and Request Tenant-wide Permissions - Microsoft Defender for Cloud
 
 A user with the Microsoft Entra role of **Global Administrator** might have tenant-wide responsibilities, but lack the Azure permissions to view that organization-wide information in Microsoft Defender for Cloud. Permission elevation is required because Microsoft Entra role assignments don't grant access to Azure resources.
 

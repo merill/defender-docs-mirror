@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: CI/CD in pipeline-scanning with Defender for Cloud CLI - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to integrate Microsoft Defender for Cloud CLI into your CI/CD workflows for automated security scanning and standards-based SARIF output.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/ci-cd-pipeline-scanning-with-defender-cli
+platformId: 1e3a0c72-be5c-8a56-ad70-3428b8b00f83
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to integrate Microsoft Defender for Cloud CLI into your CI/CD workflows for automated security scanning and standards-based SARIF output.
-ms.date: 2025-11-06T00:00:00.0000000Z
+ms.date: 2025-11-06T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7a669134-3dfe-9119-9bb1-bcb8b1136f55
 document_version_independent_id: 69f6bed3-78b4-da66-4c69-51e799f71fcb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/ci-cd-pipeline-scanning-with-defender-cli.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/ci-cd-pipeline-scanning-with-defender-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/ci-cd-pipeline-scanning-with-defender-cli.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 1e3a0c72-be5c-8a56-ad70-3428b8b00f83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/ci-cd-pipeline-scanning-with-defender-cli.md
 ---
 
-# CI/CD in pipeline-scanning with Defender for Cloud CLI - Microsoft Defender for Cloud | Microsoft Learn
+# CI/CD in pipeline-scanning with Defender for Cloud CLI - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud Command‑Line Interface (Defender for Cloud CLI) lets you embed security scanning directly in your continuous integration and continuous deployment (CI/CD) workflows. The CLI orchestrates security scanners and can run locally for developers.
 

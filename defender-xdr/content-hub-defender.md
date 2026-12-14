@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use Content hub with ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use Content hub with ISOC in Microsoft Defender to discover, install, and manage supported workspace-level and tenant-level security content.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/content-hub-defender
-author: mberdugo
-ms.author: monaberdugo
+platformId: 8f0ab109-61d6-f5a5-918e-5d417041de60
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Content hub with ISOC in Microsoft Defender to discover, install, and manage supported workspace-level and tenant-level security content.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -21,31 +23,24 @@ ms.collection:
 ms.topic: how-to
 ms.service: microsoft-sentinel
 ai-usage: ai-assisted
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: b928f9f2-8671-fbd9-9014-17102a75a1dd
 document_version_independent_id: b928f9f2-8671-fbd9-9014-17102a75a1dd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/content-hub-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: content-hub-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/content-hub-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 8f0ab109-61d6-f5a5-918e-5d417041de60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/content-hub-defender.md
 ---
 
-# Use Content hub with ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Use Content hub with ISOC in Microsoft Defender - Microsoft Defender XDR
 
 Use Content hub with Integrated Security Operations Center (ISOC) in Microsoft Defender to discover, install, and manage supported security content for workspaces and Microsoft Defender.
 

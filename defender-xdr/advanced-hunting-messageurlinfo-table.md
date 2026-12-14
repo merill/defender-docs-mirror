@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: MessageUrlInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the MessageUrlInfo table in the advanced hunting schema which contains information about URLs sent through Microsoft Teams messages in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-messageurlinfo-table
-author: poliveria
-ms.author: pauloliveria
+platformId: aa3913ff-3c25-ca09-02e6-7b375dd80b82
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the MessageUrlInfo table in the advanced hunting schema which contains information about URLs sent through Microsoft Teams messages in your organization.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-08-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-13T00:00:00Z
 document_id: 6daea1b8-2251-07e9-8d4f-9e599fbe6635
 document_version_independent_id: 6daea1b8-2251-07e9-8d4f-9e599fbe6635
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-messageurlinfo-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-messageurlinfo-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-messageurlinfo-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: aa3913ff-3c25-ca09-02e6-7b375dd80b82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-messageurlinfo-table.md
 ---
 
-# MessageUrlInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# MessageUrlInfo table in the advanced hunting schema - Microsoft Defender XDR
 
 Important
 

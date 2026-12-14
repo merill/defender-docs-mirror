@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint - Mobile Threat Defense - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how the Microsoft Defender for Endpoint mobile threat defense solution protects Android and iOS devices against web, network, and app-based threats.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mtd
-author: limwainstein
-ms.author: lwainstein
+platformId: 16a2e269-b942-a63c-a60e-1d421357752f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: tdoucette, sunasing, denishdonga
-description: Learn how the Microsoft Defender for Endpoint mobile threat defense solution protects Android and iOS devices against web, network, and app-based threats.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 ms.topic: article
-locale: en-us
 document_id: 6f5c2d52-653a-c099-2c6d-c41ea8820a16
 document_version_independent_id: 6f5c2d52-653a-c099-2c6d-c41ea8820a16
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mtd.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mtd
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mtd.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 16a2e269-b942-a63c-a60e-1d421357752f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mtd.md
 ---
 
-# Microsoft Defender for Endpoint - Mobile Threat Defense - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint - Mobile Threat Defense - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint on Android and iOS is our **mobile threat defense (MTD)** solution. Companies are often proactive in protecting computers from vulnerabilities and attacks, but mobile devices often go unmonitored and unprotected. Although mobile platforms have some built-in protection (for example, app isolation and vetted consumer app stores), these platforms remain vulnerable to web-based or other sophisticated attacks. As more people use devices to access sensitive work information, it's imperative that companies deploy an MTD solution to protect devices and resources.
 

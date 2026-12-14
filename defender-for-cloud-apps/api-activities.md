@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Activities API - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article provides information about using the Activities API.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/api-activities
+platformId: e4e09f00-2de1-97ba-8da3-83b537475cff
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article provides information about using the Activities API.
-ms.date: 2023-01-29T00:00:00.0000000Z
+ms.date: 2023-01-29T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: de775bf0-6c3a-5ac7-18a4-e2d7ccffe1c5
 document_version_independent_id: de775bf0-6c3a-5ac7-18a4-e2d7ccffe1c5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/api-activities.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-activities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/api-activities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: e4e09f00-2de1-97ba-8da3-83b537475cff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/api-activities.md
 ---
 
-# Activities API - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Activities API - Microsoft Defender for Cloud Apps
 
 The Activity API gives you visibility into all actions performed in your cloud apps. The data from this API can supply information regarding who logs in to which app and when, which files are being downloaded from suspicious locations, and so on.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get relevant info about an entity with go hunt - Microsoft Defender XDR | Microsoft Learn
+description: Use the go hunt action in Microsoft Defender XDR to automatically run advanced hunting queries for selected events and entities during investigations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-go-hunt
-author: poliveria
-ms.author: pauloliveria
+platformId: c0501ab6-dc33-0285-3598-a0bf0d6bfafb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the go hunt action in Microsoft Defender XDR to automatically run advanced hunting queries for selected events and entities during investigations.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,31 +23,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 60a04e77-59ce-9643-ca0d-d3082079513a
 document_version_independent_id: 60a04e77-59ce-9643-ca0d-d3082079513a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-go-hunt.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-go-hunt
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-go-hunt.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: c0501ab6-dc33-0285-3598-a0bf0d6bfafb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-go-hunt.md
 ---
 
-# Get relevant info about an entity with go hunt - Microsoft Defender XDR | Microsoft Learn
+# Get relevant info about an entity with go hunt - Microsoft Defender XDR
 
 With the *go hunt* action, you can quickly investigate events and various entity types using powerful query-based [advanced hunting](advanced-hunting-overview) capabilities. The *go hunt* action automatically runs an advanced hunting query to find relevant information about the selected event or entity.
 

@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Privacy information - Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Describes privacy information for Microsoft Defender for Endpoint on iOS
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ios-privacy
-author: paulinbar
-ms.author: painbar
+platformId: 8f1be643-d37c-dd85-45df-df2ad64cca0d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Describes privacy information for Microsoft Defender for Endpoint on iOS
+ms.reviewer: ''
 ms.service: defender-endpoint
+ms.subservice: ios
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-ios
 ms.topic: install-set-up-deploy
-ms.subservice: ios
-ms.date: 2024-07-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-15T00:00:00Z
 document_id: b0beb43a-aaea-dcbe-98d7-29f4d0b7d9e3
 document_version_independent_id: b0beb43a-aaea-dcbe-98d7-29f4d0b7d9e3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/ios-privacy.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ios-privacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/ios-privacy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8f1be643-d37c-dd85-45df-df2ad64cca0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/ios-privacy.md
 ---
 
-# Privacy information - Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Privacy information - Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint
 
 Note
 

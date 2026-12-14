@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: View and Manage Incidents in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn how to monitor and manage incidents and alerts, and understand alert severity levels in Microsoft Defender for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-view-manage-incidents
-author: chrisda
-ms.author: chrisda
+platformId: 63f11864-038b-fbc0-535b-9bf734a029fa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to monitor and manage incidents and alerts, and understand alert severity levels in Microsoft Defender for Business.
 ms.topic: how-to
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
@@ -22,33 +24,22 @@ ms.collection:
 - tier1
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 933d9c03-cac6-d857-df0a-647c2192e119
 document_version_independent_id: 933d9c03-cac6-d857-df0a-647c2192e119
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-view-manage-incidents.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-view-manage-incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-view-manage-incidents.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 63f11864-038b-fbc0-535b-9bf734a029fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-view-manage-incidents.md
 ---
 
-# View and Manage Incidents in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# View and Manage Incidents in Microsoft Defender for Business - Microsoft Defender for Business
 
 When Defender for Business detects threats and triggers alerts, it creates incidents. Your company's security team can view and manage incidents in the Microsoft Defender portal. To perform the tasks in this article, you need to have the appropriate permissions assigned. See [Security roles and permissions in Microsoft Defender for Business](mdb-roles-permissions).
 

@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Cloud Apps integration overview - Microsoft Defender for Endpoint | Microsoft Learn
+description: Microsoft Defender for Endpoint integrates with Defender for Cloud Apps by forwarding all cloud app networking activities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-cloud-app-security-integration
-author: paulinbar
-ms.author: painbar
+platformId: 13c97cb7-da9c-34ba-dcb3-431d8009f5ea
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Microsoft Defender for Endpoint integrates with Defender for Cloud Apps by forwarding all cloud app networking activities.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -18,34 +20,23 @@ ms.collection:
 - m365-security
 - tier2
 ms.topic: article
-ms.date: 2025-03-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-27T00:00:00Z
 document_id: 0ad33b66-0e5c-e08d-ea40-893a8c349812
 document_version_independent_id: 0ad33b66-0e5c-e08d-ea40-893a8c349812
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-cloud-app-security-integration.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-cloud-app-security-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-cloud-app-security-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: 13c97cb7-da9c-34ba-dcb3-431d8009f5ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-cloud-app-security-integration.md
 ---
 
-# Microsoft Defender for Cloud Apps integration overview - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Cloud Apps integration overview - Microsoft Defender for Endpoint
 
 Important
 

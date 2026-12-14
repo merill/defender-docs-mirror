@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Trial user guide - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use this guide to get the most of your 90-day free trial. See how Defender for Endpoint can help prevent, detect, investigate, and respond to advanced threats.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-trial-user-guide
-author: limwainstein
-ms.author: lwainstein
+platformId: 3be3b8a1-ae0d-d7d1-929b-b2b8ee1ef3c9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use this guide to get the most of your 90-day free trial. See how Defender for Endpoint can help prevent, detect, investigate, and respond to advanced threats.
+ms.service: defender-endpoint
+ms.subservice: onboard
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
-ms.service: defender-endpoint
-ms.subservice: onboard
 ms.localizationpriority: medium
-ms.reviewer: 
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 13b505e2-3890-bd0a-01de-f6a140776d15
 document_version_independent_id: 13b505e2-3890-bd0a-01de-f6a140776d15
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-trial-user-guide.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-trial-user-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-trial-user-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 3be3b8a1-ae0d-d7d1-929b-b2b8ee1ef3c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-trial-user-guide.md
 ---
 
-# Trial user guide - Microsoft Defender for Endpoint | Microsoft Learn
+# Trial user guide - Microsoft Defender for Endpoint
 
 Welcome to the Microsoft Defender for Endpoint Plan 2 trial user guide!
 
@@ -69,7 +59,7 @@ You might have already configured mutual security exclusions for devices onboard
 
 ## Microsoft Defender for Endpoint
 
-| [!\[Vulnerability Management\](media/logo-mdvm.png)** Core Defender Vulnerability Management**](/en-us/defender-vulnerability-management/defender-vulnerability-management) | [!\[Attack surface reduction\](media/asr-icon.png)**Attack surface reduction**](attack-surface-reduction-overview) | [!\[Next-generation protection\](media/ngp-icon.png)**Next-generation protection**](next-generation-protection) | [!\[Endpoint detection and response\](media/edr-icon.png)**Endpoint detection and response**](overview-endpoint-detection-response) | [!\[Automated investigation and remediation\](media/air-icon.png)**Automated investigation and remediation**](automated-investigations) | [!\[Microsoft Threat Experts\](media/mte-icon.png)**Microsoft Threat Experts**](endpoint-attack-notifications) |
+| [!\[Vulnerability Management\](media/logo-mdvm.png) **Core Defender Vulnerability Management**](/en-us/defender-vulnerability-management/defender-vulnerability-management) | [!\[Attack surface reduction\](media/asr-icon.png)**Attack surface reduction**](attack-surface-reduction-overview) | [!\[Next-generation protection\](media/ngp-icon.png)**Next-generation protection**](next-generation-protection) | [!\[Endpoint detection and response\](media/edr-icon.png)**Endpoint detection and response**](overview-endpoint-detection-response) | [!\[Automated investigation and remediation\](media/air-icon.png)**Automated investigation and remediation**](automated-investigations) | [!\[Microsoft Threat Experts\](media/mte-icon.png)**Microsoft Threat Experts**](endpoint-attack-notifications) |
 | --- | --- | --- | --- | --- | --- |
 | [**Centralized configuration and administration, APIs**](api/management-apis) |
 | [**Microsoft Defender portal**](/en-us/defender-xdr/microsoft-365-defender-portal) |

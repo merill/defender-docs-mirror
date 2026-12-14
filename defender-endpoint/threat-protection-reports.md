@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint reports - Microsoft Defender for Endpoint | Microsoft Learn
+description: Access the various reports for devices, protection features, and more in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/threat-protection-reports
-author: limwainstein
-ms.author: lwainstein
+platformId: a9d70e22-33a1-c8e7-44ea-9e921c3e9fe3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Access the various reports for devices, protection features, and more in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: article
-ms.date: 2025-02-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-04T00:00:00Z
 document_id: c5f5936a-4fd9-8cb1-6aab-5c2edd5949ed
 document_version_independent_id: c5f5936a-4fd9-8cb1-6aab-5c2edd5949ed
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/threat-protection-reports.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: threat-protection-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/threat-protection-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-platformId: a9d70e22-33a1-c8e7-44ea-9e921c3e9fe3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/threat-protection-reports.md
 ---
 
-# Microsoft Defender for Endpoint reports - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint reports - Microsoft Defender for Endpoint
 
 This article provides an overview of the reports available to Microsoft Defender for Endpoint users. It offers information on various reports that can be used to collect data, summarize findings, and obtain recommended actions when applicable.
 

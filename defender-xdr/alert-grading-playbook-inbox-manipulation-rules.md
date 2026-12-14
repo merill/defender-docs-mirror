@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Alert classification for suspicious inbox manipulation rules - Microsoft Defender XDR | Microsoft Learn
+description: Investigate alerts for suspicious inbox manipulation rules, determine whether they are true or false positives, and follow recommended remediation steps for compromised accounts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/alert-grading-playbook-inbox-manipulation-rules
-author: guywi-ms
-ms.author: guywild
+platformId: eaf96056-0517-fb5b-05ab-56b479688669
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate alerts for suspicious inbox manipulation rules, determine whether they are true or false positives, and follow recommended remediation steps for compromised accounts.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,35 +19,24 @@ ms.collection:
 - tier2
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c9a2989e-bfe7-34f4-5126-519afa839699
 document_version_independent_id: c9a2989e-bfe7-34f4-5126-519afa839699
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/alert-grading-playbook-inbox-manipulation-rules.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alert-grading-playbook-inbox-manipulation-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/alert-grading-playbook-inbox-manipulation-rules.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: eaf96056-0517-fb5b-05ab-56b479688669
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/alert-grading-playbook-inbox-manipulation-rules.md
 ---
 
-# Alert classification for suspicious inbox manipulation rules - Microsoft Defender XDR | Microsoft Learn
+# Alert classification for suspicious inbox manipulation rules - Microsoft Defender XDR
 
 Threat actors can use compromised user accounts for many malicious purposes including reading emails in a user's inbox, creating inbox rules to forward emails to external accounts, deleting traces, and sending phishing mails. Malicious inbox rules are common during business email compromise (BEC) and phishing campaigns and it's important to monitor for them consistently.
 

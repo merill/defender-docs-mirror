@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Recommendation methods and properties - Microsoft Defender for Endpoint | Microsoft Learn
+description: Retrieves the top recent alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/recommendation
-author: paulinbar
-ms.author: painbar
+platformId: 0e0f1d30-25c2-54c1-1cf5-52ce28153dcd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Retrieves the top recent alerts.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-13T00:00:00Z
 document_id: 9113f264-a254-441c-7c80-9f1512046de4
 document_version_independent_id: 9113f264-a254-441c-7c80-9f1512046de4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/recommendation.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/recommendation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/recommendation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-platformId: 0e0f1d30-25c2-54c1-1cf5-52ce28153dcd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/recommendation.md
 ---
 
-# Recommendation methods and properties - Microsoft Defender for Endpoint | Microsoft Learn
+# Recommendation methods and properties - Microsoft Defender for Endpoint
 
 Important
 

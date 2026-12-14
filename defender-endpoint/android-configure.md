@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure protection, privacy, file scanning, and device tagging for Microsoft Defender for Endpoint on Android by using Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-configure
-author: paulinbar
-ms.author: painbar
+platformId: 592d5423-d6ec-b9f8-ccb0-cd293b0bcf93
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure protection, privacy, file scanning, and device tagging for Microsoft Defender for Endpoint on Android by using Microsoft Intune.
-ms.service: defender-endpoint
 ms.reviewer: mchakraborty
+ms.service: defender-endpoint
+ms.subservice: android
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-android
 ms.topic: how-to
-ms.subservice: android
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.date: 2026-08-26T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 2a825e34-095d-43ff-d9f5-61c4dd147718
 document_version_independent_id: 2a825e34-095d-43ff-d9f5-61c4dd147718
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/android-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: android-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/android-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 592d5423-d6ec-b9f8-ccb0-cd293b0bcf93
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/android-configure.md
 ---
 
-# Configure Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint
 
 Security administrators can use Microsoft Intune to configure the following features for Microsoft Defender for Endpoint on Android:
 

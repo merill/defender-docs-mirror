@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: SIEM server integration with Microsoft 365 services and applications - Microsoft Defender for Office 365 | Microsoft Learn
+description: Get an overview of Security Information and Event Management (SIEM) server integration with your Microsoft 365 cloud services and applications.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/siem-server-integration
-author: guywi-ms
-ms.author: guywild
+platformId: 0690eb75-e184-eb19-4d93-eb06eb3516f4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.custom: msecd-doc-authoring-1016 - Ent_Solutions - SIEM - seo-marvel-apr2020
-description: Get an overview of Security Information and Event Management (SIEM) server integration with your Microsoft 365 cloud services and applications.
 ms.service: defender-office-365
 search.appverid: met150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9ec646f8-2a96-ab82-8e4f-e349512fee78
 document_version_independent_id: 9ec646f8-2a96-ab82-8e4f-e349512fee78
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/siem-server-integration.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: siem-server-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/siem-server-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 0690eb75-e184-eb19-4d93-eb06eb3516f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/siem-server-integration.md
 ---
 
-# SIEM server integration with Microsoft 365 services and applications - Microsoft Defender for Office 365 | Microsoft Learn
+# SIEM server integration with Microsoft 365 services and applications - Microsoft Defender for Office 365
 
 Tip
 

@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Investigate a user account in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Investigate a user account in Microsoft Defender for Endpoint to assess possible credential compromise, review related activity, and pivot to associated investigation data.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/investigate-user
-author: chrisda
-ms.author: chrisda
+platformId: ffe3e133-1fb1-4786-26dd-65dd5ac5e2b5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate a user account in Microsoft Defender for Endpoint to assess possible credential compromise, review related activity, and pivot to associated investigation data.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
-ms.subservice: edr
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: ffe5e7c9-727a-c4f1-fe9b-30f010a4aee4
 document_version_independent_id: ffe5e7c9-727a-c4f1-fe9b-30f010a4aee4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/investigate-user.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: investigate-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/investigate-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: ffe3e133-1fb1-4786-26dd-65dd5ac5e2b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/investigate-user.md
 ---
 
-# Investigate a user account in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Investigate a user account in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 ## Investigate user account entities
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: IdentityLogonEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about authentication events recorded by Active Directory in the IdentityLogonEvents table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-identitylogonevents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 4eaee42b-d2f5-b979-41ff-66c8c912c877
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: izauer-bit
+ms.author: itaizauer
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about authentication events recorded by Active Directory in the IdentityLogonEvents table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,35 +23,24 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1032
 ms.topic: reference
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 61865333-ef75-fd38-6af3-bf08a4a51596
 document_version_independent_id: 61865333-ef75-fd38-6af3-bf08a4a51596
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-identitylogonevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-identitylogonevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-identitylogonevents-table.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4eaee42b-d2f5-b979-41ff-66c8c912c877
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-identitylogonevents-table.md
 ---
 
-# IdentityLogonEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# IdentityLogonEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `IdentityLogonEvents` table in the [advanced hunting](advanced-hunting-overview) schema contains information about authentication activities made through your on-premises Active Directory captured by Microsoft Defender for Identity and authentication activities related to Microsoft online services captured by Microsoft Defender for Cloud Apps. Use this reference to construct queries that return information from this table.
 

@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Outbound delivery pools - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how the delivery pools are used to protect the reputation of email servers in the Microsoft 365 datacenters.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-high-risk-delivery-pool-about
-author: chrisda
-ms.author: chrisda
+platformId: d40cd5bf-43cc-dc68-79ca-d2308a88982c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.assetid: ac11edd9-2da3-462d-8ea3-bbf9dbc6f948
 ms.collection:
 - m365-security
 - tier2
-description: Learn how the delivery pools are used to protect the reputation of email servers in the Microsoft 365 datacenters.
 ms.service: defender-office-365
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: fae8aa8c-8243-0516-d124-47fd855a0407
 document_version_independent_id: fae8aa8c-8243-0516-d124-47fd855a0407
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/outbound-spam-high-risk-delivery-pool-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: outbound-spam-high-risk-delivery-pool-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/outbound-spam-high-risk-delivery-pool-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: d40cd5bf-43cc-dc68-79ca-d2308a88982c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/outbound-spam-high-risk-delivery-pool-about.md
 ---
 
-# Outbound delivery pools - Microsoft Defender for Office 365 | Microsoft Learn
+# Outbound delivery pools - Microsoft Defender for Office 365
 
 Tip
 
@@ -93,6 +86,10 @@ To avoid using the relay pool, a forwarded or relayed message must meet at least
 
 - The outbound sender is in an [accepted domain](/en-us/exchange/mail-flow-best-practices/manage-accepted-domains/manage-accepted-domains) of the organization.
 - SPF passes for the sending domain when the message arrives at Microsoft 365.
+
+Note
+
+For suspicious relayed messages, Microsoft 365 may require an additional DKIM check even when one of the criteria above is met. When this check applies, a DKIM signature must pass and its signing domain must align with the domain in the visible From address. Otherwise, Microsoft 365 routes the message through the relay pool.
 
 In cases where we can authenticate the sender, we use Sender Rewriting Scheme (SRS) to help the recipient email system know that the forwarded message is from a trusted source. You can read more about how that works and what you can do to help make sure the sending domain passes authentication in [Sender Rewriting Scheme (SRS) in Office 365](/en-us/office365/troubleshoot/antispam/sender-rewriting-scheme).
 

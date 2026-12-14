@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Site security features and capabilities in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Read this article to learn about site security features, capabilities, scenarios and users of Microsoft Defender for IoT in the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/site-security-overview
-author: limwainstein
-ms.author: lwainstein
+platformId: 118c6550-8f1d-c96f-7f81-6cdfc660de59
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Read this article to learn about site security features, capabilities, scenarios and users of Microsoft Defender for IoT in the Defender portal.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2024-06-26T00:00:00.0000000Z
+ms.date: 2024-06-26T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 3f611ed5-2806-8fbd-bc32-be2477f2fcb6
 document_version_independent_id: 3f611ed5-2806-8fbd-bc32-be2477f2fcb6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/site-security-overview.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: site-security-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/site-security-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 118c6550-8f1d-c96f-7f81-6cdfc660de59
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/site-security-overview.md
 ---
 
-# Site security features and capabilities in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Site security features and capabilities in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 Microsoft Defender for IoT in the Microsoft Defender portal includes the **Site security** page, which offers an overview of the security state of your entire operational environment. The operational environment monitors all types of devices - operational technology (OT) devices and others.
 

@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Details and results of AIR in Defender for Office 365 Plan 2 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn about the information that's available from automated investigation and response (AIR) in Microsoft Defender for Office 365 Plan 2.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/air-view-investigation-results
-author: chrisda
-ms.author: chrisda
+platformId: 5bfdd4fb-8fa5-7fca-c277-5cdbeedb1a80
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-description: Learn about the information that's available from automated investigation and response (AIR) in Microsoft Defender for Office 365 Plan 2.
-ms.date: 2024-07-10T00:00:00.0000000Z
+ms.date: 2024-07-10T00:00:00Z
 ms.service: defender-office-365
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 9e335e07-6102-48e6-6c44-b0d647243828
 document_version_independent_id: 9e335e07-6102-48e6-6c44-b0d647243828
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/air-view-investigation-results.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: air-view-investigation-results
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/air-view-investigation-results.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 5bfdd4fb-8fa5-7fca-c277-5cdbeedb1a80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/air-view-investigation-results.md
 ---
 
-# Details and results of AIR in Defender for Office 365 Plan 2 - Microsoft Defender for Office 365 | Microsoft Learn
+# Details and results of AIR in Defender for Office 365 Plan 2 - Microsoft Defender for Office 365
 
 Tip
 
@@ -287,7 +280,7 @@ The actions that are available at the top of the alert details flyout depend on 
     - **Comment**: Enter an optional comment.
 
     When you're finished in the **Link alert to another incident** flyout, select **Save**
-- ![](media/defender-portal-icon-more-actions.png)**More actions** &gt; ![](media/defender-portal-icon-wrench.png)**Tune alert**: Opens a **Tune alert** flyout. For more information, see Step 3 and later in [Create rule conditions to tune alerts](/en-us/defender-xdr/investigate-alerts#create-rule-conditions-to-tune-alerts).
+- ![](media/defender-portal-icon-more-actions.png)**More actions** &gt; ![](media/defender-portal-icon-wrench.png)**Tune alert**: Opens a **Tune alert** flyout. For more information, see Step 3 and later in [Create rule conditions to tune alerts](/en-us/defender-xdr/alert-tuning#create-rule-conditions-to-tune-alerts).
 - ![](media/defender-portal-icon-more-actions.png)**More actions** &gt; ![](media/defender-portal-icon-question-mark.png)**Ask Defender Experts**. Opens an **Ask Defender Experts** flyout. For more information, see [Collaborate with experts on demand](/en-us/defender-xdr/experts-on-demand).
 
 ### Mailboxes tab in the investigation details

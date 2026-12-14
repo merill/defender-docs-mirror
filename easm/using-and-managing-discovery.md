@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Use and manage discovery in Microsoft Defender EASM | Microsoft Learn
+description: Learn how to use Microsoft Defender External Attack Surface Management to discover and manage your organization's internet-exposed attack surface.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/using-and-managing-discovery
+platformId: 2ecd8e86-c999-50a1-b162-1d199359e901
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,45 +13,33 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Learn how to use Microsoft Defender External Attack Surface Management to discover and manage your organization's internet-exposed attack surface.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8ab795c2-38e5-f0d8-fcb8-1db6316c7e6d
 document_version_independent_id: 44db0fc2-c3e6-5719-7e92-c7f8179e8940
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/using-and-managing-discovery.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/using-and-managing-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/using-and-managing-discovery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 2ecd8e86-c999-50a1-b162-1d199359e901
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/using-and-managing-discovery.md
 ---
 
-# Use and manage discovery in Microsoft Defender EASM | Microsoft Learn
+# Use and manage discovery in Microsoft Defender EASM
 
 Microsoft Defender External Attack Surface Management (Defender EASM) relies on proprietary discovery technology to continuously define your organization's unique internet-exposed attack surface. Discovery scans the internet for assets owned by your organization to uncover previously unknown and unmonitored properties.
 

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Onboard devices and configure Microsoft Defender for Endpoint capabilities - Microsoft Defender for Endpoint | Microsoft Learn
+description: Onboard Windows 10 and Windows 11 devices, servers, non-Windows devices and learn how to run a detection test.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/onboard-configure
-author: limwainstein
-ms.author: lwainstein
+platformId: 028612be-8d7f-38ce-69a1-ef1f82a1d416
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Onboard Windows 10 and Windows 11 devices, servers, non-Windows devices and learn how to run a detection test.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2024-09-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-30T00:00:00Z
 document_id: 22b49ca4-4d40-1b8c-9500-308bbf401e30
 document_version_independent_id: 22b49ca4-4d40-1b8c-9500-308bbf401e30
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/onboard-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onboard-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/onboard-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 028612be-8d7f-38ce-69a1-ef1f82a1d416
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/onboard-configure.md
 ---
 
-# Onboard devices and configure Microsoft Defender for Endpoint capabilities - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard devices and configure Microsoft Defender for Endpoint capabilities - Microsoft Defender for Endpoint
 
 Important
 

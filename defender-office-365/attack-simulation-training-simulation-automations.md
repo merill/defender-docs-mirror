@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Simulation automations for Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to create and manage Attack simulation training automations, including payload selection, user assignment, scheduling, and delivery behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-simulation-automations
-author: chrisda
-ms.author: chrisda
+platformId: 928cc1f9-7ea0-203b-85b2-ea8c5b6bc89e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-description: Learn how to create and manage Attack simulation training automations, including payload selection, user assignment, scheduling, and delivery behavior.
-ms.date: 2026-08-20T00:00:00.0000000Z
+ms.date: 2026-08-20T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: d28ac52c-a70e-934e-c9f1-f09a5a135edb
 document_version_independent_id: d28ac52c-a70e-934e-c9f1-f09a5a135edb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/attack-simulation-training-simulation-automations.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-simulation-training-simulation-automations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/attack-simulation-training-simulation-automations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 928cc1f9-7ea0-203b-85b2-ea8c5b6bc89e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/attack-simulation-training-simulation-automations.md
 ---
 
-# Simulation automations for Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+# Simulation automations for Attack simulation training - Microsoft Defender for Office 365
 
 Tip
 

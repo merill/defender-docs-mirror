@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Configure multitenant delegated access for an MSSP in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Set up delegated multitenant access for an MSSP in Microsoft Defender for Endpoint by configuring RBAC, Microsoft Entra ID groups, and Governance Access Packages.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/grant-mssp-access
-author: paulinbar
-ms.author: painbar
+platformId: 286e5b61-2102-6ffb-3e9e-261e6118d38e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Set up delegated multitenant access for an MSSP in Microsoft Defender for Endpoint by configuring RBAC, Microsoft Entra ID groups, and Governance Access Packages.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: e6039ccb-7424-3d76-840e-f2d51577012f
 document_version_independent_id: e6039ccb-7424-3d76-840e-f2d51577012f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/grant-mssp-access.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: grant-mssp-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/grant-mssp-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 286e5b61-2102-6ffb-3e9e-261e6118d38e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/grant-mssp-access.md
 ---
 
-# Configure multitenant delegated access for an MSSP in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure multitenant delegated access for an MSSP in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Important
 

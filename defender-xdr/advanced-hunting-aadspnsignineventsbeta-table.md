@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: AADSpnSignInEventsBeta table in the advanced hunting schema (deprecated) - Microsoft Defender XDR | Microsoft Learn
+description: Learn about information associated with the Beta Microsoft Entra service principal and managed identity sign-in events table.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-aadspnsignineventsbeta-table
-author: poliveria
-ms.author: pauloliveria
+platformId: cac6ed56-3705-0fa3-f6bb-95f6ad5f00b9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about information associated with the Beta Microsoft Entra service principal and managed identity sign-in events table.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,33 +23,24 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1018
 ms.topic: reference
-ms.date: 2026-07-27T00:00:00.0000000Z
+ms.date: 2026-07-27T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 015582eb-ea7e-1f66-75cc-c8d7251f4faa
 document_version_independent_id: 015582eb-ea7e-1f66-75cc-c8d7251f4faa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-aadspnsignineventsbeta-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-aadspnsignineventsbeta-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-aadspnsignineventsbeta-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: cac6ed56-3705-0fa3-f6bb-95f6ad5f00b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-aadspnsignineventsbeta-table.md
 ---
 
-# AADSpnSignInEventsBeta table in the advanced hunting schema (deprecated) - Microsoft Defender XDR | Microsoft Learn
+# AADSpnSignInEventsBeta table in the advanced hunting schema (deprecated) - Microsoft Defender XDR
 
 Important
 

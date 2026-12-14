@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Create and perform incident tasks in Microsoft Sentinel using playbooks | Microsoft Learn
+description: Use the Microsoft Sentinel connector's Add task action in playbooks to create or complete incident tasks automatically, with support for Standard and Consumption Logic Apps workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/create-tasks-playbook
-author: mberdugo
-ms.author: monaberdugo
+platformId: b00dcaeb-0cec-87c2-e56a-9bb26cd25ba8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
-description: Use the Microsoft Sentinel connector's Add task action in playbooks to create or complete incident tasks automatically, with support for Standard and Consumption Logic Apps workflows.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8e6514d5-6fc6-7990-d459-9c87680eae0f
 document_version_independent_id: 2e2a4369-cf6f-1eb6-bf45-5c06a4f0f07b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/automation/create-tasks-playbook.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/automation/create-tasks-playbook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/automation/create-tasks-playbook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: b00dcaeb-0cec-87c2-e56a-9bb26cd25ba8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/automation/create-tasks-playbook.md
 ---
 
-# Create and perform incident tasks in Microsoft Sentinel using playbooks | Microsoft Learn
+# Create and perform incident tasks in Microsoft Sentinel using playbooks
 
 This article explains how to use playbooks to create, and optionally perform, incident tasks to manage complex analyst workflow processes in Microsoft Sentinel.
 

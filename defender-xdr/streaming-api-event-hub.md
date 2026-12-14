@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Stream Microsoft Defender XDR events to Azure Event Hubs - Microsoft Defender XDR | Microsoft Learn
+description: Configure Microsoft Defender XDR to stream events to Azure Event Hubs for downstream processing and integration.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/streaming-api-event-hub
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 82371899-8b2e-1956-f994-35432455643b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure Microsoft Defender XDR to stream events to Azure Event Hubs for downstream processing and integration.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,35 +19,24 @@ ms.collection:
 - tier3
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d58a8573-2739-f389-8c7e-880d27909b9a
 document_version_independent_id: d58a8573-2739-f389-8c7e-880d27909b9a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/streaming-api-event-hub.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: streaming-api-event-hub
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/streaming-api-event-hub.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 82371899-8b2e-1956-f994-35432455643b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/streaming-api-event-hub.md
 ---
 
-# Stream Microsoft Defender XDR events to Azure Event Hubs - Microsoft Defender XDR | Microsoft Learn
+# Stream Microsoft Defender XDR events to Azure Event Hubs - Microsoft Defender XDR
 
 Learn how to configure Microsoft Defender XDR to stream Advanced Hunting events to Azure Event Hubs for downstream processing, integration, and long-term storage.
 

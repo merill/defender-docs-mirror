@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Identify and remediate attack paths in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to identify and remediate attack paths in Microsoft Defender for Cloud and enhance the security of your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/how-to-manage-attack-path
+platformId: d311f393-19e6-b07a-1b2e-005f3d1e4e1b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 zone_pivot_group_filename: defender-for-cloud/zone-pivots/zone-pivot-groups.json
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to identify and remediate attack paths in Microsoft Defender for Cloud and enhance the security of your environment.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 zone_pivot_groups: defender-portal-experience
 ai-usage: ai-assisted
-locale: en-us
 document_id: 22a7db7a-66ff-2717-a4b1-7854ccb14fd0
 document_version_independent_id: f1e068f4-e9a2-d1ce-9fd2-c8f6316e6413
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/how-to-manage-attack-path.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/how-to-manage-attack-path
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/how-to-manage-attack-path.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d311f393-19e6-b07a-1b2e-005f3d1e4e1b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/how-to-manage-attack-path.md
 ---
 
-# Identify and remediate attack paths in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Identify and remediate attack paths in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 Defender for Cloud uses a [proprietary algorithm to locate potential attack paths](concept-attack-path#what-is-an-attack-path) in your multicloud environment. It focuses on real, external threats that attackers can exploit, not broad scenarios. The algorithm finds attack paths that start outside your organization and lead to critical targets. This helps you cut through the noise and act faster.
 

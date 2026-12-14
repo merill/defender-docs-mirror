@@ -1,42 +1,35 @@
 ---
-layout: Landing
 title: Microsoft Defender for Cloud documentation - Microsoft Defender for Cloud | Microsoft Learn
+description: Get started with Defender for Cloud, learn how to secure your workloads, limit risks, and detect and respond to attacks with our quickstarts & tutorials.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/
+platformId: 5ae7e09b-50c5-79e4-1684-81555fc85560
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: landing
 summary: Microsoft Defender for Cloud provides unified security management and advanced threat protection across hybrid cloud workloads.
+schema: Landing
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Get started with Defender for Cloud, learn how to secure your workloads, limit risks, and detect and respond to attacks with our quickstarts & tutorials.
 ms.topic: landing-page
-ms.date: 2025-03-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-02T00:00:00Z
 document_id: c623a434-4fd3-a1bb-04d4-3756f3cf75a1
 document_version_independent_id: adb71f97-1aed-d7e6-2ca0-9795c0d138e3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/index.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: landing
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 5ae7e09b-50c5-79e4-1684-81555fc85560
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/index.yml
 ---
 
 # Microsoft Defender for Cloud documentation

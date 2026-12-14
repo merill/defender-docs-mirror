@@ -1,60 +1,52 @@
 ---
-layout: Conceptual
 title: Security Copilot with Microsoft Sentinel | Microsoft Learn
+description: Learn about Microsoft Sentinel capabilities in Security Copilot. Understand the best prompts to use and how to get timely, accurate results for natural language to KQL.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-security-copilot
-author: mjcaparas
-ms.author: macapara
+platformId: 01470660-8365-454d-a2a2-f13ddf11d9c9
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about Microsoft Sentinel capabilities in Security Copilot. Understand the best prompts to use and how to get timely, accurate results for natural language to KQL.
 keywords: security copilot, Microsoft Defender XDR, embedded experience, incident summary, query assistant, incident report, incident response automated, automatic incident response, summarize incidents, summarize incident report, plugins, Microsoft plugins, preinstalled plugins, Microsoft Security Copilot, Security Copilot, Microsoft Defender, Copilot in Sentinel, NL2KQL, natural language to KQL, generate queries
 ms.collection: usx-security
 ms.pagetype: security
 ms.reviewer: corinaf
 ms.localizationpriority: medium
 ms.topic: concept-article
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: f8750937-9f99-6819-f360-5281631400d3
 document_version_independent_id: 983f0096-37a3-b088-8a0a-813beb877f57
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sentinel-security-copilot.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/sentinel-security-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sentinel-security-copilot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 01470660-8365-454d-a2a2-f13ddf11d9c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sentinel-security-copilot.md
 ---
 
-# Security Copilot with Microsoft Sentinel | Microsoft Learn
+# Security Copilot with Microsoft Sentinel
 
 Microsoft Security Copilot is a platform that helps you defend your organization at machine speed and scale. Microsoft Sentinel's vast security data provides an excellent source for Copilot to help analyze incidents and generate hunting queries.
 

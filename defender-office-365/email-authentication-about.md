@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: How email authentication works in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how email authentication (SPF, DKIM, DMARC) works and how Microsoft 365 uses traditional email authentication and composite email authentication to allow and block spoofed messages.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/email-authentication-about
-author: chrisda
-ms.author: chrisda
+platformId: e9261d7f-23ff-c8e3-8b6a-66ed9100bcd2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier2
 ms.custom: TopSMBIssues, msecd-doc-authoring-1016
 ms.localizationpriority: high
-description: Admins can learn how email authentication (SPF, DKIM, DMARC) works and how Microsoft 365 uses traditional email authentication and composite email authentication to allow and block spoofed messages.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6b18436f-aea2-4401-4ccf-84175f599434
 document_version_independent_id: 6b18436f-aea2-4401-4ccf-84175f599434
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/email-authentication-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: email-authentication-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/email-authentication-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: e9261d7f-23ff-c8e3-8b6a-66ed9100bcd2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/email-authentication-about.md
 ---
 
-# How email authentication works in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# How email authentication works in Microsoft 365 - Microsoft Defender for Office 365
 
 Tip
 

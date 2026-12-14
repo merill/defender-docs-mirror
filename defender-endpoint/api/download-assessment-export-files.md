@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Download assessment export files - Microsoft Defender for Endpoint | Microsoft Learn
+description: Retrieve assessment export URLs, check asynchronous blob copy status, and download assessment files from Microsoft Defender for Endpoint APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/download-assessment-export-files
-author: paulinbar
-ms.author: painbar
+platformId: b8e3dd71-b001-a9cb-b71c-e89dbbc4e47e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Retrieve assessment export URLs, check asynchronous blob copy status, and download assessment files from Microsoft Defender for Endpoint APIs.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -18,35 +20,24 @@ ms.collection:
 ms.topic: how-to
 ms.subservice: reference
 ms.custom: api
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d85d2fc6-e316-7886-0bbb-af2eb75f9bc9
 document_version_independent_id: d85d2fc6-e316-7886-0bbb-af2eb75f9bc9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/download-assessment-export-files.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/download-assessment-export-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/download-assessment-export-files.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ea957f26-244e-4bd1-9b19-105f0a0a73d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85dd85bb-c2e5-412e-96b2-f2765a3fe51c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b8e3dd71-b001-a9cb-b71c-e89dbbc4e47e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/download-assessment-export-files.md
 ---
 
-# Download assessment export files - Microsoft Defender for Endpoint | Microsoft Learn
+# Download assessment export files - Microsoft Defender for Endpoint
 
 Use the assessment export APIs to retrieve download URLs, then download the files from Azure Blob Storage. Each file contains part of the assessment snapshot. Download and process every file returned for that snapshot.
 

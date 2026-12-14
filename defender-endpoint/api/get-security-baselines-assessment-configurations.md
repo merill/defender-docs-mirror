@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get baseline profile configurations - Microsoft Defender for Endpoint | Microsoft Learn
+description: Provides information about the security baselines assessment configurations that pull "Microsoft Defender Vulnerability Management" data. There are different API calls to get different types of data. In general, each API call contains the requisite data for devices in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-security-baselines-assessment-configurations
-author: paulinbar
-ms.author: painbar
+platformId: fb648332-7856-7041-4192-61170aae1fbd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Provides information about the security baselines assessment configurations that pull "Microsoft Defender Vulnerability Management" data. There are different API calls to get different types of data. In general, each API call contains the requisite data for devices in your organization.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-16T00:00:00Z
 document_id: d4c46664-a1b7-abb1-ab92-4050607eac75
 document_version_independent_id: d4c46664-a1b7-abb1-ab92-4050607eac75
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-security-baselines-assessment-configurations.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-security-baselines-assessment-configurations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-security-baselines-assessment-configurations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: fb648332-7856-7041-4192-61170aae1fbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-security-baselines-assessment-configurations.md
 ---
 
-# Get baseline profile configurations - Microsoft Defender for Endpoint | Microsoft Learn
+# Get baseline profile configurations - Microsoft Defender for Endpoint
 
 ## 1.API description
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Triage and investigate incidents with guided responses with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Triage, mitigate, and respond to incidents using guided responses delivered by Microsoft Copilot in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-m365d-guided-response
-author: guywi-ms
-ms.author: guywild
+platformId: d97c8cee-19d2-6e00-a15a-7e9aec222327
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Triage, mitigate, and respond to incidents using guided responses delivered by Microsoft Copilot in Microsoft Defender.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,35 +20,24 @@ ms.collection:
 - security-copilot
 - magic-ai-copilot
 ms.topic: install-set-up-deploy
-ms.date: 2024-11-18T00:00:00.0000000Z
+ms.date: 2024-11-18T00:00:00Z
 ms.update-cycle: 180-days
-locale: en-us
 document_id: e8099318-d6e9-137c-5a74-ed4784c325bd
 document_version_independent_id: e8099318-d6e9-137c-5a74-ed4784c325bd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-copilot-m365d-guided-response.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot-m365d-guided-response
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-copilot-m365d-guided-response.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d97c8cee-19d2-6e00-a15a-7e9aec222327
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-copilot-m365d-guided-response.md
 ---
 
-# Triage and investigate incidents with guided responses with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Triage and investigate incidents with guided responses with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR
 
 [Microsoft Security Copilot](/en-us/security-copilot/microsoft-security-copilot) in the Microsoft Defender portal supports incident response teams in immediately resolving incidents with guided responses. Copilot in Defender uses AI and machine learning capabilities to contextualize an incident and learn from previous investigations to generate appropriate response actions.
 

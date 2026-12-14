@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Onboard Windows devices in Azure Virtual Desktop - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about onboarding Windows devices to Defender for Endpoint in Azure Virtual Desktop
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/onboard-windows-multi-session-device
-author: paulinbar
-ms.author: painbar
+platformId: e3f0156a-175f-31de-eb45-84eeef34f0ac
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about onboarding Windows devices to Defender for Endpoint in Azure Virtual Desktop
+ms.reviewer: thdoucet
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.topic: install-set-up-deploy
 ms.custom: nextgen
-ms.reviewer: thdoucet
 ms.collection:
 - m365-security
 - tier3
-ms.subservice: onboard
-ms.date: 2025-11-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-17T00:00:00Z
 document_id: 77ccffa6-62b4-2946-f112-1a8cae1f1e4e
 document_version_independent_id: 77ccffa6-62b4-2946-f112-1a8cae1f1e4e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/onboard-windows-multi-session-device.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onboard-windows-multi-session-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/onboard-windows-multi-session-device.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e3f0156a-175f-31de-eb45-84eeef34f0ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/onboard-windows-multi-session-device.md
 ---
 
-# Onboard Windows devices in Azure Virtual Desktop - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard Windows devices in Azure Virtual Desktop - Microsoft Defender for Endpoint
 
 6 minutes to read
 

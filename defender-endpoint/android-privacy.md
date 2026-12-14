@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint on Android - Privacy Information - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure policy settings that impact privacy and information about the diagnostic data collected in Microsoft Defender for Endpoint on Android.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-privacy
-author: paulinbar
-ms.author: painbar
+platformId: 63dbd2c1-ebe1-fecc-295d-125092e2ac47
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure policy settings that impact privacy and information about the diagnostic data collected in Microsoft Defender for Endpoint on Android.
 ms.service: defender-endpoint
+ms.subservice: android
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-android
 ms.topic: article
-ms.subservice: android
-ms.date: 2025-03-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-21T00:00:00Z
 document_id: fea130cd-e3ea-eb4c-7eee-7537ffea43b6
 document_version_independent_id: fea130cd-e3ea-eb4c-7eee-7537ffea43b6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/android-privacy.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: android-privacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/android-privacy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 63dbd2c1-ebe1-fecc-295d-125092e2ac47
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/android-privacy.md
 ---
 
-# Microsoft Defender for Endpoint on Android - Privacy Information - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint on Android - Privacy Information - Microsoft Defender for Endpoint
 
 Defender for Endpoint on Android collects information from your configured Android devices and stores it in the same tenant where you have Defender for Endpoint. The information is collected to help keep Defender for Endpoint for Android secure, up to date, performing as expected, and to support the service.
 

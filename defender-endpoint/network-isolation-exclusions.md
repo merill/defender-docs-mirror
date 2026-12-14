@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Network isolation exclusions in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to exclude specific processes, IP addresses, or services from network isolation when you apply the selective isolation action to devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/network-isolation-exclusions
-author: paulinbar
-ms.author: painbar
+platformId: d2e65414-1a03-3c2a-e428-2013b6beea94
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to exclude specific processes, IP addresses, or services from network isolation when you apply the selective isolation action to devices.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: how-to
-ms.subservice: edr
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 24826523-37f3-a3be-ec85-9678a596e5a2
 document_version_independent_id: 24826523-37f3-a3be-ec85-9678a596e5a2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/network-isolation-exclusions.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: network-isolation-exclusions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/network-isolation-exclusions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: d2e65414-1a03-3c2a-e428-2013b6beea94
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/network-isolation-exclusions.md
 ---
 
-# Network isolation exclusions in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Network isolation exclusions in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Isolation exclusions let you exclude specific processes, IP addresses, or services from network isolation by applying the selective isolation response action to devices.
 

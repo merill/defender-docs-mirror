@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Configure and Customize Defender-IoT-micro-agent for Eclipse ThreadX - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about how to configure and customize your Defender-IoT-micro-agent for Eclipse ThreadX.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/how-to-threadx-security-module
-author: limwainstein
-ms.author: lwainstein
+platformId: fefc0ee7-6ca5-e24c-0d92-94afb975b8fa
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn about how to configure and customize your Defender-IoT-micro-agent for Eclipse ThreadX.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: e2a55ffb-2f29-3b31-b132-86d653b36bf5
 document_version_independent_id: 4e636c2f-198a-0ca5-aa78-6b6ff93a08a0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/how-to-threadx-security-module.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/how-to-threadx-security-module
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/how-to-threadx-security-module.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/45f51b57-72c2-4c0b-ab6c-cde4f0bed5d8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0888e80f-d6a8-407d-b2ed-e325482a4715
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: fefc0ee7-6ca5-e24c-0d92-94afb975b8fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/how-to-threadx-security-module.md
 ---
 
-# Configure and Customize Defender-IoT-micro-agent for Eclipse ThreadX - Microsoft Defender for IoT | Microsoft Learn
+# Configure and Customize Defender-IoT-micro-agent for Eclipse ThreadX - Microsoft Defender for IoT
 
 This article describes how to configure the Defender-IoT-micro-agent for your Eclipse ThreadX device to meet your network, bandwidth, and memory requirements. You learn how to select a target distribution, tune device behavior settings, adjust data collection intervals, and enable or disable individual collectors for resource-constrained devices.
 

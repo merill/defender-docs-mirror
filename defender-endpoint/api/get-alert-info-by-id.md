@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get alert information by ID API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use the Get alert information by ID API to retrieve a specific alert by its ID in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-alert-info-by-id
-author: paulinbar
-ms.author: painbar
+platformId: de67680c-aea5-f0f8-881e-a2d6e746eee4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Get alert information by ID API to retrieve a specific alert by its ID in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-11T00:00:00Z
 document_id: 45027110-9e26-3fc6-98b7-993b879b4509
 document_version_independent_id: 45027110-9e26-3fc6-98b7-993b879b4509
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-alert-info-by-id.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-alert-info-by-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-alert-info-by-id.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: de67680c-aea5-f0f8-881e-a2d6e746eee4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-alert-info-by-id.md
 ---
 
-# Get alert information by ID API - Microsoft Defender for Endpoint | Microsoft Learn
+# Get alert information by ID API - Microsoft Defender for Endpoint
 
 ## API description
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Validate alerts in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to validate security alerts in Microsoft Defender for Cloud to ensure your system is properly configured and can effectively monitor threats.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alert-validation
+platformId: eced7e70-687b-77a0-cd88-d6ec1a5cc34e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to validate security alerts in Microsoft Defender for Cloud to ensure your system is properly configured and can effectively monitor threats.
 ms.topic: how-to
-ms.custom: linux-related-content, msecd-doc-authoring-1013
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.custom: linux-related-content, msecd-doc-authoring-1032
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b7daff82-dbd3-9b50-eeb4-b25512176012
 document_version_independent_id: 814eb31b-0822-3716-3e28-f817c86d099f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/alert-validation.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/alert-validation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/alert-validation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: eced7e70-687b-77a0-cd88-d6ec1a5cc34e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/alert-validation.md
 ---
 
-# Validate alerts in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Validate alerts in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This article explains how to validate that your system is configured for Microsoft Defender for Cloud alerts so that you can monitor and respond to threats.
 
@@ -111,7 +104,7 @@ Alternatively, you can use the [EICAR](https://www.eicar.org/download-anti-malwa
 
 Before you begin, make sure that:
 
-- The Microsoft Defender for Endpoint agent is installed on your machine as part of Defender for Servers integration.
+- The Microsoft Defender for Endpoint sensor is installed on the server. Defender for Servers Plan 1 and Plan 2 include MDE protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). For provisioning requirements, see [Configure Defender for Endpoint protection](enable-defender-for-endpoint).
 - Microsoft Defender for Endpoint runs with Real-Time protection enabled. To verify this setting, see [Configure real-time protection in Microsoft Defender Antivirus](/en-us/microsoft-365/security/defender-endpoint/configure-real-time-protection-microsoft-defender-antivirus).
 
 On the machine where you want to simulate the attacked resource, follow these steps:

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Certificate assessment methods and properties per device - Microsoft Defender for Endpoint | Microsoft Learn
+description: Provides information about the certificates APIs that pull "Microsoft Defender Vulnerability Management" data. There are different API calls to get different types of data. In general, each API call contains the requisite data for devices in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/export-certificate-inventory-assessment
-author: paulinbar
-ms.author: painbar
+platformId: 33c7ddfb-f337-ccba-d0e3-b08d7b663310
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Provides information about the certificates APIs that pull "Microsoft Defender Vulnerability Management" data. There are different API calls to get different types of data. In general, each API call contains the requisite data for devices in your organization.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,34 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-11T00:00:00Z
 document_id: bc7c1233-ddd8-2c49-99e0-ab6025ba38cd
 document_version_independent_id: bc7c1233-ddd8-2c49-99e0-ab6025ba38cd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/export-certificate-inventory-assessment.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/export-certificate-inventory-assessment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/export-certificate-inventory-assessment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 33c7ddfb-f337-ccba-d0e3-b08d7b663310
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/export-certificate-inventory-assessment.md
 ---
 
-# Certificate assessment methods and properties per device - Microsoft Defender for Endpoint | Microsoft Learn
+# Certificate assessment methods and properties per device - Microsoft Defender for Endpoint
 
 There are different API calls to get different types of data. In general, each API call contains the requisite data for devices in your organization. Unless indicated otherwise, all export security baseline assessment methods listed are ***full export*** and ***by device*** (also referred to as ***per device***)
 

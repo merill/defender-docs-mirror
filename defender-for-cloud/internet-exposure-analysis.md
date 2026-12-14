@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Internet exposure analysis - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Defender for Cloud detects, assesses, and mitigates internet exposure for your multicloud resources to enhance security.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/internet-exposure-analysis
+platformId: ed706ec3-1b6f-83ab-4b67-14632edd15bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how Defender for Cloud detects, assesses, and mitigates internet exposure for your multicloud resources to enhance security.
 ms.topic: concept-article
-ms.date: 2026-04-20T00:00:00.0000000Z
+ms.date: 2026-04-20T00:00:00Z
 ms.custom: template-concept
 ai-usage: ai-assisted
-locale: en-us
 document_id: ee657ce6-a067-7302-1e43-b5e6f47baf35
 document_version_independent_id: 8d21e064-5549-d4a6-334e-5fe9a03e3bae
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/internet-exposure-analysis.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/internet-exposure-analysis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/internet-exposure-analysis.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: ed706ec3-1b6f-83ab-4b67-14632edd15bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/internet-exposure-analysis.md
 ---
 
-# Internet exposure analysis - Microsoft Defender for Cloud | Microsoft Learn
+# Internet exposure analysis - Microsoft Defender for Cloud
 
 Internet Exposure Analysis is a key capability that helps organizations identify which cloud resources are exposed to the public internet, both intentionally or unintentionally, and prioritize remediation based on the risk and scope of that exposure.
 

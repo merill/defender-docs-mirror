@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Choose a traffic mirroring methods - Microsoft Defender for IoT | Microsoft Learn
+description: This article describes traffic mirroring methods for OT monitoring with Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/best-practices/traffic-mirroring-methods
-author: limwainstein
-ms.author: lwainstein
+platformId: 63607727-7a51-ab6f-bc5a-876787aa5f66
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: This article describes traffic mirroring methods for OT monitoring with Microsoft Defender for IoT.
-ms.date: 2025-07-23T00:00:00.0000000Z
+ms.date: 2025-07-23T00:00:00Z
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: 8baee799-d150-9368-a03d-6257c7c2a778
 document_version_independent_id: 08093ae2-eb51-9c09-b24e-500cb24a6b93
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/best-practices/traffic-mirroring-methods.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/best-practices/traffic-mirroring-methods
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/best-practices/traffic-mirroring-methods.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 63607727-7a51-ab6f-bc5a-876787aa5f66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/best-practices/traffic-mirroring-methods.md
 ---
 
-# Choose a traffic mirroring methods - Microsoft Defender for IoT | Microsoft Learn
+# Choose a traffic mirroring methods - Microsoft Defender for IoT
 
 This article is one in a series of articles describing the [deployment path](../ot-deploy/ot-deploy-path) for OT monitoring with Microsoft Defender for IoT, and describes the supported traffic mirroring methods for OT monitoring with Microsoft Defender for IoT.
 

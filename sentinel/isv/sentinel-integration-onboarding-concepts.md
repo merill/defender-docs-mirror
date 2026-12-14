@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel integration onboarding concepts | Microsoft Learn
+description: Understand the onboarding concept introduced in Building Microsoft Sentinel Integrations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-integration-onboarding-concepts
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 636cf17f-da6e-dbc5-8b6e-ba5491247bd6
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Understand the onboarding concept introduced in Building Microsoft Sentinel Integrations.
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1012
-ms.date: 2026-05-20T00:00:00.0000000Z
+ms.date: 2026-05-20T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: ea1cbcb5-d1cf-24f2-e0ee-dde61c49fd5c
 document_version_independent_id: 0210c96f-75d1-c542-644d-1fcc8f563180
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-integration-onboarding-concepts.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-integration-onboarding-concepts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-integration-onboarding-concepts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 636cf17f-da6e-dbc5-8b6e-ba5491247bd6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-integration-onboarding-concepts.md
 ---
 
-# Microsoft Sentinel integration onboarding concepts | Microsoft Learn
+# Microsoft Sentinel integration onboarding concepts
 
 Integration onboarding is the first part of the *Building Microsoft Sentinel Integrations* series. Part 1 focuses on onboarding.
 

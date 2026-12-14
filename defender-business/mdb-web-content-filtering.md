@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Set up Web Content Filtering in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn how to set up, view, and edit your web content filtering policy in Microsoft Defender for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-web-content-filtering
-author: chrisda
-ms.author: chrisda
+platformId: 4d5dd7bb-eebc-f2bf-cac2-6acbaea7a235
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to set up, view, and edit your web content filtering policy in Microsoft Defender for Business.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.service: defender-business
 ms.localizationpriority: medium
@@ -21,31 +23,22 @@ ms.collection:
 - tier1
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: bdd4d8df-ca89-b50c-1346-ba07d8060fc8
 document_version_independent_id: bdd4d8df-ca89-b50c-1346-ba07d8060fc8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-web-content-filtering.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-web-content-filtering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-web-content-filtering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4d5dd7bb-eebc-f2bf-cac2-6acbaea7a235
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-web-content-filtering.md
 ---
 
-# Set up Web Content Filtering in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Set up Web Content Filtering in Microsoft Defender for Business - Microsoft Defender for Business
 
 Web content filtering enables your security team to track and regulate access to websites based on content categories. When you set up your web content filtering policy, you enable web protection for your organization.
 

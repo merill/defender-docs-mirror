@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Investigate an IP address associated with an alert - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the investigation options to examine possible communication between devices and external IP addresses.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/investigate-ip
-author: chrisda
-ms.author: chrisda
+platformId: ac826c26-dd52-879a-e1e5-2333ab09281b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the investigation options to examine possible communication between devices and external IP addresses.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
-ms.subservice: edr
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 55b7569d-7008-7451-b319-b97b82b4db3f
 document_version_independent_id: 55b7569d-7008-7451-b319-b97b82b4db3f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/investigate-ip.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: investigate-ip
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/investigate-ip.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: ac826c26-dd52-879a-e1e5-2333ab09281b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/investigate-ip.md
 ---
 
-# Investigate an IP address associated with an alert - Microsoft Defender for Endpoint | Microsoft Learn
+# Investigate an IP address associated with an alert - Microsoft Defender for Endpoint
 
 Examine possible communication between your devices and external internet protocol (IP) addresses.
 

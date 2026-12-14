@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate from Defender for Storage (classic) - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about how to migrate from Defender for Storage (classic) to the new Defender for Storage plan to take advantage of its enhanced capabilities and pricing.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-classic-migrate
+platformId: b396ef77-06f7-36c9-06f5-9727248b081e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Learn about how to migrate from Defender for Storage (classic) to the new Defender for Storage plan to take advantage of its enhanced capabilities and pricing.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 3527769c-bd8c-4fef-fd4f-2a263a845f10
 document_version_independent_id: e4e7a3df-b6cf-885f-4007-6051e1f2a913
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-storage-classic-migrate.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-storage-classic-migrate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-storage-classic-migrate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: b396ef77-06f7-36c9-06f5-9727248b081e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-storage-classic-migrate.md
 ---
 
-# Migrate from Defender for Storage (classic) - Microsoft Defender for Cloud | Microsoft Learn
+# Migrate from Defender for Storage (classic) - Microsoft Defender for Cloud
 
 This article explains why you should migrate from Defender for Storage (classic) and how to prepare for migration.
 

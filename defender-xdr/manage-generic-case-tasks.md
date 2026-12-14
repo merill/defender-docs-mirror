@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Manage case tasks in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create and manage tasks for incident cases and generic cases in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-generic-case-tasks
-author: guywi-ms
-ms.author: guywild
+platformId: 20d958d6-d40a-ec53-e27f-038b4f789bc7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: mormov
+ms.author: mormoverman
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create and manage tasks for incident cases and generic cases in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,29 +22,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 32882c68-4835-586f-23d6-69370170ca88
 document_version_independent_id: 32882c68-4835-586f-23d6-69370170ca88
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/manage-generic-case-tasks.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-generic-case-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/manage-generic-case-tasks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 20d958d6-d40a-ec53-e27f-038b4f789bc7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/manage-generic-case-tasks.md
 ---
 
-# Manage case tasks in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Manage case tasks in the Microsoft Defender portal - Microsoft Defender XDR
 
 Use tasks in the Microsoft Defender portal to break case work into actionable items, assign ownership, track progress, and document outcomes.
 

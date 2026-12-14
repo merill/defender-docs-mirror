@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Test your ASR rules deployment - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to test attack surface reduction (ASR) rules in Audit mode, review triggered events, and configure exclusions before enabling rules in Block mode.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-deployment-test
-author: chrisda
-ms.author: chrisda
+platformId: 90e32960-d36c-85b1-5f26-458a3dabe6dc
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to test attack surface reduction (ASR) rules in Audit mode, review triggered events, and configure exclusions before enabling rules in Block mode.
+ms.reviewer: sugamar
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-ms.reviewer: sugamar
 ms.custom: msecd-doc-authoring-1016 - asr - sfi-image-nochange
 ms.topic: how-to
 ms.collection:
@@ -22,33 +24,24 @@ ms.collection:
 - highpri
 - tier1
 - mde-asr
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 21ddde49-4d45-088d-453f-10e37a1a3981
 document_version_independent_id: 21ddde49-4d45-088d-453f-10e37a1a3981
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/attack-surface-reduction-rules-deployment-test.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-surface-reduction-rules-deployment-test
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/attack-surface-reduction-rules-deployment-test.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 90e32960-d36c-85b1-5f26-458a3dabe6dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/attack-surface-reduction-rules-deployment-test.md
 ---
 
-# Test your ASR rules deployment - Microsoft Defender for Endpoint | Microsoft Learn
+# Test your ASR rules deployment - Microsoft Defender for Endpoint
 
 This article is part of the [Attack surface reduction rules deployment guide](attack-surface-reduction-rules-deployment).
 

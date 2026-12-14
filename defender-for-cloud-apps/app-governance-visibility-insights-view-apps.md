@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: View your OAuth app details with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how to view OAuth app risk, permissions, usage, and connected AI agents with app governance in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-visibility-insights-view-apps
+platformId: 40de39e6-0254-aa47-9292-908c5f3e23fe
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: anandd512
 ms.author: andeshpande
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 ms.topic: how-to
-description: Learn how to view OAuth app risk, permissions, usage, and connected AI agents with app governance in Microsoft Defender.
 ms.reviewer: anandd512
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 81bdfa8e-8ad0-2142-2392-a625524d8907
 document_version_independent_id: 81bdfa8e-8ad0-2142-2392-a625524d8907
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-visibility-insights-view-apps.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-visibility-insights-view-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-visibility-insights-view-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 40de39e6-0254-aa47-9292-908c5f3e23fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-visibility-insights-view-apps.md
 ---
 
-# View your OAuth app details with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+# View your OAuth app details with app governance - Microsoft Defender for Cloud Apps
 
 Use app governance to gain visibility and meaningful insights on your app ecosystem.
 

@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Learning Resources for Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Get an overview of learning resources to help you get started with security operations and Defender for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-tutorials
-author: chrisda
-ms.author: chrisda
+platformId: 1e1cfa30-a1c9-0e80-9631-b8eb89c99e88
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of learning resources to help you get started with security operations and Defender for Business.
 ms.topic: concept-article
 ms.service: defender-business
 ms.localizationpriority: medium
 ms.reviewer: efratka, nehabha, yaelbenari
-ms.date: 2025-09-11T00:00:00.0000000Z
+ms.date: 2025-09-11T00:00:00Z
 ms.collection:
 - SMB
 - m365-security
 - tier1
-locale: en-us
 document_id: 8cb9045e-72f4-be69-23dc-a3a11fd09810
 document_version_independent_id: 8cb9045e-72f4-be69-23dc-a3a11fd09810
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-tutorials.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-tutorials
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-tutorials.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1e1cfa30-a1c9-0e80-9631-b8eb89c99e88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-tutorials.md
 ---
 
-# Learning Resources for Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Learning Resources for Microsoft Defender for Business - Microsoft Defender for Business
 
 Whether you're new to security or Defender for Business, or you want to increase your security skills, you can use the available learning resources and try the suggested scenarios.
 

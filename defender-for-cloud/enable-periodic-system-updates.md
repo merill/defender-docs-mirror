@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Remediate system updates and patches recommendations - Microsoft Defender for Cloud | Microsoft Learn
+description: Understand and remediate Defender for Cloud recommendations for missing system updates and patches. This article covers assessment powered by Azure Update Manager and configuration requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-periodic-system-updates
+platformId: eec38a44-10fe-c10a-d7e0-f1a2284f9d9e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Understand and remediate Defender for Cloud recommendations for missing system updates and patches. This article covers assessment powered by Azure Update Manager and configuration requirements.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4f9ffa7b-c335-828a-40c5-bbc555ebabc9
 document_version_independent_id: fb10c620-9c46-e264-5f07-d1538117a154
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/enable-periodic-system-updates.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/enable-periodic-system-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/enable-periodic-system-updates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0b50effa-3606-438a-8419-9923bb3eb276
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a3cdf918-3710-494c-93c0-584d8cd4f016
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: eec38a44-10fe-c10a-d7e0-f1a2284f9d9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/enable-periodic-system-updates.md
 ---
 
-# Remediate system updates and patches recommendations - Microsoft Defender for Cloud | Microsoft Learn
+# Remediate system updates and patches recommendations - Microsoft Defender for Cloud
 
 Defender for Cloud uses update assessment signals from Azure Update Manager to surface recommendations for missing system updates and patches across protected machines. Remediating these recommendations helps reduce exploitable vulnerabilities and keeps machine security hygiene aligned with Defender for Servers protections.
 

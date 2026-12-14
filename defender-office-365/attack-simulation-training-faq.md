@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Attack simulation training deployment considerations and FAQ - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about deployment considerations and frequently asked questions regarding Attack simulation and training in Microsoft 365 E5 or Microsoft Defender for Office 365 Plan 2 organizations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-faq
-author: chrisda
-ms.author: chrisda
+platformId: 46b3ee0f-6831-ed7c-6371-6c06213d2e39
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier2
@@ -19,37 +22,25 @@ ms.custom:
 - seo-marvel-apr2020
 - sfi-image-nochange
 - msecd-doc-authoring-1030
-description: Admins can learn about deployment considerations and frequently asked questions regarding Attack simulation and training in Microsoft 365 E5 or Microsoft Defender for Office 365 Plan 2 organizations.
 ms.service: defender-office-365
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5140574c-ba65-1ca0-8946-cfc6b9a29d35
 document_version_independent_id: 5140574c-ba65-1ca0-8946-cfc6b9a29d35
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/attack-simulation-training-faq.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-simulation-training-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/attack-simulation-training-faq.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 46b3ee0f-6831-ed7c-6371-6c06213d2e39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/attack-simulation-training-faq.md
 ---
 
-# Attack simulation training deployment considerations and FAQ - Microsoft Defender for Office 365 | Microsoft Learn
+# Attack simulation training deployment considerations and FAQ - Microsoft Defender for Office 365
 
 Tip
 
@@ -320,15 +311,11 @@ A: Several options are available to target users:
 
 We find that campaigns assigned to Microsoft Entra groups are easier to manage.
 
-### Q: How many training modules are there?
-
-Currently, there are 94 built-in trainings on the [Training modules](attack-simulation-training-training-modules) page.
-
 ### Q: How are languages used for experiences like training modules and notifications?
 
 Language behavior varies by experience:
 
-- **Training modules**: The browser locale settings are used. But once the training is assigned to a user, the language selection persists, and future trainings are assigned in that language.
+- **Training modules**: The Microsoft 365 account language setting in [My Account](https://myaccount.microsoft.com/personal-info), also used by the Microsoft Defender portal, determines the training language.
 - **End user notifications**: The mailbox locale/language settings are used.
 - **Simulation payloads**: The language selected by the admin during creation is used.
 - **Landing pages**: The Microsoft 365 account language settings are used. User can also change languages in the landing page.
@@ -356,10 +343,6 @@ A. No, although you might experience slowness if you launch many parallel simula
 A: Currently, there are 40+ localized payloads available in 29+ languages: English, Spanish, German, Japanese, French, Portuguese, Dutch, Italian, Swedish, Chinese (Simplified), Norwegian Bokmål, Polish, Russian, Finnish, Korean, Turkish, Hungarian, Hebrew, Thai, Arabic, Vietnamese, Slovak, Greek, Indonesian, Romanian, Slovenian, Croatian, Catalan, and Other. We determined that direct or machine translation of existing payloads to other languages leads to inaccuracies and decreased relevance.
 
 That being said, you can create your own payload in the language of your choice using the custom payload authoring experience. We also strongly recommend that you harvest existing payloads that were used to target users in a specific geography. In other words, let the attackers localize the content for you.
-
-### Q: How many training videos are available?
-
-A: Currently, there are more than 85 training modules available in the content library.
 
 ### Q: How can I switch to other languages for my admin portal and training experience?
 

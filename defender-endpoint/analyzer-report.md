@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Understand the Client Analyzer HTML Report - Microsoft Defender for Endpoint | Microsoft Learn
+description: Defender for Endpoint Client Analyzer results can pinpoint connectivity and onboarding issues. Learn how to read the HTML report and resolve problems.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/analyzer-report
-author: chrisda
-ms.author: chrisda
+platformId: 23625b40-ef1d-a769-7b5a-965148f7c3ff
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Defender for Endpoint Client Analyzer results can pinpoint connectivity and onboarding issues. Learn how to read the HTML report and resolve problems.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 ms.topic: concept-article
-ms.subservice: onboard
-ms.date: 2025-03-27T00:00:00.0000000Z
+ms.date: 2025-03-27T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6668a110-67e6-f392-4caf-b3ec80e48454
 document_version_independent_id: 6668a110-67e6-f392-4caf-b3ec80e48454
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/analyzer-report.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: analyzer-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/analyzer-report.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 23625b40-ef1d-a769-7b5a-965148f7c3ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/analyzer-report.md
 ---
 
-# Understand the Client Analyzer HTML Report - Microsoft Defender for Endpoint | Microsoft Learn
+# Understand the Client Analyzer HTML Report - Microsoft Defender for Endpoint
 
 The client analyzer produces a report in HTML format. Learn how to review the report to identify potential sensor issues so that you can troubleshoot them.
 

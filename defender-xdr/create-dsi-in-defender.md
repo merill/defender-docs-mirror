@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Create investigations in Data Security Investigations (preview) from the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create investigations in the Microsoft Defender portal with the Microsoft Purview Data Security Investigations (preview) integration.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/create-dsi-in-defender
-author: guywi-ms
-ms.author: guywild
+platformId: 74070ccb-44ce-64cf-edef-4a3561f2b487
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create investigations in the Microsoft Defender portal with the Microsoft Purview Data Security Investigations (preview) integration.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.topic: how-to
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: 8fb101ac-5170-2846-340f-65d76a8ca4af
 document_version_independent_id: 8fb101ac-5170-2846-340f-65d76a8ca4af
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/create-dsi-in-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-dsi-in-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/create-dsi-in-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 74070ccb-44ce-64cf-edef-4a3561f2b487
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/create-dsi-in-defender.md
 ---
 
-# Create investigations in Data Security Investigations (preview) from the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Create investigations in Data Security Investigations (preview) from the Microsoft Defender portal - Microsoft Defender XDR
 
 Important
 

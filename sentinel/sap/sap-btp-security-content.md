@@ -1,58 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel Solution for SAP BTP - security content reference | Microsoft Learn
+description: Learn about the built-in security content provided by the  Microsoft Sentinel Solution for SAP BTP.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-btp-security-content
-author: mberdugo
+platformId: 5f1d8e74-3419-69c6-3a1b-bf3324d46308
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
 ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn about the built-in security content provided by the  Microsoft Sentinel Solution for SAP BTP.
 ms.topic: reference
-ms.date: 2026-10-02T00:00:00.0000000Z
+ms.date: 2026-10-02T00:00:00Z
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 850d5195-1370-4d33-214e-e4b3b30f3be8
 document_version_independent_id: 9c85e476-f1d7-009f-c358-2dc1a8e06a9a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/sap-btp-security-content.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/sap-btp-security-content
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/sap-btp-security-content.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 5f1d8e74-3419-69c6-3a1b-bf3324d46308
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/sap-btp-security-content.md
 ---
 
-# Microsoft Sentinel Solution for SAP BTP - security content reference | Microsoft Learn
+# Microsoft Sentinel Solution for SAP BTP - security content reference
 
 Use this reference to review the security content available for the Microsoft Sentinel Solution for SAP BTP.
 

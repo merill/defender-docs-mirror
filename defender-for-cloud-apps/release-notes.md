@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: What's new - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article is updated frequently to let you know what's new in the latest release of Microsoft Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/release-notes
+platformId: 5d9783d4-8da0-0843-847b-aae17323f853
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: shragar
 ms.author: shragar
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article is updated frequently to let you know what's new in the latest release of Microsoft Defender for Cloud Apps.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-12-07T00:00:00Z
 ms.topic: overview
 ms.custom:
-- msecd-doc-authoring-1026
+- msecd-doc-authoring-1033
 - sfi-ga-nochange
 - sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9a3d9f7b-4864-bde6-1ec0-292f4af822bd
 document_version_independent_id: 9a3d9f7b-4864-bde6-1ec0-292f4af822bd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/release-notes.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/release-notes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-platformId: 5d9783d4-8da0-0843-847b-aae17323f853
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/release-notes.md
 ---
 
-# What's new - Microsoft Defender for Cloud Apps | Microsoft Learn
+# What's new - Microsoft Defender for Cloud Apps
 
 > 
 > *Applies to: Microsoft Defender for Cloud Apps*
@@ -59,6 +50,20 @@ For more information on what's new with other Microsoft Defender security produc
 - [What's new in Microsoft Defender for Identity](/en-us/defender-for-identity/whats-new)
 
 For news about earlier releases, see [Archive of past updates for Microsoft Defender for Cloud Apps](release-note-archive).
+
+## December 2026
+
+### SSPM enabled by default for supported app connectors
+
+Starting in December 2026, Microsoft Defender for Cloud Apps is enabling SaaS security posture management (SSPM) by default for supported app connectors. This applies both to apps you connect going forward and to supported apps you've already connected. As the change rolls out, security posture recommendations for these apps will begin appearing in Microsoft Secure Score and Microsoft Security Exposure Management.
+
+Learn more: [SaaS security posture management](posture-overview) and [Protect connected apps](/en-us/defender-cloud-apps/protect-connected-apps).
+
+### App governance supports unified RBAC (Preview)
+
+App governance now supports Microsoft Defender unified role-based access control (RBAC), in addition to supported Microsoft Entra ID roles. You can use unified RBAC custom roles to delegate app governance access based on your team's responsibilities and manage permissions centrally in Microsoft Defender.
+
+For more information, see [Configure SaaS security admin access in Microsoft Defender](manage-admins).
 
 ## November 2026
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Safe Attachments for SharePoint, OneDrive, and Microsoft Teams - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn about Microsoft Defender for Office 365 for files in SharePoint, OneDrive, and Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-for-spo-odfb-teams-about
-author: chrisda
-ms.author: chrisda
+platformId: 27ba4dda-1770-a409-a52e-70d5d4e02bce
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.assetid: 26261670-db33-4c53-b125-af0662c34607
@@ -20,36 +23,24 @@ ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
 - sfi-image-nochange
-description: Learn about Microsoft Defender for Office 365 for files in SharePoint, OneDrive, and Microsoft Teams.
 ms.service: defender-office-365
-ms.date: 2026-04-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-09T00:00:00Z
 document_id: c579009a-63b5-510c-dd63-b57763e219c0
 document_version_independent_id: c579009a-63b5-510c-dd63-b57763e219c0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/safe-attachments-for-spo-odfb-teams-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: safe-attachments-for-spo-odfb-teams-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/safe-attachments-for-spo-odfb-teams-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 27ba4dda-1770-a409-a52e-70d5d4e02bce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/safe-attachments-for-spo-odfb-teams-about.md
 ---
 
-# Safe Attachments for SharePoint, OneDrive, and Microsoft Teams - Microsoft Defender for Office 365 | Microsoft Learn
+# Safe Attachments for SharePoint, OneDrive, and Microsoft Teams - Microsoft Defender for Office 365
 
 Tip
 

@@ -1,53 +1,45 @@
 ---
-layout: Conceptual
 title: Enhance Security Psture with Security Recommendations - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about how to find security recommendations for devices detected by Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/recommendations
-author: limwainstein
-ms.author: lwainstein
+platformId: 5528e2e7-5c8b-6fe6-f72e-6b1efac5c5ee
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about how to find security recommendations for devices detected by Microsoft Defender for IoT.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1016 - enterprise-iot - sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 775a0e4c-bd0c-76ed-1d57-e421375d40ce
 document_version_independent_id: ae5fa107-76b3-618a-edd0-4cabb88e13f0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/recommendations.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 5528e2e7-5c8b-6fe6-f72e-6b1efac5c5ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/recommendations.md
 ---
 
-# Enhance Security Psture with Security Recommendations - Microsoft Defender for IoT | Microsoft Learn
+# Enhance Security Psture with Security Recommendations - Microsoft Defender for IoT
 
 Microsoft Defender for IoT provides security recommendations for your network. Use these recommendations to find unhealthy devices. Then build mitigation plans to lower your attack surface and reduce risk in OT/IoT networks.
 

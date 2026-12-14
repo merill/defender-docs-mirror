@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Collaborate in Microsoft Teams with a Microsoft Sentinel incident team | Microsoft Learn
+description: Learn how to connect to Microsoft Teams from Microsoft Sentinel to collaborate with others on your team using Microsoft Sentinel data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/collaborate-in-microsoft-teams
-author: guywi-ms
-ms.author: guywild
+platformId: a49fc13e-06eb-b5c0-ad5a-1b32048b5b80
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to connect to Microsoft Teams from Microsoft Sentinel to collaborate with others on your team using Microsoft Sentinel data.
 ms.reviewer: idpelleg
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 343e3cd3-76ca-3d92-ff55-e54417865226
 document_version_independent_id: 9bb54971-0476-4683-dfdb-038503e66a8a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/collaborate-in-microsoft-teams.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/collaborate-in-microsoft-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/collaborate-in-microsoft-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: a49fc13e-06eb-b5c0-ad5a-1b32048b5b80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/collaborate-in-microsoft-teams.md
 ---
 
-# Collaborate in Microsoft Teams with a Microsoft Sentinel incident team | Microsoft Learn
+# Collaborate in Microsoft Teams with a Microsoft Sentinel incident team
 
 Microsoft Sentinel in the Azure portal supports a direct integration with [Microsoft Teams](/en-us/microsoftteams/), enabling you to jump directly into teamwork on specific incidents.
 

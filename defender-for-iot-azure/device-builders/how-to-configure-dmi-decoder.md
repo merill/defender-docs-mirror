@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: How to configure the DMI Decoder - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to configure your DMI decoder on your device, or use other alternatives.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/how-to-configure-dmi-decoder
-author: limwainstein
-ms.author: lwainstein
+platformId: f1af0dd7-b52e-13d6-213f-2399b6ce6c72
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn how to configure your DMI decoder on your device, or use other alternatives.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: da8d8e9f-1b86-fcd5-0714-f04046e35b06
 document_version_independent_id: 019edf34-3df7-bb00-c919-537f9fb1db00
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/how-to-configure-dmi-decoder.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/how-to-configure-dmi-decoder
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/how-to-configure-dmi-decoder.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: f1af0dd7-b52e-13d6-213f-2399b6ce6c72
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/how-to-configure-dmi-decoder.md
 ---
 
-# How to configure the DMI Decoder - Microsoft Defender for IoT | Microsoft Learn
+# How to configure the DMI Decoder - Microsoft Defender for IoT
 
 This article explains how to configure the DMI decoder, and alternative configurations for devices that do not support it.
 

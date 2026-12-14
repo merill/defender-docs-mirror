@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Deploy Defender for IoT for OT monitoring - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the steps involved in deploying a Microsoft Defender for IoT system for OT monitoring.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/ot-deploy/ot-deploy-path
-author: limwainstein
-ms.author: lwainstein
+platformId: e89ad35f-3865-1d09-df79-a37ebb1e992a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the steps involved in deploying a Microsoft Defender for IoT system for OT monitoring.
 ms.topic: install-set-up-deploy
-ms.date: 2023-07-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-07-04T00:00:00Z
 document_id: 4e12f554-e8b1-e3ee-ae27-8ef96b15b5ce
 document_version_independent_id: 857582d9-5385-8003-d72a-23a6a445cff5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/ot-deploy/ot-deploy-path.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/ot-deploy/ot-deploy-path
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/ot-deploy/ot-deploy-path.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e89ad35f-3865-1d09-df79-a37ebb1e992a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/ot-deploy/ot-deploy-path.md
 ---
 
-# Deploy Defender for IoT for OT monitoring - Microsoft Defender for IoT | Microsoft Learn
+# Deploy Defender for IoT for OT monitoring - Microsoft Defender for IoT
 
 This article describes the high-level steps required to deploy Defender for IoT for OT monitoring. Learn more about each deployment step in the sections below, including relevant cross-references for more details.
 

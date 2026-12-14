@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Troubleshoot Defender for SQL on Machines Deployment in Government Clouds - Microsoft Defender for Cloud | Microsoft Learn
+description: Troubleshoot deployment issues for SQL Servers on machines using the Azure Monitoring Agent (AMA) autoprovisioning process.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/troubleshoot-sql-machines-guide-gov
+platformId: 15274799-3f66-7fe2-16d9-b72546efcf10
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Troubleshoot deployment issues for SQL Servers on machines using the Azure Monitoring Agent (AMA) autoprovisioning process.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: references_regions, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6a90b967-8692-467c-b8cb-d55765c103f8
 document_version_independent_id: 6cd27136-dbdb-b696-b235-1fafd3b7275c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/troubleshoot-sql-machines-guide-gov.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/troubleshoot-sql-machines-guide-gov
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/troubleshoot-sql-machines-guide-gov.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 15274799-3f66-7fe2-16d9-b72546efcf10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/troubleshoot-sql-machines-guide-gov.md
 ---
 
-# Troubleshoot Defender for SQL on Machines Deployment in Government Clouds - Microsoft Defender for Cloud | Microsoft Learn
+# Troubleshoot Defender for SQL on Machines Deployment in Government Clouds - Microsoft Defender for Cloud
 
 Important
 

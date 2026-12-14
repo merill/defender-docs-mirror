@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Use Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to design a native Windows app to get programmatic access to Microsoft Defender for Endpoint without a user.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-create-app-nativeapp
-author: paulinbar
-ms.author: painbar
+platformId: be778755-283f-01bf-502c-ef41eeb3411c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn how to design a native Windows app to get programmatic access to Microsoft Defender for Endpoint without a user.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-06-09T00:00:00.0000000Z
+ms.date: 2026-06-09T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
@@ -21,33 +23,22 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-locale: en-us
 document_id: adcfc12c-65da-8c88-46bd-d601402de6a1
 document_version_independent_id: adcfc12c-65da-8c88-46bd-d601402de6a1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/exposed-apis-create-app-nativeapp.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/exposed-apis-create-app-nativeapp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/exposed-apis-create-app-nativeapp.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: be778755-283f-01bf-502c-ef41eeb3411c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/exposed-apis-create-app-nativeapp.md
 ---
 
-# Use Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+# Use Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint
 
 Important
 

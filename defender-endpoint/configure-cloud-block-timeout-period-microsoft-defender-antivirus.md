@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender Antivirus cloud block time-out - Microsoft Defender for Endpoint | Microsoft Learn
+description: You can configure how long Microsoft Defender Antivirus blocks a file from running while waiting for a cloud determination.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-cloud-block-timeout-period-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: d44b2076-06bd-6f4f-abe6-9af72eeaeef1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: You can configure how long Microsoft Defender Antivirus blocks a file from running while waiting for a cloud determination.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.reviewer: yongrhee
 ms.subservice: ngp
 ms.topic: how-to
-ms.date: 2026-09-02T00:00:00.0000000Z
+ms.date: 2026-09-02T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 51283634-fdea-1986-fdd5-fb8af3a999f8
 document_version_independent_id: 51283634-fdea-1986-fdd5-fb8af3a999f8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-cloud-block-timeout-period-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-cloud-block-timeout-period-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-cloud-block-timeout-period-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d44b2076-06bd-6f4f-abe6-9af72eeaeef1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-cloud-block-timeout-period-microsoft-defender-antivirus.md
 ---
 
-# Configure Microsoft Defender Antivirus cloud block time-out - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender Antivirus cloud block time-out - Microsoft Defender for Endpoint
 
 When Microsoft Defender Antivirus finds a suspicious file, it can prevent the file from running while it queries the [Microsoft Defender Antivirus cloud service](cloud-protection-microsoft-defender-antivirus).
 

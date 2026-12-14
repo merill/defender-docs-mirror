@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Accessing incident notifications and DENs using Graph security API - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to access Defender Experts Notifications (DENs) and related incident details by using the Microsoft Graph security API.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-graph-api
-author: poliveria
-ms.author: pauloliveria
+platformId: 79d5d3a5-96a5-1c29-1260-aaa5dc4df8e3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn how to access Defender Experts Notifications (DENs) and related incident details by using the Microsoft Graph security API.
+ms.reviewer: ''
 ms.service: defender-experts-for-hunting
 ms.localizationpriority: medium
 ms.collection:
@@ -21,33 +23,24 @@ ms.custom:
 - msecd-doc-authoring-1014
 - cx-ti
 - cx-ean
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 992a4e51-5400-465e-7020-0cacd28ad0eb
 document_version_independent_id: 992a4e51-5400-465e-7020-0cacd28ad0eb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-hunting-graph-api.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-hunting-graph-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-hunting-graph-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 79d5d3a5-96a5-1c29-1260-aaa5dc4df8e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-hunting-graph-api.md
 ---
 
-# Accessing incident notifications and DENs using Graph security API - Microsoft Defender XDR | Microsoft Learn
+# Accessing incident notifications and DENs using Graph security API - Microsoft Defender XDR
 
 [Defender Experts Notifications](defender-experts-hunting-onboarding#receive-defender-experts-notifications) are incidents that have been generated from hunting conducted by Defender Experts in your environment. They contain information regarding the hunting investigation and recommended actions provided by Defender Experts. You can now access DENs using the [Microsoft Graph security API](/en-us/graph/api/resources/security-api-overview).
 

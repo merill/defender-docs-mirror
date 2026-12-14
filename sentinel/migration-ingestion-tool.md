@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: 'Microsoft Sentinel Migration: Select a Data Ingestion Tool | Microsoft Learn'
+description: Select a tool to transfer your historical data to the selected target platform.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/migration-ingestion-tool
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 82e7c134-ff91-9fcf-ac94-49ffcb28b195
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Select a tool to transfer your historical data to the selected target platform.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 0b607d96-3659-5e73-3a44-34f5ec7da041
 document_version_independent_id: 7e9de93c-15f1-cf99-5c30-193bc8b0c67c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/migration-ingestion-tool.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/migration-ingestion-tool
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/migration-ingestion-tool.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/26e1a60c-4ce1-41de-b2d1-e5f3b7e68e6e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad3bd485-5ca9-4865-afde-baec02586899
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 82e7c134-ff91-9fcf-ac94-49ffcb28b195
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/migration-ingestion-tool.md
 ---
 
-# Microsoft Sentinel Migration: Select a Data Ingestion Tool | Microsoft Learn
+# Microsoft Sentinel Migration: Select a Data Ingestion Tool
 
 After you [select a target platform for your migration](migration-ingestion-target-platform), select a tool to transfer your historical data.
 

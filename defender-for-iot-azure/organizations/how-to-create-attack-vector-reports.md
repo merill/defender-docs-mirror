@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Create attack vector reports in Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Attack vector reports provide a graphical representation of a vulnerability chain of exploitable devices.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/how-to-create-attack-vector-reports
-author: limwainstein
-ms.author: lwainstein
+platformId: 390e9d8a-ecd0-48a1-8fcf-00bab5b56005
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Attack vector reports provide a graphical representation of a vulnerability chain of exploitable devices.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0e6ad4c3-127d-d391-35c0-afcbac1ec799
 document_version_independent_id: b74e9220-6712-4d48-f957-1546f081617e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/how-to-create-attack-vector-reports.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/how-to-create-attack-vector-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/how-to-create-attack-vector-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 390e9d8a-ecd0-48a1-8fcf-00bab5b56005
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/how-to-create-attack-vector-reports.md
 ---
 
-# Create attack vector reports in Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Create attack vector reports in Microsoft Defender for IoT - Microsoft Defender for IoT
 
 Attack vector reports show a chain of vulnerable devices in a specified attack path, for devices detected by a specific OT network sensor. Simulate an attack on a specific target in your network to discover vulnerable devices and analyze attack vectors in real time.
 

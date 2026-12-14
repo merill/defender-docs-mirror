@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Export software vulnerabilities assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+description: The API response is per device and contains vulnerable software installed on your exposed devices and any known vulnerabilities in these software products. This table also includes operating system information, CVE IDs, and vulnerability severity information.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-software-vulnerabilities
-author: paulinbar
-ms.author: painbar
+platformId: 3b6c6a89-2c02-1c66-eac5-29af4e32b2dc
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: The API response is per device and contains vulnerable software installed on your exposed devices and any known vulnerabilities in these software products. This table also includes operating system information, CVE IDs, and vulnerability severity information.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,34 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-04T00:00:00Z
 document_id: e8038d61-3041-a7db-61fb-e543e7e39395
 document_version_independent_id: e8038d61-3041-a7db-61fb-e543e7e39395
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-assessment-software-vulnerabilities.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-assessment-software-vulnerabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-assessment-software-vulnerabilities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 3b6c6a89-2c02-1c66-eac5-29af4e32b2dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-assessment-software-vulnerabilities.md
 ---
 
-# Export software vulnerabilities assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+# Export software vulnerabilities assessment per device - Microsoft Defender for Endpoint
 
 The ability to export software vulnerabilities per device returns all known software vulnerabilities and their details for all devices, on a per-device basis. Unless indicated otherwise, all export assessment methods listed are ***full export*** and ***by device*** (also referred to as ***per device***).
 
@@ -108,7 +99,7 @@ GET /api/machines/SoftwareVulnerabilitiesByMachine
 | CvssScore | Double | The CVSS score of the CVE. | 6.2 |
 | DeviceId | String | Unique identifier for the device in the service. | 9eaf3a8b5962e0e6b1af9ec756664a9b823df2d1 |
 | DeviceName | String | Fully qualified domain name (FQDN) of the device. | johnlaptop.europe.contoso.com |
-| DiskPaths | Array[string] | Disk evidence that the product is installed on the device. | ["C:\Program Files (x86)\Microsoft\Silverlight\Application\silverlight.exe"] |
+| DiskPaths | Array[string] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. | `["C:\\Program Files (x86)\\Microsoft\\Silverlight\\Application\\silverlight.exe"]`or`["rpm -qa --qf '%{NAME}:%{Sourcerpm}:\\n' \| grep -e .*:libexpat-devel-[0-9]*.* -e ^libexpat-devel: \| cut -f 1 -d ':' \| xargs rpm -qid"]` |
 | ExploitabilityLevel | String | The exploitability level of this vulnerability (NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit) | ExploitIsInKit |
 | FirstSeenTimestamp | String | First time this product CVE was seen on the device. | 2020-11-03 10:13:34.8476880 |
 | ID | String | Unique identifier for the record. | 123ABG55\_573AG&mnp! |
@@ -342,7 +333,7 @@ GET https://api.security.microsoft.com/api/machines/SoftwareVulnerabilitiesExpor
 
 Returns a table with an entry for every unique combination of DeviceId, SoftwareVendor, SoftwareName, SoftwareVersion, CveId. The API pulls data in your organization as Json responses. The response is paginated, so you can use the @odata.nextLink field from the response to fetch the next results. Unlike the full software vulnerabilities assessment (JSON response), which is used to obtain an entire snapshot of the software vulnerabilities assessment of your organization by device, the delta export JSON response API call is used to fetch only the changes that happened between a selected date and the current date (the "delta" API call). Instead of getting a full export with a large amount of data every time, you only get specific information on new, fixed, and updated vulnerabilities. Delta export JSON response API call can also be used to calculate different KPIs such as "how many vulnerabilities were fixed?" or "how many new vulnerabilities were added to my organization?"
 
-We refresh the **Full***Software Vulnerabilities Assessment(Flat/Full VA) by Device* export every **six hours** and store each snapshot in blob storage. The API always serves the latest snapshot, to emphasize calling the Get Endpoint won't to trigger a generation, call get endpoint will just read latest Flat OR Delta After sinceTime.
+We refresh the **Full***Software Vulnerabilities Assessment(Flat/Full VA) by Device* export every **6-24 hours** and store each snapshot in blob storage. The API always serves the latest snapshot, to emphasize calling the Get Endpoint won't to trigger a generation, call get endpoint will just read latest Flat OR Delta After sinceTime.
 
 A successful completion of Full VA export will trigger **delta export** that captures the changes from latest Flat VA processed by Delta to new Flat VA.
 
@@ -397,7 +388,7 @@ Each returned record contains all the data from the full export software vulnera
 | CvssScore | Double | The CVSS score of the CVE. | 6.2 |
 | DeviceId | String | Unique identifier for the device in the service. | 9eaf3a8b5962e0e6b1af9ec756664a9b823df2d1 |
 | DeviceName | String | Fully qualified domain name (FQDN) of the device. | johnlaptop.europe.contoso.com |
-| DiskPaths | Array[string] | Disk evidence that the product is installed on the device. | ["C:\Program Files (x86)\Microsoft\Silverlight\Application\silverlight.exe"] |
+| DiskPaths | Array[string] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. | `["C:\\Program Files (x86)\\Microsoft\\Silverlight\\Application\\silverlight.exe"]`or`["rpm -qa --qf '%{NAME}:%{Sourcerpm}:\\n' \| grep -e .*:libexpat-devel-[0-9]*.* -e ^libexpat-devel: \| cut -f 1 -d ':' \| xargs rpm -qid"]` |
 | EventTimestamp | String | The time this delta event was found. | 2020-11-03 10:13:34.8476880 |
 | ExploitabilityLevel | String | The exploitability level of this vulnerability (NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit) | ExploitIsInKit |
 | IsOnboarded | Boolean | Indicates whether a device is onboarded or not. | Possible values are true or false. |

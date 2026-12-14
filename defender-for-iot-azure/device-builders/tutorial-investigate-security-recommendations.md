@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Investigate security recommendations - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to investigate security recommendations with the Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/tutorial-investigate-security-recommendations
-author: limwainstein
-ms.author: lwainstein
+platformId: d2a1076b-541a-c025-6f69-f69fb5a12211
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn how to investigate security recommendations with the Defender for IoT.
 ms.topic: tutorial
-ms.date: 2022-01-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-01-12T00:00:00Z
 document_id: a2ce65dd-2d6d-f9ae-5919-d6ab077a0de0
 document_version_independent_id: fe4a25e9-3532-4e5f-27f4-283f8e028356
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/tutorial-investigate-security-recommendations.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/tutorial-investigate-security-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/tutorial-investigate-security-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/816835a3-1c5d-4536-835c-4b59dc9c9d97
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a98c4e96-5248-4755-860b-6c76f1933f0c
-platformId: d2a1076b-541a-c025-6f69-f69fb5a12211
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/tutorial-investigate-security-recommendations.md
 ---
 
-# Investigate security recommendations - Microsoft Defender for IoT | Microsoft Learn
+# Investigate security recommendations - Microsoft Defender for IoT
 
 This tutorial will help you learn how to explore the information available in each IoT security recommendation, and explain how to use the details of each recommendation and related devices, to reduce risks.
 

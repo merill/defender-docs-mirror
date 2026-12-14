@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create Automatic Tickets with Governance Rules - Microsoft Defender for Cloud | Microsoft Learn
+description: Create Defender for Cloud governance rules that automatically open ServiceNow ITSM tickets for selected recommendations or severity levels.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/create-governance-rule-servicenow
+platformId: 018941fd-450c-ddcd-326a-5e1f5a4b2506
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Create Defender for Cloud governance rules that automatically open ServiceNow ITSM tickets for selected recommendations or severity levels.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: ce23d196-dec7-bae1-5a89-48b6b465dafa
 document_version_independent_id: 644f94eb-105c-e761-7e3d-7fb5df43c1c8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/create-governance-rule-servicenow.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/create-governance-rule-servicenow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/create-governance-rule-servicenow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 018941fd-450c-ddcd-326a-5e1f5a4b2506
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/create-governance-rule-servicenow.md
 ---
 
-# Create Automatic Tickets with Governance Rules - Microsoft Defender for Cloud | Microsoft Learn
+# Create Automatic Tickets with Governance Rules - Microsoft Defender for Cloud
 
 By integrating ServiceNow's IT Service Management (ITSM) module with Microsoft Defender for Cloud, you can create governance rules that automatically open tickets in ServiceNow for specific recommendations or severity levels. You can create, view, and link ServiceNow tickets to recommendations directly from Defender for Cloud. This integration enables seamless collaboration between the two platforms and facilitates efficient incident management.
 

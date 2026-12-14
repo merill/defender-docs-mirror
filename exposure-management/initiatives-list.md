@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Security initiatives catalog in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Catalog of Security initiatives catalog in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/initiatives-list
+platformId: 020af250-c3eb-37ea-906a-fca8c2363bfe
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Catalog of Security initiatives catalog in Microsoft Security Exposure Management.
 ms.topic: reference
-ms.date: 2025-05-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-26T00:00:00Z
 document_id: 39a26466-c620-a668-2847-662eb2404184
 document_version_independent_id: 39a26466-c620-a668-2847-662eb2404184
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/initiatives-list.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: initiatives-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/initiatives-list.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 020af250-c3eb-37ea-906a-fca8c2363bfe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/initiatives-list.md
 ---
 
-# Security initiatives catalog in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Security initiatives catalog in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 This is a catalog of Security initiatives catalog in Microsoft Security Exposure Management. Each initiative is designed to help you manage and improve the security posture of your organization.
 

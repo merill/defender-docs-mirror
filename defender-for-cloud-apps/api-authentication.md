@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Managing API tokens - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article provides information about generating and managing API tokens for Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/api-authentication
+platformId: 06de29e8-e28a-d600-de14-6836bf1bd020
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article provides information about generating and managing API tokens for Defender for Cloud Apps.
-ms.date: 2023-01-29T00:00:00.0000000Z
+ms.date: 2023-01-29T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 89ba9f49-f3cd-0605-e595-2053171908fa
 document_version_independent_id: 89ba9f49-f3cd-0605-e595-2053171908fa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/api-authentication.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/api-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 06de29e8-e28a-d600-de14-6836bf1bd020
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/api-authentication.md
 ---
 
-# Managing API tokens - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Managing API tokens - Microsoft Defender for Cloud Apps
 
 Defender for Cloud Apps exposes much of its data and actions through a set of programmatic APIs. Those APIs will enable you to automate workflows and innovate based on Defender for Cloud Apps capabilities.
 

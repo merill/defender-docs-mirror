@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Manage and Respond to Security Alerts - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to use Microsoft Defender for Cloud capabilities to manage and respond to security alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/manage-respond-alerts
+platformId: 2186578c-1427-05c5-f2aa-d65255249154
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to use Microsoft Defender for Cloud capabilities to manage and respond to security alerts.
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - msecd-doc-authoring-1013
 - sfi-image-nochange
 - ge-structured-content-pilot
 ai-usage: ai-assisted
-locale: en-us
 document_id: a64ecb75-0218-c927-72fd-b451a159d2fb
 document_version_independent_id: 18f148f8-665e-3fb5-1f9e-5785413c73b6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/manage-respond-alerts.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/manage-respond-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/manage-respond-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 2186578c-1427-05c5-f2aa-d65255249154
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/manage-respond-alerts.md
 ---
 
-# Manage and Respond to Security Alerts - Microsoft Defender for Cloud | Microsoft Learn
+# Manage and Respond to Security Alerts - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud collects, analyzes, and integrates log data from your Azure, hybrid, and multicloud resources, the network, and connected partner solutions, such as firewalls and endpoint agents. Defender for Cloud uses the log data to detect real threats and reduce false positives. Defender for Cloud shows a list of prioritized security alerts along with the information you need to quickly investigate the problem and the steps to take to remediate an attack.
 

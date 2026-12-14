@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Build queries with cloud security explorer - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to build queries with cloud security explorer in Microsoft Defender for Cloud to proactively identify security risks in your cloud environment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/how-to-manage-cloud-security-explorer
+platformId: 45011ed2-94d4-db9f-1576-c8beb541971b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to build queries with cloud security explorer in Microsoft Defender for Cloud to proactively identify security risks in your cloud environment.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 16b243b7-820e-5c97-022f-0bf1ac2f02e1
 document_version_independent_id: 6008bc5b-88ed-1a4c-727c-28704327ae8d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/how-to-manage-cloud-security-explorer.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/how-to-manage-cloud-security-explorer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/how-to-manage-cloud-security-explorer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 45011ed2-94d4-db9f-1576-c8beb541971b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/how-to-manage-cloud-security-explorer.md
 ---
 
-# Build queries with cloud security explorer - Microsoft Defender for Cloud | Microsoft Learn
+# Build queries with cloud security explorer - Microsoft Defender for Cloud
 
 Defender for Cloud's contextual security capabilities help security teams reduce the risk of significant breaches. Defender for Cloud uses environmental context to assess security issues, identify the biggest risks, and distinguish them from less risky issues. The cloud security explorer uses snapshot publishing, a method of publishing data at regular intervals known as snapshots. Snapshots ensure that the workload configuration data is refreshed daily, keeping it fresh and accurate.
 
@@ -69,6 +64,10 @@ Before you use cloud security explorer, make sure the following requirements are
     - Reader
     - Contributor
     - Owner
+
+Note
+
+Cloud Security Explorer doesn't support cross-tenant querying through Azure Lighthouse. Queries run only against subscriptions in your active Microsoft Entra tenant. To query resources in another tenant, switch directories to that tenant in the Azure portal. You need a supported Azure role, such as Reader, in that tenant.
 
 Check the [cloud availability tables](supported-machines-endpoint-solutions-clouds-servers) to see which government and cloud environments are supported.
 

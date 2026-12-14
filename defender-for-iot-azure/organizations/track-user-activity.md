@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Audit Microsoft Defender for IoT user activity - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to track and audit user activity across Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/track-user-activity
-author: limwainstein
-ms.author: lwainstein
+platformId: 5ceec7a9-878d-a64e-21c8-e123a83e8e9d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to track and audit user activity across Microsoft Defender for IoT.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: cfc65843-e537-a8de-3806-8193733c3ce4
 document_version_independent_id: 17cdf570-823c-c368-d5b0-bc9749e77264
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/track-user-activity.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/track-user-activity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/track-user-activity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 5ceec7a9-878d-a64e-21c8-e123a83e8e9d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/track-user-activity.md
 ---
 
-# Audit Microsoft Defender for IoT user activity - Microsoft Defender for IoT | Microsoft Learn
+# Audit Microsoft Defender for IoT user activity - Microsoft Defender for IoT
 
 After you've set up user access in the [Azure portal](manage-users-portal) and on your [OT network sensors](manage-users-sensor), you can track and audit user activity across Microsoft Defender for IoT.
 

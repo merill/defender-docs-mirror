@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Assign access to workload owners - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to assign access to a workload owner of an Amazon Web Service or Google Cloud Platform connector.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/assign-access-to-workload
+platformId: 78184fc7-11db-bf52-0748-93e55539fc91
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to assign access to a workload owner of an Amazon Web Service or Google Cloud Platform connector.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2ffcce78-ca0a-4df7-ad44-b771affc0bc3
 document_version_independent_id: 5e025548-bb91-a383-7fe7-1b5844c7ace7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/assign-access-to-workload.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/assign-access-to-workload
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/assign-access-to-workload.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 78184fc7-11db-bf52-0748-93e55539fc91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/assign-access-to-workload.md
 ---
 
-# Assign access to workload owners - Microsoft Defender for Cloud | Microsoft Learn
+# Assign access to workload owners - Microsoft Defender for Cloud
 
 When you onboard your Amazon Web Service (AWS) or Google Cloud Platform (GCP) environments, Defender for Cloud creates a security connector as an Azure resource. It also sets up an Identity and Access Management (IAM) role as the identity provider.
 

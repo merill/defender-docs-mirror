@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Create Workbooks for Microsoft Sentinel Solutions | Microsoft Learn
+description: This article guides you through the process of creating and publishing workbooks for Microsoft Sentinel solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-workbook-creation
-author: mberdugo
-ms.author: monaberdugo
+platformId: 197f3883-0a6d-e17a-ad2f-088a125ccee4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article guides you through the process of creating and publishing workbooks for Microsoft Sentinel solutions.
 ms.reviewer: tbeerthuis
 ms.topic: how-to
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: caabb733-d848-a781-12f3-ae57b8d8e65c
 document_version_independent_id: cec11205-14f8-a6d9-88d6-9930b91d707e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-workbook-creation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-workbook-creation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-workbook-creation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 197f3883-0a6d-e17a-ad2f-088a125ccee4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-workbook-creation.md
 ---
 
-# Create Workbooks for Microsoft Sentinel Solutions | Microsoft Learn
+# Create Workbooks for Microsoft Sentinel Solutions
 
 Workbooks are an integral feature of Microsoft Sentinel, a cloud-native security information and event management (SIEM) solution. Workbooks provide users with interactive, customizable dashboards that aggregate and visualize data from various sources. These dashboards enable organizations to gain deeper insights into their security posture and streamline their efforts in threat detection and response. By integrating data from various sources and facilitating collaboration among security teams, Microsoft Sentinel workbooks can play a pivotal role in strengthening an organization's overall security posture.
 

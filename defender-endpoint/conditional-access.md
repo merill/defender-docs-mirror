@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Enable Conditional Access to better protect users, devices, and data - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use Microsoft Intune device compliance and Microsoft Entra Conditional Access policies to restrict access to apps and data from devices that are at risk or noncompliant.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/conditional-access
-author: paulinbar
-ms.author: painbar
+platformId: c8f7d61b-efc7-09f5-8d85-ae0b90d9fd3a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Microsoft Intune device compliance and Microsoft Entra Conditional Access policies to restrict access to apps and data from devices that are at risk or noncompliant.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,34 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: e19f8102-d90a-2f45-8c83-843149d0adde
 document_version_independent_id: e19f8102-d90a-2f45-8c83-843149d0adde
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/conditional-access.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/conditional-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c8f7d61b-efc7-09f5-8d85-ae0b90d9fd3a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/conditional-access.md
 ---
 
-# Enable Conditional Access to better protect users, devices, and data - Microsoft Defender for Endpoint | Microsoft Learn
+# Enable Conditional Access to better protect users, devices, and data - Microsoft Defender for Endpoint
 
 ## Overview
 

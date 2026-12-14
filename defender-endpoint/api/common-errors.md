@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Common Microsoft Defender for Endpoint API errors - Microsoft Defender for Endpoint | Microsoft Learn
+description: List of common Microsoft Defender for Endpoint API errors with descriptions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/common-errors
-author: paulinbar
-ms.author: painbar
+platformId: 88a9e83f-837c-9573-0473-9c1114175589
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: List of common Microsoft Defender for Endpoint API errors with descriptions.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2020-12-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-12-18T00:00:00Z
 document_id: fb3ee406-4940-eb55-b8b2-21898abfb629
 document_version_independent_id: fb3ee406-4940-eb55-b8b2-21898abfb629
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/common-errors.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/common-errors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/common-errors.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 88a9e83f-837c-9573-0473-9c1114175589
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/common-errors.md
 ---
 
-# Common Microsoft Defender for Endpoint API errors - Microsoft Defender for Endpoint | Microsoft Learn
+# Common Microsoft Defender for Endpoint API errors - Microsoft Defender for Endpoint
 
 HTTP error responses are divided into two categories:
 

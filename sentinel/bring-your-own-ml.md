@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Bring your own ML into Microsoft Sentinel | Microsoft Learn
+description: This article explains how to create and use your own machine learning algorithms for data analysis in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/bring-your-own-ml
-author: guywi-ms
-ms.author: guywild
+platformId: f990fa07-22ce-2566-efb4-70ebf670dd6e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article explains how to create and use your own machine learning algorithms for data analysis in Microsoft Sentinel.
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2021-11-09T00:00:00.0000000Z
+ms.date: 2021-11-09T00:00:00Z
 ms.custom: devx-track-azurecli
-locale: en-us
 document_id: e45420f7-6107-66aa-3564-8feea3da5364
 document_version_independent_id: dbe847ee-b6f1-bf5b-b897-858364cad217
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/bring-your-own-ml.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/bring-your-own-ml
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/bring-your-own-ml.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: f990fa07-22ce-2566-efb4-70ebf670dd6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/bring-your-own-ml.md
 ---
 
-# Bring your own ML into Microsoft Sentinel | Microsoft Learn
+# Bring your own ML into Microsoft Sentinel
 
 Note
 

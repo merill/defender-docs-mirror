@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Operational guide - Microsoft Sentinel | Microsoft Learn
+description: Learn about the operational recommendations to help security operations teams to plan and run security activities.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/ops-guide
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: bc238d1e-097f-084f-2896-936d8e7021e4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the operational recommendations to help security operations teams to plan and run security activities.
-ms.date: 2024-08-30T00:00:00.0000000Z
+ms.date: 2024-08-30T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: d4c790d4-7709-2796-78bb-dae59490267d
 document_version_independent_id: 6f8dc9e2-381f-fd5f-936b-eebf7468fe27
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/ops-guide.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/ops-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/ops-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: bc238d1e-097f-084f-2896-936d8e7021e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/ops-guide.md
 ---
 
-# Operational guide - Microsoft Sentinel | Microsoft Learn
+# Operational guide - Microsoft Sentinel
 
 This article lists the operational activities that we recommend security operations (SOC) teams and security administrators plan for and run as part of their regular security activities with Microsoft Sentinel. For more information about managing your security operations, see [Security operations overview](/en-us/security/operations/overview).
 

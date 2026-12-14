@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Data collection for advanced troubleshooting on Windows - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use the client analyzer to collect data for complex troubleshooting scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/data-collection-analyzer
-author: chrisda
-ms.author: chrisda
+platformId: a0421276-d6bb-08b7-7e2b-0142997ac14a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the client analyzer to collect data for complex troubleshooting scenarios.
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
@@ -19,35 +21,24 @@ ms.collection:
 - mde-ngp
 ms.topic: troubleshooting-general
 ms.subservice: ngp
-ms.date: 2025-04-01T00:00:00.0000000Z
+ms.date: 2025-04-01T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: a1adda07-b972-52e2-d588-43848943d486
 document_version_independent_id: a1adda07-b972-52e2-d588-43848943d486
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/data-collection-analyzer.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: data-collection-analyzer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/data-collection-analyzer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a0421276-d6bb-08b7-7e2b-0142997ac14a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/data-collection-analyzer.md
 ---
 
-# Data collection for advanced troubleshooting on Windows - Microsoft Defender for Endpoint | Microsoft Learn
+# Data collection for advanced troubleshooting on Windows - Microsoft Defender for Endpoint
 
 Tip
 

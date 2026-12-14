@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Retrieve attack path data with the Azure Resource Graph API - Microsoft Defender for Cloud | Microsoft Learn
+description: Query attack path data programmatically in Microsoft Defender for Cloud by using the Azure Resource Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/attack-path-api
+platformId: e7eeb3e9-8354-71b9-a37f-02a7f8fceabb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Query attack path data programmatically in Microsoft Defender for Cloud by using the Azure Resource Graph API.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 15c31042-46ba-8e63-2344-81fa306af0df
 document_version_independent_id: ea6bae85-5b2d-96c0-c0ab-54f108cf2c70
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/attack-path-api.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/attack-path-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/attack-path-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3928677-9b71-43a6-875f-004dc4f98b65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6bbc70ca-58b2-4c69-8249-28ec92c08029
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: e7eeb3e9-8354-71b9-a37f-02a7f8fceabb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/attack-path-api.md
 ---
 
-# Retrieve attack path data with the Azure Resource Graph API - Microsoft Defender for Cloud | Microsoft Learn
+# Retrieve attack path data with the Azure Resource Graph API - Microsoft Defender for Cloud
 
 You can consume attack path data programmatically by querying the Azure Resource Graph (ARG) application programming interface (API). The API returns externally driven, exploitable attack paths that focus on real threats.
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Remediate OAuth app threats with app governance alerts - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Investigate and manage app governance alerts in Microsoft Defender to identify risky or malicious cloud apps and take remediation actions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-alerts
+platformId: ef3bf31a-a4fe-4dab-aa5b-acea97547cbb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-description: Investigate and manage app governance alerts in Microsoft Defender to identify risky or malicious cloud apps and take remediation actions.
 ms.reviewer: shragar
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: c4b4b458-50a2-5194-d261-572a328c184c
 document_version_independent_id: c4b4b458-50a2-5194-d261-572a328c184c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-manage-alerts.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-manage-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-manage-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ef3bf31a-a4fe-4dab-aa5b-acea97547cbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-manage-alerts.md
 ---
 
-# Remediate OAuth app threats with app governance alerts - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Remediate OAuth app threats with app governance alerts - Microsoft Defender for Cloud Apps
 
 You can investigate alerts about malicious cloud apps and apps that may present risks to your organization on the **Alerts** or **Incidents** pages in the Microsoft Defender portal.
 

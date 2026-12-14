@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Detect suspicious user activity using UEBA - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This tutorial describes the process for tuning user activity detections in Microsoft Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-suspicious-activity
+platformId: b7fdc62f-0e5f-11af-7397-7eb41e07964d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This tutorial describes the process for tuning user activity detections in Microsoft Defender for Cloud Apps.
-ms.date: 2026-02-05T00:00:00.0000000Z
+ms.date: 2026-02-05T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 84e966b0-6562-205a-c4c0-e7a6e9504abd
 document_version_independent_id: 84e966b0-6562-205a-c4c0-e7a6e9504abd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/tutorial-suspicious-activity.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial-suspicious-activity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/tutorial-suspicious-activity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: b7fdc62f-0e5f-11af-7397-7eb41e07964d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/tutorial-suspicious-activity.md
 ---
 
-# Detect suspicious user activity using UEBA - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Detect suspicious user activity using UEBA - Microsoft Defender for Cloud Apps
 
 Microsoft Defender for Cloud Apps includes detections for compromised users, insider threats, data exfiltration, and ransomware activity. The service uses anomaly detection, user and entity behavior analytics (UEBA), and rule-based activity detections to analyze user activity across connected apps.
 

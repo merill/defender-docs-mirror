@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Respond to web threats in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Respond to alerts related to malicious and unwanted websites. Understand how web threat protection informs end users through their web browsers and Windows notifications
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/web-protection-response
-author: limwainstein
-ms.author: lwainstein
+platformId: 70d9bee5-bd68-6c6a-3c37-584f4abc7be7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Respond to alerts related to malicious and unwanted websites. Understand how web threat protection informs end users through their web browsers and Windows notifications
 ms.service: defender-endpoint
+ms.subservice: asr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
 ms.topic: concept-article
-ms.subservice: asr
-ms.date: 2024-09-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-21T00:00:00Z
 document_id: 30a70330-b4d0-29b5-d07f-b54ff968d899
 document_version_independent_id: 30a70330-b4d0-29b5-d07f-b54ff968d899
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/web-protection-response.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: web-protection-response
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/web-protection-response.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 70d9bee5-bd68-6c6a-3c37-584f4abc7be7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/web-protection-response.md
 ---
 
-# Respond to web threats in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Respond to web threats in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Web protection in Microsoft Defender for Endpoint lets you efficiently investigate and respond to alerts related to malicious websites and websites in your custom indicator list.
 

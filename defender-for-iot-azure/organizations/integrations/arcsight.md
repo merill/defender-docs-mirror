@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: Integrate ArcSight with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to send Microsoft Defender for IoT alerts to ArcSight.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/integrations/arcsight
-author: limwainstein
-ms.author: lwainstein
+platformId: 097eff85-b51d-0b03-507e-28c5d7eddfdc
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to send Microsoft Defender for IoT alerts to ArcSight.
 ms.topic: integration
-ms.date: 2022-08-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-08-02T00:00:00Z
 document_id: 6de8ab8c-6d37-c64e-8b0c-bccf67196cd7
 document_version_independent_id: bfd64b3d-5199-9a18-131b-a8d76f5edee9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/integrations/arcsight.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/integrations/arcsight
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/integrations/arcsight.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 097eff85-b51d-0b03-507e-28c5d7eddfdc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/integrations/arcsight.md
 ---
 
-# Integrate ArcSight with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Integrate ArcSight with Microsoft Defender for IoT - Microsoft Defender for IoT
 
 This article describes how to send Microsoft Defender for IoT alerts to ArcSight. Integrating Defender for IoT with ArcSight provides visibility into the security and resiliency of OT networks and a unified approach to IT and OT security.
 

@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for IoT solution versions in Microsoft Sentinel - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the updates available in each version of the Microsoft Defender for IoT solution, available from the Microsoft Sentinel content hub.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/release-notes-sentinel
-author: limwainstein
-ms.author: lwainstein
+platformId: 4fa81eb9-89c1-9a86-6c92-184a5899ec0b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the updates available in each version of the Microsoft Defender for IoT solution, available from the Microsoft Sentinel content hub.
-ms.date: 2025-11-17T00:00:00.0000000Z
+ms.date: 2025-11-17T00:00:00Z
 ms.topic: release-notes
 ms.subservice: sentinel-integration
-locale: en-us
 document_id: 59061425-feef-e74a-c98a-1ec7005925a6
 document_version_independent_id: 9b0a540f-6d17-8049-2156-94c12f2b7486
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/release-notes-sentinel.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/release-notes-sentinel
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/release-notes-sentinel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 4fa81eb9-89c1-9a86-6c92-184a5899ec0b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/release-notes-sentinel.md
 ---
 
-# Microsoft Defender for IoT solution versions in Microsoft Sentinel - Microsoft Defender for IoT | Microsoft Learn
+# Microsoft Defender for IoT solution versions in Microsoft Sentinel - Microsoft Defender for IoT
 
 This article lists the updates to out-of-the-box security content available from each version of the **Microsoft Defender for IoT** solution. The **Microsoft Defender for IoT** solution is available from the Microsoft Sentinel content hub.
 

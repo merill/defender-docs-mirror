@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Create a custom gradual rollout process for Microsoft Defender updates - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to control the gradual rollout of Microsoft Defender Antivirus platform, engine, and security intelligence updates by using supported tools.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-updates
+platformId: 9e7ca63c-d5c6-b720-ee13-30dc93cf0fda
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: paulinbar
-ms.author: painbar
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to control the gradual rollout of Microsoft Defender Antivirus platform, engine, and security intelligence updates by using supported tools.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 4794141b-69b2-d67d-7c67-343df0d65380
 document_version_independent_id: 4794141b-69b2-d67d-7c67-343df0d65380
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-updates.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9e7ca63c-d5c6-b720-ee13-30dc93cf0fda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-updates.md
 ---
 
-# Create a custom gradual rollout process for Microsoft Defender updates - Microsoft Defender for Endpoint | Microsoft Learn
+# Create a custom gradual rollout process for Microsoft Defender updates - Microsoft Defender for Endpoint
 
 Create a custom gradual rollout process to control when Windows devices receive Microsoft Defender Antivirus platform, engine, and security intelligence updates. Use Group Policy, Microsoft Intune, or PowerShell to assign update channels based on your validation and production needs. Before you begin, verify the platform version in Prerequisites.
 
@@ -85,6 +76,8 @@ For monthly platform and engine updates, use the following channels:
 - **Not configured**: Allow Microsoft to assign devices to channels during gradual release. This setting is suitable for most devices.
 
 For security intelligence updates, select Staged, Broad, or Not configured. The Defender CSP currently documents Staged as equivalent to Broad. Don't rely on a timing difference between Staged and Broad without validating the behavior in your environment. For more rollout guidance, see [Manage the gradual rollout process for Microsoft Defender updates](manage-gradual-rollout).
+
+### Assign devices to sdp deployment channels (preview)
 
 ## Configure a gradual rollout by using Group Policy
 

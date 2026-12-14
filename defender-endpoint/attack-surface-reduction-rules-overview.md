@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: ASR rules overview - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about attack surface reduction (ASR) rules in Microsoft Defender Antivirus, including requirements, configuration methods, modes, exclusions, and policy conflict resolution.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview
-author: chrisda
-ms.author: chrisda
+platformId: 6e72c32c-f30e-dd83-8fb8-cac63c75d5bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about attack surface reduction (ASR) rules in Microsoft Defender Antivirus, including requirements, configuration methods, modes, exclusions, and policy conflict resolution.
+ms.reviewer: sugamar
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-ms.reviewer: sugamar
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 65716813-d76b-ad43-b873-afda284ca0ba
 document_version_independent_id: 65716813-d76b-ad43-b873-afda284ca0ba
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/attack-surface-reduction-rules-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-surface-reduction-rules-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/attack-surface-reduction-rules-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 6e72c32c-f30e-dd83-8fb8-cac63c75d5bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/attack-surface-reduction-rules-overview.md
 ---
 
-# ASR rules overview - Microsoft Defender for Endpoint | Microsoft Learn
+# ASR rules overview - Microsoft Defender for Endpoint
 
 Tip
 

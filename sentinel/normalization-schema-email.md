@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel ASIM Email Event normalization schema reference | Microsoft Learn
+description: Learn how the Microsoft Sentinel ASIM Email Event normalization schema represents email delivery, inspection, authentication, and threat data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-email
+platformId: 63c3dde4-8292-7f85-e544-3db0bba0814c
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: derricklee
 ms.author: derricklee
 breadcrumb_path: breadcrumb/toc.json
@@ -9,47 +13,35 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: Learn how the Microsoft Sentinel ASIM Email Event normalization schema represents email delivery, inspection, authentication, and threat data.
 ms.topic: reference
 ai-usage: ai-assisted
-ms.date: 2026-09-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-10T00:00:00Z
 document_id: e8f42407-3ba4-1d59-80a7-d4689f400607
 document_version_independent_id: b31c25b5-ffab-a542-4dbf-13fdd6537228
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-schema-email.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-schema-email
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-schema-email.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 63c3dde4-8292-7f85-e544-3db0bba0814c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-schema-email.md
 ---
 
-# Microsoft Sentinel ASIM Email Event normalization schema reference | Microsoft Learn
+# Microsoft Sentinel ASIM Email Event normalization schema reference
 
 The Microsoft Sentinel Email Event normalization schema represents email delivery and inspection activity. It includes message addressing and routing details, email authentication results, delivery outcomes, and threats identified in email messages.
 
@@ -107,7 +99,11 @@ The Email Event filtering parser supports [filtering parameters](normalization-a
 For example, use the following query to return inbound email sent by addresses that contain `contoso.com` during the last day:
 
 ```kusto
-_Im_EmailEvent(starttime=ago(1d),endtime=now(),emailfromaddress_has_any=dynamic(['contoso.com']),emaildirection_in=dynamic(['Inbound'])
+_Im_EmailEvent(
+	starttime=ago(1d),
+	endtime=now(),
+	emailfromaddress_has_any=dynamic(['contoso.com']),
+	emaildirection_in=dynamic(['Inbound'])
 )
 ```
 

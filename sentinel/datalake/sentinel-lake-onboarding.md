@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Onboard to Microsoft Sentinel Data Lake and Graph - Microsoft Security | Microsoft Learn
+description: Learn about prerequisites, required roles, and workspace requirements for onboarding to the Microsoft Sentinel data lake and graph in Microsoft Defender XDR, Data Security Investigations, and Insider Risk Management.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-onboarding
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 13d43a77-e4f2-f9fe-e6d4-3fcf532f05df
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn about prerequisites, required roles, and workspace requirements for onboarding to the Microsoft Sentinel data lake and graph in Microsoft Defender XDR, Data Security Investigations, and Insider Risk Management.
 ms.reviewer: abhiag
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 85f19ee0-365d-9321-f128-e533d22d14bd
 document_version_independent_id: 08a95d12-f6c4-de79-89b8-325ee99fd6a7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-lake-onboarding.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-lake-onboarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-lake-onboarding.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 13d43a77-e4f2-f9fe-e6d4-3fcf532f05df
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-lake-onboarding.md
 ---
 
-# Onboard to Microsoft Sentinel Data Lake and Graph - Microsoft Security | Microsoft Learn
+# Onboard to Microsoft Sentinel Data Lake and Graph - Microsoft Security
 
 The [Microsoft Sentinel data lake](sentinel-lake-overview) is a tenant-wide store that collects and manages security data from many sources. It gives you unified analysis and visibility across your security landscape. [Microsoft Sentinel graph](sentinel-graph-overview) is a graph feature in the Microsoft Sentinel platform. It powers graph-based experiences across security, compliance, and identity. Microsoft Sentinel data lake and graph use analytics, machine learning, and AI to detect threats, investigate incidents, and improve your security posture.
 

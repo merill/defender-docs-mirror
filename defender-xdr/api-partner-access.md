@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Partner access through Microsoft Defender XDR APIs - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create an app to get programmatic access to Microsoft Defender XDR on behalf of your users.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/api-partner-access
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: df5b1d69-3385-5072-046b-d89bd449c06b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create an app to get programmatic access to Microsoft Defender XDR on behalf of your users.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,23 @@ ms.collection:
 - must-keep
 ms.topic: reference
 ms.custom: api
-ms.date: 2025-04-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-18T00:00:00Z
 document_id: 3c172b6e-cada-c9e1-8d1f-94962c511f53
 document_version_independent_id: 3c172b6e-cada-c9e1-8d1f-94962c511f53
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/api-partner-access.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-partner-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/api-partner-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: df5b1d69-3385-5072-046b-d89bd449c06b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/api-partner-access.md
 ---
 
-# Partner access through Microsoft Defender XDR APIs - Microsoft Defender XDR | Microsoft Learn
+# Partner access through Microsoft Defender XDR APIs - Microsoft Defender XDR
 
 Important
 

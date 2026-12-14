@@ -1,20 +1,21 @@
 ---
-layout: Conceptual
 title: Track your Microsoft Secure Score history and meet goals - Microsoft Defender XDR | Microsoft Learn
+description: Gain insights into activity that has affected your Microsoft Secure Score. Discover trends and set goals.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-history-metrics-trends
-author: guywi-ms
-ms.author: guywild
+platformId: d4a1962e-8f30-7622-7a42-e8e6ab8ec7aa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Gain insights into activity that has affected your Microsoft Secure Score. Discover trends and set goals.
 ms.service: defender-xdr
 ms.mktglfcycl: deploy
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.collection:
 - m365-security
@@ -23,32 +24,23 @@ ms.topic: concept-article
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2025-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-28T00:00:00Z
 document_id: 9da1b490-e7fa-e8a0-79d0-3b173505640b
 document_version_independent_id: 9da1b490-e7fa-e8a0-79d0-3b173505640b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-secure-score-history-metrics-trends.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-secure-score-history-metrics-trends
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-secure-score-history-metrics-trends.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: d4a1962e-8f30-7622-7a42-e8e6ab8ec7aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-secure-score-history-metrics-trends.md
 ---
 
-# Track your Microsoft Secure Score history and meet goals - Microsoft Defender XDR | Microsoft Learn
+# Track your Microsoft Secure Score history and meet goals - Microsoft Defender XDR
 
 [Microsoft Secure Score](microsoft-secure-score) is a measurement of an organization's security posture, with a higher number indicating more recommended actions taken. It can be found at https://security.microsoft.com/securescore in the [Microsoft Defender portal](microsoft-365-defender-portal).
 

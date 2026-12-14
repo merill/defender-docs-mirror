@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Allow or block email using the Tenant Allow/Block List - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to allow or block email and spoofed sender entries in the Tenant Allow/Block List.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/tenant-allow-block-list-email-spoof-configure
-author: chrisda
-ms.author: chrisda
+platformId: d1c839bd-6ad7-baa7-51f1-8e03ef51eb0a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-description: Admins can learn how to allow or block email and spoofed sender entries in the Tenant Allow/Block List.
 ms.service: defender-office-365
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 03523fe8-8123-7fda-516f-ab79098e7fc7
 document_version_independent_id: 03523fe8-8123-7fda-516f-ab79098e7fc7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/tenant-allow-block-list-email-spoof-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tenant-allow-block-list-email-spoof-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/tenant-allow-block-list-email-spoof-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: d1c839bd-6ad7-baa7-51f1-8e03ef51eb0a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/tenant-allow-block-list-email-spoof-configure.md
 ---
 
-# Allow or block email using the Tenant Allow/Block List - Microsoft Defender for Office 365 | Microsoft Learn
+# Allow or block email using the Tenant Allow/Block List - Microsoft Defender for Office 365
 
 Tip
 

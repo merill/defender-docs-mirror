@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable API Security Posture with Defender CSPM - Microsoft Defender for Cloud | Microsoft Learn
+description: Discover and secure APIs for API Management, Function Apps, and Logic Apps with prioritized risk insights and API security recommendations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-api-security-posture
+platformId: 5b2a9ba4-692c-1319-8586-ffe57fbd8a66
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Discover and secure APIs for API Management, Function Apps, and Logic Apps with prioritized risk insights and API security recommendations.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, references_regions, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 12618e11-6b6c-2338-3477-682af89acb11
 document_version_independent_id: 44a75966-5c0f-bb9b-1c07-77993a28efe0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/enable-api-security-posture.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/enable-api-security-posture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/enable-api-security-posture.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bf4dbf7f-261c-4ae9-9fee-5989668a780a
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1c4b5d48-3f26-4bd8-9592-816d9c1a3420
-platformId: 5b2a9ba4-692c-1319-8586-ffe57fbd8a66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/enable-api-security-posture.md
 ---
 
-# Enable API Security Posture with Defender CSPM - Microsoft Defender for Cloud | Microsoft Learn
+# Enable API Security Posture with Defender CSPM - Microsoft Defender for Cloud
 
 Defender Cloud Security Posture Management (Defender CSPM) gives you visibility into APIs for Azure API Management, Function Apps, and Azure Logic Apps. It helps you detect misconfigurations and vulnerabilities. This article shows you how to enable API security posture, review inventory and findings, and prioritize remediation actions.
 

@@ -1,48 +1,38 @@
 ---
-layout: FAQ
 title: Common questions about protecting containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Get answers to common questions about protecting containers
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-defender-for-containers
-summary: >
-  <p>Get answers to common questions about protecting containers</p>
+platformId: 2fffb96f-98d9-956c-6ef6-8539f506fc6f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Get answers to common questions about protecting containers</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Get answers to common questions about protecting containers
 ms.topic: faq
-ms.date: 2025-07-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-15T00:00:00Z
 document_id: f1d03dfe-feea-59ff-32b3-49e46a5b253a
 document_version_independent_id: 2f25ad7a-1e41-38d2-9a53-67d8b8c83635
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-defender-for-containers.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-defender-for-containers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-defender-for-containers.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-platformId: 2fffb96f-98d9-956c-6ef6-8539f506fc6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-defender-for-containers.yml
 ---
 
-# Common questions about protecting containers - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions about protecting containers - Microsoft Defender for Cloud
 
 Get answers to common questions about protecting containers
 

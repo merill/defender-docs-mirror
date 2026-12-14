@@ -1,29 +1,30 @@
 ---
-layout: Conceptual
 title: Update Logic App playbook automation - Microsoft Sentinel | Microsoft Learn
+description: Learn how to update Microsoft Sentinel Logic App playbooks that query Log Analytics so they use Microsoft Defender XDR Advanced Hunting data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-logic-app-playbooks
-author: guywi-ms
-ms.author: guywild
+platformId: 86b3748f-ce7b-24e3-31a1-c2a7d43a2963
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
 search.appverid: met150
-description: Learn how to update Microsoft Sentinel Logic App playbooks that query Log Analytics so they use Microsoft Defender XDR Advanced Hunting data.
-ms.date: 2026-10-11T00:00:00.0000000Z
+ms.date: 2026-10-11T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -31,31 +32,20 @@ ms.collection:
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 49def6b0-38c6-ce36-a39f-24cde418e720
 document_version_independent_id: 5d03991e-3291-e075-12ea-76ffeeca3a0a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-logic-app-playbooks.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/transition-logic-app-playbooks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/transition-logic-app-playbooks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 86b3748f-ce7b-24e3-31a1-c2a7d43a2963
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/transition-logic-app-playbooks.md
 ---
 
-# Update Logic App playbook automation - Microsoft Sentinel | Microsoft Learn
+# Update Logic App playbook automation - Microsoft Sentinel
 
 When you transition Microsoft Sentinel content from workspace-based data to Microsoft Defender XDR Advanced Hunting data, update Logic App playbooks that run Log Analytics queries so that they query Advanced Hunting instead.
 

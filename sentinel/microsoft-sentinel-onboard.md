@@ -1,28 +1,29 @@
 ---
-layout: Conceptual
 title: Connect Microsoft Sentinel to the Microsoft Defender portal | Microsoft Learn
+description: Learn how to connect your Microsoft Sentinel environment to the Defender portal to unify your security operations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-onboard
-author: mberdugo
-ms.author: monaberdugo
+platformId: 2558029e-dac3-0cec-4ab6-f5ee14a44de3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to connect your Microsoft Sentinel environment to the Defender portal to unify your security operations.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -34,31 +35,22 @@ ms.collection:
 - msftsolution-secops
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
-locale: en-us
 document_id: bd1a41d5-7c1d-87f3-083d-88ee48d3bab7
 document_version_independent_id: 6ecdfc9b-1f58-5035-cd8f-25918a0264ed
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/microsoft-sentinel-onboard.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/microsoft-sentinel-onboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/microsoft-sentinel-onboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 2558029e-dac3-0cec-4ab6-f5ee14a44de3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/microsoft-sentinel-onboard.md
 ---
 
-# Connect Microsoft Sentinel to the Microsoft Defender portal | Microsoft Learn
+# Connect Microsoft Sentinel to the Microsoft Defender portal
 
 Microsoft Sentinel is available in the Microsoft Defender portal. You don't need Microsoft Defender XDR or an E5 license. When you use Microsoft Sentinel with Defender XDR in the Defender portal, you get shared incident management and advanced hunting. You can reduce tool switching and run faster, more focused investigations.
 

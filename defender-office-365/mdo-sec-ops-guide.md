@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Security Operations Guide for Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: A prescriptive playbook for SecOps personnel to manage Microsoft Defender for Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-sec-ops-guide
-author: chrisda
-ms.author: chrisda
+platformId: f39500b6-8e92-432a-06a8-ae284e6cb4f1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection:
@@ -17,35 +20,25 @@ ms.collection:
 - tier1
 - essentials-manage
 ms.custom: msecd-doc-authoring-1016
-description: A prescriptive playbook for SecOps personnel to manage Microsoft Defender for Office 365.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0faf2000-f53a-425c-b0be-eddafa42d761
 document_version_independent_id: 0faf2000-f53a-425c-b0be-eddafa42d761
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-sec-ops-guide.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-sec-ops-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-sec-ops-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f39500b6-8e92-432a-06a8-ae284e6cb4f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-sec-ops-guide.md
 ---
 
-# Security Operations Guide for Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Security Operations Guide for Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 

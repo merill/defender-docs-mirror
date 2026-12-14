@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Monitor and optimize the execution of your Microsoft Sentinel scheduled analytics rules | Microsoft Learn
+description: Use Microsoft Sentinel's execution management tools, rule insights and manual rerun, to test and manage your scheduled analytics rules' execution.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/monitor-optimize-analytics-rule-execution
-author: guywi-ms
-ms.author: guywild
+platformId: 9f2e7279-af51-2c11-6b17-ae79edd99f9d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Use Microsoft Sentinel's execution management tools, rule insights and manual rerun, to test and manage your scheduled analytics rules' execution.
 ms.reviewer: noak
 ms.topic: feature-guide
-ms.date: 2023-06-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-06-19T00:00:00Z
 document_id: cb16a556-50e3-2ddf-f43f-95fd5f218967
 document_version_independent_id: 313ffccc-c4cf-264f-8527-31d5b836b561
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/monitor-optimize-analytics-rule-execution.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/monitor-optimize-analytics-rule-execution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/monitor-optimize-analytics-rule-execution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 9f2e7279-af51-2c11-6b17-ae79edd99f9d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/monitor-optimize-analytics-rule-execution.md
 ---
 
-# Monitor and optimize the execution of your Microsoft Sentinel scheduled analytics rules | Microsoft Learn
+# Monitor and optimize the execution of your Microsoft Sentinel scheduled analytics rules
 
 To ensure that Microsoft Sentinel's threat detection provides complete coverage in your environment, take advantage of its execution management tools. These tools consist of insights on your [scheduled analytics rules'](scheduled-rules-overview) execution, based on Microsoft Sentinel's [health and audit data](monitor-analytics-rule-integrity), and a facility to manually rerun previous executions of rules on specific time windows, for testing and/or troubleshooting purposes.
 

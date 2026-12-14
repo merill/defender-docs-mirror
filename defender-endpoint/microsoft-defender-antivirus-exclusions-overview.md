@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Exclusions in Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn the concepts behind Microsoft Defender Antivirus exclusions, including built-in exclusions, custom exclusions, exclusion types, wildcards, and system environment variables.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-overview
-author: chrisda
-ms.author: chrisda
+platformId: 58527ebc-7021-8450-b0b5-553b1192f743
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn the concepts behind Microsoft Defender Antivirus exclusions, including built-in exclusions, custom exclusions, exclusion types, wildcards, and system environment variables.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.reviewer: ksarens
 ms.subservice: ngp
@@ -23,33 +25,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8c5c5a66-f01e-70cf-d589-d5b44f51b2e9
 document_version_independent_id: 8c5c5a66-f01e-70cf-d589-d5b44f51b2e9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-antivirus-exclusions-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-antivirus-exclusions-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-antivirus-exclusions-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 58527ebc-7021-8450-b0b5-553b1192f743
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-antivirus-exclusions-overview.md
 ---
 
-# Exclusions in Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# Exclusions in Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 Exclusions tell Microsoft Defender Antivirus to skip specific files, folders, or processes when it scans. Every exclusion is a protection gap that lowers your defenses, so use exclusions sparingly. Define an exclusion only to resolve a specific problem, such as a performance or app compatibility issue, and consider alternatives like [custom indicators](indicators-overview) first. Don't exclude something just because you think it might be a problem later. For more items you should never exclude, see [Exclusions to avoid in Microsoft Defender Antivirus and Defender for Endpoint](defender-endpoint-exclusions-common-mistakes). For more information about the tradeoffs, see [Overview of exclusions and indicators in Microsoft Defender for Endpoint](defender-endpoint-exclusions-overview).
 

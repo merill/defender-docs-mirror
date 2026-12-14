@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Integrate Microsoft Defender for Endpoint with other Microsoft solutions - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how Microsoft Defender for Endpoint integrates with other Microsoft solutions, including Microsoft Defender for Identity and Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/threat-protection-integration
-author: limwainstein
-ms.author: lwainstein
+platformId: 7d73a280-1c45-dec7-94d0-c2e4f24b833b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender for Endpoint integrates with other Microsoft solutions, including Microsoft Defender for Identity and Microsoft Defender for Cloud.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,32 +19,23 @@ ms.collection:
 - m365-security
 - tier2
 ms.topic: concept-article
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: e7d6bed4-4a3a-5356-a354-89b8463c9407
 document_version_independent_id: e7d6bed4-4a3a-5356-a354-89b8463c9407
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/threat-protection-integration.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: threat-protection-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/threat-protection-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 7d73a280-1c45-dec7-94d0-c2e4f24b833b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/threat-protection-integration.md
 ---
 
-# Integrate Microsoft Defender for Endpoint with other Microsoft solutions - Microsoft Defender for Endpoint | Microsoft Learn
+# Integrate Microsoft Defender for Endpoint with other Microsoft solutions - Microsoft Defender for Endpoint
 
 ## Integrate with other Microsoft solutions
 

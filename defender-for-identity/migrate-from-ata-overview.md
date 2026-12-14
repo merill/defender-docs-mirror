@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Migrate from Advanced Threat Analytics - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how to move an existing Advanced Threat Analytics installation to Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/migrate-from-ata-overview
+platformId: df580881-1dac-e9b7-d5c2-5f6c5533dfe8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how to move an existing Advanced Threat Analytics installation to Microsoft Defender for Identity.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: martin77s
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: d8193840-fc29-b20f-94f9-eed077bc2615
 document_version_independent_id: d8193840-fc29-b20f-94f9-eed077bc2615
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/migrate-from-ata-overview.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: migrate-from-ata-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/migrate-from-ata-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/58f888a4-3847-4473-ba35-882e789f0dbe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/314a9abc-91dd-4683-8691-43005e929bb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: df580881-1dac-e9b7-d5c2-5f6c5533dfe8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/migrate-from-ata-overview.md
 ---
 
-# Migrate from Advanced Threat Analytics - Microsoft Defender for Identity | Microsoft Learn
+# Migrate from Advanced Threat Analytics - Microsoft Defender for Identity
 
 Important
 

@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Migrate to Microsoft Defender for Endpoint - Prepare - Microsoft Defender for Endpoint | Microsoft Learn
+description: Prepare to migrate to Microsoft Defender for Endpoint by updating devices, confirming licenses, configuring portal access, and reviewing connectivity requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/switch-to-mde-phase-1
-author: paulinbar
-ms.author: painbar
+platformId: b1b0aff8-a23d-e5d5-8cdd-25e3f905e138
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Prepare to migrate to Microsoft Defender for Endpoint by updating devices, confirming licenses, configuring portal access, and reviewing connectivity requirements.
+ms.reviewer: jesquive, chventou, jonix, chriggs, owtho, yongrhee
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -23,36 +26,24 @@ ms.custom:
 - msecd-doc-authoring-1015
 - migrationguides
 - admindeeplinkDEFENDER
-ms.date: 2026-09-15T00:00:00.0000000Z
-ms.reviewer: jesquive, chventou, jonix, chriggs, owtho, yongrhee
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f148372b-1055-b99f-e643-e954f7f6cdf5
 document_version_independent_id: f148372b-1055-b99f-e643-e954f7f6cdf5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/switch-to-mde-phase-1.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: switch-to-mde-phase-1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/switch-to-mde-phase-1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: b1b0aff8-a23d-e5d5-8cdd-25e3f905e138
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/switch-to-mde-phase-1.md
 ---
 
-# Migrate to Microsoft Defender for Endpoint - Prepare - Microsoft Defender for Endpoint | Microsoft Learn
+# Migrate to Microsoft Defender for Endpoint - Prepare - Microsoft Defender for Endpoint
 
 Prepare your organization to migrate to Defender for Endpoint by updating devices, confirming licenses, configuring portal access, reviewing connectivity, and capturing baseline performance data before onboarding.
 

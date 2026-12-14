@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Defender for Endpoint live response issues - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot issues that might arise when using live response in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-live-response
-author: chrisda
-ms.author: chrisda
+platformId: 12c62a83-d84b-fc2d-be3c-de461f6346d6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot issues that might arise when using live response in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-edr
 ms.topic: troubleshooting
-ms.subservice: edr
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: 70245194-f739-5d25-ffa4-ada4b0c55dd9
 document_version_independent_id: 70245194-f739-5d25-ffa4-ada4b0c55dd9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-live-response.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-live-response
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-live-response.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 12c62a83-d84b-fc2d-be3c-de461f6346d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-live-response.md
 ---
 
-# Troubleshoot Microsoft Defender for Endpoint live response issues - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot Microsoft Defender for Endpoint live response issues - Microsoft Defender for Endpoint
 
 This page provides detailed steps to troubleshoot live response issues.
 

@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Troubleshoot installation issues for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot installation issues in Microsoft Defender for Endpoint on macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-support-install
-author: paulinbar
-ms.author: painbar
+platformId: a001ce81-5d7e-a499-f14e-02cc2394fffa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot installation issues in Microsoft Defender for Endpoint on macOS.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: troubleshooting-general
-ms.subservice: macos
-ms.date: 2025-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-16T00:00:00Z
 document_id: 11345406-498a-2cad-c12b-c3decfb8004a
 document_version_independent_id: 11345406-498a-2cad-c12b-c3decfb8004a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-support-install.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-support-install
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-support-install.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a001ce81-5d7e-a499-f14e-02cc2394fffa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-support-install.md
 ---
 
-# Troubleshoot installation issues for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot installation issues for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint
 
 ## Installation failed
 

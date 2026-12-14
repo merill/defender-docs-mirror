@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: FileMaliciousContentInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the FileMaliciousContentInfo table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-filemaliciouscontentinfo-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 0c42408d-25b4-d8bd-8508-cd80d1a362ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the FileMaliciousContentInfo table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-12-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-04T00:00:00Z
 document_id: e5efd235-f98f-abaa-7a2e-2be3fc0c2448
 document_version_independent_id: e5efd235-f98f-abaa-7a2e-2be3fc0c2448
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-filemaliciouscontentinfo-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-filemaliciouscontentinfo-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-filemaliciouscontentinfo-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0c42408d-25b4-d8bd-8508-cd80d1a362ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-filemaliciouscontentinfo-table.md
 ---
 
-# FileMaliciousContentInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# FileMaliciousContentInfo table in the advanced hunting schema - Microsoft Defender XDR
 
 Important
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Understand the analyst report section in threat analytics in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the analyst report section of each threat analytics report. Understand how it provides information about threats, mitigations, detections, advanced hunting queries, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/threat-analytics-analyst-reports
-author: poliveria
-ms.author: pauloliveria
+platformId: 04473e4a-6630-c1ed-0064-62e2aee18773
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn about the analyst report section of each threat analytics report. Understand how it provides information about threats, mitigations, detections, advanced hunting queries, and more.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -22,35 +23,24 @@ ms.custom:
 - cx-ti
 - cx-ta
 - seo-marvel-apr2020
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 38fcc925-cc03-a47a-5438-f0f6d1162eaf
 document_version_independent_id: 38fcc925-cc03-a47a-5438-f0f6d1162eaf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/threat-analytics-analyst-reports.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: threat-analytics-analyst-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/threat-analytics-analyst-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 04473e4a-6630-c1ed-0064-62e2aee18773
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/threat-analytics-analyst-reports.md
 ---
 
-# Understand the analyst report section in threat analytics in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Understand the analyst report section in threat analytics in Microsoft Defender - Microsoft Defender XDR
 
 **Applies to:**
 

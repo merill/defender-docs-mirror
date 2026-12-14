@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Cloud Regional Availability - Microsoft Defender for Cloud | Microsoft Learn
+description: Discover the regional availability of Microsoft Defender for Cloud plans across Azure, AWS, and GCP. Find supported services by region and platform.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/regional-availability
+platformId: e156924e-fcc8-bd37-bf40-d6beaf3ccac8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: CESANU
 ms.author: cesanu
 ms.service: defender-for-cloud
-description: Discover the regional availability of Microsoft Defender for Cloud plans across Azure, AWS, and GCP. Find supported services by region and platform.
 ms.topic: concept-article
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ms.custom: references_regions, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6e6c182b-9ae8-74e8-f4d8-e606031a81b7
 document_version_independent_id: 31448b20-489c-f3f6-0310-f61a5cc8da13
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/regional-availability.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/regional-availability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/regional-availability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: e156924e-fcc8-bd37-bf40-d6beaf3ccac8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/regional-availability.md
 ---
 
-# Microsoft Defender for Cloud Regional Availability - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for Cloud Regional Availability - Microsoft Defender for Cloud
 
 Important
 
@@ -56,9 +47,9 @@ This article gives an overview of where you can use Microsoft Defender for Cloud
 
 ### Defender for Servers P2 (Agentless scanning)
 
-**Supported regions:** Asia East, Asia Southeast, Australia Central 2, Australia East, Australia Southeast, Austria East, Belgium Central, Brazil South, Brazil Southeast, Canada Central, Canada East, Central US, Chile Central, East US, East US 2, France Central, Germany West Central, India Central, India South, India West, Israel North West, Japan East, Japan West, Korea Central, Korea South, Malaysia South, New Zealand North, North Central US, North Europe, Norway East, Poland Central, Qatar Central, South Africa North, South Central US, South East US, South East US 3, Spain Central, Sweden Central, Sweden South, Switzerland North, Taiwan North, Taiwan North West, UAE North, UK South, UK West, US Gov East, US Gov South Central, US Gov Southwest, West Central US, West Europe, West US, West US 2, West US 3
+**Supported regions:** Asia East, Asia Southeast, Australia Central 2, Australia East, Australia Southeast, Austria East, Belgium Central, Brazil South, Brazil Southeast, Canada Central, Canada East, Central US, Chile Central, East US, East US 2, France Central, Germany West Central, India Central, India South, India West, Indonesia Central, Israel Central, Israel North West, Italy North, Japan East, Japan West, Korea Central, Korea South, Malaysia South, Malaysia West, Mexico Central, New Zealand North, North Central US, North Europe, Norway East, Poland Central, Qatar Central, South Africa North, South Central US, South East US, South East US 3, Spain Central, Sweden Central, Sweden South, Switzerland North, Taiwan North, Taiwan North West, UAE North, UK South, UK West, US Gov East, US Gov South Central, US Gov Southwest, West Central US, West Europe, West US, West US 2, West US 3
 
-**Unsupported regions:** Asia Northeast, Central US (EU Access Program), China East, China East 2, China East 3, China North, China North 2, China North 3, East US 2 (EU Access Program), EU SSLV, France South, Germany North, Indonesia Central, Israel Central, Italy North, Jio India Central, Jio India West, Mexico Central, Norway West, South Africa West, South US 2, Switzerland West, UAE Central, US DoD Central, US DoD East
+**Unsupported regions:** Asia Northeast, Central US (EU Access Program), China East, China East 2, China East 3, China North, China North 2, China North 3, East US 2 (EU Access Program), EU SSLV, France South, Germany North, Jio India Central, Jio India West, Norway West, South Africa West, South US 2, Switzerland West, UAE Central, US DoD Central, US DoD East
 
 ### Defender for Servers P1
 

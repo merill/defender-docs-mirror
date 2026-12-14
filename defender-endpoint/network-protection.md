@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Use network protection to help prevent connections to malicious or suspicious sites - Microsoft Defender for Endpoint | Microsoft Learn
+description: Protect your network by preventing users from accessing known malicious and suspicious network addresses.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/network-protection
-author: paulinbar
-ms.author: painbar
+platformId: a4d7a234-b734-d20f-7008-f3a4dff0bfdd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Protect your network by preventing users from accessing known malicious and suspicious network addresses.
 ms.service: defender-endpoint
+ms.subservice: asr
 ms.localizationpriority: medium
-ms.date: 2026-08-12T00:00:00.0000000Z
-ms.reviewer: ericlaw
+ms.date: 2026-08-12T00:00:00Z
 ms.custom: asr, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-ms.subservice: asr
 ms.topic: overview
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
-locale: en-us
 document_id: d4cdc394-2d3d-019b-ec05-563865616146
 document_version_independent_id: d4cdc394-2d3d-019b-ec05-563865616146
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/network-protection.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: network-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/network-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a4d7a234-b734-d20f-7008-f3a4dff0bfdd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/network-protection.md
 ---
 
-# Use network protection to help prevent connections to malicious or suspicious sites - Microsoft Defender for Endpoint | Microsoft Learn
+# Use network protection to help prevent connections to malicious or suspicious sites - Microsoft Defender for Endpoint
 
 Want to experience Microsoft Defender for Endpoint? [Sign up for a free trial](https://go.microsoft.com/fwlink/p/?linkid=2225630&amp;clcid=0x409&amp;culture=en-us&amp;country=us).
 

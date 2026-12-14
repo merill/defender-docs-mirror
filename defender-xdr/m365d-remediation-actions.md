@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get notified about remediation actions - Microsoft Defender XDR | Microsoft Learn
+description: Get an overview of remediation actions that follow automated investigations in the Microsoft Defender portal
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-remediation-actions
-author: guywi-ms
-ms.author: guywild
+platformId: 6579c092-946d-1784-fdd0-45eb90ec883e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of remediation actions that follow automated investigations in the Microsoft Defender portal
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,32 +20,23 @@ ms.collection:
 ms.topic: concept-article
 ms.custom: autoir
 ms.reviewer: evaldm, isco
-ms.date: 2025-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-28T00:00:00Z
 document_id: 4786f62a-77f4-a32b-3268-83e2f0ce5d3d
 document_version_independent_id: 4786f62a-77f4-a32b-3268-83e2f0ce5d3d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-remediation-actions.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-remediation-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-remediation-actions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 6579c092-946d-1784-fdd0-45eb90ec883e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-remediation-actions.md
 ---
 
-# Get notified about remediation actions - Microsoft Defender XDR | Microsoft Learn
+# Get notified about remediation actions - Microsoft Defender XDR
 
 Important
 

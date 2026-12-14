@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot connectors guide - Microsoft Defender for Cloud | Microsoft Learn
+description: This guide is for IT professionals, security analysts, and cloud admins who need to troubleshoot problems related to Microsoft Defender for Cloud's AWS and GCP connectors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/troubleshoot-connectors
+platformId: f366c424-7dab-45c4-787d-765c84abfc32
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This guide is for IT professionals, security analysts, and cloud admins who need to troubleshoot problems related to Microsoft Defender for Cloud's AWS and GCP connectors.
 ms.topic: concept-article
-ms.date: 2026-01-06T00:00:00.0000000Z
+ms.date: 2026-01-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 498b2cae-43e6-a176-9369-ea60071e272f
 document_version_independent_id: b33d4d1d-393a-f72d-b2bd-21c234b9ff8b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/troubleshoot-connectors.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/troubleshoot-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/troubleshoot-connectors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-platformId: f366c424-7dab-45c4-787d-765c84abfc32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/troubleshoot-connectors.md
 ---
 
-# Troubleshoot connectors guide - Microsoft Defender for Cloud | Microsoft Learn
+# Troubleshoot connectors guide - Microsoft Defender for Cloud
 
 Defender for Cloud provides a unified security management system that helps you protect your cloud resources. It supports various cloud providers, including Amazon Web Services (AWS) and Google Cloud Platform (GCP). This guide is for IT professionals, security analysts, and cloud admins who need to troubleshoot problems related to Microsoft Defender for Cloud connectors.
 

@@ -1,18 +1,19 @@
 ---
-layout: Conceptual
 title: Application card for Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the capabilities, intended uses, limitations, and responsible AI practices for Microsoft Copilot in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/application-card-copilot-defender
-author: guywi-ms
-ms.author: guywild
+platformId: d4eee373-3654-2ad8-9c36-67d445e559c8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the capabilities, intended uses, limitations, and responsible AI practices for Microsoft Copilot in Microsoft Defender.
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.reviewer: corinaf
 ms.localizationpriority: medium
 audience: ITPro
@@ -24,34 +25,23 @@ ms.collection:
 ai-usage: ai-assisted
 ms.custom: responsible-ai-transparency
 ms.topic: concept-article
-ms.date: 2026-04-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-12T00:00:00Z
 document_id: 60c5d316-45ce-2eae-87c3-7fc4f102a597
 document_version_independent_id: 60c5d316-45ce-2eae-87c3-7fc4f102a597
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/application-card-copilot-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: application-card-copilot-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/application-card-copilot-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: d4eee373-3654-2ad8-9c36-67d445e559c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/application-card-copilot-defender.md
 ---
 
-# Application card for Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Application card for Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR
 
 ## What is an application card?
 

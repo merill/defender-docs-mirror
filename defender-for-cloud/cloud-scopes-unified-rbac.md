@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Manage cloud scopes and unified role-based access control in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to configure cloud scopes and unified role-based access control for granular permissions management across your cloud environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/cloud-scopes-unified-rbac
+platformId: a1e37217-fb8f-5927-0ecf-21558927ac95
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 zone_pivot_group_filename: defender-for-cloud/zone-pivots/zone-pivot-groups.json
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to configure cloud scopes and unified role-based access control for granular permissions management across your cloud environments.
 ms.topic: how-to
-ms.date: 2026-10-19T00:00:00.0000000Z
+ms.date: 2026-10-19T00:00:00Z
 zone_pivot_groups: defender-portal-experience
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0e1c53e4-9393-37c1-409f-20fd13d2bf48
 document_version_independent_id: aced912c-788e-92f7-775a-ffa9f13badb0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/cloud-scopes-unified-rbac.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/cloud-scopes-unified-rbac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/cloud-scopes-unified-rbac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a1e37217-fb8f-5927-0ecf-21558927ac95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/cloud-scopes-unified-rbac.md
 ---
 
-# Manage cloud scopes and unified role-based access control in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Manage cloud scopes and unified role-based access control in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 ::: zone pivot="defender-portal"
 

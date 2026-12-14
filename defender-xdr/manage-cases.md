@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Manage generic cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create, assign, update, review, and manage generic cases in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-cases
-author: guywi-ms
-ms.author: guywild
+platformId: 14c5d0c3-cb72-eb5e-fb12-d3869b19a215
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: mormov
+ms.author: mormoverman
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create, assign, update, review, and manage generic cases in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,29 +22,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 57274645-51ca-5687-7afa-90c2602fd9de
 document_version_independent_id: 57274645-51ca-5687-7afa-90c2602fd9de
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/manage-cases.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-cases
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/manage-cases.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 14c5d0c3-cb72-eb5e-fb12-d3869b19a215
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/manage-cases.md
 ---
 
-# Manage generic cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Manage generic cases in the Microsoft Defender portal - Microsoft Defender XDR
 
 Generic cases help analysts track and manage security operations work that isn't tied to a single incident. Use generic cases to track ownership, priority, status, tasks, comments, activity history, attachments, linked objects, custom fields, due dates, and due times.
 

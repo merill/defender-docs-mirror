@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Detect and investigate threats to AI agents using Microsoft Defender (Preview) - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to detect, investigate, and hunt for threats to AI agents using Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection
+platformId: 5332b7a0-9762-bedc-8de5-2a5377272c9f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: j0shbregman
 ms.author: joshbregman
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to detect, investigate, and hunt for threats to AI agents using Microsoft Defender.
 ms.reviewer: itaicohen
 ms.service: microsoft-defender
 ms.update-cycle: 180-days
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 6f65dc2c-f042-7dc6-7731-e4ce36d2aeb8
 document_version_independent_id: 6f65dc2c-f042-7dc6-7731-e4ce36d2aeb8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-for-ai/ai-agent-detection-protection.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/ai-agent-detection-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-for-ai/ai-agent-detection-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5332b7a0-9762-bedc-8de5-2a5377272c9f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-for-ai/ai-agent-detection-protection.md
 ---
 
-# Detect and investigate threats to AI agents using Microsoft Defender (Preview) - Microsoft Defender XDR | Microsoft Learn
+# Detect and investigate threats to AI agents using Microsoft Defender (Preview) - Microsoft Defender XDR
 
 Important
 

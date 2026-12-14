@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Rapid7 data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to the Rapid7 data connector in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/rapid7-data-connector
+platformId: 549e408d-d3f5-0d10-b3c2-b07382cc6f7a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,35 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to the Rapid7 data connector in Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2024-11-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-06T00:00:00Z
 document_id: 1cd4e35e-0e1c-78e6-52f3-29e50c86c5ba
 document_version_independent_id: 1cd4e35e-0e1c-78e6-52f3-29e50c86c5ba
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/Rapid7-data-connector.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rapid7-data-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/Rapid7-data-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 549e408d-d3f5-0d10-b3c2-b07382cc6f7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/Rapid7-data-connector.md
 ---
 
-# Rapid7 data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Rapid7 data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
 

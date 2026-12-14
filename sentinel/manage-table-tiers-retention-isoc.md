@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Manage tables, tiers, and retention in ISOC | Microsoft Learn
+description: Review ISOC data ingestion, retention, and billing, and configure table retention and data tier settings in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention-isoc
-author: guywi-ms
-ms.author: guywild
+platformId: 2228f8ba-fcec-a86e-fea2-54ab22708957
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Review ISOC data ingestion, retention, and billing, and configure table retention and data tier settings in the Microsoft Defender portal.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 6fe7ce50-1d91-c3f4-a8bb-67653435110a
 document_version_independent_id: 8de438ef-51c0-6790-3048-829ea80eb65b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/manage-table-tiers-retention-isoc.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/manage-table-tiers-retention-isoc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/manage-table-tiers-retention-isoc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 2228f8ba-fcec-a86e-fea2-54ab22708957
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/manage-table-tiers-retention-isoc.md
 ---
 
-# Manage tables, tiers, and retention in ISOC | Microsoft Learn
+# Manage tables, tiers, and retention in ISOC
 
 Integrated Security Operations Center (ISOC) in Microsoft Defender supports Microsoft security data and additional Microsoft and non-Microsoft security data.
 

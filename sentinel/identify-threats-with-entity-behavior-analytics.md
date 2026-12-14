@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Advanced threat detection with User and Entity Behavior Analytics (UEBA) in Microsoft Sentinel | Microsoft Learn
+description: Create behavioral baselines for entities (users, hostnames, IP addresses) and use them to detect anomalous behavior and identify zero-day advanced persistent threats (APT).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/identify-threats-with-entity-behavior-analytics
-author: guywi-ms
-ms.author: guywild
+platformId: 9e149861-d9e0-241d-7ac7-8e32c31fea5b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Create behavioral baselines for entities (users, hostnames, IP addresses) and use them to detect anomalous behavior and identify zero-day advanced persistent threats (APT).
 ms.reviewer: mshechter
 ms.topic: concept-article
-ms.date: 2025-12-15T00:00:00.0000000Z
+ms.date: 2025-12-15T00:00:00Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 4e131e21-d751-0b01-114b-5d16a844d350
 document_version_independent_id: 88acc414-a52d-ea65-8562-c6a7608a9e65
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/identify-threats-with-entity-behavior-analytics.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/identify-threats-with-entity-behavior-analytics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/identify-threats-with-entity-behavior-analytics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 9e149861-d9e0-241d-7ac7-8e32c31fea5b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/identify-threats-with-entity-behavior-analytics.md
 ---
 
-# Advanced threat detection with User and Entity Behavior Analytics (UEBA) in Microsoft Sentinel | Microsoft Learn
+# Advanced threat detection with User and Entity Behavior Analytics (UEBA) in Microsoft Sentinel
 
 Detecting anomalous behavior within an organization is often complex and time-consuming. Microsoft Sentinel's User and Entity Behavior Analytics (UEBA) simplifies this challenge by continuously learning from your data to surface meaningful anomalies that help analysts detect and investigate potential threats more effectively.
 

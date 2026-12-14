@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: Integrate RSA NetWitness with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to send Microsoft Defender for IoT alerts to RSA NetWitness.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/integrations/netwitness
-author: limwainstein
-ms.author: lwainstein
+platformId: ce27f5ed-ef35-a3d7-71b5-6b67cd28fd46
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to send Microsoft Defender for IoT alerts to RSA NetWitness.
 ms.topic: integration
-ms.date: 2022-08-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-08-02T00:00:00Z
 document_id: 09d3060b-c273-1c70-79ff-5870cf8010dd
 document_version_independent_id: 5c096a89-67b2-1786-9096-3382ea236745
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/integrations/netwitness.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/integrations/netwitness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/integrations/netwitness.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: ce27f5ed-ef35-a3d7-71b5-6b67cd28fd46
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/integrations/netwitness.md
 ---
 
-# Integrate RSA NetWitness with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Integrate RSA NetWitness with Microsoft Defender for IoT - Microsoft Defender for IoT
 
 This article describes how to send Microsoft Defender for IoT alerts to RSA NetWitness. Integrating Defender for IoT with NetWitness provides visibility into the security and resiliency of OT networks and a unified approach to IT and OT security.
 

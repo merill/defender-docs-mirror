@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Prioritize data connectors for Microsoft Sentinel | Microsoft Learn
+description: Learn how to plan and prioritize which data sources to use for your Microsoft Sentinel deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/prioritize-data-connectors
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 70a555ff-37c7-751d-3fb3-b0fc3574d9c2
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to plan and prioritize which data sources to use for your Microsoft Sentinel deployment.
 ms.topic: concept-article
-ms.date: 2023-06-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-06-29T00:00:00Z
 document_id: d315badf-fbaa-b130-2ea0-93aa7d77e6d0
 document_version_independent_id: 11f80fe5-d2e6-02ab-2af5-68b6f5599e0b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/prioritize-data-connectors.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/prioritize-data-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/prioritize-data-connectors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 70a555ff-37c7-751d-3fb3-b0fc3574d9c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/prioritize-data-connectors.md
 ---
 
-# Prioritize data connectors for Microsoft Sentinel | Microsoft Learn
+# Prioritize data connectors for Microsoft Sentinel
 
 In this article, you learn how to plan and prioritize which data sources to use for your Microsoft Sentinel deployment. This article is part of the [Deployment guide for Microsoft Sentinel](deploy-overview).
 

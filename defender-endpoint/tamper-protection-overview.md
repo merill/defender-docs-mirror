@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Tamper protection overview - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how tamper protection prevents unauthorized changes on Windows and macOS devices and detects tampering on Linux devices in Preview.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-overview
+platformId: 8f3f8cc2-cd7f-e002-1e0a-e1b5d24bb49a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: joshbregman, mattcall,  hayhov, gberecz, ksarens
-description: Learn how tamper protection prevents unauthorized changes on Windows and macOS devices and detects tampering on Linux devices in Preview.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-09-09T00:00:00.0000000Z
+ms.date: 2026-09-09T00:00:00Z
 ms.topic: overview
 ms.custom:
 - msecd-doc-authoring-1016
@@ -25,33 +27,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7655a2b2-841b-5be4-1c56-c222c6472f77
 document_version_independent_id: 7655a2b2-841b-5be4-1c56-c222c6472f77
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/tamper-protection-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tamper-protection-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/tamper-protection-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 8f3f8cc2-cd7f-e002-1e0a-e1b5d24bb49a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/tamper-protection-overview.md
 ---
 
-# Tamper protection overview - Microsoft Defender for Endpoint | Microsoft Learn
+# Tamper protection overview - Microsoft Defender for Endpoint
 
 Tamper protection in Microsoft Defender for Endpoint helps protect important security settings from being disabled or changed. During cyberattacks, attackers often try to disable security features on devices to access data, install malware, and exploit data, identities, and devices.
 
@@ -113,10 +104,6 @@ On macOS devices, tamper protection has the following modes:
 For configuration methods and precedence information, see [Configure tamper protection for Microsoft Defender for Endpoint on macOS](tamper-protection-macos-configure).
 
 ### Tamper protection mode on Linux devices
-
-Important
-
-Tamper protection on Linux devices is currently in Preview.
 
 On Linux devices, tamper protection is currently available only in **Audit** mode. Audit mode detects and reports unauthorized changes to Defender for Endpoint assets, even when the root user makes the changes. It doesn't block the activity.
 
@@ -259,7 +246,7 @@ Adjust the `Timestamp` value in either query as needed.
 
 ### Tune alerts for legitimate tampering activity
 
-To reduce alert noise from known and approved activity, create alert tuning rules in the Microsoft Defender portal. For more information, see [Tune an alert](/en-us/defender-xdr/investigate-alerts#tune-an-alert).
+To reduce alert noise from known and approved activity, create alert tuning rules in the Microsoft Defender portal. For more information, see [Tune an alert](/en-us/defender-xdr/alert-tuning).
 
 ## Review your security recommendations
 

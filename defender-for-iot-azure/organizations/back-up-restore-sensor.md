@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Back up and restore OT network sensors from the sensor console - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to back up and restore Microsoft Defender for IoT OT network sensors from the sensor console.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/back-up-restore-sensor
-author: limwainstein
-ms.author: lwainstein
+platformId: 46f7a5d3-42d6-897b-2aa0-3532f8590444
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to back up and restore Microsoft Defender for IoT OT network sensors from the sensor console.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-ropc-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: d7b5949e-49e4-71ed-5559-3240de43b73e
 document_version_independent_id: 419d5ac3-0766-da06-4cf9-809cce6643d9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/back-up-restore-sensor.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/back-up-restore-sensor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/back-up-restore-sensor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 46f7a5d3-42d6-897b-2aa0-3532f8590444
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/back-up-restore-sensor.md
 ---
 
-# Back up and restore OT network sensors from the sensor console - Microsoft Defender for IoT | Microsoft Learn
+# Back up and restore OT network sensors from the sensor console - Microsoft Defender for IoT
 
 OT sensor data can be backed up and restored from the sensor console to help protect against hard drive failures and data loss. In this article, learn how to:
 

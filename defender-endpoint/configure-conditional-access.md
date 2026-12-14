@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Configure Conditional Access with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use Microsoft Defender for Endpoint device risk with Microsoft Intune compliance policies and Microsoft Entra Conditional Access to protect resources.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-conditional-access
-author: paulinbar
-ms.author: painbar
+platformId: ecdb6f48-e008-e463-4689-31b237a7e203
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Microsoft Defender for Endpoint device risk with Microsoft Intune compliance policies and Microsoft Entra Conditional Access to protect resources.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: e1864276-3a19-b260-e2f7-30baef1a5158
 document_version_independent_id: e1864276-3a19-b260-e2f7-30baef1a5158
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-conditional-access.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-conditional-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-conditional-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ecdb6f48-e008-e463-4689-31b237a7e203
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-conditional-access.md
 ---
 
-# Configure Conditional Access with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Conditional Access with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 You can use Microsoft Defender for Endpoint device-risk signals with Microsoft Intune compliance policies and Microsoft Entra Conditional Access. Devices that exceed your selected risk threshold are marked as noncompliant, and Conditional Access can block them from organizational resources.
 

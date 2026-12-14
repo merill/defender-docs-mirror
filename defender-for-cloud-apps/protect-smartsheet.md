@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Protect your Smartsheet - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Connect Smartsheet to Microsoft Defender for Cloud Apps with the API connector to monitor activities and detect anomalous behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-smartsheet
+platformId: 0210920c-4f21-9afb-fa2c-80e9f2d8b001
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Connect Smartsheet to Microsoft Defender for Cloud Apps with the API connector to monitor activities and detect anomalous behavior.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.reviewer: amitmishaeli
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: AmitMishaeli
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0092bb4c-ded6-e091-e95a-3ebf671d20c7
 document_version_independent_id: 0092bb4c-ded6-e091-e95a-3ebf671d20c7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-smartsheet.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: protect-smartsheet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/protect-smartsheet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 0210920c-4f21-9afb-fa2c-80e9f2d8b001
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/protect-smartsheet.md
 ---
 
-# Protect your Smartsheet - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Protect your Smartsheet - Microsoft Defender for Cloud Apps
 
 As a productivity and collaboration cloud solution, Smartsheet holds sensitive information to your organization. Any abuse of Smartsheet by a malicious actor or any human error may expose your most critical assets and services to potential attacks.
 

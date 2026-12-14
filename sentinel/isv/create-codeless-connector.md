@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Create a pull codeless connector for Microsoft Sentinel | Microsoft Learn
+description: Learn how to create a pull codeless connector in Microsoft Sentinel using the Codeless Connector Framework (CCF). Build, deploy, and connect your data source without writing code.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/create-codeless-connector
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: a95deac4-db5f-393b-2806-615adda6137e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to create a pull codeless connector in Microsoft Sentinel using the Codeless Connector Framework (CCF). Build, deploy, and connect your data source without writing code.
 ms.reviewer: krishsa
 ms.topic: how-to
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: ee3ac941-8ccb-87a5-fbee-8173d9e19549
 document_version_independent_id: c2ec1f25-f16e-5347-22bf-b656d3f16325
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/create-codeless-connector.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/create-codeless-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/create-codeless-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-platformId: a95deac4-db5f-393b-2806-615adda6137e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/create-codeless-connector.md
 ---
 
-# Create a pull codeless connector for Microsoft Sentinel | Microsoft Learn
+# Create a pull codeless connector for Microsoft Sentinel
 
 The Codeless Connector Framework (CCF) provides partners, advanced users, and developers the ability to create custom connectors for ingesting data to Microsoft Sentinel.
 
@@ -592,7 +582,8 @@ These recommended variables help simplify the template. Use more or less as need
         "dataConnectorTemplateNameConnectorDefinition": "[concat(parameters('workspace'),'-dc-',uniquestring(variables('_dataConnectorContentIdConnectorDefinition')))]",
         "_dataConnectorContentIdConnections": "MySolutionTemplateConnections", // Enter a name for the connections this connector makes
         "dataConnectorTemplateNameConnections": "[concat(parameters('workspace'),'-dc-',uniquestring(variables('_dataConnectorContentIdConnections')))]",
-        "_logAnalyticsTableId1": "ExampleConnectorAlerts_CL" // Enter the custom table name - not needed if you are ingesting data into standard tables	// Enter more variables as needed "":""
+        "_logAnalyticsTableId1": "ExampleConnectorAlerts_CL" // Enter the custom table name - not needed if you are ingesting data into standard tables
+		// Enter more variables as needed "":""
     },
     // Next is the resources sections here
 ```
@@ -671,11 +662,13 @@ There are 5 ARM deployment resources in this template guide which house the 4 CC
                             "type": "Microsoft.Insights/dataCollectionRules",
                             "location": "[parameters('workspace-location')]",
                             "kind": null,
-                            "properties": 						{ 
+                            "properties": 
+							{ 
                                 // Enter your DCR properties here.
                                 //  Consider using these variables:
                                 //  "dataCollectionEndpointId": "[concat('/subscriptions/',parameters('subscription'),'/resourceGroups/',parameters('resourceGroupName'),'/providers/Microsoft.Insights/dataCollectionEndpoints/',parameters('workspace'))]",
-                                //  "workspaceResourceId": "[variables('workspaceResourceId')]",						}
+                                //  "workspaceResourceId": "[variables('workspaceResourceId')]",
+							}
                         },
                         {
                             "name": "[variables('_logAnalyticsTableId1')]",
@@ -683,10 +676,14 @@ There are 5 ARM deployment resources in this template guide which house the 4 CC
                             "type": "Microsoft.OperationalInsights/workspaces/tables",
                             "location": "[parameters('workspace-location')]",
                             "kind": null,
-                            "properties": 						{							// Enter your log analytics table schema here. 
+                            "properties": 
+							{
+								// Enter your log analytics table schema here. 
                                 //  Consider using this variable for the name property:
-                                //  "name": "[variables('_logAnalyticsTableId1')]",						}			
-                        }					// Enter more tables if needed.
+                                //  "name": "[variables('_logAnalyticsTableId1')]",
+							}			
+                        }
+						// Enter more tables if needed.
                     ]
                 },
                 "packageKind": "Solution",
@@ -709,8 +706,13 @@ There are 5 ARM deployment resources in this template guide which house the 4 CC
             "type": "Microsoft.OperationalInsights/workspaces/providers/dataConnectorDefinitions",
             "location": "[parameters('workspace-location')]",
             "kind": "Customizable",
-            "properties": 		{			//Enter your data connector definition properties here			//"connectorUiConfig": {			//	"graphQueriesTableName": "[variables('_logAnalyticsTableId1')]",
-                //}, 		}
+            "properties": 
+			{
+				//Enter your data connector definition properties here
+				//"connectorUiConfig": {
+				//	"graphQueriesTableName": "[variables('_logAnalyticsTableId1')]",
+                //}, 
+			}
         },
         // resource 3 section here
 ```
@@ -770,7 +772,8 @@ There are 5 ARM deployment resources in this template guide which house the 4 CC
                     "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
                     "contentVersion": "[variables('dataConnectorVersionConnections')]",
                     "parameters":
-                    // These parameters are used by the data connector primarily as properties for the administrator to enter in the UI when configuring the connector				{
+                    // These parameters are used by the data connector primarily as properties for the administrator to enter in the UI when configuring the connector
+					{
                         "connectorDefinitionName": {
                             "defaultValue": "connectorDefinitionName",
                             "type": "string",
@@ -786,7 +789,9 @@ There are 5 ARM deployment resources in this template guide which house the 4 CC
                                 "dataCollectionRuleImmutableId": "data collection rule immutableId"
                             },
                             "type": "object"
-                        }					// Enter additional parameters, for example:					//"domainname": {
+                        }
+						// Enter additional parameters, for example:
+						//"domainname": {
                         //    "defaultValue": "domain name",
                         //    "type": "string",
                         //    "minLength": 1
@@ -831,7 +836,10 @@ There are 5 ARM deployment resources in this template guide which house the 4 CC
                             "type": "Microsoft.OperationalInsights/workspaces/providers/dataConnectors",
                             "location": "[parameters('workspace-location')]",
                             "kind": "RestApiPoller",
-                            "properties": 						{							// Enter your data connector properties here. If you want to use UI parameters remember to escape the parameter like this: "[[parameters('paramName')]"							//  Use parameters as needed. For example:	
+                            "properties": 
+							{
+								// Enter your data connector properties here. If you want to use UI parameters remember to escape the parameter like this: "[[parameters('paramName')]"
+								//  Use parameters as needed. For example:	
                                 // "dataType": "My product security event API",
                                 // "response": {
                                 //   "eventsJsonPaths": [
@@ -860,7 +868,8 @@ There are 5 ARM deployment resources in this template guide which house the 4 CC
                                 //        "Accept": "application/json",
                                 //        "User-Agent": "My-Data-Source"
                                 //    },
-                                //    "startTimeAttributeName": "since",							//    "endTimeAttributeName": "until"		     
+                                //    "startTimeAttributeName": "since",
+								//    "endTimeAttributeName": "until"		     
                                 // },
                                 // "dcrConfig": {
                                 //    "dataCollectionEndpoint": "[[parameters('dcrConfig').dataCollectionEndpoint]",

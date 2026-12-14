@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Security Incidents - Microsoft Defender for Cloud | Microsoft Learn
+description: Triage and investigate security incidents with correlated alerts and analytics in Microsoft Defender for Cloud to understand attack campaigns and affected resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/incidents
+platformId: 374f46ce-1c06-d784-d198-a9434e96a86e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Triage and investigate security incidents with correlated alerts and analytics in Microsoft Defender for Cloud to understand attack campaigns and affected resources.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 57ccb4d2-0b8f-c862-b637-77539fe6e094
 document_version_independent_id: 0cc09c1e-9f28-1948-c137-9732c70501e3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/incidents.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/incidents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 374f46ce-1c06-d784-d198-a9434e96a86e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/incidents.md
 ---
 
-# Manage Security Incidents - Microsoft Defender for Cloud | Microsoft Learn
+# Manage Security Incidents - Microsoft Defender for Cloud
 
 Triaging and investigating security alerts can take a lot of time, even for skilled security analysts. For many people, it can be hard to know where to start.
 

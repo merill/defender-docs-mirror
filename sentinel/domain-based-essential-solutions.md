@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: ASIM-based domain solutions - Essentials for Microsoft Sentinel | Microsoft Learn
+description: Learn about the Microsoft essential solutions for Microsoft Sentinel that span across different ASIM schemas like networks, DNS, and web sessions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/domain-based-essential-solutions
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: ec1a820a-8399-eb2a-d3e9-0368ec82b5e1
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the Microsoft essential solutions for Microsoft Sentinel that span across different ASIM schemas like networks, DNS, and web sessions.
 ms.reviewer: krishsa
 ms.topic: concept-article
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: 4a0bfa27-6b69-b8da-8f34-21c6f5c1fecf
 document_version_independent_id: 49556174-00e2-41a8-b149-b1266e4e51bb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/domain-based-essential-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/domain-based-essential-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/domain-based-essential-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ec1a820a-8399-eb2a-d3e9-0368ec82b5e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/domain-based-essential-solutions.md
 ---
 
-# ASIM-based domain solutions - Essentials for Microsoft Sentinel | Microsoft Learn
+# ASIM-based domain solutions - Essentials for Microsoft Sentinel
 
 Microsoft essential solutions are domain solutions published by Microsoft for Microsoft Sentinel. These solutions have out-of-the-box content that can operate across multiple products for specific categories like networking. Some of these essential solutions use the normalization technique Advanced Security Information Model (ASIM) to normalize the data at query time or ingestion time.
 

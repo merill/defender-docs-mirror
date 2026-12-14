@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Migrate to Defender for SQL on machines using AMA - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to enable SQL server-targeted Azure Monitoring Agent's autoprovisioning process for Defender for SQL.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-autoprovisioning
+platformId: 6b11aff2-2108-0c3c-93e2-427bd7a630ef
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Learn how to enable SQL server-targeted Azure Monitoring Agent's autoprovisioning process for Defender for SQL.
 ms.topic: install-set-up-deploy
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3969b018-5481-3637-4546-f5970bc8c5ab
 document_version_independent_id: c8d7db45-6acb-9ce4-7adc-bd4ad6b280b9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-sql-autoprovisioning.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-sql-autoprovisioning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-sql-autoprovisioning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 6b11aff2-2108-0c3c-93e2-427bd7a630ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-sql-autoprovisioning.md
 ---
 
-# Migrate to Defender for SQL on machines using AMA - Microsoft Defender for Cloud | Microsoft Learn
+# Migrate to Defender for SQL on machines using AMA - Microsoft Defender for Cloud
 
 Important
 

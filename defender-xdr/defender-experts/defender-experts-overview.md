@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Experts overview - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the Microsoft Defender Experts suite of expert-led security services, including Defender Experts MDR, Defender Experts Hunting, Defender Experts for Servers, and Defender Experts Threat Intelligence.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-overview
-author: poliveria
-ms.author: pauloliveria
+platformId: 4a20a94e-7b13-b946-a938-79e16419014a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the Microsoft Defender Experts suite of expert-led security services, including Defender Experts MDR, Defender Experts Hunting, Defender Experts for Servers, and Defender Experts Threat Intelligence.
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -21,31 +23,24 @@ ms.custom:
 - cx-ti
 - cx-dex
 - msecd-doc-authoring-1018
-ms.date: 2026-07-27T00:00:00.0000000Z
+ms.date: 2026-07-27T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d166deb1-5596-9906-1c21-cc5441e0a1bb
 document_version_independent_id: d166deb1-5596-9906-1c21-cc5441e0a1bb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-overview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4a20a94e-7b13-b946-a938-79e16419014a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-overview.md
 ---
 
-# Microsoft Defender Experts overview - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender Experts overview - Microsoft Defender XDR
 
 Microsoft Defender Experts is a suite of expert-led security services that help your organization defend against cybersecurity threats, build cyber resilience, and strengthen your security operations. The suite brings together Microsoft's security expertise and threat intelligence with AI-accelerated technology, giving you direct access to seasoned experts who detect, hunt, and respond to threats and provide guidance tailored to your environment.
 

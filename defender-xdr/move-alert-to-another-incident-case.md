@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Move alerts from one incident case to another in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to move an alert from one incident case to another in the Microsoft Defender portal to correct alert correlation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/move-alert-to-another-incident-case
-author: guywi-ms
-ms.author: guywild
+platformId: 84c337fd-c56e-7f15-97ff-ac705e625c97
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yluxenburg
+ms.author: yluxenburg
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to move an alert from one incident case to another in the Microsoft Defender portal to correct alert correlation.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,31 +22,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5db012da-6085-d351-d6ed-1cd6155194e9
 document_version_independent_id: 5db012da-6085-d351-d6ed-1cd6155194e9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/move-alert-to-another-incident-case.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: move-alert-to-another-incident-case
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/move-alert-to-another-incident-case.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 84c337fd-c56e-7f15-97ff-ac705e625c97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/move-alert-to-another-incident-case.md
 ---
 
-# Move alerts from one incident case to another in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Move alerts from one incident case to another in the Microsoft Defender portal - Microsoft Defender XDR
 
 Incident cases use alert correlation to group related alerts into a single incident case. If an alert is correlated to the wrong incident case, you can move the alert to another incident case so that analysts investigate and respond with the correct context.
 

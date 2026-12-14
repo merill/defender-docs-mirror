@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manage licenses for Microsoft Defender for IoT in the Microsoft Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to size, purchase, and update Defender for IoT licenses in the Microsoft Defender portal, including upgrading from a trial to a permanent license.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/manage-license
-author: limwainstein
-ms.author: lwainstein
+platformId: 0ae8296f-c0ad-a888-4d20-067804bd286e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to size, purchase, and update Defender for IoT licenses in the Microsoft Defender portal, including upgrading from a trial to a permanent license.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 7ee3642a-bb10-46c4-736d-679cf6a75d19
 document_version_independent_id: 7ee3642a-bb10-46c4-736d-679cf6a75d19
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/manage-license.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-license
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/manage-license.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0ae8296f-c0ad-a888-4d20-067804bd286e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/manage-license.md
 ---
 
-# Manage licenses for Microsoft Defender for IoT in the Microsoft Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Manage licenses for Microsoft Defender for IoT in the Microsoft Defender portal - Microsoft Defender for IoT
 
 After setting up a license for Microsoft Defender for IoT, you can manage and update it as needed. To purchase the correct license, you need to know the total number of devices within your network so that you can choose the correct sized license for your network.
 

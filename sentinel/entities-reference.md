@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel entity types reference | Microsoft Learn
+description: This article displays the Microsoft Sentinel entity types and their identifiers, and lists strong and weak identifiers for each.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/entities-reference
-author: guywi-ms
-ms.author: guywild
+platformId: fd9ea653-a32e-ed05-654f-7bc8aeccccbe
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article displays the Microsoft Sentinel entity types and their identifiers, and lists strong and weak identifiers for each.
 ms.reviewer: noak
 ms.topic: reference
-ms.date: 2026-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-28T00:00:00Z
 document_id: f2fc70a7-af46-097d-9fa9-825a214d4087
 document_version_independent_id: 05647745-d263-1da7-8500-2a6d4c35513a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/entities-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/entities-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/entities-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: fd9ea653-a32e-ed05-654f-7bc8aeccccbe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/entities-reference.md
 ---
 
-# Microsoft Sentinel entity types reference | Microsoft Learn
+# Microsoft Sentinel entity types reference
 
 This document contains two sets of information regarding entities and entity types in Microsoft Sentinel in the Azure portal and [Microsoft Sentinel in the Defender portal](microsoft-sentinel-defender-portal).
 

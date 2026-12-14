@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Automation integrations with ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use automation integrations with ISOC in Microsoft Defender to connect to first-party and third-party services for automated security response.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/siem-defender-automation-integrations
-author: guywi-ms
-ms.author: guywild
+platformId: 394154c0-6d88-5414-ee9c-9ec997094e40
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: guyshmeltzer
+ms.author: guyshmeltzer
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use automation integrations with ISOC in Microsoft Defender to connect to first-party and third-party services for automated security response.
 ms.service: microsoft-defender
 ms.topic: concept-article
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
 - usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: a2a07a6c-712c-ae63-7857-b77907f75296
 document_version_independent_id: a2a07a6c-712c-ae63-7857-b77907f75296
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/siem-defender-automation-integrations.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: siem-defender-automation-integrations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/siem-defender-automation-integrations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 394154c0-6d88-5414-ee9c-9ec997094e40
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/siem-defender-automation-integrations.md
 ---
 
-# Automation integrations with ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Automation integrations with ISOC in Microsoft Defender - Microsoft Defender XDR
 
 Use automation integrations with Integrated Security Operations Center (ISOC) in Microsoft Defender to connect automated workflows to Microsoft and third-party services.
 

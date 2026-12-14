@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Automated investigation and response in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how automated investigation and response (AIR) in Microsoft Defender for Office 365 Plan 2 helps your security team identify and remediate threats efficiently.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/air-about
-author: chrisda
-ms.author: chrisda
+platformId: 00f72224-daf2-945d-25c8-80548b08c90d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.date: 2026-05-12T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-description: Learn how automated investigation and response (AIR) in Microsoft Defender for Office 365 Plan 2 helps your security team identify and remediate threats efficiently.
 ms.custom:
 - air
 - seo-marvel-mar2020
 - msecd-doc-authoring-1012
 - sfi-ga-nochange
 ms.service: defender-office-365
-locale: en-us
 document_id: ec49ac58-f018-207c-06da-370f85fbbf80
 document_version_independent_id: ec49ac58-f018-207c-06da-370f85fbbf80
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/air-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: air-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/air-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 00f72224-daf2-945d-25c8-80548b08c90d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/air-about.md
 ---
 
-# Automated investigation and response in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Automated investigation and response in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 
@@ -122,7 +113,7 @@ Note
 
 The [Microsoft Security Copilot Phishing Triage Agent](/en-us/defender-xdr/phishing-triage-agent) doesn't classify alerts suppressed by [alert tuning](/en-us/defender-xdr/investigate-alerts#tune-an-alert). Be sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that suppress this alert.
 
-### Disable a built-in alert tuning rule
+#### Disable a built-in alert tuning rule
 
 To disable a built-in alert tuning rule, follow these steps:
 

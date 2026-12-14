@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Identity attack graph in Microsoft Sentinel - Microsoft Security | Microsoft Learn
+description: Learn how the identity attack graph in Microsoft Sentinel models identities, permissions, and Azure resources to surface lateral movement paths and privilege escalation risks.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/identity-attack-graph
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 2af2b03e-4e73-a0de-d121-3618082493b2
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn how the identity attack graph in Microsoft Sentinel models identities, permissions, and Azure resources to surface lateral movement paths and privilege escalation risks.
 ms.reviewer: evwhite
 ms.topic: overview
-ms.date: 2026-04-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-10T00:00:00Z
 document_id: 1c51e855-9f15-3e8f-ab54-bf8e15de8166
 document_version_independent_id: 33c38b57-8569-7cd7-7d47-5a0653b79137
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/identity-attack-graph.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/identity-attack-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/identity-attack-graph.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 2af2b03e-4e73-a0de-d121-3618082493b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/identity-attack-graph.md
 ---
 
-# Identity attack graph in Microsoft Sentinel - Microsoft Security | Microsoft Learn
+# Identity attack graph in Microsoft Sentinel - Microsoft Security
 
 The identity attack graph in Microsoft Sentinel visualizes how identities connect to Azure resources through permissions and group memberships. Security analysts can use the graph to identify lateral movement paths, which are the potential routes an attacker could take to move from one identity or resource to another by exploiting existing permissions, group memberships, or trust relationships, often to escalate privileges or reach sensitive assets.
 

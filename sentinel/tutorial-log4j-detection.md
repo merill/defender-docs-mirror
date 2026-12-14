@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Tutorial - Detect threats by using analytics rules in Microsoft Sentinel | Microsoft Learn
+description: In this tutorial, learn how to use analytics rules in Microsoft Sentinel to detect exploits of the Apache Log4j vulnerability in any of your susceptible systems. Take advantage of the alert enrichment capabilities to surface as much information as possible for your investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/tutorial-log4j-detection
-author: guywi-ms
-ms.author: guywild
+platformId: f7264df1-b72b-c678-4064-098cc66259cb
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: In this tutorial, learn how to use analytics rules in Microsoft Sentinel to detect exploits of the Apache Log4j vulnerability in any of your susceptible systems. Take advantage of the alert enrichment capabilities to surface as much information as possible for your investigation.
 ms.reviewer: noak
 ms.topic: tutorial
-ms.date: 2023-06-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-06-21T00:00:00Z
 document_id: 79a6dc65-ca79-efe7-51f5-7e9ed2fe6d1e
 document_version_independent_id: 099a6291-4c14-caad-1da2-ca4bcf2e7ebb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/tutorial-log4j-detection.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/tutorial-log4j-detection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/tutorial-log4j-detection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: f7264df1-b72b-c678-4064-098cc66259cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/tutorial-log4j-detection.md
 ---
 
-# Tutorial - Detect threats by using analytics rules in Microsoft Sentinel | Microsoft Learn
+# Tutorial - Detect threats by using analytics rules in Microsoft Sentinel
 
 Important
 

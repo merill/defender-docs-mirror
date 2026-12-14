@@ -1,28 +1,29 @@
 ---
-layout: Conceptual
 title: Review Microsoft Sentinel recommendations for ISOC (Preview) | Microsoft Learn
+description: Review SOC optimization recommendations and use the preview migration tool to convert eligible Microsoft Sentinel analytics rules to custom detections.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-soc-optimization-recommendations
-author: mberdugo
-ms.author: monaberdugo
+platformId: e95703b8-292f-a625-de23-6156559de8c7
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Review SOC optimization recommendations and use the preview migration tool to convert eligible Microsoft Sentinel analytics rules to custom detections.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -31,32 +32,21 @@ ms.collection:
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-ms.date: 2026-11-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-15T00:00:00Z
 document_id: f0fba616-f658-fe93-3175-418d441b449e
 document_version_independent_id: 490ec67e-9ff6-e671-eb97-4a81d543d7f9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-soc-optimization-recommendations.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/transition-soc-optimization-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/transition-soc-optimization-recommendations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: e95703b8-292f-a625-de23-6156559de8c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/transition-soc-optimization-recommendations.md
 ---
 
-# Review Microsoft Sentinel recommendations for ISOC (Preview) | Microsoft Learn
+# Review Microsoft Sentinel recommendations for ISOC (Preview)
 
 When you transition an existing Microsoft Sentinel deployment to Integrated Security Operations Center (ISOC), you can use supported Microsoft Defender XDR data directly in the Microsoft Defender portal instead of relying on the same data being ingested into Microsoft Sentinel.
 
@@ -420,7 +410,7 @@ The following table describes the effect for common DCR uses:
 | Add or calculate fields ([columns that end in `_CF`](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)) | These fields don't exist in the Defender table. Queries and rules that use them fail. | [Calculate the field in the query](transition-advanced-hunting-tables), or keep the table at 180 days or more. |
 | Copy data to a custom table | The custom table stops receiving new data. | Keep the table at 180 days or more, or use [streaming export from Defender](/en-us/defender-xdr/streaming-api). |
 | Hide or mask fields | Defender data isn't masked. | Review who can access raw data in Defender. Use [Defender RBAC](transition-unified-rbac), [device groups](/en-us/defender-endpoint/machine-groups), and [Defender for Identity scoped access](/en-us/defender-for-identity/configure-scoped-access). |
-| Filter out known-benign events | You might see more alerts. | Add exclusions to your [custom detection queries](/en-us/defender-xdr/custom-detection-rules), or create an [alert tuning rule](/en-us/defender-xdr/investigate-alerts#tune-an-alert) in Defender. |
+| Filter out known-benign events | You might see more alerts. | Add exclusions to your [custom detection queries](/en-us/defender-xdr/custom-detection-rules), or create an [alert tuning rule](/en-us/defender-xdr/alert-tuning) in Defender. |
 | [Data export rules](/en-us/azure/azure-monitor/logs/logs-data-export) | They stop exporting new data. [Streaming export from Defender](/en-us/defender-xdr/streaming-api) exports the original data, not the transformed data, so the volume and content at the destination can change. | Use streaming export from Defender. |
 | [Summary rules](summary-rules), search jobs, and other jobs that read the table | They stop getting new data, and so do the tables they fill. | Keep the table at 180 days or more. These jobs need the data in the workspace. |
 
@@ -476,7 +466,7 @@ Keep the table's analytics retention under 180 days. When you select **Configure
 
 - **Added fields (`_CF`):** calculate them in the query. The source data is in the Defender table. See [Update Microsoft Sentinel content to use Advanced Hunting tables](transition-advanced-hunting-tables).
 - **Exports:** use [streaming export from Defender](/en-us/defender-xdr/streaming-api).
-- **Alert noise:** add exclusions to your [custom detection queries](/en-us/defender-xdr/custom-detection-rules), or create an [alert tuning rule](/en-us/defender-xdr/investigate-alerts#tune-an-alert).
+- **Alert noise:** add exclusions to your [custom detection queries](/en-us/defender-xdr/custom-detection-rules), or create an [alert tuning rule](/en-us/defender-xdr/alert-tuning).
 - **Access:** set [device groups](/en-us/defender-endpoint/machine-groups) and [Defender for Identity scope](/en-us/defender-for-identity/configure-scoped-access), and review [imported roles](transition-unified-rbac).
 
 Changes to table retention can take up to 48 hours to appear in SOC optimization.

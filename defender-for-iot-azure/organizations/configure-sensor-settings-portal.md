@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Configure OT sensor settings from the Azure portal - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to configure settings for OT network sensors from Microsoft Defender for IoT on the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/configure-sensor-settings-portal
-author: limwainstein
-ms.author: lwainstein
+platformId: 97923c96-9510-231c-52e3-11e24cb4fbb0
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to configure settings for OT network sensors from Microsoft Defender for IoT on the Azure portal.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: de184e1f-1c5e-e56b-c0a0-95fd7c9177b1
 document_version_independent_id: 95868215-2455-968e-00e6-c39713422e11
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/configure-sensor-settings-portal.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/configure-sensor-settings-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/configure-sensor-settings-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 97923c96-9510-231c-52e3-11e24cb4fbb0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/configure-sensor-settings-portal.md
 ---
 
-# Configure OT sensor settings from the Azure portal - Microsoft Defender for IoT | Microsoft Learn
+# Configure OT sensor settings from the Azure portal - Microsoft Defender for IoT
 
 After [onboarding an OT sensor](onboard-sensors) a new OT network sensor to Microsoft Defender for IoT, you might want to define several settings directly on the OT sensor console, such as [managing local users on the OT sensor](manage-users-sensor).
 

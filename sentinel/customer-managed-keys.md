@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Set up Customer-managed Keys in Microsoft Sentinel | Microsoft Learn
+description: Configure customer-managed keys (CMK) for Microsoft Sentinel to add an extra encryption layer using a key you create and manage in Azure Key Vault.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/customer-managed-keys
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 0d17ce9c-64c6-1c89-e4bc-e5fb4d9108f4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Configure customer-managed keys (CMK) for Microsoft Sentinel to add an extra encryption layer using a key you create and manage in Azure Key Vault.
 ms.reviewer: amyhari
 ms.topic: how-to
-ms.date: 2026-07-12T00:00:00.0000000Z
+ms.date: 2026-07-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 47c4b93d-ef41-d0db-899a-19aa7a20fa2d
 document_version_independent_id: 456f568b-7e3f-e88f-53b6-de98093ea897
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/customer-managed-keys.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/customer-managed-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/customer-managed-keys.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 0d17ce9c-64c6-1c89-e4bc-e5fb4d9108f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/customer-managed-keys.md
 ---
 
-# Set up Customer-managed Keys in Microsoft Sentinel | Microsoft Learn
+# Set up Customer-managed Keys in Microsoft Sentinel
 
 This article provides background information and steps to configure a [customer-managed key (CMK)](/en-us/azure/azure-monitor/logs/customer-managed-keys) for Microsoft Sentinel. All the data stored in Microsoft Sentinel is already encrypted by Microsoft in all relevant storage resources. CMK provides an extra layer of protection with an encryption key created and owned by you and stored in your [Azure Key Vault](/en-us/azure/key-vault/general/overview). Before you begin, review the prerequisites, including the requirement for a Log Analytics dedicated cluster.
 

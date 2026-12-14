@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for container registries - the benefits and features - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the benefits and features of Microsoft Defender for container registries.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-container-registries-introduction
+platformId: 9c310845-1500-7858-8a11-a0ac37b49315
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the benefits and features of Microsoft Defender for container registries.
-ms.date: 2025-07-15T00:00:00.0000000Z
+ms.date: 2025-07-15T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: 54cba0f6-bfb8-7321-1c7d-bdde96a83080
 document_version_independent_id: e2af9da9-ca63-694d-335c-ac69a72d1f8d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-container-registries-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-container-registries-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-container-registries-introduction.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 9c310845-1500-7858-8a11-a0ac37b49315
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-container-registries-introduction.md
 ---
 
-# Microsoft Defender for container registries - the benefits and features - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for container registries - the benefits and features - Microsoft Defender for Cloud
 
 Important
 

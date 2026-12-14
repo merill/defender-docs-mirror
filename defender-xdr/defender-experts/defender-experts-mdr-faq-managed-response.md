@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: FAQs related to Microsoft Defender Experts MDR Managed response - Microsoft Defender XDR | Microsoft Learn
+description: Frequently asked questions related to managed response notifications
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-faq-managed-response
-author: poliveria
-ms.author: pauloliveria
+platformId: 93905033-6db4-1868-89b7-0a83926074d6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Frequently asked questions related to managed response notifications
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 audience: ITPro
@@ -22,30 +24,23 @@ ms.custom:
 - cx-ti
 - cx-dex
 search.appverid: met150
-ms.date: 2026-04-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-30T00:00:00Z
 document_id: d02b7d02-2424-3788-7b27-653ea38026e2
 document_version_independent_id: d02b7d02-2424-3788-7b27-653ea38026e2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mdr-faq-managed-response.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mdr-faq-managed-response
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mdr-faq-managed-response.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 93905033-6db4-1868-89b7-0a83926074d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mdr-faq-managed-response.md
 ---
 
-# FAQs related to Microsoft Defender Experts MDR Managed response - Microsoft Defender XDR | Microsoft Learn
+# FAQs related to Microsoft Defender Experts MDR Managed response - Microsoft Defender XDR
 
 **Applies to:**
 
@@ -58,7 +53,7 @@ This article lists questions you or your SOC team might have regarding [Managed 
 | Questions | Answers |
 | --- | --- |
 | **What is Managed response?** | Microsoft Defender Experts MDR offers **Managed response** where the experts manage the entire remediation process for incidents that require them. This process includes investigating the incident to identify the root cause, determining the required response actions, and taking those actions on your behalf. |
-| **What actions are in scope for Managed response?** | All actions found below are in scope for Managed response for any device and user that isn't excluded.*For devices*<br>- Isolate machine<br>- Release machine from isolation<br>- Stop and quarantine file<br>- Restrict app execution<br>- Remove app restriction<br><br>*For users*<br>- Disable user<br>- Enable user<br>- Soft-delete emails |
+| **What actions are in scope for Managed response?** | All actions found below are in scope for Managed response for any device and user that isn't excluded.*For devices*<br>- Isolate machine<br>- Release machine from isolation<br>- Stop and quarantine file<br>- Restrict app execution<br>- Remove app restriction<br><br>*For users*<br>- Disable accounts<br>- Enable accounts<br>- Soft-delete emails<br>- Revoke Refresh Tokens<br>- Reset users passwords (Entra-only accounts) |
 | **Can I customize the extent of Managed response?** | You can configure the extent to which our experts do Managed response actions on your behalf by excluding certain devices and users (individually or by groups) either during onboarding or later by modifying your service's settings. [Read more about excluding device groups](defender-experts-mdr-get-started#exclude-devices-and-users-from-remediation). |
 | **What support do Defender Experts offer for excluded assets?** | If the experts determine that you need to perform response actions on excluded devices or users, they notify you through various customizable methods and direct you to your Microsoft Defender portal. From your portal, you can view a detailed summary of the investigation process and the required response actions in the portal and perform these required actions directly. Similar capabilities are also available through Defender APIs, in case you prefer using a security information and event management (SIEM), IT service management (ITSM), or any other third-party tool. |
 | **How am I going to be informed about the response actions?** | Response actions that the experts complete on your behalf and any pending ones that you need to perform on your excluded assets are displayed in the **Managed response** panel in your Defender portal's **Incidents** page. In addition, you receive an email containing a link to the incident and instructions to view the Managed response in the portal. Moreover, if you have integration with Microsoft Sentinel or APIs, you also receive notifications within those tools by looking for Defender Experts statuses. For more information, see [FAQs related to Microsoft Defender Experts MDR incident notifications](defender-experts-mdr-faq-managed-response#understanding-managed-response-notifications). |

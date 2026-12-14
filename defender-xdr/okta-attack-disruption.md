@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Enable attack disruption actions in Okta with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Configure the Okta integration with Microsoft Defender for Identity to enable Microsoft Defender XDR automatic attack disruption actions in your Okta environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/okta-attack-disruption
-author: mberdugo
-ms.author: monaberdugo
+platformId: 0146102d-9025-d20d-40e9-20d63f5bb99b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure the Okta integration with Microsoft Defender for Identity to enable Microsoft Defender XDR automatic attack disruption actions in your Okta environment.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.reviewer: Ofer Shreiber
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 11cf3078-3515-94bd-e014-2c02bef7376f
 document_version_independent_id: 11cf3078-3515-94bd-e014-2c02bef7376f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/okta-attack-disruption.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: okta-attack-disruption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/okta-attack-disruption.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 0146102d-9025-d20d-40e9-20d63f5bb99b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/okta-attack-disruption.md
 ---
 
-# Enable attack disruption actions in Okta with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Enable attack disruption actions in Okta with Microsoft Defender XDR - Microsoft Defender XDR
 
 Microsoft Defender XDR's [automatic attack disruption](automatic-attack-disruption) capabilities can help protect your Okta-managed identities by automatically responding to threats. When an identity managed by Okta is compromised, Defender XDR can take remediation actions directly in Okta to contain the attack, limit lateral movement, and reduce overall impact.
 

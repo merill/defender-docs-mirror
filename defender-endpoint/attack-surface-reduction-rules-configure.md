@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Configure ASR rules and exclusions - Microsoft Defender for Endpoint | Microsoft Learn
+description: Enable attack surface reduction rules to protect your devices from attacks that use macros, scripts, and common injection techniques.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-configure
-author: chrisda
-ms.author: chrisda
+platformId: 856b11c3-ae6d-5038-2c5b-2ee554bf666b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Enable attack surface reduction rules to protect your devices from attacks that use macros, scripts, and common injection techniques.
 ms.service: defender-endpoint
-ms.localizationpriority: medium
 ms.subservice: asr
+ms.localizationpriority: medium
 ms.topic: how-to
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-09-08T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e20cedb4-572a-6c65-77e7-27267820699f
 document_version_independent_id: e20cedb4-572a-6c65-77e7-27267820699f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/attack-surface-reduction-rules-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-surface-reduction-rules-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/attack-surface-reduction-rules-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 856b11c3-ae6d-5038-2c5b-2ee554bf666b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/attack-surface-reduction-rules-configure.md
 ---
 
-# Configure ASR rules and exclusions - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure ASR rules and exclusions - Microsoft Defender for Endpoint
 
 [Attack surface reduction (ASR) rules](attack-surface-reduction-rules-overview) target risky software behavior on Windows devices that attackers commonly exploit through malware (for example, launching scripts that download files, running obfuscated scripts, and injecting code into other processes). This article describes how to enable and configure ASR rules.
 

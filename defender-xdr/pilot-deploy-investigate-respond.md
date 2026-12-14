@@ -1,21 +1,22 @@
 ---
-layout: Conceptual
 title: Investigate and respond to incidents in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Walk through attack simulations and tutorials, then use Microsoft Defender to investigate and respond to incidents with automated investigation and advanced hunting.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/pilot-deploy-investigate-respond
-author: guywi-ms
-ms.author: guywild
+platformId: 50c87768-2ce4-706f-ccb5-3abed3c2cfd0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Walk through attack simulations and tutorials, then use Microsoft Defender to investigate and respond to incidents with automated investigation and advanced hunting.
 search.appverid: met150
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 audience: ITPro
 ms.collection:
 - m365-security
@@ -27,33 +28,22 @@ ms.collection:
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 94767cb7-c7ed-90bf-57ba-12edf6d4a39b
 document_version_independent_id: 94767cb7-c7ed-90bf-57ba-12edf6d4a39b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/pilot-deploy-investigate-respond.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pilot-deploy-investigate-respond
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/pilot-deploy-investigate-respond.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 50c87768-2ce4-706f-ccb5-3abed3c2cfd0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/pilot-deploy-investigate-respond.md
 ---
 
-# Investigate and respond to incidents in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Investigate and respond to incidents in Microsoft Defender - Microsoft Defender XDR
 
 This article outlines the process to create incidents with attack simulations and tutorials and use Microsoft Defender to investigate and respond. Before starting this process, be sure you've reviewed the overall process for [piloting and deploying Microsoft Defender](pilot-deploy-overview) and you have at least piloted some of the components of Microsoft Defender.
 

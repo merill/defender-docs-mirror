@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel content hub catalog | Microsoft Learn
+description: Learn about domain specific solutions available in the content hub for Microsoft Sentinel and where to find the full list of solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-solutions-catalog
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: cd698bd9-69b3-82a4-36e5-a1ac8d266c5e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about domain specific solutions available in the content hub for Microsoft Sentinel and where to find the full list of solutions.
 ms.topic: reference
-ms.date: 2024-03-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-01T00:00:00Z
 document_id: 10f19a07-ce46-a6fe-eae7-519a43d4104a
 document_version_independent_id: ef2ac16b-88e5-c205-c1d1-beea5d505538
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sentinel-solutions-catalog.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/sentinel-solutions-catalog
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sentinel-solutions-catalog.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: cd698bd9-69b3-82a4-36e5-a1ac8d266c5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sentinel-solutions-catalog.md
 ---
 
-# Microsoft Sentinel content hub catalog | Microsoft Learn
+# Microsoft Sentinel content hub catalog
 
 Solutions in Microsoft Sentinel provide a consolidated way to acquire Microsoft Sentinel content, like data connectors, workbooks, analytics, and automation, in your workspace with a single deployment step.
 

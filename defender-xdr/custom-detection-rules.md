@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Create custom detection rules in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create custom detection rules based on advanced hunting queries to proactively monitor events and take automated response actions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules
-author: poliveria
-ms.author: pauloliveria
+platformId: 07966987-9838-b2f6-59e1-a5ccbc17abd4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create custom detection rules based on advanced hunting queries to proactively monitor events and take automated response actions.
-search.appverid: met150
 ms.service: defender-xdr
 ms.subservice: adv-hunting
+search.appverid: met150
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -25,35 +27,24 @@ ms.custom:
 - cx-ah
 - sfi-image-nochange
 ms.topic: how-to
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 889233db-f43a-794c-5a31-24ee96a226be
 document_version_independent_id: 889233db-f43a-794c-5a31-24ee96a226be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/custom-detection-rules.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: custom-detection-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/custom-detection-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 07966987-9838-b2f6-59e1-a5ccbc17abd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/custom-detection-rules.md
 ---
 
-# Create custom detection rules in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Create custom detection rules in Microsoft Defender XDR - Microsoft Defender XDR
 
 Custom detection rules are [advanced hunting](advanced-hunting-overview) queries you design and tweak to proactively monitor various events and system states, including suspected breach activity and misconfigured endpoints. You can set them to run at regular intervals, generating alerts and taking response actions whenever there are matches.
 

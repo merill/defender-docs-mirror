@@ -1,43 +1,38 @@
 ---
-layout: Landing
 title: Microsoft Defender XDR documentation - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the robust security solutions in Microsoft Defender XDR so that you can better protect your enterprise across attack surfaces.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/
+platformId: 0f584df1-068b-5dd9-9f17-ff3b001a80e9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: landing
 summary: Learn about the robust security solutions in Microsoft Defender XDR so that you can better protect your enterprise across attack surfaces.
-author: guywi-ms
-ms.author: guywild
+schema: Landing
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the robust security solutions in Microsoft Defender XDR so that you can better protect your enterprise across attack surfaces.
 services: office-365-security-compliance
 ms.service: defender-xdr
 ms.topic: landing-page
 ms.collection: essentials-navigation
 ms.custom: intro-hub-or-landing
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.localizationpriority: high
-locale: en-us
 document_id: 4fe01490-341b-571e-0deb-01cd3191b5be
 document_version_independent_id: 4fe01490-341b-571e-0deb-01cd3191b5be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/index.yml
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 0f584df1-068b-5dd9-9f17-ff3b001a80e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/index.yml
 ---
 
 # Microsoft Defender XDR

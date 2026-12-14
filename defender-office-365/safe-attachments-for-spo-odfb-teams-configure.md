@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Turn on Safe Attachments for SharePoint, OneDrive, and Microsoft Teams - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to turn on Safe Attachments for SharePoint, OneDrive, and Microsoft Teams, including how to set alerts for detected files.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-for-spo-odfb-teams-configure
-author: chrisda
-ms.author: chrisda
+platformId: 1cfaa947-d1a0-f69d-d346-f68bb17cf4e3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 07e76024-0c80-40dc-8c48-1dd0d0f863cb
@@ -16,41 +19,29 @@ ms.collection:
 - m365-security
 - SPO_Content
 - tier2
-description: Admins can learn how to turn on Safe Attachments for SharePoint, OneDrive, and Microsoft Teams, including how to set alerts for detected files.
 ms.custom:
 - msecd-doc-authoring-1016
 - seo-marvel-apr2020
 - sfi-ga-nochange
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 94b4ee3b-d1a9-9d2b-458b-9325c12836b6
 document_version_independent_id: 94b4ee3b-d1a9-9d2b-458b-9325c12836b6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/safe-attachments-for-spo-odfb-teams-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: safe-attachments-for-spo-odfb-teams-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/safe-attachments-for-spo-odfb-teams-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 1cfaa947-d1a0-f69d-d346-f68bb17cf4e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/safe-attachments-for-spo-odfb-teams-configure.md
 ---
 
-# Turn on Safe Attachments for SharePoint, OneDrive, and Microsoft Teams - Microsoft Defender for Office 365 | Microsoft Learn
+# Turn on Safe Attachments for SharePoint, OneDrive, and Microsoft Teams - Microsoft Defender for Office 365
 
 Tip
 

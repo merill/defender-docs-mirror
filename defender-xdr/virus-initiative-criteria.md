@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Virus Initiative - Microsoft Defender XDR | Microsoft Learn
+description: The Microsoft Virus Initiative (MVI) helps organizations that make antivirus or antimalware products integrate with Windows and share telemetry with Microsoft.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/virus-initiative-criteria
-author: poliveria
-ms.author: pauloliveria
+platformId: 2d79a272-a393-44ec-97ab-fbb4d2b413d2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: The Microsoft Virus Initiative (MVI) helps organizations that make antivirus or antimalware products integrate with Windows and share telemetry with Microsoft.
 ms.service: defender-xdr
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - m365-security
 - tier2
 ms.topic: article
-ms.date: 2024-12-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-02T00:00:00Z
 document_id: b35eaecc-7c07-d4e8-4227-5bd5815411eb
 document_version_independent_id: b35eaecc-7c07-d4e8-4227-5bd5815411eb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/virus-initiative-criteria.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virus-initiative-criteria
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/virus-initiative-criteria.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 2d79a272-a393-44ec-97ab-fbb4d2b413d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/virus-initiative-criteria.md
 ---
 
-# Microsoft Virus Initiative - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Virus Initiative - Microsoft Defender XDR
 
 The Microsoft Virus Initiative (MVI) helps organizations improve the security solutions our customers rely on to keep them safe. We provide tools, resources, and knowledge to support better-together experiences with great performance, reliability, and compatibility.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Respond to Microsoft Defender for DNS alerts - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn best practices for responding to alerts that indicate security risks in DNS services.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-dns-alerts
+platformId: f475f8e5-4dbe-0643-a053-d3131d174507
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn best practices for responding to alerts that indicate security risks in DNS services.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8bdea38b-ebff-071a-c584-2cb6bb6f6b72
 document_version_independent_id: 1103af3c-106c-cbcc-519b-c9f041c6400d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-dns-alerts.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-dns-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-dns-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: f475f8e5-4dbe-0643-a053-d3131d174507
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-dns-alerts.md
 ---
 
-# Respond to Microsoft Defender for DNS alerts - Microsoft Defender for Cloud | Microsoft Learn
+# Respond to Microsoft Defender for DNS alerts - Microsoft Defender for Cloud
 
 Use this article to investigate suspicious DNS activity, confirm whether it is expected, and mitigate potentially compromised resources.
 

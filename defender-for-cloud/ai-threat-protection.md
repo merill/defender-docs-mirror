@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: AI threat protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how AI threat protection in Microsoft Defender for Cloud detects and helps you respond to threats targeting generative AI applications and agents.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection
+platformId: 9fe738e7-6d58-4050-ae8e-78a5a4b50a51
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how AI threat protection in Microsoft Defender for Cloud detects and helps you respond to threats targeting generative AI applications and agents.
-ms.date: 2026-05-19T00:00:00.0000000Z
+ms.date: 2026-05-19T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3950fa77-7be1-6e5c-5c2a-2176f18aaa22
 document_version_independent_id: 43df3425-0940-5603-6e88-9c99bc0c9742
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/ai-threat-protection.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/ai-threat-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/ai-threat-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 9fe738e7-6d58-4050-ae8e-78a5a4b50a51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/ai-threat-protection.md
 ---
 
-# AI threat protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# AI threat protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud's threat protection for artificial intelligence (AI) services identifies threats to generative AI applications in real time and helps respond to security issues. Defender for Cloud's AI threat protection works with [Azure AI Content Safety Prompt Shields](/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) and Microsoft's threat intelligence to provide security alerts for threats like data leakage, data poisoning, jailbreak, credential theft, and more.
 

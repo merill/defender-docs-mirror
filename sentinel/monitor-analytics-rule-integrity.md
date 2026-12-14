@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Monitor the health and audit the integrity of your Microsoft Sentinel analytics rules | Microsoft Learn
+description: Monitor analytics rule health and audit integrity in Microsoft Sentinel by using health and audit logs, querying SentinelHealth data, and setting notifications for rule issues.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/monitor-analytics-rule-integrity
-author: guywi-ms
-ms.author: guywild
+platformId: dce378dd-e84e-7d24-7cb8-ab297523060c
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Monitor analytics rule health and audit integrity in Microsoft Sentinel by using health and audit logs, querying SentinelHealth data, and setting notifications for rule issues.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 80af35b1-3a90-22c7-57ba-cab9a7bb7c54
 document_version_independent_id: 063682c9-9dc0-471f-ccee-1c48b89c210f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/monitor-analytics-rule-integrity.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/monitor-analytics-rule-integrity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/monitor-analytics-rule-integrity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: dce378dd-e84e-7d24-7cb8-ab297523060c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/monitor-analytics-rule-integrity.md
 ---
 
-# Monitor the health and audit the integrity of your Microsoft Sentinel analytics rules | Microsoft Learn
+# Monitor the health and audit the integrity of your Microsoft Sentinel analytics rules
 
 To ensure comprehensive, uninterrupted, and tampering-free threat detection in your Microsoft Sentinel service, keep track of your analytics rules' health and integrity. Keep them functioning optimally by monitoring their [analytics rule execution insights](monitor-optimize-analytics-rule-execution#view-analytics-rule-insights), by querying the health and audit logs, and by [use manual rerun to test and optimize analytics rules](monitor-optimize-analytics-rule-execution#use-cases-and-benefits-of-rule-rerun).
 

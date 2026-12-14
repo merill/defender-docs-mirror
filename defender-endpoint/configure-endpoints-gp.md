@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Onboard Windows devices to Microsoft Defender for Endpoint with Group Policy - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use Group Policy to onboard and offboard Windows devices, configure sample collection, and verify Defender for Endpoint deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-gp
-author: paulinbar
-ms.author: painbar
+platformId: ae971fb1-e225-fa18-a253-20f032652c11
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Group Policy to onboard and offboard Windows devices, configure sample collection, and verify Defender for Endpoint deployment.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
 - m365-security
 - tier1
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: c0d7aca6-1b57-e82c-cdac-f2962c6b7de8
 document_version_independent_id: c0d7aca6-1b57-e82c-cdac-f2962c6b7de8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-endpoints-gp.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-endpoints-gp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-endpoints-gp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ae971fb1-e225-fa18-a253-20f032652c11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-endpoints-gp.md
 ---
 
-# Onboard Windows devices to Microsoft Defender for Endpoint with Group Policy - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard Windows devices to Microsoft Defender for Endpoint with Group Policy - Microsoft Defender for Endpoint
 
 You can use Active Directory Domain Services (AD DS) Group Policy to onboard supported Windows client and Windows Server devices to Microsoft Defender for Endpoint at scale. This article explains how to deploy the onboarding package, configure sample collection, verify deployment, and offboard devices. Before you begin, review the deployment prerequisites and confirm that Group Policy is the appropriate deployment method for your environment.
 

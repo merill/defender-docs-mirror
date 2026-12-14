@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: API Explorer in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the API Explorer to construct and do API queries, test, and send requests for any available API
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/api-explorer
-author: paulinbar
-ms.author: painbar
+platformId: 6de60b1e-a447-9ada-2d32-e7c0c9e25692
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Use the API Explorer to construct and do API queries, test, and send requests for any available API
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -20,32 +22,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2020-12-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2020-12-18T00:00:00Z
 document_id: f51946d5-b70b-52bc-3a8e-5b29cb13aa6e
 document_version_independent_id: f51946d5-b70b-52bc-3a8e-5b29cb13aa6e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/api-explorer.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/api-explorer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/api-explorer.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6de60b1e-a447-9ada-2d32-e7c0c9e25692
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/api-explorer.md
 ---
 
-# API Explorer in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# API Explorer in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 The Microsoft Defender for Endpoint API Explorer is a tool that helps you explore various Defender for Endpoint APIs interactively.
 

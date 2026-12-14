@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Choose between guided and advanced modes for hunting in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Guided hunting in Microsoft Defender XDR does not require KQL knowledge while advanced hunting allows you to write a query from scratch.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-modes
-author: poliveria
-ms.author: pauloliveria
+platformId: 12f4ce54-96b6-4a96-25ab-32c2a48d1e15
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Guided hunting in Microsoft Defender XDR does not require KQL knowledge while advanced hunting allows you to write a query from scratch.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -23,33 +25,24 @@ ms.custom:
 - cx-ah
 - seo-marvel-apr2020
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a781e6c8-b9bb-87e9-df6d-1161c75b744b
 document_version_independent_id: a781e6c8-b9bb-87e9-df6d-1161c75b744b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-modes.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-modes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-modes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 12f4ce54-96b6-4a96-25ab-32c2a48d1e15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-modes.md
 ---
 
-# Choose between guided and advanced modes for hunting in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Choose between guided and advanced modes for hunting in Microsoft Defender XDR - Microsoft Defender XDR
 
 ## Use guided and advanced modes in advanced hunting
 

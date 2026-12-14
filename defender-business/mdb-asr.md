@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Attack Surface Reduction in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn about attack surface reduction capabilities in Microsoft Defender for Business, including ASR rules, controlled folder access, and firewall protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-asr
-author: chrisda
-ms.author: chrisda
+platformId: 5b5fcb2f-83d9-413b-e8bb-e4ff9b6bb092
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about attack surface reduction capabilities in Microsoft Defender for Business, including ASR rules, controlled folder access, and firewall protection.
-ms.date: 2026-06-10T00:00:00.0000000Z
+ms.date: 2026-06-10T00:00:00Z
 ms.topic: concept-article
 ms.service: defender-business
 ms.localizationpriority: medium
@@ -20,33 +22,22 @@ ms.collection:
 ms.reviewer: efratka
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
-locale: en-us
 document_id: 216e8d4b-f9a5-2687-3bc5-2f0fad2126a0
 document_version_independent_id: 216e8d4b-f9a5-2687-3bc5-2f0fad2126a0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-asr.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-asr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-asr.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5b5fcb2f-83d9-413b-e8bb-e4ff9b6bb092
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-asr.md
 ---
 
-# Attack Surface Reduction in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Attack Surface Reduction in Microsoft Defender for Business - Microsoft Defender for Business
 
 *Attack surfaces* are all the places and ways the network and devices in your organization are vulnerable to cyberattack. For example:
 

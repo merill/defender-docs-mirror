@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: What Is Discovery? | Microsoft Learn
+description: Learn how Microsoft Defender External Attack Surface Management (Defender EASM) uses proprietary discovery technology to continuously define your organization’s unique internet-exposed attack surface.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/what-is-discovery
+platformId: dd09103b-4fdd-f775-9bf2-b66b30c5ca29
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,44 +13,32 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Learn how Microsoft Defender External Attack Surface Management (Defender EASM) uses proprietary discovery technology to continuously define your organization’s unique internet-exposed attack surface.
-ms.date: 2022-07-14T00:00:00.0000000Z
+ms.date: 2022-07-14T00:00:00Z
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: af4fb3af-76c6-2076-0c4f-94f674e1306c
 document_version_independent_id: c8afea6e-19cb-d5cb-ba65-2374af587dd9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/what-is-discovery.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/what-is-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/what-is-discovery.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: dd09103b-4fdd-f775-9bf2-b66b30c5ca29
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/what-is-discovery.md
 ---
 
-# What Is Discovery? | Microsoft Learn
+# What Is Discovery?
 
 Microsoft Defender External Attack Surface Management (Defender EASM) uses Microsoft proprietary discovery technology to continuously define your organization’s unique internet-exposed attack surface. The Defender EASM discovery feature scans known assets that are owned by your organization to uncover previously unknown and unmonitored properties. Discovered assets are indexed in your organization's inventory. Defender EASM gives you a dynamic system of record for web applications, third-party dependencies, and web infrastructure under your organization’s management in a single view.
 

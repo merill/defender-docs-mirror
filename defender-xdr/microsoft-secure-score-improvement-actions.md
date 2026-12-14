@@ -1,19 +1,20 @@
 ---
-layout: Conceptual
 title: Assess your security posture through Microsoft Secure Score - Microsoft Defender XDR | Microsoft Learn
+description: Describes how to take action to improve your Microsoft Secure Score in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score-improvement-actions
-author: guywi-ms
-ms.author: guywild
+platformId: bc8b3fd5-317f-ef14-813d-acd6933f8f6d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Describes how to take action to improve your Microsoft Secure Score in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.collection:
 - m365-security
@@ -25,30 +26,23 @@ search.appverid:
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-ms.date: 2025-04-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-28T00:00:00Z
 document_id: 99347b6d-c0af-d483-77eb-56530c8bb5cc
 document_version_independent_id: 99347b6d-c0af-d483-77eb-56530c8bb5cc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-secure-score-improvement-actions.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-secure-score-improvement-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-secure-score-improvement-actions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-platformId: bc8b3fd5-317f-ef14-813d-acd6933f8f6d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-secure-score-improvement-actions.md
 ---
 
-# Assess your security posture through Microsoft Secure Score - Microsoft Defender XDR | Microsoft Learn
+# Assess your security posture through Microsoft Secure Score - Microsoft Defender XDR
 
 Microsoft Secure Score is a measurement of an organization's security posture, with a higher number indicating more recommended actions taken.
 

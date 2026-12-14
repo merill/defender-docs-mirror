@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Express configuration PowerShell commands reference - Microsoft Defender for Cloud | Microsoft Learn
+description: In this article, you can review the Express configuration PowerShell commands reference and copy example scripts to use in your environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/express-configuration-powershell-commands
+platformId: 5e37d8ff-414c-e967-0776-dce4843a7367
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: In this article, you can review the Express configuration PowerShell commands reference and copy example scripts to use in your environments.
 ms.topic: sample
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 366d5d48-889a-0d1f-76c7-84afce14c6f6
 document_version_independent_id: a8f82669-8c07-7f9d-c516-4d4c6a609864
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/express-configuration-powershell-commands.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/express-configuration-powershell-commands
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/express-configuration-powershell-commands.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 5e37d8ff-414c-e967-0776-dce4843a7367
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/express-configuration-powershell-commands.md
 ---
 
-# Express configuration PowerShell commands reference - Microsoft Defender for Cloud | Microsoft Learn
+# Express configuration PowerShell commands reference - Microsoft Defender for Cloud
 
 Important
 

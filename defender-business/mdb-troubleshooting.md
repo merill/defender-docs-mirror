@@ -1,54 +1,46 @@
 ---
-layout: FAQ
 title: Microsoft Defender for Business Troubleshooting - Microsoft Defender for Business | Microsoft Learn
+description: Troubleshoot issues in Microsoft Defender for Business. See how to resolve problems with setup or device management.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-troubleshooting
-summary: >
-  <p>Use this article as a guide to resolve issues you might encounter in Defender for Business.</p>
-author: chrisda
-ms.author: chrisda
+platformId: f24ad4a9-f348-d5d6-944e-7739efa7b2d8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Use this article as a guide to resolve issues you might encounter in Defender for Business.</p>
+schema: FAQ
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot issues in Microsoft Defender for Business. See how to resolve problems with setup or device management.
 search.appverid: MET150
 audience: Admin
 ms.topic: faq
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2023-05-05T00:00:00.0000000Z
+ms.date: 2023-05-05T00:00:00Z
 ms.reviewer: efratka
 f1.keywords: NOCSH
 ms.collection:
 - SMB
 - m365-security
 - tier1
-locale: en-us
 document_id: d02c3750-61da-fa35-078e-7d317847186c
 document_version_independent_id: d02c3750-61da-fa35-078e-7d317847186c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-troubleshooting.yml
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-troubleshooting.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: f24ad4a9-f348-d5d6-944e-7739efa7b2d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-troubleshooting.yml
 ---
 
-# Microsoft Defender for Business Troubleshooting - Microsoft Defender for Business | Microsoft Learn
+# Microsoft Defender for Business Troubleshooting - Microsoft Defender for Business
 
 Use this article as a guide to resolve issues you might encounter in Defender for Business.
 

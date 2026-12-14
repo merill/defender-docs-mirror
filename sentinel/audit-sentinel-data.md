@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Audit Microsoft Sentinel queries and activities | Microsoft Learn
+description: Learn how to audit Microsoft Sentinel workspace activity using AzureActivity and LAQueryLogs tables for compliance and SOC monitoring.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/audit-sentinel-data
-author: guywi-ms
-ms.author: guywild
+platformId: da31c241-a240-5c88-7ae9-131f7827a241
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to audit Microsoft Sentinel workspace activity using AzureActivity and LAQueryLogs tables for compliance and SOC monitoring.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: b78f8ccc-0c4d-874e-8555-fdcd125bef34
 document_version_independent_id: ce02fefa-6097-2941-943e-3be103f6f213
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/audit-sentinel-data.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/audit-sentinel-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/audit-sentinel-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: da31c241-a240-5c88-7ae9-131f7827a241
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/audit-sentinel-data.md
 ---
 
-# Audit Microsoft Sentinel queries and activities | Microsoft Learn
+# Audit Microsoft Sentinel queries and activities
 
 This article describes how you can view audit data for queries run and activities performed in your Microsoft Sentinel workspace, such as for internal and external compliance requirements in your Security Operations (SOC) workspace.
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: How Microsoft Defender for Identity protects your Okta accounts - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how Microsoft Defender for Identity protect your Okta accounts and what the integration enables.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/okta-defender-for-identity-overview
+platformId: d0d1ec82-2c9d-c01a-c125-fa973a6e7666
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how Microsoft Defender for Identity protect your Okta accounts and what the integration enables.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: overview
 ms.reviewer: himanch
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 98d2d148-03a6-216a-eb4e-4e457fd2bca9
 document_version_independent_id: 98d2d148-03a6-216a-eb4e-4e457fd2bca9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/okta-defender-for-identity-overview.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: okta-defender-for-identity-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/okta-defender-for-identity-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: d0d1ec82-2c9d-c01a-c125-fa973a6e7666
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/okta-defender-for-identity-overview.md
 ---
 
-# How Microsoft Defender for Identity protects your Okta accounts - Microsoft Defender for Identity | Microsoft Learn
+# How Microsoft Defender for Identity protects your Okta accounts - Microsoft Defender for Identity
 
 Okta is a cloud-based identity and access management (IAM) platform that helps organizations control how users and administrators sign in and access enterprise applications. Okta manages high-value identities, including privileged accounts and API tokens. As a result, it’s a frequent target for misuse or attack. Many organizations use Okta alongside on-premises systems like Active Directory and cloud services like Microsoft Entra ID. This hybrid model can make it harder to monitor identity activity and detect threats consistently across platforms.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Remediation activity methods and properties - Microsoft Defender for Endpoint | Microsoft Learn
+description: The API response contains Microsoft Defender Vulnerability Management remediation activities created in your tenant. You can request all the remediation activities, only one remediation activity, or information about exposed devices for a selected remediation task.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-remediation-methods-properties
-author: paulinbar
-ms.author: painbar
+platformId: c95c92ec-b3ca-b1c0-d9e7-6d8414b5f749
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: The API response contains Microsoft Defender Vulnerability Management remediation activities created in your tenant. You can request all the remediation activities, only one remediation activity, or information about exposed devices for a selected remediation task.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-13T00:00:00Z
 document_id: ae05519d-e0be-4974-a297-6d86c6ac6b1a
 document_version_independent_id: ae05519d-e0be-4974-a297-6d86c6ac6b1a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-remediation-methods-properties.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-remediation-methods-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-remediation-methods-properties.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c95c92ec-b3ca-b1c0-d9e7-6d8414b5f749
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-remediation-methods-properties.md
 ---
 
-# Remediation activity methods and properties - Microsoft Defender for Endpoint | Microsoft Learn
+# Remediation activity methods and properties - Microsoft Defender for Endpoint
 
 Important
 

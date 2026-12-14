@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender Antivirus using Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use Microsoft Intune to configure Microsoft Defender Antivirus policies, including catch-up scan behavior, on managed Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/use-intune-config-manager-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: 4d9dbcdf-6c52-2642-f545-9e6052f88714
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Microsoft Intune to configure Microsoft Defender Antivirus policies, including catch-up scan behavior, on managed Windows devices.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1015
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.reviewer: phuijbr, yongrhee
 ms.subservice: ngp
 ms.topic: how-to
@@ -22,31 +24,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5ebc0713-98cb-7d3b-db06-5e52a4f87b84
 document_version_independent_id: 5ebc0713-98cb-7d3b-db06-5e52a4f87b84
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/use-intune-config-manager-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-intune-config-manager-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/use-intune-config-manager-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4d9dbcdf-6c52-2642-f545-9e6052f88714
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/use-intune-config-manager-microsoft-defender-antivirus.md
 ---
 
-# Configure Microsoft Defender Antivirus using Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender Antivirus using Microsoft Intune - Microsoft Defender for Endpoint
 
 Use Microsoft Intune to configure Microsoft Defender Antivirus on managed Windows devices. Review the available policy settings, values, defaults, and recommended configurations.
 

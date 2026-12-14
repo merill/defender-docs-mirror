@@ -1,20 +1,21 @@
 ---
-layout: Conceptual
 title: How do I pilot and deploy Microsoft Defender for Identity - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to pilot and deploy Microsoft Defender for Identity as part of Microsoft Defender XDR to enhance your organization's security posture.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/pilot-deploy-defender-identity
-author: guywi-ms
-ms.author: guywild
+platformId: a470e027-4db7-40b5-f97e-375a360a2f90
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to pilot and deploy Microsoft Defender for Identity as part of Microsoft Defender XDR to enhance your organization's security posture.
 search.appverid: met150
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
-ms.date: 2025-01-12T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-01-12T00:00:00Z
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -25,29 +26,22 @@ ms.collection:
 - highpri
 - tier1
 ms.topic: concept-article
-locale: en-us
 document_id: fd97b079-4331-ad31-825d-99344eb9e1bb
 document_version_independent_id: fd97b079-4331-ad31-825d-99344eb9e1bb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/pilot-deploy-defender-identity.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pilot-deploy-defender-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/pilot-deploy-defender-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: a470e027-4db7-40b5-f97e-375a360a2f90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/pilot-deploy-defender-identity.md
 ---
 
-# How do I pilot and deploy Microsoft Defender for Identity - Microsoft Defender XDR | Microsoft Learn
+# How do I pilot and deploy Microsoft Defender for Identity - Microsoft Defender XDR
 
 This article provides a workflow for piloting and deploying Microsoft Defender for Identity in your organization. Use these recommendations to onboard Microsoft Defender for Identity as part of an end-to-end solution with Microsoft Defender.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with Microsoft Defender Experts for cloud workloads - Microsoft Defender XDR | Microsoft Learn
+description: Set up Microsoft Defender Experts for Servers by onboarding cloud resources, granting permissions, configuring notifications, and preparing your environment in the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-servers-get-started
-author: poliveria
-ms.author: pauloliveria
+platformId: a68c96c1-9077-b11c-88d3-1853c672413f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Set up Microsoft Defender Experts for Servers by onboarding cloud resources, granting permissions, configuring notifications, and preparing your environment in the Defender portal.
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 audience: ITPro
@@ -24,31 +26,24 @@ ms.custom:
 - cx-dex
 - msecd-doc-authoring-1012
 search.appverid: met150
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b70aa369-d470-f873-dee8-446c4f46af5e
 document_version_independent_id: b70aa369-d470-f873-dee8-446c4f46af5e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-servers-get-started.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-servers-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-servers-get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a68c96c1-9077-b11c-88d3-1853c672413f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-servers-get-started.md
 ---
 
-# Get started with Microsoft Defender Experts for cloud workloads - Microsoft Defender XDR | Microsoft Learn
+# Get started with Microsoft Defender Experts for cloud workloads - Microsoft Defender XDR
 
 **Applies to:**
 

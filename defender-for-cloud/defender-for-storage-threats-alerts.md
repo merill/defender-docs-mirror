@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Understand Defender for Storage security threats and alerts - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the security threats and alerts Microsoft Defender for Storage provides to detect and respond to potential security risks.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-threats-alerts
+platformId: caa219c8-1c06-52be-d43b-ff99d21b46a3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Learn about the security threats and alerts Microsoft Defender for Storage provides to detect and respond to potential security risks.
-ms.date: 2025-07-15T00:00:00.0000000Z
+ms.date: 2025-07-15T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 74e661eb-d7c8-caa3-7dad-a949e12a56dd
 document_version_independent_id: 28d2f6a6-a8ca-ded1-f09f-af6f8186f766
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-storage-threats-alerts.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-storage-threats-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-storage-threats-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: caa219c8-1c06-52be-d43b-ff99d21b46a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-storage-threats-alerts.md
 ---
 
-# Understand Defender for Storage security threats and alerts - Microsoft Defender for Cloud | Microsoft Learn
+# Understand Defender for Storage security threats and alerts - Microsoft Defender for Cloud
 
 Data security becomes a top priority as organizations shift data to cloud storage solutions like Azure Storage. This document outlines common security threats and risks linked to misconfigured settings. It also explains the security alerts that Microsoft Defender for Storage provides to detect and respond to potential security threats.
 

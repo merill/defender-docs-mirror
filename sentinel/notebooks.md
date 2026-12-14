@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Jupyter notebooks with Microsoft Sentinel hunting capabilities | Microsoft Learn
+description: Learn about Jupyter notebooks in Microsoft Sentinel for security hunting.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/notebooks
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 75ec7504-b4fb-daea-222e-1df2b695b9fb
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about Jupyter notebooks in Microsoft Sentinel for security hunting.
 ms.topic: concept-article
 ms.custom: devx-track-python
-ms.date: 2024-03-07T00:00:00.0000000Z
+ms.date: 2024-03-07T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: 778dfe03-28a2-29bf-31e3-e40ba4c4f21b
 document_version_independent_id: 108e9b4a-74c8-8de9-9c7a-8609da938df5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/notebooks.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/notebooks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/notebooks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 75ec7504-b4fb-daea-222e-1df2b695b9fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/notebooks.md
 ---
 
-# Jupyter notebooks with Microsoft Sentinel hunting capabilities | Microsoft Learn
+# Jupyter notebooks with Microsoft Sentinel hunting capabilities
 
 Jupyter notebooks combine full programmability with a huge collection of libraries for machine learning, visualization, and data analysis. These attributes make Jupyter a compelling tool for security investigation and hunting.
 

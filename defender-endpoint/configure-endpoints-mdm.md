@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Onboard Windows devices to Microsoft Defender for Endpoint by using Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use Microsoft Intune to onboard and offboard Windows 10 and Windows 11 devices in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-mdm
-author: paulinbar
-ms.author: painbar
+platformId: fc591fef-70d6-4b45-6033-98f868793922
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Microsoft Intune to onboard and offboard Windows 10 and Windows 11 devices in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1015
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 176ce618-048e-0db6-3573-6dd50751a037
 document_version_independent_id: 176ce618-048e-0db6-3573-6dd50751a037
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-endpoints-mdm.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-endpoints-mdm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-endpoints-mdm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: fc591fef-70d6-4b45-6033-98f868793922
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-endpoints-mdm.md
 ---
 
-# Onboard Windows devices to Microsoft Defender for Endpoint by using Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard Windows devices to Microsoft Defender for Endpoint by using Microsoft Intune - Microsoft Defender for Endpoint
 
 Note
 

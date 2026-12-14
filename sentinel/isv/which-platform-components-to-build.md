@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Decide which platform solution components to build | Microsoft Learn
+description: Select the right Microsoft Sentinel components for your ISV solution. Learn when to use Security Copilot agents, MCP tools, graphs, and notebook jobs.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/which-platform-components-to-build
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 128b7a19-4130-8157-2ccc-d0c8cc0299db
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Select the right Microsoft Sentinel components for your ISV solution. Learn when to use Security Copilot agents, MCP tools, graphs, and notebook jobs.
 ms.reviewer: smarapareddy
-ms.date: 2026-06-18T00:00:00.0000000Z
+ms.date: 2026-06-18T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 12791d98-6f1c-77d8-1791-60cdfdf4a2e5
 document_version_independent_id: 98cdcb6a-4702-9cb1-7f04-26667b936eb0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/which-platform-components-to-build.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/which-platform-components-to-build
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/which-platform-components-to-build.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 128b7a19-4130-8157-2ccc-d0c8cc0299db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/which-platform-components-to-build.md
 ---
 
-# Decide which platform solution components to build | Microsoft Learn
+# Decide which platform solution components to build
 
 The Microsoft Sentinel platform is a cloud-native foundation for security data, analytics, and AI that Independent Software Vendor (ISV) partners build on to deliver security solutions to customers. It unifies a scalable security data lake, the investigation and incident surface, and automation and AI capabilities into a single extensible platform.
 

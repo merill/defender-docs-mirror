@@ -1,19 +1,20 @@
 ---
-layout: Conceptual
 title: Microsoft Secure Score - Microsoft Defender XDR | Microsoft Learn
+description: Describes Microsoft Secure Score in the Microsoft Defender portal, how to improve your security posture, and what security admins can expect.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-secure-score
-author: guywi-ms
-ms.author: guywild
+platformId: 053bf862-ecf0-b5d7-d097-3cc151af9e14
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Describes Microsoft Secure Score in the Microsoft Defender portal, how to improve your security posture, and what security admins can expect.
 ms.service: defender-xdr
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.collection:
 - m365-security
@@ -23,35 +24,24 @@ ms.topic: article
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2026-03-07T00:00:00.0000000Z
+ms.date: 2026-03-07T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: bcfd0250-01f7-5d5e-04a1-1cb2078611f3
 document_version_independent_id: bcfd0250-01f7-5d5e-04a1-1cb2078611f3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-secure-score.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-secure-score
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-secure-score.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 053bf862-ecf0-b5d7-d097-3cc151af9e14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-secure-score.md
 ---
 
-# Microsoft Secure Score - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Secure Score - Microsoft Defender XDR
 
 Microsoft Secure Score is a measurement of an organization's security posture, with a higher number indicating more recommended actions taken. It can be found at [Microsoft Secure Score](https://security.microsoft.com/securescore) in the Microsoft Defender portal.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Storage aggregated logs - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about storage aggregated logs and how to investigate storage activity in XDR Advanced Hunting.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-sixty-four
+platformId: b9543b42-f71f-383a-d320-21cce2c1faf1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about storage aggregated logs and how to investigate storage activity in XDR Advanced Hunting.
 ms.topic: reference
-ms.date: 2025-09-26T00:00:00.0000000Z
+ms.date: 2025-09-26T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 861247c2-dd99-faa3-c62a-d21cbdd5c634
 document_version_independent_id: 2919aae1-88c8-62eb-895d-f41becfa718c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-sixty-four.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-sixty-four
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-sixty-four.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: b9543b42-f71f-383a-d320-21cce2c1faf1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-sixty-four.md
 ---
 
-# Storage aggregated logs - Microsoft Defender for Cloud | Microsoft Learn
+# Storage aggregated logs - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the Field, Lior Tsalovich joins Yuri Diogenes to talk about storage aggregated logs in XDR's Advanced Hunting. Lior explains the new CloudStorageAggregatedEvents table available in Microsoft Defender XDR's Advanced Hunting experience. She explains how aggregated storage activity logs can help SOC Teams during an investigation. Lior also demonstrates how to use Defender XDR advanced hunting to query data using CloudStorageAggregatedEvents table.
 

@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: CloudKeyVaultEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the CloudKeyVaultEvents table, which contains Azure Key Vault operations for investigation and threat hunting in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-cloudkeyvaultevents-table
+platformId: f2d1dd14-b747-0940-77bd-4e22695fc838
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: EitanBr-2025
 ms.author: eitanbremler
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the CloudKeyVaultEvents table, which contains Azure Key Vault operations for investigation and threat hunting in Microsoft Defender XDR.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.topic: reference
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ai-usage: ai-assisted
-ms.collection:
-- m365-security
+ms.collection: m365-security
 ms.custom:
 - cx-ti
 - cx-ah
 - msecd-doc-authoring-1032
-locale: en-us
 document_id: 26e0ebca-4d65-ffba-3dc9-3bcf42423362
 document_version_independent_id: 26e0ebca-4d65-ffba-3dc9-3bcf42423362
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-cloudkeyvaultevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-cloudkeyvaultevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-cloudkeyvaultevents-table.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f2d1dd14-b747-0940-77bd-4e22695fc838
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-cloudkeyvaultevents-table.md
 ---
 
-# CloudKeyVaultEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# CloudKeyVaultEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `CloudKeyVaultEvents` table in the [advanced hunting](advanced-hunting-overview) schema contains information about operations performed against Azure Key Vault resources. Use this reference and the sample queries to investigate Key Vault access, caller identities, and operation results in Microsoft Defender XDR.
 

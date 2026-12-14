@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Export information gathering assessment - Microsoft Defender for Endpoint | Microsoft Learn
+description: Returns a table with an entry for every unique combination of DeviceId, DeviceName, Additional fields.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-information-gathering
-author: paulinbar
-ms.author: painbar
+platformId: 2ed9af57-e2e7-3414-21c4-4b0623aefe62
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Returns a table with an entry for every unique combination of DeviceId, DeviceName, Additional fields.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-12-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-11T00:00:00Z
 document_id: a9b9b6ee-22ed-4890-d1e9-668b6ee80014
 document_version_independent_id: a9b9b6ee-22ed-4890-d1e9-668b6ee80014
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-assessment-information-gathering.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-assessment-information-gathering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-assessment-information-gathering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: 2ed9af57-e2e7-3414-21c4-4b0623aefe62
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-assessment-information-gathering.md
 ---
 
-# Export information gathering assessment - Microsoft Defender for Endpoint | Microsoft Learn
+# Export information gathering assessment - Microsoft Defender for Endpoint
 
 This API response returns all information gathering assessments for all devices, on a per-device basis. It returns a table with a separate entry for every DeviceId.
 

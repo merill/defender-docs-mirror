@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: FileProfile() function in advanced hunting for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use the FileProfile() to enrich information about files in your advanced hunting query results.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-fileprofile-function
-author: poliveria
-ms.author: pauloliveria
+platformId: d8000c0f-9dba-0128-d355-4bf3532cd0ba
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the FileProfile() to enrich information about files in your advanced hunting query results.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,32 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-08-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-05T00:00:00Z
 document_id: d6427e60-810a-00db-b798-52a0d977f343
 document_version_independent_id: d6427e60-810a-00db-b798-52a0d977f343
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-fileprofile-function.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-fileprofile-function
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-fileprofile-function.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: d8000c0f-9dba-0128-d355-4bf3532cd0ba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-fileprofile-function.md
 ---
 
-# FileProfile() function in advanced hunting for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# FileProfile() function in advanced hunting for Microsoft Defender XDR - Microsoft Defender XDR
 
 The `FileProfile()` function is an enrichment function in [advanced hunting](advanced-hunting-overview) that adds the following data to files found by the query.
 

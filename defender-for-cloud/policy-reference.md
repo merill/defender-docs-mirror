@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Built-in policy definitions - Microsoft Defender for Cloud | Microsoft Learn
+description: Lists Azure Policy built-in policy definitions for Microsoft Defender for Cloud. These built-in policy definitions provide common approaches to managing your Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/policy-reference
+platformId: 84ced068-5c14-a11b-224c-274f365b8407
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Lists Azure Policy built-in policy definitions for Microsoft Defender for Cloud. These built-in policy definitions provide common approaches to managing your Azure resources.
 ms.topic: reference
-ms.date: 2025-03-26T00:00:00.0000000Z
+ms.date: 2025-03-26T00:00:00Z
 ms.custom: subject-policy-reference
 ai-usage: ai-assisted
-locale: en-us
 document_id: d976cd43-1114-d92a-5fe7-d92ad146e662
 document_version_independent_id: cc3768f2-b4a0-edee-a7b6-20be237b1a26
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/policy-reference.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/policy-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/policy-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 84ced068-5c14-a11b-224c-274f365b8407
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/policy-reference.md
 ---
 
-# Built-in policy definitions - Microsoft Defender for Cloud | Microsoft Learn
+# Built-in policy definitions - Microsoft Defender for Cloud
 
 This page is an index of [Azure Policy](/en-us/azure/governance/policy/overview) built-in policy definitions related to Microsoft Defender for Cloud. The following groupings of policy definitions are available:
 

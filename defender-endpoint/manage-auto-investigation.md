@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Review remediation actions following automated investigations - Microsoft Defender for Endpoint | Microsoft Learn
+description: Review and approve (or reject) remediation actions following an automated investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-auto-investigation
-author: chrisda
-ms.author: chrisda
+platformId: d0dd8af1-8d8e-f518-58c3-517d7a03b8da
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Review and approve (or reject) remediation actions following an automated investigation.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.subservice: edr
 ai-usage: ai-assisted
-locale: en-us
 document_id: 63d3aba6-6bb0-1a20-2eb4-efc512ad3fc9
 document_version_independent_id: 63d3aba6-6bb0-1a20-2eb4-efc512ad3fc9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/manage-auto-investigation.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-auto-investigation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/manage-auto-investigation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d0dd8af1-8d8e-f518-58c3-517d7a03b8da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/manage-auto-investigation.md
 ---
 
-# Review remediation actions following automated investigations - Microsoft Defender for Endpoint | Microsoft Learn
+# Review remediation actions following automated investigations - Microsoft Defender for Endpoint
 
 This article explains how to review, approve, or reject remediation actions that result from automated investigations in Microsoft Defender for Endpoint. Depending on your organization's automation settings, some remediation actions are taken automatically while others require approval.
 

@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Reference the legacy upload indicators API - Microsoft Sentinel | Microsoft Learn
+description: This article is a reference for the legacy upload indicators API with an example request and response.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/upload-indicators-api
-author: poliveria
-ms.author: pauloliveria
+platformId: 19afd0ca-858a-9e66-c479-54cd770b2ab4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article is a reference for the legacy upload indicators API with an example request and response.
 ms.reviewer: yoninave
 ms.topic: reference
-ms.date: 2024-05-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-05-30T00:00:00Z
 document_id: 29090bad-8fa0-6968-a63b-ba0d32642350
 document_version_independent_id: a50c6c6f-fdcb-ad3a-977c-204b1636fc48
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/upload-indicators-api.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/upload-indicators-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/upload-indicators-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 19afd0ca-858a-9e66-c479-54cd770b2ab4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/upload-indicators-api.md
 ---
 
-# Reference the legacy upload indicators API - Microsoft Sentinel | Microsoft Learn
+# Reference the legacy upload indicators API - Microsoft Sentinel
 
 The Microsoft Sentinel upload indicators API allowed threat intelligence platforms or custom applications to import indicators of compromise in the STIX format into a Microsoft Sentinel workspace. This document serves as a reference to the legacy API.
 

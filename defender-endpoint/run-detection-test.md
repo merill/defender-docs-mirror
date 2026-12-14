@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Run a detection test on a device recently onboarded to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Run the detection test script on a device recently onboarded to the Microsoft Defender for Endpoint service to verify that it's properly added.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/run-detection-test
-author: paulinbar
-ms.author: painbar
+platformId: aad7a743-914a-41da-7c5c-bd37a33b424b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Run the detection test script on a device recently onboarded to the Microsoft Defender for Endpoint service to verify that it's properly added.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.collection:
 - m365-security
 - tier1
 ms.topic: how-to
-ms.subservice: onboard
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: a21eb553-65e1-22c6-9cd5-f7f60110ab51
 document_version_independent_id: a21eb553-65e1-22c6-9cd5-f7f60110ab51
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/run-detection-test.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: run-detection-test
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/run-detection-test.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: aad7a743-914a-41da-7c5c-bd37a33b424b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/run-detection-test.md
 ---
 
-# Run a detection test on a device recently onboarded to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Run a detection test on a device recently onboarded to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 When you add a device to the Microsoft Defender for Endpoint service for management, it's referred to as onboarding. Onboarding allows devices to report signals about their health status to Microsoft Defender for Endpoint.
 

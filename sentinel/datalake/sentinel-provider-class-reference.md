@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel data lake Microsoft Sentinel Provider class reference | Microsoft Learn
+description: Reference documentation for the Microsoft Sentinel Provider class, which allows you to connect to the Microsoft Sentinel data lake and perform various operations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-provider-class-reference
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: e887954b-02a9-adb3-8fbf-420bdb39666a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Reference documentation for the Microsoft Sentinel Provider class, which allows you to connect to the Microsoft Sentinel data lake and perform various operations.
 ms.reviewer: zeinam
 ms.topic: reference
-ms.date: 2026-02-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-02-08T00:00:00Z
 document_id: ea7c3aa1-8371-1300-8fb9-ea92a47ec4c6
 document_version_independent_id: a01378d6-f0f2-9928-24dd-6aeb04030993
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-provider-class-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-provider-class-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-provider-class-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-platformId: e887954b-02a9-adb3-8fbf-420bdb39666a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-provider-class-reference.md
 ---
 
-# Microsoft Sentinel data lake Microsoft Sentinel Provider class reference | Microsoft Learn
+# Microsoft Sentinel data lake Microsoft Sentinel Provider class reference
 
 The `MicrosoftSentinelProvider` class provides a way to interact with the Microsoft Sentinel data lake, allowing you to perform operations such as listing databases, reading tables, and saving data. This class is designed to work with the Spark sessions in Jupyter notebooks and provides methods to access and manipulate data stored in the Microsoft Sentinel data lake.
 

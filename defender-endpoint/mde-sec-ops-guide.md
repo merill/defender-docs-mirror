@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Security Operations Guide for Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: A prescriptive playbook for SecOps personnel to manage Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-sec-ops-guide
+platformId: a3ff913a-46ae-1ad0-f77c-4d4914bc0925
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: joshbregman, mattcall,  hayhov
-description: A prescriptive playbook for SecOps personnel to manage Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2025-03-26T00:00:00.0000000Z
+ms.date: 2025-03-26T00:00:00Z
 ms.topic: concept-article
 ms.custom:
 - nextgen
@@ -23,33 +25,22 @@ ms.subservice: ngp
 ms.collection:
 - m365-security
 - tier2
-locale: en-us
 document_id: 4f1d416a-e9bd-3b02-1c0d-afaf76263a33
 document_version_independent_id: 4f1d416a-e9bd-3b02-1c0d-afaf76263a33
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mde-sec-ops-guide.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mde-sec-ops-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mde-sec-ops-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a3ff913a-46ae-1ad0-f77c-4d4914bc0925
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mde-sec-ops-guide.md
 ---
 
-# Security Operations Guide for Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Security Operations Guide for Defender for Endpoint - Microsoft Defender for Endpoint
 
 This article gives an overview of the requirements and tasks for successfully operating Microsoft Defender for Endpoint in your organization. These tasks help your security operations center (SOC) effectively detect and respond to Microsoft Defender for Endpoint detected security threats.
 

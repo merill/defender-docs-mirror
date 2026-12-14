@@ -1,50 +1,42 @@
 ---
-layout: Conceptual
 title: Advanced log collector management - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Configure advanced settings for Defender for Cloud Apps cloud discovery log collectors, including FTP configuration, proxy setup, certificate management, custom ports, and traffic validation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/log-collector-advanced-management
+platformId: c4985bc0-817b-429f-d818-3183c6beaaa4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Configure advanced settings for Defender for Cloud Apps cloud discovery log collectors, including FTP configuration, proxy setup, certificate management, custom ports, and traffic validation.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Mravela
 ms.custom:
 - msecd-doc-authoring-1016
 - sfi-image-nochange
 - sfi-ropc-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7959de6b-a720-609d-b36f-e6a7863b98c0
 document_version_independent_id: 7959de6b-a720-609d-b36f-e6a7863b98c0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/log-collector-advanced-management.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: log-collector-advanced-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/log-collector-advanced-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c4985bc0-817b-429f-d818-3183c6beaaa4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/log-collector-advanced-management.md
 ---
 
-# Advanced log collector management - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Advanced log collector management - Microsoft Defender for Cloud Apps
 
 ## Configure advanced options for cloud discovery log collectors
 

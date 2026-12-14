@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Export secure configuration assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+description: Returns  an entry for every unique combination of DeviceId, ConfigurationId.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-secure-config
-author: paulinbar
-ms.author: painbar
+platformId: 7493f1e7-06e7-e5b1-ea61-769dc8c3d456
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Returns  an entry for every unique combination of DeviceId, ConfigurationId.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-04T00:00:00Z
 document_id: 3ba5fe93-3536-12b5-1bfe-1012ac97f9c0
 document_version_independent_id: 3ba5fe93-3536-12b5-1bfe-1012ac97f9c0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-assessment-secure-config.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-assessment-secure-config
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-assessment-secure-config.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: 7493f1e7-06e7-e5b1-ea61-769dc8c3d456
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-assessment-secure-config.md
 ---
 
-# Export secure configuration assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+# Export secure configuration assessment per device - Microsoft Defender for Endpoint
 
 Returns all of the configurations and their status, on a per-device basis. Unless indicated otherwise, all export assessment methods listed are ***full export*** and ***by device*** (also referred to as ***per device***)
 

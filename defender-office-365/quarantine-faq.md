@@ -1,92 +1,46 @@
 ---
-layout: FAQ
 title: Quarantined messages FAQ - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can view frequently asked questions and answers about quarantined messages in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/quarantine-faq
-summary: >
-  <div class="TIP">
-
-  <p>Tip</p>
-
-  <p><em>Did you know you can try the features in Microsoft Defender for Office 365 Plan 2 for free?</em> Use the 90-day Defender for Office 365 trial at the <a href="https://security.microsoft.com/trialHorizontalHub?sku=MDO&amp;ref=DocsRef">Microsoft Defender portal trials hub</a>. Learn about who can sign up and trial terms on <a href="/defender-office-365/try-microsoft-defender-for-office-365">Try Microsoft Defender for Office 365</a>.</p>
-
-  </div>
-
-  <p><strong>Applies to</strong></p>
-
-  <ul>
-
-  <li><a href="eop-about">Built-in security features for all cloud mailboxes</a></li>
-
-  <li><a href="mdo-about#defender-for-office-365-plan-1-vs-plan-2-cheat-sheet">Microsoft Defender for Office 365 Plan 1 and Plan 2</a></li>
-
-  <li><a href="/defender-xdr/microsoft-365-defender">Microsoft Defender XDR</a></li>
-
-  </ul>
-
-  <p>This article provides frequently asked questions (FAQ) and answers about quarantined email messages for Microsoft 365 organizations with cloud mailboxes.</p>
-
-  <div class="NOTE">
-
-  <p>Note</p>
-
-  <p>In Microsoft 365 operated by 21Vianet in China, quarantine isn't currently available in the Microsoft Defender portal. Quarantine is available only in the classic Exchange admin center (classic EAC).</p>
-
-  </div>
-
-  <p>For questions and answers about anti-spam protection, see <a href="anti-spam-protection-faq">Frequently asked questions: Anti-spam protection</a>.</p>
-
-  <p>For questions and answers about anti-malware protection, see <a href="anti-malware-protection-faq">Frequently asked questions: Anti-malware protection</a>.</p>
-
-  <p>For questions and answers about anti-spoofing protection, see <a href="anti-phishing-protection-spoofing-faq">Anti-spoofing protection FAQ</a>.</p>
-author: chrisda
-ms.author: chrisda
+platformId: 786d2eab-bf2a-1432-5dd8-e1a29c487f47
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: "<div class=\"TIP\">\n<p>Tip</p>\n<p><em>Did you know you can try the features in Microsoft Defender for Office 365 Plan 2 for free?</em> Use the 90-day Defender for Office 365 trial at the <a href=\"https://security.microsoft.com/trialHorizontalHub?sku=MDO&amp;ref=DocsRef\">Microsoft Defender portal trials hub</a>. Learn about who can sign up and trial terms on <a href=\"/defender-office-365/try-microsoft-defender-for-office-365\">Try Microsoft Defender for Office 365</a>.</p>\n</div>\n<p><strong>Applies to</strong></p>\n<ul>\n<li><a href=\"eop-about\">Built-in security features for all cloud mailboxes</a></li>\n<li><a href=\"mdo-about#defender-for-office-365-plan-1-vs-plan-2-cheat-sheet\">Microsoft Defender for Office 365 Plan 1 and Plan 2</a></li>\n<li><a href=\"/defender-xdr/microsoft-365-defender\">Microsoft Defender XDR</a></li>\n</ul>\n<p>This article provides frequently asked questions (FAQ) and answers about quarantined email messages for Microsoft 365 organizations with cloud mailboxes.</p>\n<div class=\"NOTE\">\n<p>Note</p>\n<p>In Microsoft 365 operated by 21Vianet in China, quarantine isn't currently available in the Microsoft Defender portal. Quarantine is available only in the classic Exchange admin center (classic EAC).</p>\n</div>\n<p>For questions and answers about anti-spam protection, see <a href=\"anti-spam-protection-faq\">Frequently asked questions: Anti-spam protection</a>.</p>\n<p>For questions and answers about anti-malware protection, see <a href=\"anti-malware-protection-faq\">Frequently asked questions: Anti-malware protection</a>.</p>\n<p>For questions and answers about anti-spoofing protection, see <a href=\"anti-phishing-protection-spoofing-faq\">Anti-spoofing protection FAQ</a>.</p>"
+schema: FAQ
+author: tzeelamelzer
+ms.author: tzeelamelzer
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-f1.keywords:
-- NOCSH
-ms.date: 2026-07-17T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2026-07-17T00:00:00Z
 audience: ITPro
 ms.topic: faq
 ms.localizationpriority: medium
-search.appverid:
-- MET150
+search.appverid: MET150
 ms.assetid: c440b2ac-cafa-4be5-ba4c-14278a7990ae
 ms.collection:
 - m365-security
 - tier2
-description: Admins can view frequently asked questions and answers about quarantined messages in Microsoft 365.
 ms.custom: seo-marvel-apr2020
 ms.service: defender-office-365
-locale: en-us
 document_id: 718dfc77-fd1c-8d88-d52a-08a2f944991e
 document_version_independent_id: 718dfc77-fd1c-8d88-d52a-08a2f944991e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/quarantine-faq.yml
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: quarantine-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/quarantine-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 786d2eab-bf2a-1432-5dd8-e1a29c487f47
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/quarantine-faq.yml
 ---
 
-# Quarantined messages FAQ - Microsoft Defender for Office 365 | Microsoft Learn
+# Quarantined messages FAQ - Microsoft Defender for Office 365
 
 Tip
 

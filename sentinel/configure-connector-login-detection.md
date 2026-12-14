@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Configure the Security Events connector for anomalous RDP login detection | Microsoft Learn
+description: Learn how to configure the Security Events or Windows Security Events connector for anomalous RDP login detection.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/configure-connector-login-detection
-author: guywi-ms
-ms.author: guywild
+platformId: f470b864-0a5d-eae2-1ffa-57907f3aa527
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to configure the Security Events or Windows Security Events connector for anomalous RDP login detection.
 ms.reviewer: ofshezaf
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 7e818d5e-51a6-ce3c-c599-c703e980d68b
 document_version_independent_id: c2471f32-3b86-ef0d-bcb7-1fbc8db30d7b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/configure-connector-login-detection.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/configure-connector-login-detection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/configure-connector-login-detection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e10a756b-c002-4cbb-8cf6-f0fab0633697
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/691e3042-55ad-4ce1-b5e9-649b1cc47b5c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a741da3-90b9-472d-8fd6-830aafecaac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b7d11190-096c-4ddb-87db-63764f603aac
-platformId: f470b864-0a5d-eae2-1ffa-57907f3aa527
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/configure-connector-login-detection.md
 ---
 
-# Configure the Security Events connector for anomalous RDP login detection | Microsoft Learn
+# Configure the Security Events connector for anomalous RDP login detection
 
 Microsoft Sentinel can apply machine learning (ML) to Security events data to identify anomalous Remote Desktop Protocol (RDP) login activity. This article explains how to configure the Security Events or Windows Security Events data connector to enable anomalous RDP login detection. Scenarios include:
 

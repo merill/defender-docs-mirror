@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Support and prerequisites for deploying the Defender for APIs plan - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the requirements for Defender for APIs deployment in Microsoft Defender for Cloud
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-apis-prepare
+platformId: 416dfe17-4971-0ee7-1550-f8ca6e832448
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the requirements for Defender for APIs deployment in Microsoft Defender for Cloud
 ms.topic: checklist
-ms.date: 2026-06-29T00:00:00.0000000Z
+ms.date: 2026-06-29T00:00:00Z
 ms.custom: references_regions
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1d655f74-812d-214d-4d2c-ec088ee06cad
 document_version_independent_id: eebae882-aa29-ed02-24fe-91c163afdf0f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-apis-prepare.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-apis-prepare
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-apis-prepare.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bf4dbf7f-261c-4ae9-9fee-5989668a780a
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1c4b5d48-3f26-4bd8-9592-816d9c1a3420
-platformId: 416dfe17-4971-0ee7-1550-f8ca6e832448
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-apis-prepare.md
 ---
 
-# Support and prerequisites for deploying the Defender for APIs plan - Microsoft Defender for Cloud | Microsoft Learn
+# Support and prerequisites for deploying the Defender for APIs plan - Microsoft Defender for Cloud
 
 Review the onboarding requirements on this page before setting up [Microsoft Defender for APIs](defender-for-apis-introduction).
 

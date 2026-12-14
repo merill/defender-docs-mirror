@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Quick threat detection with near-real-time (NRT) analytics rules in Microsoft Sentinel | Microsoft Learn
+description: This article explains how the new near-real-time (NRT) analytics rules can help you detect threats quickly in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/near-real-time-rules
-author: guywi-ms
-ms.author: guywild
+platformId: 9089be6c-36da-c72c-a0d4-f56558beab3b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article explains how the new near-real-time (NRT) analytics rules can help you detect threats quickly in Microsoft Sentinel.
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2024-05-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-05-28T00:00:00Z
 document_id: 0506d3a2-4757-e93d-8c64-21bff9221c21
 document_version_independent_id: abb04804-e394-4238-7715-2ba253fcf5a9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/near-real-time-rules.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/near-real-time-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/near-real-time-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 9089be6c-36da-c72c-a0d4-f56558beab3b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/near-real-time-rules.md
 ---
 
-# Quick threat detection with near-real-time (NRT) analytics rules in Microsoft Sentinel | Microsoft Learn
+# Quick threat detection with near-real-time (NRT) analytics rules in Microsoft Sentinel
 
 When you're faced with security threats, time and speed are of the essence. You need to be aware of threats as they materialize so you can analyze and respond quickly to contain them. Microsoft Sentinel's near-real-time (NRT) analytics rules offer you faster threat detection—closer to that of an on-premises SIEM—and the ability to shorten response times in specific scenarios.
 

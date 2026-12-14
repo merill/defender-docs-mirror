@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Configure Advanced Features in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure advanced Defender for Endpoint features such as EDR in block mode, tamper protection, live response, attack disruption, and custom network indicators.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/advanced-features
-author: paulinbar
-ms.author: painbar
+platformId: cc0354f2-b1d2-d5c9-0185-e98ab85e8c34
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure advanced Defender for Endpoint features such as EDR in block mode, tamper protection, live response, attack disruption, and custom network indicators.
-ms.service: defender-endpoint
 ms.reviewer: yongrhee
+ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.subservice: onboard
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 2dde97c5-53cb-6d1e-d0ec-abeec29b76c6
 document_version_independent_id: 2dde97c5-53cb-6d1e-d0ec-abeec29b76c6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/advanced-features.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/advanced-features.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: cc0354f2-b1d2-d5c9-0185-e98ab85e8c34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/advanced-features.md
 ---
 
-# Configure Advanced Features in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Advanced Features in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 You can configure the following Defender for Endpoint advanced features depending on the Microsoft security products in your environment.
 

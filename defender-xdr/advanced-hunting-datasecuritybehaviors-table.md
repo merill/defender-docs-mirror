@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: DataSecurityBehaviors table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the DataSecurityBehaviors table of the advanced hunting schema, which contains insights about potentially suspicious user behaviors that violate the user-defined or default policies configured in the Microsoft Purview suite of solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-datasecuritybehaviors-table
-author: poliveria
-ms.author: pauloliveria
+platformId: f8ff0574-17f7-9fa1-bc2a-fbae04a884a8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the DataSecurityBehaviors table of the advanced hunting schema, which contains insights about potentially suspicious user behaviors that violate the user-defined or default policies configured in the Microsoft Purview suite of solutions.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-28T00:00:00Z
 document_id: 90f18779-db1f-84a7-1511-81ce34314494
 document_version_independent_id: 90f18779-db1f-84a7-1511-81ce34314494
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-datasecuritybehaviors-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-datasecuritybehaviors-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-datasecuritybehaviors-table.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: f8ff0574-17f7-9fa1-bc2a-fbae04a884a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-datasecuritybehaviors-table.md
 ---
 
-# DataSecurityBehaviors table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# DataSecurityBehaviors table in the advanced hunting schema - Microsoft Defender XDR
 
 The `DataSecurityBehaviors` table in the [advanced hunting](advanced-hunting-overview) schema contains insights about potentially suspicious user behaviors that violate the user-defined or default policies configured in the Microsoft Purview suite of solutions.
 

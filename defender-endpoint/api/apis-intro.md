@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Access the Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how you can use APIs to automate workflows and innovate based on Microsoft Defender for Endpoint capabilities
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/apis-intro
-author: paulinbar
-ms.author: painbar
+platformId: 6324e92d-f419-662a-46f6-2caaec96b4ea
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn how you can use APIs to automate workflows and innovate based on Microsoft Defender for Endpoint capabilities
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
-ms.date: 2025-11-11T00:00:00.0000000Z
+ms.date: 2025-11-11T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
 - must-keep
 ms.topic: reference
 ms.custom: api
-locale: en-us
 document_id: 0625f879-e90f-8545-038d-55b85bf5341e
 document_version_independent_id: 0625f879-e90f-8545-038d-55b85bf5341e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/apis-intro.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/apis-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/apis-intro.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6324e92d-f419-662a-46f6-2caaec96b4ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/apis-intro.md
 ---
 
-# Access the Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+# Access the Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint
 
 Important
 

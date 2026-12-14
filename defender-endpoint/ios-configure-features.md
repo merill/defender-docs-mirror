@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender for Endpoint on iOS features - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure Defender for Endpoint features on iOS, including setup requirements and platform-specific behavior such as web protection using a local VPN.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ios-configure-features
-author: paulinbar
-ms.author: painbar
+platformId: 1df9749f-ca89-8ce6-1e2c-fe4554eddaa0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure Defender for Endpoint features on iOS, including setup requirements and platform-specific behavior such as web protection using a local VPN.
 ms.service: defender-endpoint
+ms.subservice: ios
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-ios
 ms.topic: how-to
-ms.subservice: ios
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 85875d4d-dd92-09fc-8099-4dc021b11684
 document_version_independent_id: 85875d4d-dd92-09fc-8099-4dc021b11684
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/ios-configure-features.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ios-configure-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/ios-configure-features.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1df9749f-ca89-8ce6-1e2c-fe4554eddaa0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/ios-configure-features.md
 ---
 
-# Configure Microsoft Defender for Endpoint on iOS features - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender for Endpoint on iOS features - Microsoft Defender for Endpoint
 
 Want to experience Defender for Endpoint? [Sign up for a Microsoft Defender for Endpoint free trial](https://go.microsoft.com/fwlink/p/?linkid=2225630).
 

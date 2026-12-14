@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Package and publish Microsoft Sentinel graph and notebook solutions | Microsoft Learn
+description: Package a SentinelLake zip, create a Partner Center SaaS offer, and publish a Microsoft Sentinel notebook or custom graph solution to the Microsoft Security Store.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/package-publish-notebook-graph-solutions
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 23e42f5c-6562-b14d-048e-fa14b482f5e4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Package a SentinelLake zip, create a Partner Center SaaS offer, and publish a Microsoft Sentinel notebook or custom graph solution to the Microsoft Security Store.
 ms.reviewer: smarapareddy
 ms.topic: how-to
-ms.date: 2026-06-21T00:00:00.0000000Z
+ms.date: 2026-06-21T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 1ec8bea8-9591-c4ab-e256-1df252a63c53
 document_version_independent_id: c09ea3d8-f958-30f3-4432-3ce670b9eada
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/package-publish-notebook-graph-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/package-publish-notebook-graph-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/package-publish-notebook-graph-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b1515367-9f16-464a-875b-f8be3ed7154a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/803ddb93-80fd-4a15-aea5-c9d217aa1f76
-platformId: 23e42f5c-6562-b14d-048e-fa14b482f5e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/package-publish-notebook-graph-solutions.md
 ---
 
-# Package and publish Microsoft Sentinel graph and notebook solutions | Microsoft Learn
+# Package and publish Microsoft Sentinel graph and notebook solutions
 
 Once your notebook or custom graph solution is ready, package it as a SentinelLake zip and submit it to Microsoft Partner Center. After Partner Center validation, the solution is published to the Microsoft Security Store.
 

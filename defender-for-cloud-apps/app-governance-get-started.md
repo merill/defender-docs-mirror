@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Turn on app governance in Microsoft Defender for Cloud Apps - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Get started with app governance capabilities to govern your apps in  Microsoft Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started
+platformId: d3d0a393-0c46-5df0-6ebf-91c45aabe1ea
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00Z
 ms.topic: how-to
-ms.reviewer: anandd512
-description: Get started with app governance capabilities to govern your apps in  Microsoft Defender for Cloud Apps.
-ms.custom: sfi-ga-nochange, msecd-doc-authoring-1030
+ms.reviewer: andeshpande
+ms.custom: sfi-ga-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1d66f038-d13e-24b3-b621-f82b8fac8a93
 document_version_independent_id: 1d66f038-d13e-24b3-b621-f82b8fac8a93
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-get-started.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d3d0a393-0c46-5df0-6ebf-91c45aabe1ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-get-started.md
 ---
 
-# Turn on app governance in Microsoft Defender for Cloud Apps - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Turn on app governance in Microsoft Defender for Cloud Apps - Microsoft Defender for Cloud Apps
 
 Use app governance, a SaaS security capability in Microsoft Defender, to monitor and govern OAuth-enabled apps. Before you begin, review the prerequisites for licensing, administrator roles, and supported billing regions.
 
@@ -88,15 +79,20 @@ App governance is available to organizations with a valid Defender for Cloud App
 
 ## Required roles
 
-You must have at least one of these roles to turn on app governance:
+App governance supports Microsoft Entra ID roles and [Microsoft Defender unified role-based access control (RBAC)](/en-us/defender-xdr/manage-rbac) (Preview). You can grant access to app governance through supported Microsoft Entra ID roles or unified RBAC custom roles.
 
-- Company Admin
-- Security Admin
-- Compliance Admin
-- Compliance Data Admin
-- Cloud App Security Admin
+To turn on app governance, use either:
 
-The following table lists the app governance capabilities for each role.
+- A unified RBAC custom role with the permissions listed in Unified RBAC permissions (Preview).
+- One of the following Microsoft Entra roles:
+
+    - Company Admin
+    - Security Admin
+    - Compliance Admin
+    - Compliance Data Admin
+    - Cloud App Security Admin
+
+The following table lists the app governance capabilities available through supported Microsoft Entra ID roles.
 
 | Role | Read the dashboard | Read all apps | Read policies | Create, update, or delete policies | Read alerts | Update alerts | Read settings | Update settings | Read Remediation | Update Remediation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -114,6 +110,30 @@ Note
 
 App governance alerts won't flow to Microsoft Defender or show up in app governance until you have provisioned both Defender for Cloud Apps and Microsoft Defender by accessing their respective portals at least once.
 
-The Cloud App Security Admin role grants permissions turn on app governance for Microsoft Defender for Cloud Apps. However, this role doesn't grant access to view or manage app governance capabilities. To view or manage app governance capabilities, you must also have one of the other roles listed in the table below.
+The Cloud App Security Admin role grants permissions turn on app governance for Microsoft Defender for Cloud Apps. However, this role doesn't grant access to view or manage app governance capabilities. To view or manage app governance capabilities, assign a supported Microsoft Entra ID role listed in the table or an appropriate unified RBAC custom role.
 
 Microsoft recommends that you use roles with the fewest permissions. This strategy helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role.
+
+### Unified RBAC permissions (Preview)
+
+App governance supports custom roles in Microsoft Defender unified role-based access control (RBAC). Configure the following permissions in a custom role for app governance:
+
+| Permission path | Access level | App governance capabilities |
+| --- | --- | --- |
+| **Security Operations** &gt; **Security Data** &gt; **Security data basics** **and** **Security Posture** &gt; **Exposure Management** | **Read** | View app inventory, insights, risk signals, alerts, policies, remediation status, and consent information. |
+| **Authorization and Settings** &gt; **Security Settings** &gt; **Core Security Settings** | **Manage** | Manage supported policies, consent, and remediation actions, subject to any additional prerequisites for the action. |
+| **Authorization and Settings** &gt; **System Settings** | **Read and Manage** | Turn on app governance and manage supported service configuration. |
+
+Important
+
+For App governance permissions to work, the unified RBAC role assignment must include **all three data sources**:
+
+- Microsoft Defender for Identity (MDI).
+- Microsoft Defender for Cloud Apps (MDA).
+- Exposure Management.
+
+For descriptions of these permissions, see [Microsoft Defender unified RBAC permissions](/en-us/defender-xdr/custom-permissions-details).
+
+Note
+
+Unified RBAC doesn't replace the Microsoft Entra permissions required to enable or disable an application.

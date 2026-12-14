@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Unified RBAC permissions for Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Quick reference for Microsoft Defender unified RBAC permissions mapped to Defender for Office 365 features, including threat policies, investigation, quarantine, and reporting.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/defender-office-365-unified-rbac-permissions
-author: chrisda
-ms.author: chrisda
+platformId: a9a5c0fd-67b8-070e-f55c-1b57278a80ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Quick reference for Microsoft Defender unified RBAC permissions mapped to Defender for Office 365 features, including threat policies, investigation, quarantine, and reporting.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 ms.topic: reference
-ms.date: 2026-07-10T00:00:00.0000000Z
+ms.date: 2026-07-10T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 0d29a5d7-8ee5-6d49-5db0-8f4862ac00a6
 document_version_independent_id: 0d29a5d7-8ee5-6d49-5db0-8f4862ac00a6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/defender-office-365-unified-rbac-permissions.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-office-365-unified-rbac-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/defender-office-365-unified-rbac-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a9a5c0fd-67b8-070e-f55c-1b57278a80ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/defender-office-365-unified-rbac-permissions.md
 ---
 
-# Unified RBAC permissions for Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Unified RBAC permissions for Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Use this quick reference to find the Microsoft Defender unified role-based access control (RBAC) permissions that are required for Microsoft Defender for Office 365 features in the Microsoft Defender portal:
 

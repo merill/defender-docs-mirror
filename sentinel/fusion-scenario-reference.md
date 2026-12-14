@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Scenarios detected by the Microsoft Sentinel Fusion engine | Microsoft Learn
+description: Learn about the scenarios detected by Fusion, listed here grouped by threat classification.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/fusion-scenario-reference
-author: guywi-ms
-ms.author: guywild
+platformId: a8f5a41f-6987-48ce-6aa1-2dbfe6b3eae4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the scenarios detected by Fusion, listed here grouped by threat classification.
 ms.reviewer: noak
 ms.topic: reference
-ms.date: 2021-11-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-09T00:00:00Z
 document_id: 6884a621-6813-0c4f-074a-877a5062de1b
 document_version_independent_id: 787dd740-2c08-a030-12d3-0cb001e9e061
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/fusion-scenario-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/fusion-scenario-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/fusion-scenario-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: a8f5a41f-6987-48ce-6aa1-2dbfe6b3eae4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/fusion-scenario-reference.md
 ---
 
-# Scenarios detected by the Microsoft Sentinel Fusion engine | Microsoft Learn
+# Scenarios detected by the Microsoft Sentinel Fusion engine
 
 This document lists the types of scenario-based multistage attacks, grouped by threat classification, that Microsoft Sentinel detects using the Fusion correlation engine.
 

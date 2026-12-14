@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Email analysis in investigations for Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how automated investigations in Microsoft Defender for Office 365 analyze original and related emails, cluster suspicious messages, and determine threat status for remediation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/email-analysis-investigations
-author: Dansimp
-ms.author: dansimp
+platformId: 3699f176-0835-f53b-e253-878e18a8efbd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: how-to
 ms.localizationpriority: medium
@@ -22,37 +24,29 @@ ms.collection:
 - m365initiative-defender-office365
 - tier3
 keywords: automated incident response, investigation, remediation, threat protection
-description: Learn how automated investigations in Microsoft Defender for Office 365 analyze original and related emails, cluster suspicious messages, and determine threat status for remediation.
+ms.service: defender-office-365
 ms.custom:
 - msecd-doc-authoring-1016
 - air
 - seo-marvel-mar2020
-ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: af6fbfc2-e09c-01d2-376a-0503b5a64633
 document_version_independent_id: af6fbfc2-e09c-01d2-376a-0503b5a64633
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/email-analysis-investigations.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: email-analysis-investigations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/email-analysis-investigations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 3699f176-0835-f53b-e253-878e18a8efbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/email-analysis-investigations.md
 ---
 
-# Email analysis in investigations for Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Email analysis in investigations for Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 

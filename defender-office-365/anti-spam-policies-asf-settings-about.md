@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: ASF settings in anti-spam policies - Microsoft Defender for Office 365 | Microsoft Learn
+description: Advanced Spam Filter (ASF) settings in anti-spam policies mark messages as spam based on properties common in spam. Learn what each ASF setting does.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-policies-asf-settings-about
-author: chrisda
-ms.author: chrisda
+platformId: 709dec83-1245-7bd6-d388-34dfc271c662
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
 ms.localizationpriority: medium
 ms.assetid: b286f853-b484-4af0-b01f-281fffd85e7a
@@ -18,37 +21,25 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - msecd-doc-authoring-1015
-description: Advanced Spam Filter (ASF) settings in anti-spam policies mark messages as spam based on properties common in spam. Learn what each ASF setting does.
 ms.service: defender-office-365
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: abfd1841-a762-e6b0-ad50-90ea7a37fe63
 document_version_independent_id: abfd1841-a762-e6b0-ad50-90ea7a37fe63
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/anti-spam-policies-asf-settings-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anti-spam-policies-asf-settings-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/anti-spam-policies-asf-settings-about.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 709dec83-1245-7bd6-d388-34dfc271c662
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/anti-spam-policies-asf-settings-about.md
 ---
 
-# ASF settings in anti-spam policies - Microsoft Defender for Office 365 | Microsoft Learn
+# ASF settings in anti-spam policies - Microsoft Defender for Office 365
 
 In all organizations with cloud mailboxes, Advanced Spam Filter (ASF) settings in anti-spam policies allow admins to mark messages as spam based on specific message properties. ASF specifically targets these properties because they're commonly found in spam. Depending on the property, ASF detections mark the message as **Spam** or **High confidence spam**.
 

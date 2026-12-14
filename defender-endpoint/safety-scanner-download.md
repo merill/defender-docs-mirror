@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Microsoft Safety Scanner Download - Microsoft Defender for Endpoint | Microsoft Learn
+description: Download Microsoft Safety Scanner to run a manual malware scan on Windows and reverse changes made by identified threats. See requirements and how to scan.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download
-author: paulinbar
-ms.author: painbar
+platformId: 3373db39-3958-b544-6943-c6c28529c950
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Download Microsoft Safety Scanner to run a manual malware scan on Windows and reverse changes made by identified threats. See requirements and how to scan.
-ms.reviewer: 
+ms.reviewer: ''
 keywords: security, malware
 ms.service: defender-endpoint
 ms.subservice: reference
@@ -21,34 +23,23 @@ ms.collection:
 - m365-security
 - tier2
 ms.topic: get-started
-ms.date: 2025-04-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-04T00:00:00Z
 document_id: 514fb844-fe42-bdee-21ee-02255ad3c303
 document_version_independent_id: 514fb844-fe42-bdee-21ee-02255ad3c303
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/safety-scanner-download.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: safety-scanner-download
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/safety-scanner-download.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 3373db39-3958-b544-6943-c6c28529c950
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/safety-scanner-download.md
 ---
 
-# Microsoft Safety Scanner Download - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Safety Scanner Download - Microsoft Defender for Endpoint
 
 Microsoft Safety Scanner is a scan tool designed to find and remove malware from Windows computers. Download it and run a scan to find malware and try to reverse changes made by identified threats.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Threat Intelligence Report - Microsoft Defender for Cloud | Microsoft Learn
+description: This page helps you to use Microsoft Defender for Cloud threat intelligence reports during an investigation to find more information about security alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/threat-intelligence-reports
+platformId: 713094d6-23d7-5765-fe4c-8457ab37e0a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This page helps you to use Microsoft Defender for Cloud threat intelligence reports during an investigation to find more information about security alerts.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 325ce5cf-5ee3-f93f-b64e-41a1a61888fa
 document_version_independent_id: e46a7fa1-2fa4-f986-8aeb-acde4b910d61
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/threat-intelligence-reports.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/threat-intelligence-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/threat-intelligence-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 713094d6-23d7-5765-fe4c-8457ab37e0a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/threat-intelligence-reports.md
 ---
 
-# Threat Intelligence Report - Microsoft Defender for Cloud | Microsoft Learn
+# Threat Intelligence Report - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud's threat intelligence reports can help you learn more about a threat that triggered a security alert.
 

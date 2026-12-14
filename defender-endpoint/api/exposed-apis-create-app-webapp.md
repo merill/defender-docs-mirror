@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Create an app to access Microsoft Defender for Endpoint without a user - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to grant a web app access to Microsoft Defender for Endpoint without a user.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-create-app-webapp
-author: paulinbar
-ms.author: painbar
+platformId: c7a40174-1354-b70b-8eea-7a9d2560f6b0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to grant a web app access to Microsoft Defender for Endpoint without a user.
 ms.service: defender-endpoint
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.topic: how-to
 ms.subservice: reference
 ms.appliesTo: Microsoft Defender for Business and Microsoft Defender for Endpoint Plans 1 and 2
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 4b7b13e1-75eb-c57b-ca2e-f1c9ce1859f3
 document_version_independent_id: 4b7b13e1-75eb-c57b-ca2e-f1c9ce1859f3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/exposed-apis-create-app-webapp.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/exposed-apis-create-app-webapp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/exposed-apis-create-app-webapp.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: c7a40174-1354-b70b-8eea-7a9d2560f6b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/exposed-apis-create-app-webapp.md
 ---
 
-# Create an app to access Microsoft Defender for Endpoint without a user - Microsoft Defender for Endpoint | Microsoft Learn
+# Create an app to access Microsoft Defender for Endpoint without a user - Microsoft Defender for Endpoint
 
 When [using Microsoft Defender for Endpoint APIs](apis-intro), you might need access to Microsoft Defender for Endpoint without a user. For example, you might want to create a service that runs in the background and interacts with Defender for Endpoint on behalf of your organization. If you need background service access without a signed-in user, create an application that can access Defender for Endpoint without a user.
 

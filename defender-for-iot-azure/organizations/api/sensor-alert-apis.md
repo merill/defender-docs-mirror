@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Alert management API reference for OT monitoring sensors - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the alert management REST APIs supported for Microsoft Defender for IoT OT monitoring sensors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/api/sensor-alert-apis
-author: limwainstein
-ms.author: lwainstein
+platformId: 1ba99b24-6d41-4f62-401d-dbb9075ec582
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the alert management REST APIs supported for Microsoft Defender for IoT OT monitoring sensors.
-ms.date: 2022-05-25T00:00:00.0000000Z
+ms.date: 2022-05-25T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 46a2d2e2-4647-07c4-b8e5-1e0b653505fb
 document_version_independent_id: 0128d518-423e-77ca-9882-9adb89f533f5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/api/sensor-alert-apis.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/api/sensor-alert-apis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/api/sensor-alert-apis.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 1ba99b24-6d41-4f62-401d-dbb9075ec582
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/api/sensor-alert-apis.md
 ---
 
-# Alert management API reference for OT monitoring sensors - Microsoft Defender for IoT | Microsoft Learn
+# Alert management API reference for OT monitoring sensors - Microsoft Defender for IoT
 
 This article lists the alert management REST APIs supported for Microsoft Defender for IoT OT monitoring sensors.
 

@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: Onboarding to Microsoft Sentinel data lake from the Defender portal - Microsoft Security | Microsoft Learn
+description: This article describes how to onboard to the Microsoft Sentinel data lake for customers who are currently using Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-onboard-defender
-author: mberdugo
-ms.author: monaberdugo
+platformId: eae13027-d984-b35c-00fc-e9f7ed68806e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: This article describes how to onboard to the Microsoft Sentinel data lake for customers who are currently using Microsoft Defender.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: a1cd18d1-ae81-4c95-18fa-3f2a1e127c8e
 document_version_independent_id: dce93cf3-4d5d-2b2a-b017-d7a3ba775be5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-lake-onboard-defender.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-lake-onboard-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-lake-onboard-defender.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: eae13027-d984-b35c-00fc-e9f7ed68806e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-lake-onboard-defender.md
 ---
 
-# Onboarding to Microsoft Sentinel data lake from the Defender portal - Microsoft Security | Microsoft Learn
+# Onboarding to Microsoft Sentinel data lake from the Defender portal - Microsoft Security
 
 This article walks you through onboarding your tenant to the Microsoft Sentinel data lake from the Microsoft Defender portal. Before you start, you need a Microsoft Sentinel workspace connected to the Defender portal as the **Primary** SIEM workspace and the [required roles](sentinel-lake-onboarding#required-roles). The onboarding process is a one-time setup that also enables graph capabilities.
 

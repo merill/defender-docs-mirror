@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Configure user reported message settings in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Configure where user reported messages go for analysis in Microsoft Defender for Office 365. Set up a reporting mailbox and choose Microsoft, mailbox-only, or both.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/submissions-user-reported-messages-custom-mailbox
-author: chrisda
-ms.author: chrisda
+platformId: 05b47eed-e77a-fef6-d01d-f7a641004710
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: tzeelamelzer
+ms.author: tzeelamelzer
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection:
@@ -17,37 +20,25 @@ ms.collection:
 ms.custom:
 - sfi-ga-nochange
 - msecd-doc-authoring-1016
-description: Configure where user reported messages go for analysis in Microsoft Defender for Office 365. Set up a reporting mailbox and choose Microsoft, mailbox-only, or both.
 ms.service: defender-office-365
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e375e39f-300f-21c4-2b9d-d1610e6288ba
 document_version_independent_id: e375e39f-300f-21c4-2b9d-d1610e6288ba
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/submissions-user-reported-messages-custom-mailbox.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: submissions-user-reported-messages-custom-mailbox
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/submissions-user-reported-messages-custom-mailbox.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 05b47eed-e77a-fef6-d01d-f7a641004710
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/submissions-user-reported-messages-custom-mailbox.md
 ---
 
-# Configure user reported message settings in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Configure user reported message settings in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 
@@ -367,7 +358,7 @@ The [Phishing Triage Agent](/en-us/defender-xdr/phishing-triage-agent) in Micros
     - Configure the reporting mailbox as a SecOps mailbox so reports aren't filtered. For instructions, see [Use the Microsoft Defender portal to configure SecOps mailboxes in the advanced delivery policy](advanced-delivery-policy-configure#use-the-microsoft-defender-portal-to-configure-secops-mailboxes-in-the-advanced-delivery-policy).
     - The non-Microsoft tool must submit the original email as an uncompressed .EML or .MSG attachment with required headers preserved (including `X-Ms-Exchange-Organization-Network-Message-Id`). The Subject line must use the expected format (`3|` or `Phishing:` prefix). For details, see Message submission format for non-Microsoft reporting tools.
     - The alert policy **Email reported by user as malware or phish** must be turned on. For more information, see [Alert policies in the Microsoft Defender portal](/en-us/defender-xdr/alert-policies).
-    - Disable the built-in alert tuning rule **Auto-Resolve - Email reported by user as malware or phish** and any custom tuning rules that resolve this alert. For more information, see [Tune an alert](/en-us/defender-xdr/investigate-alerts#tune-an-alert).
+    - Disable the built-in alert tuning rule **Auto-Resolve - Email reported by user as malware or phish** and any custom tuning rules that resolve this alert. For more information, see [Tune an alert](/en-us/defender-xdr/alert-tuning).
 - **Avoid common configuration mistakes**:
 
     - Don't run both the Microsoft and non-Microsoft reporting buttons simultaneously. Duplicate submissions create noise.

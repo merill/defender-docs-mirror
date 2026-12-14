@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Use safe deployment practices to safeguard your environment - Microsoft Defender for Endpoint | Microsoft Learn
+description: Plan, implement, adopt, and manage safe deployment practices to safeguard and manage your environment
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-sdp-strategy
-author: paulinbar
-ms.author: painbar
+platformId: 07d2346c-71a1-1438-9c91-9f7063a0dfc9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Plan, implement, adopt, and manage safe deployment practices to safeguard and manage your environment
 keywords: mde safe deployment practices
 ms.reviewer: yongrhee
-ms.date: 2025-04-29T00:00:00.0000000Z
+ms.date: 2025-04-29T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.service: defender-endpoint
 ms.subservice: ngp
@@ -21,29 +23,22 @@ ms.custom: get-started
 ms.collection:
 - tier1
 - highpri
-locale: en-us
 document_id: c0f0930c-10b7-7823-349a-56362a3e585e
 document_version_independent_id: c0f0930c-10b7-7823-349a-56362a3e585e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mde-sdp-strategy.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mde-sdp-strategy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mde-sdp-strategy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 07d2346c-71a1-1438-9c91-9f7063a0dfc9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mde-sdp-strategy.md
 ---
 
-# Use safe deployment practices to safeguard your environment - Microsoft Defender for Endpoint | Microsoft Learn
+# Use safe deployment practices to safeguard your environment - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint helps protect organizations against sophisticated adversaries while optimizing for resiliency, performance, and compatibility, following [best practices for managing security tools in Windows](https://www.microsoft.com/en-us/security/blog/2024/07/27/windows-security-best-practices-for-integrating-and-managing-security-tools/). Keeping Microsoft Defender for Endpoint up to date is essential to ensure your devices have the latest technology and features needed to protect against new malware and attack techniques.
 

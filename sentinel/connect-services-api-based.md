@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Connect Microsoft Sentinel to other Microsoft services with an API-based data connector | Microsoft Learn
+description: Learn the common setup concepts, connection methods, and requirements for API-based Microsoft service data connectors in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-services-api-based
-author: guywi-ms
-ms.author: guywild
+platformId: 2b389380-def9-a982-0b84-83b3ddd18eea
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn the common setup concepts, connection methods, and requirements for API-based Microsoft service data connectors in Microsoft Sentinel.
 ms.reviewer: ofshezaf
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 0f5f49e9-7a07-0cc9-23a4-1e37915804d3
 document_version_independent_id: 567d1972-d7cd-bacf-1fd1-5a307bd5d364
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/connect-services-api-based.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/connect-services-api-based
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/connect-services-api-based.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 2b389380-def9-a982-0b84-83b3ddd18eea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/connect-services-api-based.md
 ---
 
-# Connect Microsoft Sentinel to other Microsoft services with an API-based data connector | Microsoft Learn
+# Connect Microsoft Sentinel to other Microsoft services with an API-based data connector
 
 This article describes how to make API-based connections to Microsoft Sentinel. Microsoft Sentinel uses the Azure foundation to provide built-in, service-to-service support for data ingestion from many Azure and Microsoft 365 services, Amazon Web Services, and various Windows Server services. There are a few different methods through which API-based connections to Microsoft Sentinel are made.
 

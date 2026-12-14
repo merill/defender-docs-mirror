@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Ingest syslog and CEF messages to Microsoft Sentinel - AMA | Microsoft Learn
+description: Ingest syslog messages from linux machines and from network and security devices and appliances to Microsoft Sentinel, using data connectors based on the Azure Monitor Agent (AMA).
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-cef-syslog-ama
-author: guywi-ms
-ms.author: guywild
+platformId: 3166ca87-595a-a55f-73e2-4a711fbc291c
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Ingest syslog messages from linux machines and from network and security devices and appliances to Microsoft Sentinel, using data connectors based on the Azure Monitor Agent (AMA).
 ms.reviewer: noak
 ms.topic: how-to
 ms.custom: linux-related-content, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
-locale: en-us
 document_id: 033e365e-134b-3a3f-084a-c8f05fb7b3c8
 document_version_independent_id: 4467d087-0f04-77ed-f3d5-688aba8fce34
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/connect-cef-syslog-ama.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/connect-cef-syslog-ama
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/connect-cef-syslog-ama.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 3166ca87-595a-a55f-73e2-4a711fbc291c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/connect-cef-syslog-ama.md
 ---
 
-# Ingest syslog and CEF messages to Microsoft Sentinel - AMA | Microsoft Learn
+# Ingest syslog and CEF messages to Microsoft Sentinel - AMA
 
 This article shows you how to use the **Syslog via AMA** and **Common Event Format (CEF) via AMA** connectors to filter and ingest syslog and CEF messages from Linux machines, network devices, and security appliances. Before you begin, make sure you have the required permissions, agents, and log forwarder setup as described in the Prerequisites. To learn more about these data connectors, see [Syslog and Common Event Format (CEF) via AMA connectors for Microsoft Sentinel](cef-syslog-ama-overview).
 

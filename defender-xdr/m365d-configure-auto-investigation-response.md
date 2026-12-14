@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Configure automated investigation and response capabilities in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Set up automated investigation and response in Microsoft Defender XDR by reviewing prerequisites, configuring automation levels for device groups, and checking security and alert policies to enable self-healing workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-configure-auto-investigation-response
-author: guywi-ms
-ms.author: guywild
+platformId: e584e340-a64d-499b-1a0f-dd90432ac52f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Set up automated investigation and response in Microsoft Defender XDR by reviewing prerequisites, configuring automation levels for device groups, and checking security and alert policies to enable self-healing workflows.
 ms.topic: how-to
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
@@ -23,33 +25,22 @@ ms.custom:
 - admindeeplinkDEFENDER
 ms.reviewer: evaldm, isco
 ai-usage: ai-assisted
-locale: en-us
 document_id: 575ef4e4-8f41-0aa2-a9a1-50ee2cf82ced
 document_version_independent_id: 575ef4e4-8f41-0aa2-a9a1-50ee2cf82ced
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-configure-auto-investigation-response.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-configure-auto-investigation-response
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-configure-auto-investigation-response.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: e584e340-a64d-499b-1a0f-dd90432ac52f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-configure-auto-investigation-response.md
 ---
 
-# Configure automated investigation and response capabilities in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Configure automated investigation and response capabilities in Microsoft Defender XDR - Microsoft Defender XDR
 
 Microsoft Defender XDR includes powerful [automated investigation and response capabilities](m365d-autoir) that can save your security operations team much time and effort. With [self-healing](m365d-autoir#how-automated-investigation-and-self-healing-works), these capabilities mimic the steps a security analyst would take to investigate and respond to threats, only faster, and with more ability to scale.
 

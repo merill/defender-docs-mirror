@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Respond to a compromised connector in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to recognize and respond to a compromised connector in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/connectors-detect-respond-to-compromise
-author: chrisda
-ms.author: chrisda
+platformId: afcc2a02-30e3-44ad-e88e-a89f133d3323
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier2
 ms.custom:
 - msecd-doc-authoring-1016
 - sfi-image-nochange
-description: Learn how to recognize and respond to a compromised connector in Microsoft 365.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 547c3de3-989b-67bb-25d2-40e6a75fc5d9
 document_version_independent_id: 547c3de3-989b-67bb-25d2-40e6a75fc5d9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/connectors-detect-respond-to-compromise.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: connectors-detect-respond-to-compromise
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/connectors-detect-respond-to-compromise.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: afcc2a02-30e3-44ad-e88e-a89f133d3323
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/connectors-detect-respond-to-compromise.md
 ---
 
-# Respond to a compromised connector in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Respond to a compromised connector in Microsoft 365 - Microsoft Defender for Office 365
 
 Tip
 

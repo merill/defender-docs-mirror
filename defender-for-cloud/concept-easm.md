@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: External attack surface management in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about Defender for Cloud integration with Defender External attack surface management to enhance security and reduce the risk of attacks.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-easm
+platformId: 6d3ef2f4-3b10-579f-864f-4cdde137c6b1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about Defender for Cloud integration with Defender External attack surface management to enhance security and reduce the risk of attacks.
 ms.topic: concept-article
-ms.date: 2024-07-03T00:00:00.0000000Z
+ms.date: 2024-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bd86f249-d1a0-5c6a-19b6-4a2210e0e264
 document_version_independent_id: 044a688c-e92f-d8ba-76e9-b4f47c9c50d7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/concept-easm.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/concept-easm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/concept-easm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 6d3ef2f4-3b10-579f-864f-4cdde137c6b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/concept-easm.md
 ---
 
-# External attack surface management in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# External attack surface management in Defender for Cloud - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud has the capability to perform external attack surface management, (outside-in) scans on multicloud environments. Defender for Cloud accomplishes this through its integration with [Microsoft Defender External Attack Surface Management](/en-us/azure/external-attack-surface-management/overview). The integration allows organizations to improve their security posture while reducing the potential risk of being attacked by exploring their external attack surface. The integration is included with the Defender Cloud Security Posture Management (CSPM) plan by default and doesn't require a license from Defender External Attack Surface Management or any special configurations.
 

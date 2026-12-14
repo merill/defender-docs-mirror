@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: US Government offerings - Microsoft Defender for Identity | Microsoft Learn
+description: This article provides an overview of Microsoft Defender for Identity's US Government offerings.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/us-govt-gcc-high
+platformId: 4036977b-ce98-39d9-f5c8-062cc5fe79f3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: This article provides an overview of Microsoft Defender for Identity's US Government offerings.
-ms.date: 2023-02-14T00:00:00.0000000Z
+ms.date: 2023-02-14T00:00:00Z
 ms.topic: overview
 ms.reviewer: martin77s
-locale: en-us
 document_id: 6383a76f-2715-513f-0db3-6d77e2d34e08
 document_version_independent_id: 6383a76f-2715-513f-0db3-6d77e2d34e08
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/us-govt-gcc-high.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: us-govt-gcc-high
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/us-govt-gcc-high.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 4036977b-ce98-39d9-f5c8-062cc5fe79f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/us-govt-gcc-high.md
 ---
 
-# US Government offerings - Microsoft Defender for Identity | Microsoft Learn
+# US Government offerings - Microsoft Defender for Identity
 
 The Microsoft Defender for Identity GCC High offering uses the same underlying technologies and capabilities as the commercial workspace for Defender for Identity.
 

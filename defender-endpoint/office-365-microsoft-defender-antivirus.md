@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Better together - Microsoft Defender Antivirus and Office 365 (including OneDrive) - better protection from ransomware and cyberthreats - Microsoft Defender for Endpoint | Microsoft Learn
+description: Office 365, which includes OneDrive, goes together wonderfully with Microsoft Defender Antivirus. Read this article to learn more.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/office-365-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: 1b8d9d3e-0bd0-805c-bb48-43a7d07bce01
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Office 365, which includes OneDrive, goes together wonderfully with Microsoft Defender Antivirus. Read this article to learn more.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: article
@@ -21,34 +23,23 @@ ms.subservice: ngp
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-20T00:00:00Z
 document_id: 3785b0de-b2ce-b3df-9907-ee3d52399ee9
 document_version_independent_id: 3785b0de-b2ce-b3df-9907-ee3d52399ee9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/office-365-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: office-365-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/office-365-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 1b8d9d3e-0bd0-805c-bb48-43a7d07bce01
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/office-365-microsoft-defender-antivirus.md
 ---
 
-# Better together - Microsoft Defender Antivirus and Office 365 (including OneDrive) - better protection from ransomware and cyberthreats - Microsoft Defender for Endpoint | Microsoft Learn
+# Better together - Microsoft Defender Antivirus and Office 365 (including OneDrive) - better protection from ransomware and cyberthreats - Microsoft Defender for Endpoint
 
 You might already know that:
 

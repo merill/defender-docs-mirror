@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Create Custom Alerts - Microsoft Defender for IoT | Microsoft Learn
+description: Understand, create, and assign custom device alerts for the Microsoft Defender for IoT security service.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/quickstart-create-custom-alerts
-author: limwainstein
-ms.author: lwainstein
+platformId: 90ec7e18-bda9-fe4d-8f06-22cfa0f29952
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Understand, create, and assign custom device alerts for the Microsoft Defender for IoT security service.
 ms.topic: how-to
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: ebf0d39c-5d0f-fcee-4445-0dcf50cccdf0
 document_version_independent_id: 2279f33a-cba1-b7f1-77bc-6fc44d16d215
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/quickstart-create-custom-alerts.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/quickstart-create-custom-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/quickstart-create-custom-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 90ec7e18-bda9-fe4d-8f06-22cfa0f29952
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/quickstart-create-custom-alerts.md
 ---
 
-# Create Custom Alerts - Microsoft Defender for IoT | Microsoft Learn
+# Create Custom Alerts - Microsoft Defender for IoT
 
 By using custom security groups and alerts, Defender for IoT takes full advantage of end-to-end security information and categorical device knowledge to improve security across your IoT solution.
 

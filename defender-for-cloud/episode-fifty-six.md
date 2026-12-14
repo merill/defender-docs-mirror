@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Improvements in Container’s Posture Management - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about Microsoft's Defender for Cloud's improvements in Container’s Posture Management.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-fifty-six
+platformId: 83a3729b-0fbd-409b-c0ad-7455e690b59a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about Microsoft's Defender for Cloud's improvements in Container’s Posture Management.
 ms.topic: reference
-ms.date: 2025-10-05T00:00:00.0000000Z
+ms.date: 2025-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 253da8e4-8676-0e5d-b635-8e57cf87ecec
 document_version_independent_id: fe7b3fa1-cfa7-3479-d469-99cd5e29c279
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-fifty-six.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-fifty-six
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-fifty-six.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 83a3729b-0fbd-409b-c0ad-7455e690b59a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-fifty-six.md
 ---
 
-# Improvements in Container’s Posture Management - Microsoft Defender for Cloud | Microsoft Learn
+# Improvements in Container’s Posture Management - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the Field, Tomer Spivak joins Yuri Diogenes. They discuss new improvements in container security posture capabilities in Defender Cloud Security Posture Management (CSPM) and Defender for Containers. Tomer explains the different use case scenarios and how the security graph was enriched with more insights. Tomer also demonstrates the use of Security Explorer to perform queries that can easily access these new security insights for containers.
 

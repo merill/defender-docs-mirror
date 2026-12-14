@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Prioritize incidents in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to prioritize and filter incidents in the Microsoft Defender portal to improve your organization's security response. Discover actionable steps to manage incidents effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/incident-queue
-author: guywi-ms
-ms.author: guywild
+platformId: 7d045be4-c00f-59d9-1e96-4f209b86c289
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to prioritize and filter incidents in the Microsoft Defender portal to improve your organization's security response. Discover actionable steps to manage incidents effectively.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,32 +20,23 @@ ms.collection:
 - tier1
 ms.custom: admindeeplinkDEFENDER
 ms.topic: concept-article
-ms.date: 2025-10-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-26T00:00:00Z
 document_id: 8128cc6e-dff1-8376-d819-59dd1bd2d370
 document_version_independent_id: 8128cc6e-dff1-8376-d819-59dd1bd2d370
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/incident-queue.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: incident-queue
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/incident-queue.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 7d045be4-c00f-59d9-1e96-4f209b86c289
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/incident-queue.md
 ---
 
-# Prioritize incidents in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR | Microsoft Learn
+# Prioritize incidents in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR
 
 Note
 

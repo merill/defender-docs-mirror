@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Find devices by internal IP API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Find devices seen with the requested internal IP in the time range of 15 minutes prior and after a given timestamp
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/find-machines-by-ip
-author: paulinbar
-ms.author: painbar
+platformId: 5a94167c-4e37-374d-1cbe-c21feb9b8324
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Find devices seen with the requested internal IP in the time range of 15 minutes prior and after a given timestamp
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-12-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-11T00:00:00Z
 document_id: e1d630d3-4dbf-ff61-3f59-d9c3263834a3
 document_version_independent_id: e1d630d3-4dbf-ff61-3f59-d9c3263834a3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/find-machines-by-ip.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/find-machines-by-ip
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/find-machines-by-ip.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5a94167c-4e37-374d-1cbe-c21feb9b8324
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/find-machines-by-ip.md
 ---
 
-# Find devices by internal IP API - Microsoft Defender for Endpoint | Microsoft Learn
+# Find devices by internal IP API - Microsoft Defender for Endpoint
 
 ## API description
 

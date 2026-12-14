@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use the Microsoft Defender deployment tool for Windows - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use the Microsoft Defender deployment tool to onboard, update, stage, and offboard supported Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-deployment-tool-windows
+platformId: 0d8bce2e-138c-0854-de0f-8cf7fa680445
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Microsoft Defender deployment tool to onboard, update, stage, and offboard supported Windows devices.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
@@ -19,35 +21,24 @@ ms.collection:
 - m365-security
 - tier3
 ms.subservice: onboard
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 67364684-294b-f129-1fd8-7580fefde15e
 document_version_independent_id: 67364684-294b-f129-1fd8-7580fefde15e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-deployment-tool-windows.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-deployment-tool-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-deployment-tool-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 0d8bce2e-138c-0854-de0f-8cf7fa680445
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-deployment-tool-windows.md
 ---
 
-# Use the Microsoft Defender deployment tool for Windows - Microsoft Defender for Endpoint | Microsoft Learn
+# Use the Microsoft Defender deployment tool for Windows - Microsoft Defender for Endpoint
 
 The Microsoft Defender deployment tool is a lightweight, self-updating application that installs prerequisites and onboards [supported Windows devices](minimum-requirements#windows-versions-supported-by-defender-for-endpoint) to Microsoft Defender for Endpoint. Run the tool interactively on individual devices, or automate it with command-line parameters, configuration files, Group Policy, Microsoft Configuration Manager, or another software deployment system.
 
@@ -62,8 +53,8 @@ The deployment tool provides these features:
 - **Staging**: Downloads installation files for target devices that can't download the files directly.
 - **Server passive mode**: Configures Microsoft Defender Antivirus to run in passive mode on Windows Server.
 - **Nonpersistent virtual desktop infrastructure (VDI)**: Helps devices recreated with the same hostname appear as one device in the Defender portal.
-- **Package guardrails**: Requires a portal-generated access key for onboarding and supports package expiration dates from one day to one year. Use the shortest practical validity period.
-- **Embedded offboarding (preview)**: Builds the offboarding package into the tool, protected by a portal-generated offboarding key and a custom expiration date, so you don't need a separate offboarding file.
+- **Package guardrails**: Requires a portal-generated access key for onboarding and supports package expiration dates from one day to one year. Use the shortest practical validity period. In US Government environments, onboarding uses an onboarding file instead of an access key. For more information, see Use the deployment tool in US Government environments.
+- **Embedded offboarding (preview)**: Builds the offboarding package into the tool, protected by a portal-generated offboarding key and a custom expiration date, so you don't need a separate offboarding file. Not available in US Government environments.
 - **Package management**: Lists deployment packages in the [Microsoft Defender portal](https://security.microsoft.com) and lets you filter them by properties such as status and expiration date.
 - **Built-in help**: Displays the available command-line options when you run `DefenderDT.exe -?`.
 
@@ -370,6 +361,54 @@ After a successful offboarding, the tool displays the following message:
 Microsoft Defender deployment tool completed, exit code: 0 [Success]
 ```
 
+## Use the deployment tool in US Government environments
+
+In US Government environments, the Defender deployment tool doesn't use an access key or embedded offboarding. Instead, you download the tool with a separate onboarding or offboarding file and run the tool from an elevated PowerShell window.
+
+The following table summarizes the differences from commercial environments.
+
+| Task | Commercial environments | US Government environments |
+| --- | --- | --- |
+| Onboarding access key | Generate an access key in the Defender portal and enter it when you run the tool. | Not used. Onboarding uses the `.onboarding` file. |
+| Download | The deployment tool executable. | The deployment tool executable and a `.onboarding` or `.offboarding` file. |
+| Start onboarding | Double-click the executable, or run it from the command line. | Run the tool from PowerShell with the `-File` parameter. Double-clicking the executable isn't supported. |
+| Embedded offboarding (preview) | Available. | Not available. Use an offboarding file. |
+| Start offboarding | Run the tool with an offboarding key or an offboarding file. | Run the tool from PowerShell with the `-File` and `-Offboard` parameters. |
+
+### Onboard a device in a US Government environment
+
+1. In the Microsoft Defender portal for your environment, go to **System** &gt; **Settings** &gt; **Endpoints** &gt; **Onboarding**, select **Windows**, and then select **Defender deployment tool**.
+2. Download the package. The download includes two files: the deployment tool executable (`DefenderDT.exe`) and an `.onboarding` file.
+3. Copy both files to the same folder on the device that you want to onboard.
+4. Open PowerShell as an administrator, and go to the folder that contains the files.
+5. Run the following command. Replace `<file-name>` with the name of your onboarding file.
+
+    ```powershell
+    .\DefenderDT.exe -File:.\<file-name>.onboarding
+    ```
+6. The deployment tool window opens after you run the command. Follow the prompts, and wait for onboarding to finish.
+
+To confirm that onboarding succeeded, see Troubleshooting.
+
+### Offboard a device in a US Government environment
+
+1. In the Microsoft Defender portal for your environment, go to **System** &gt; **Settings** &gt; **Endpoints** &gt; **Offboarding**, select **Windows**, and then select **Defender deployment tool**.
+2. Download the package. The download includes the deployment tool executable (`DefenderDT.exe`) and an `.offboarding` file.
+3. Copy both files to the same folder on the device that you want to offboard.
+4. Open PowerShell as an administrator, and go to the folder that contains the files.
+5. Run the following command. Replace `<file-name>` with the name of your offboarding file.
+
+    ```powershell
+    .\DefenderDT.exe -File:.\<file-name>.offboarding -Offboard
+    ```
+6. Confirm when prompted, and wait for the process to finish.
+
+After a successful offboarding, the tool displays the following message:
+
+```console
+Microsoft Defender deployment tool completed, exit code: 0 [Success]
+```
+
 ## Considerations and limitations
 
 Review the general limitations and the limitations for Windows 7 SP1 and Windows Server 2008 R2 SP1.
@@ -378,6 +417,7 @@ Review the general limitations and the limitations for Windows 7 SP1 and Windows
 
 - If the interactive sequence requires a restart, sign in again after the restart so the tool can resume. Otherwise, the device isn't fully onboarded.
 - On Windows Server 2016 and later, the **Enabling Feature 'Windows-Defender'** step might fail if the Microsoft Defender Antivirus feature was uninstalled or removed. The user interface and local log show exit code `710` and `EnableFeatureFailed`. The log might also contain error `14081` and `0x3701 The referenced assembly could not be found`. Open a support case for Windows Server if you encounter this issue.
+- In US Government environments, the deployment tool doesn't support access keys, embedded offboarding, or starting the tool by double-clicking the executable. Run the tool from PowerShell with an onboarding or offboarding file.
 
 ### Known issues and limitations for Windows 7 SP1 and Windows Server 2008 R2 SP1
 

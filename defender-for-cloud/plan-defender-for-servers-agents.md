@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Understand Defender for Servers data collection in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Understand how the Defender for Servers plan collects data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-agents
+platformId: e105aa3f-2c25-f39e-977e-89d723049869
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Understand how the Defender for Servers plan collects data.
 ms.topic: concept-article
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
+ms.custom: msecd-doc-authoring-1032
 document_id: 9ca98031-cedc-b483-8d3f-f7fbeafbbc89
 document_version_independent_id: 1ef67f2c-30ac-c000-dc70-582f0fe4d4e7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/plan-defender-for-servers-agents.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/plan-defender-for-servers-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/plan-defender-for-servers-agents.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: e105aa3f-2c25-f39e-977e-89d723049869
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/plan-defender-for-servers-agents.md
 ---
 
-# Understand Defender for Servers data collection in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Understand Defender for Servers data collection in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This article helps you to understand how [Defender for Servers](defender-for-servers-overview) in Microsoft Defender for Cloud collects data for assessment.
 
@@ -62,7 +56,7 @@ Defender for Servers uses a number of methods to collect machine information, in
 | [Scan software inventory](/en-us/defender-vulnerability-management/tvm-software-inventory) | Agentless scanning. Software inventory is provided by the integration with Defender Vulnerability Management. |
 | [Scan for vulnerabilities](auto-deploy-vulnerability-assessment) | Agentless scanningAgent-based scanning with the Defender for Endpoint agent.Bring your own license (BYOL) scanning with a [supported third-party solution](deploy-vulnerability-assessment-byol-vm).[Learn about](auto-deploy-vulnerability-assessment#hybrid-scanning-behavior) hybrid scanning using both agentless and agent-based scanning. |
 | [Scan machines for secrets](secrets-scanning-servers) | Agentless scanning. |
-| [Scan machines for malware](agentless-malware-scanning) | Agentless scanning.[Next-generation antimalware protection](/en-us/defender-endpoint/next-generation-protection) is also provided by Defender for Endpoint integration, using the Defender for Endpoint agent. |
+| [Scan machines for malware](agentless-malware-scanning) | Agentless malware scanning uses disk snapshots and doesn't require the Defender for Endpoint agent. It is available in Defender for Servers Plan 2 with agentless scanning enabled. Separately, Defender for Servers P1 and P2 include [agent-based Defender for Endpoint antimalware protection](/en-us/defender-endpoint/next-generation-protection) for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). |
 | [Scan for OS misconfigurations](operating-system-misconfiguration) | Assess OS configuration against compute security baselines in the Microsoft Cloud Security Benchmark using the [Azure Machine Configuration extension](security-baseline-guest-configuration). |
 | [Scan for file and registry changes with file integrity monitoring](file-integrity-monitoring-overview) | Defender for Endpoint agent. |
 | [Scan for system and patch updates](enable-periodic-system-updates) | Relies on [Azure Update Manager VM extension](/en-us/azure/update-manager/workflow-update-manager). |

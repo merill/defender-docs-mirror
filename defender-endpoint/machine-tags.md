@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Create and manage device tags and target devices - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use device tags, device groups, and targeting to organize devices and apply security actions at scale in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/machine-tags
-author: limwainstein
-ms.author: lwainstein
+platformId: c2b5a7f9-e95a-86d8-5d46-47d76a89d153
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use device tags, device groups, and targeting to organize devices and apply security actions at scale in Microsoft Defender for Endpoint.
 keywords: device tags, device groups, target devices, manage tags, organize devices, device targeting, security actions, dynamic tags
 ms.service: defender-endpoint
 ms.localizationpriority: medium
@@ -20,35 +22,24 @@ ms.topic: how-to
 ms.custom: api
 ms.subservice: reference
 search.appverid: met150
-ms.date: 2026-02-25T00:00:00.0000000Z
+ms.date: 2026-02-25T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5d9f7855-ca12-701e-9710-d9c0646d908b
 document_version_independent_id: 5d9f7855-ca12-701e-9710-d9c0646d908b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/machine-tags.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: machine-tags
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/machine-tags.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: c2b5a7f9-e95a-86d8-5d46-47d76a89d153
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/machine-tags.md
 ---
 
-# Create and manage device tags and target devices - Microsoft Defender for Endpoint | Microsoft Learn
+# Create and manage device tags and target devices - Microsoft Defender for Endpoint
 
 Device targeting in Microsoft Defender for Endpoint follows two stages: first you **create tags** to label devices with business context, then you **form device groups** based on those tags to target security operations at scale — such as role-based access, custom data collection, automation rules, and attack surface reduction policies.
 

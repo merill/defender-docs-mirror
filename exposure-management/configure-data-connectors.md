@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Configure your data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn about Configure your data connectors in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/configure-data-connectors
+platformId: cfa2942d-ff72-5056-db84-4f7d68b2598b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,38 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn about Configure your data connectors in Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: feb57bcd-65a5-bbee-a402-ee0af2670a1c
 document_version_independent_id: feb57bcd-65a5-bbee-a402-ee0af2670a1c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/configure-data-connectors.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-data-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/configure-data-connectors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: cfa2942d-ff72-5056-db84-4f7d68b2598b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/configure-data-connectors.md
 ---
 
-# Configure your data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Configure your data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
 

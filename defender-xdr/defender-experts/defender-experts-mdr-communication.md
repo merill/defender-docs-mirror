@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Communicating with Microsoft Defender Experts - Microsoft Defender XDR | Microsoft Learn
+description: The Defender Experts service has multiple channels to discuss incidents, managed response, and service support.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-communication
-author: poliveria
-ms.author: pauloliveria
+platformId: 52b0c24c-5bd2-88df-55c2-d43af92e8adf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: The Defender Experts service has multiple channels to discuss incidents, managed response, and service support.
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -21,33 +23,24 @@ ms.topic: concept-article
 ms.custom:
 - cx-ti
 - cx-dex
-ms.date: 2026-07-29T00:00:00.0000000Z
+ms.date: 2026-07-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 478700f9-ee1e-bac7-57ed-50e51b70fecd
 document_version_independent_id: 478700f9-ee1e-bac7-57ed-50e51b70fecd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mdr-communication.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mdr-communication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mdr-communication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 52b0c24c-5bd2-88df-55c2-d43af92e8adf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mdr-communication.md
 ---
 
-# Communicating with Microsoft Defender Experts - Microsoft Defender XDR | Microsoft Learn
+# Communicating with Microsoft Defender Experts - Microsoft Defender XDR
 
 **Applies to:**
 

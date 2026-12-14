@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Sentinel scoping (row-level RBAC) - Microsoft Defender XDR | Microsoft Learn
+description: Create and apply Microsoft Sentinel scopes to control access to data at the row level.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/scoping
-author: mberdugo
-ms.author: monaberdugo
+platformId: e24cddeb-c0df-1b9b-3e3b-4bfd653bddbe
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Create and apply Microsoft Sentinel scopes to control access to data at the row level.
 ms.topic: how-to
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 ms.reviewer: tbeerthuis
-ms.date: 2026-08-05T00:00:00.0000000Z
+ms.date: 2026-08-05T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1020
-locale: en-us
 document_id: adcd04f6-8772-fa24-849a-c1db169c1aca
 document_version_independent_id: adcd04f6-8772-fa24-849a-c1db169c1aca
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/scoping.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: scoping
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/scoping.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: e24cddeb-c0df-1b9b-3e3b-4bfd653bddbe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/scoping.md
 ---
 
-# Configure Microsoft Sentinel scoping (row-level RBAC) - Microsoft Defender XDR | Microsoft Learn
+# Configure Microsoft Sentinel scoping (row-level RBAC) - Microsoft Defender XDR
 
 Microsoft Sentinel scoping provides row-level role-based access control (RBAC), enabling granular, row-level access without requiring workspace separation. Microsoft Sentinel scoping allows multiple teams to operate securely within a shared Microsoft Sentinel environment while using consistent and reusable scope definitions across tables and experiences.
 

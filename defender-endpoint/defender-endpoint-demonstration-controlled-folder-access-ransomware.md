@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Demonstrate how controlled folder access (CFA) blocks ransomware - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use a ransomware test file to see how controlled folder access (CFA) in Microsoft Defender Antivirus protects your files from ransomware.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-controlled-folder-access-ransomware
-author: chrisda
-ms.author: chrisda
+platformId: 63a91297-affb-54ab-81d6-9d0a2eb4740d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use a ransomware test file to see how controlled folder access (CFA) in Microsoft Defender Antivirus protects your files from ransomware.
 ms.service: defender-endpoint
+ms.subservice: asr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -18,36 +21,24 @@ ms.collection:
 - demo
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1015
-ms.subservice: asr
-ms.date: 2026-08-12T00:00:00.0000000Z
+ms.date: 2026-08-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a5f32d7f-140a-eb68-4e2f-a41a1665c93a
 document_version_independent_id: a5f32d7f-140a-eb68-4e2f-a41a1665c93a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-demonstration-controlled-folder-access-ransomware.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-demonstration-controlled-folder-access-ransomware
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-demonstration-controlled-folder-access-ransomware.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 63a91297-affb-54ab-81d6-9d0a2eb4740d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-demonstration-controlled-folder-access-ransomware.md
 ---
 
-# Demonstrate how controlled folder access (CFA) blocks ransomware - Microsoft Defender for Endpoint | Microsoft Learn
+# Demonstrate how controlled folder access (CFA) blocks ransomware - Microsoft Defender for Endpoint
 
 Use a ransomware test file to see how controlled folder access (CFA) protects important folders from an untrusted process that tries to encrypt them.
 

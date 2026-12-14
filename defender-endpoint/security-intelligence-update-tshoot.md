@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Security Intelligence update troubleshooting from Microsoft Update source - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to troubleshoot security intelligence updates from your Microsoft Update source.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/security-intelligence-update-tshoot
-author: limwainstein
-ms.author: lwainstein
+platformId: 3eac49c0-d084-17df-f4bb-7427b3e84662
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to troubleshoot security intelligence updates from your Microsoft Update source.
-ms.date: 2025-05-08T00:00:00.0000000Z
+ms.date: 2025-05-08T00:00:00Z
 ms.topic: troubleshooting
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
-ms.collection: 
-ms.custom:
-- partner-contribution
+ms.collection: ''
+ms.custom: partner-contribution
 ms.reviewer: yongrhee
-locale: en-us
 document_id: 1fccfd02-6784-3f27-0541-ed8e64dee39c
 document_version_independent_id: 1fccfd02-6784-3f27-0541-ed8e64dee39c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/security-intelligence-update-tshoot.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-intelligence-update-tshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/security-intelligence-update-tshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 3eac49c0-d084-17df-f4bb-7427b3e84662
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/security-intelligence-update-tshoot.md
 ---
 
-# Security Intelligence update troubleshooting from Microsoft Update source - Microsoft Defender for Endpoint | Microsoft Learn
+# Security Intelligence update troubleshooting from Microsoft Update source - Microsoft Defender for Endpoint
 
 Use this article to learn how to troubleshoot security intelligence updates for Microsoft Defender Antivirus when the first source is from Microsoft Update (formerly known as Windows Update). Follow these steps to troubleshoot issues with getting your security intelligence updates:
 

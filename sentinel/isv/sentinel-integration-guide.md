@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Guide to build and publish Microsoft Sentinel SIEM solutions | Microsoft Learn
+description: This article walks you through the entire lifecycle of how to build and publish solutions to Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-integration-guide
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: d582e4e9-6c2c-b495-d91b-1c3eedab4cec
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article walks you through the entire lifecycle of how to build and publish solutions to Microsoft Sentinel.
 ms.reviewer: jesko
 ms.topic: concept-article
-ms.date: 2026-06-29T00:00:00.0000000Z
+ms.date: 2026-06-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: fa6e0697-1566-04ac-bd21-a6c5129cfd34
 document_version_independent_id: 37ed03f9-6382-d86d-e677-e636e5075c96
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-integration-guide.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-integration-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-integration-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: d582e4e9-6c2c-b495-d91b-1c3eedab4cec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-integration-guide.md
 ---
 
-# Guide to build and publish Microsoft Sentinel SIEM solutions | Microsoft Learn
+# Guide to build and publish Microsoft Sentinel SIEM solutions
 
 Microsoft Sentinel SIEM includes a range of capabilities that partners can use to create impactful solutions they can publish through Sentinel SIEM Content Hub. By building on top of Sentinel, partners can enable new scenarios that use security data and analytics capabilities to help customers detect and respond to threats.
 

@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Extend Microsoft Sentinel across workspaces and tenants | Microsoft Learn
+description: How to use Microsoft Sentinel to query and analyze data across workspaces and tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/extend-sentinel-across-workspaces-tenants
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 46f1b014-ed6f-d1d1-ec8e-39e42a98d294
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: How to use Microsoft Sentinel to query and analyze data across workspaces and tenants.
 ms.reviewer: krishsa
 ms.topic: concept-article
-ms.date: 2025-06-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-10T00:00:00Z
 document_id: 3739048c-b4d2-aa8f-f9d7-a16024f55251
 document_version_independent_id: 3cddeae2-3d06-3b7c-ce9b-56a72732edc2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/extend-sentinel-across-workspaces-tenants.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/extend-sentinel-across-workspaces-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/extend-sentinel-across-workspaces-tenants.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 46f1b014-ed6f-d1d1-ec8e-39e42a98d294
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/extend-sentinel-across-workspaces-tenants.md
 ---
 
-# Extend Microsoft Sentinel across workspaces and tenants | Microsoft Learn
+# Extend Microsoft Sentinel across workspaces and tenants
 
 When you onboard Microsoft Sentinel, your first step is to select your Log Analytics workspace. While you can get the full benefit of the Microsoft Sentinel experience with a single workspace, in some cases, you might want to extend your workspace to query and analyze your data across workspaces and tenants. For more information, see [Design a Log Analytics workspace architecture](/en-us/azure/azure-monitor/logs/workspace-design) and [Prepare for multiple workspaces and tenants in Microsoft Sentinel](prepare-multiple-workspaces).
 

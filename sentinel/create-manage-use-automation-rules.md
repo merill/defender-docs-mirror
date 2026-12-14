@@ -1,59 +1,49 @@
 ---
-layout: Conceptual
 title: Create and use Microsoft Sentinel automation rules to manage response | Microsoft Learn
+description: Create, configure, and duplicate automation rules in Microsoft Sentinel to trigger response actions on incidents and alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/create-manage-use-automation-rules
-author: mberdugo
-ms.author: monaberdugo
+platformId: 6b69cda4-8fed-f64c-d413-c910f1b3de65
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Create, configure, and duplicate automation rules in Microsoft Sentinel to trigger response actions on incidents and alerts.
 ms.topic: how-to
 ms.reviewer: sshuster
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: ea6edf1b-1679-5f72-8b64-2fd1c2a67427
 document_version_independent_id: 84843641-de19-0fe3-f93a-88867dea330a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/create-manage-use-automation-rules.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/create-manage-use-automation-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/create-manage-use-automation-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 6b69cda4-8fed-f64c-d413-c910f1b3de65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/create-manage-use-automation-rules.md
 ---
 
-# Create and use Microsoft Sentinel automation rules to manage response | Microsoft Learn
+# Create and use Microsoft Sentinel automation rules to manage response
 
 This article explains how to create and use automation rules in Microsoft Sentinel to manage and orchestrate threat response, in order to maximize your SOC's efficiency and effectiveness.
 

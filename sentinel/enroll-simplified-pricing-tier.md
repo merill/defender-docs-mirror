@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Enroll in a simplified pricing tier for Microsoft Sentinel | Microsoft Learn
+description: Learn how to enroll in simplified billing, the impact of the switch to commitment pricing tiers, and frequently asked questions about enrollment.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/enroll-simplified-pricing-tier
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 792ffd40-1c14-df8f-1019-8e8959d54260
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to enroll in simplified billing, the impact of the switch to commitment pricing tiers, and frequently asked questions about enrollment.
 ms.reviewer: daniha
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 636d4c8f-45ba-4ffe-a302-1c039c815576
 document_version_independent_id: 01067a27-c6e5-1c85-a8a4-6dc7ed241011
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/enroll-simplified-pricing-tier.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/enroll-simplified-pricing-tier
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/enroll-simplified-pricing-tier.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 792ffd40-1c14-df8f-1019-8e8959d54260
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/enroll-simplified-pricing-tier.md
 ---
 
-# Enroll in a simplified pricing tier for Microsoft Sentinel | Microsoft Learn
+# Enroll in a simplified pricing tier for Microsoft Sentinel
 
 For many Microsoft Sentinel workspaces created before July 2023, there's a separate pricing tier for Azure Monitor Log Analytics in addition to the classic pricing tier for Microsoft Sentinel. To combine the data ingestion costs for Log Analytics and the data analysis costs of Microsoft Sentinel, enroll your workspace in a simplified pricing tier. This article explains eligibility requirements, walks through the steps to switch to simplified pricing, and covers the pricing impact for dedicated clusters.
 

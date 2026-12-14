@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Vulnerability management in multitenant management - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the capabilities of the vulnerability management dashboard in multitenant management in Microsoft Defender XDR
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-dashboard
-author: guywi-ms
-ms.author: guywild
+platformId: 0b4ffc17-ddd3-4ed5-bcfd-0c6f71030cec
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: SimOulSab
+ms.author: soulisabag
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the capabilities of the vulnerability management dashboard in multitenant management in Microsoft Defender XDR
 ms.service: defender-xdr
 ms.collection:
 - m365-security
 - highpri
 - tier1
 ms.topic: concept-article
-ms.date: 2023-09-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-09-01T00:00:00Z
 document_id: 5a534235-dd43-80c7-494a-09adba00ddbd
 document_version_independent_id: 5a534235-dd43-80c7-494a-09adba00ddbd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-dashboard.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-dashboard.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0b4ffc17-ddd3-4ed5-bcfd-0c6f71030cec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-dashboard.md
 ---
 
-# Vulnerability management in multitenant management - Microsoft Defender XDR | Microsoft Learn
+# Vulnerability management in multitenant management - Microsoft Defender XDR
 
 **Applies to:**
 

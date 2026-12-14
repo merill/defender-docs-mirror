@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Prerequisites and support in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Review the prerequisites for Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/prerequisites
+platformId: 95a8e714-49b3-d2e4-66c3-dde20ef916b7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Review the prerequisites for Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2026-06-18T00:00:00.0000000Z
+ms.date: 2026-06-18T00:00:00Z
 ms.custom: sfi-ga-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: bf5e44c1-6d2b-ec90-a76e-4b409899c7c0
 document_version_independent_id: bf5e44c1-6d2b-ec90-a76e-4b409899c7c0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/prerequisites.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/prerequisites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 95a8e714-49b3-d2e4-66c3-dde20ef916b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/prerequisites.md
 ---
 
-# Prerequisites and support in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Prerequisites and support in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 This article describes the requirements and prerequisites for using Microsoft Security Exposure Management in the unified Microsoft Defender portal.
 

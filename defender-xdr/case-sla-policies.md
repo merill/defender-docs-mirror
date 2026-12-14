@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: SLA policies for cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how SLA policies work for cases in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/case-sla-policies
-author: guywi-ms
-ms.author: guywild
+platformId: a300033c-b74f-5454-5e9a-473984139a29
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: mormov
+ms.author: mormoverman
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how SLA policies work for cases in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,33 +22,22 @@ ms.collection:
 ms.topic: concept-article
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: ffb3ecdd-f0c5-fb8f-1939-6750acfdc7a4
 document_version_independent_id: ffb3ecdd-f0c5-fb8f-1939-6750acfdc7a4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/case-sla-policies.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: case-sla-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/case-sla-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a300033c-b74f-5454-5e9a-473984139a29
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/case-sla-policies.md
 ---
 
-# SLA policies for cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# SLA policies for cases in the Microsoft Defender portal - Microsoft Defender XDR
 
 Service-level agreement (SLA) policies help security operations teams define and track response-time expectations for cases in the Microsoft Defender portal.
 

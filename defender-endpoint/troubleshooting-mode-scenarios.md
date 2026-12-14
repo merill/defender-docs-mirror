@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Troubleshooting mode scenarios in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use Microsoft Defender for Endpoint troubleshooting mode to diagnose application, performance, attack surface reduction, and network protection issues.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshooting-mode-scenarios
-author: chrisda
-ms.author: chrisda
+platformId: 4dcc05a3-0ea4-5d43-0c26-fb68d73e1163
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Microsoft Defender for Endpoint troubleshooting mode to diagnose application, performance, attack surface reduction, and network protection issues.
 ms.service: defender-endpoint
 ms.reviewer: pricci
 ms.localizationpriority: medium
@@ -19,36 +21,25 @@ ms.collection:
 - mde-ngp
 ms.topic: troubleshooting-general
 ms.subservice: ngp
-ms.date: 2026-09-03T00:00:00.0000000Z
+ms.date: 2026-09-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: c399e3fd-7b8b-4ce9-6b18-7eada18740f6
 document_version_independent_id: c399e3fd-7b8b-4ce9-6b18-7eada18740f6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshooting-mode-scenarios.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshooting-mode-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshooting-mode-scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 4dcc05a3-0ea4-5d43-0c26-fb68d73e1163
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshooting-mode-scenarios.md
 ---
 
-# Troubleshooting mode scenarios in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshooting mode scenarios in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Troubleshooting mode in Microsoft Defender for Endpoint lets local administrators temporarily test certain policy-managed Microsoft Defender Antivirus settings on individual Windows devices. Use the scenarios in this article to determine whether antivirus scanning, exclusions, attack surface reduction (ASR) rules, or network protection contribute to an issue.
 

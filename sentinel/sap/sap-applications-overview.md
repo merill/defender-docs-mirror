@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel solution for SAP applications overview | Microsoft Learn
+description: Learn how the Microsoft Sentinel solution for SAP applications helps detect, investigate, and respond to threats in SAP systems.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-applications-overview
-author: mberdugo
+platformId: 662fa381-b50a-a24c-8eab-a0eb397f956f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
 ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn how the Microsoft Sentinel solution for SAP applications helps detect, investigate, and respond to threats in SAP systems.
 ms.topic: overview
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-08-13T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1792328c-4720-4ba4-b313-5e186d235793
 document_version_independent_id: e7c5f57b-afb4-3a73-948c-b6c8ca495f55
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/sap-applications-overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/sap-applications-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/sap-applications-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 662fa381-b50a-a24c-8eab-a0eb397f956f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/sap-applications-overview.md
 ---
 
-# Microsoft Sentinel solution for SAP applications overview | Microsoft Learn
+# Microsoft Sentinel solution for SAP applications overview
 
 The Microsoft Sentinel solution for SAP applications monitors SAP systems for threats at the business logic, application, database, and operating system layers. This article walks through what's in the solution: how it collects SAP data, the security content it ships, and what it detects.
 

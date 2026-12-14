@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Export assessment methods and properties per device - Microsoft Defender for Endpoint | Microsoft Learn
+description: Provides information about the APIs that pull "Microsoft Defender Vulnerability Management" data. There are different API calls to get different types of data. In general, each API call contains the requisite data for devices in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-methods-properties
-author: paulinbar
-ms.author: painbar
+platformId: b17fedf0-6750-8992-471a-cea356061170
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Provides information about the APIs that pull "Microsoft Defender Vulnerability Management" data. There are different API calls to get different types of data. In general, each API call contains the requisite data for devices in your organization.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,34 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-04T00:00:00Z
 document_id: d536c30b-9605-4968-3209-22e1f64253e7
 document_version_independent_id: d536c30b-9605-4968-3209-22e1f64253e7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-assessment-methods-properties.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-assessment-methods-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-assessment-methods-properties.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: b17fedf0-6750-8992-471a-cea356061170
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-assessment-methods-properties.md
 ---
 
-# Export assessment methods and properties per device - Microsoft Defender for Endpoint | Microsoft Learn
+# Export assessment methods and properties per device - Microsoft Defender for Endpoint
 
 ## API description
 
@@ -131,7 +122,7 @@ Returns all of the installed software and their details on each device.
 | --- | --- | --- |
 | DeviceId | String | Unique identifier for the device in the service. |
 | DeviceName | String | Fully qualified domain name (FQDN) of the device. |
-| DiskPaths | Array[string] | Disk evidence that the product is installed on the device. |
+| DiskPaths | Array[string] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. |
 | EndOfSupportDate | String | The date in which support for this software has or will end. |
 | EndOfSupportStatus | String | End of support status. Can contain these possible values: None, EOS Version, Upcoming EOS Version, EOS Software, Upcoming EOS Software. |
 | NumberOfWeaknesses | Int | Number of weaknesses on this software on this device. |
@@ -173,7 +164,7 @@ Returns all the known vulnerabilities on a device and their details, for all dev
 | CvssScore | String | The CVSS score of the CVE. |
 | DeviceId | String | Unique identifier for the device in the service. |
 | DeviceName | String | Fully qualified domain name (FQDN) of the device. |
-| DiskPaths | Array[string] | Disk evidence that the product is installed on the device. |
+| DiskPaths | Array[string] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. |
 | ExploitabilityLevel | String | The exploitability level of this vulnerability (NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit) |
 | FirstSeenTimestamp | String | First time the CVE of this product was seen on the device. |
 | Id | String | Unique identifier for the record. |
@@ -208,7 +199,7 @@ For the download workflow, including asynchronous copy-status checks and retries
 | CvssScore | String | The CVSS score of the CVE. |
 | DeviceId | String | Unique identifier for the device in the service. |
 | DeviceName | String | Fully qualified domain name (FQDN) of the device. |
-| DiskPaths | Array[string] | Disk evidence that the product is installed on the device. |
+| DiskPaths | Array[string] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. |
 | EventTimestamp | String | The time the delta event was found. |
 | ExploitabilityLevel | String | The exploitability level of the vulnerability (NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit) |
 | FirstSeenTimestamp | String | First time the CVE of the product was seen on the device. |

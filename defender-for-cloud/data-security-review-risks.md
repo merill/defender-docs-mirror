@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Explore Risks to Sensitive Data - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to use attack paths and security explorer to identify exposed resources, prioritize security alerts, and export findings for remediation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-security-review-risks
+platformId: c740d043-dc9b-0ffb-6d4b-b70898fdbab0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to use attack paths and security explorer to identify exposed resources, prioritize security alerts, and export findings for remediation.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: template-how-to-pattern, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: b082e4f8-f307-976c-4b86-24d6f83d6d74
 document_version_independent_id: b5460784-b462-ae1e-c3a5-779e441f4db9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/data-security-review-risks.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/data-security-review-risks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/data-security-review-risks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c740d043-dc9b-0ffb-6d4b-b70898fdbab0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/data-security-review-risks.md
 ---
 
-# Explore Risks to Sensitive Data - Microsoft Defender for Cloud | Microsoft Learn
+# Explore Risks to Sensitive Data - Microsoft Defender for Cloud
 
 You can investigate sensitive data risks in attack paths, Cloud Security Explorer, and related alerts in Microsoft Defender for Cloud. Learn how to identify exposed resources that contain sensitive data, prioritize security alerts, and export findings to share with data owners for remediation.
 

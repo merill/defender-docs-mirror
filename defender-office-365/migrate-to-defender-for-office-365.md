@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Migrate from a non-Microsoft protection service to Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn the right way to migrate from non-Microsoft protection services or devices to Microsoft Defender for Office 365. For example, Google Postini, the Barracuda Spam and Virus Firewall, or Cisco IronPort.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/migrate-to-defender-for-office-365
-author: chrisda
-ms.author: chrisda
+platformId: 71164274-60a8-3fbe-3a10-e2ee233966f4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: upgrade-and-migration-article
 ms.localizationpriority: medium
 ms.collection:
@@ -16,33 +19,25 @@ ms.collection:
 - m365solution-mdo-migration
 - highpri
 - tier1
-ms.custom: 
-description: Learn the right way to migrate from non-Microsoft protection services or devices to Microsoft Defender for Office 365. For example, Google Postini, the Barracuda Spam and Virus Firewall, or Cisco IronPort.
+ms.custom: ''
 ms.service: defender-office-365
-ms.date: 2025-07-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-07T00:00:00Z
 document_id: 2bad7f61-0aed-d2d1-0688-6d72911cf610
 document_version_independent_id: 2bad7f61-0aed-d2d1-0688-6d72911cf610
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/migrate-to-defender-for-office-365.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: migrate-to-defender-for-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/migrate-to-defender-for-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 71164274-60a8-3fbe-3a10-e2ee233966f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/migrate-to-defender-for-office-365.md
 ---
 
-# Migrate from a non-Microsoft protection service to Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Migrate from a non-Microsoft protection service to Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 If you already have an existing non-Microsoft protection service or device that sits in front of Microsoft 365, you can use this guide to migrate your protection to Microsoft Defender for Office 365. Defender for Office 365 gives you the benefits of a consolidated management experience, potentially reduced cost (using products that you already pay for), and a mature product with integrated security protection. For more information, see [Microsoft Defender for Office 365](https://www.microsoft.com/security/business/threat-protection/office-365-defender).
 

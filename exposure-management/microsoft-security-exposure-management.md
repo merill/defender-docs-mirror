@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: What is Microsoft Security Exposure Management? - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how Microsoft Security Exposure Management enhances and extends security posture management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/microsoft-security-exposure-management
+platformId: 71b98dfd-ab1b-9ff7-b12c-f8bf8a093a0f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,35 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how Microsoft Security Exposure Management enhances and extends security posture management.
 ms.topic: overview
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: b794f70f-a6d4-c17b-39e5-59d0e3e2a193
 document_version_independent_id: b794f70f-a6d4-c17b-39e5-59d0e3e2a193
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/microsoft-security-exposure-management.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-security-exposure-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/microsoft-security-exposure-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 71b98dfd-ab1b-9ff7-b12c-f8bf8a093a0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/microsoft-security-exposure-management.md
 ---
 
-# What is Microsoft Security Exposure Management? - Microsoft Security Exposure Management | Microsoft Learn
+# What is Microsoft Security Exposure Management? - Microsoft Security Exposure Management
 
 Microsoft Security Exposure Management is a security solution that provides a unified view of security posture across company assets and workloads spanning endpoints, cloud resources, and external attack surfaces. Security Exposure Management enriches asset information with security context that helps you to proactively manage attack surfaces, protect critical assets, and explore and mitigate exposure risk across your entire digital estate.
 

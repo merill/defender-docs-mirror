@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Investigate and classify alerts for malicious Exchange connectors - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to investigate and classify alerts on malicious Exchange connectors activity and protect your network from attacks.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/alert-classification-malicious-exchange-connectors
-author: guywi-ms
-ms.author: guywild
+platformId: 5e59b75d-4a37-02bf-eeab-84eeb058a2a9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to investigate and classify alerts on malicious Exchange connectors activity and protect your network from attacks.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,35 +19,24 @@ ms.collection:
 - tier2
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 857ab985-b7ef-01ab-1513-01314d77a03a
 document_version_independent_id: 857ab985-b7ef-01ab-1513-01314d77a03a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/alert-classification-malicious-exchange-connectors.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alert-classification-malicious-exchange-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/alert-classification-malicious-exchange-connectors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 5e59b75d-4a37-02bf-eeab-84eeb058a2a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/alert-classification-malicious-exchange-connectors.md
 ---
 
-# Investigate and classify alerts for malicious Exchange connectors - Microsoft Defender XDR | Microsoft Learn
+# Investigate and classify alerts for malicious Exchange connectors - Microsoft Defender XDR
 
 Threat actors use compromised Microsoft Exchange connectors for sending out spam and phishing emails in bulk to unsuspecting recipients by masquerading legitimate emails. Since the connector is compromised, the emails would usually be trusted by the recipients. These kinds of phishing emails are common vectors for phishing campaigns, and business email compromise (BEC) scenario. Hence, emails sent through compromised connectors need to be monitored heavily due to the likelihood of successful recipients' compromises being high.
 

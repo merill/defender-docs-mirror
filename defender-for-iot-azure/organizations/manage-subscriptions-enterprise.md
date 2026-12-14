@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Manage EIoT monitoring support - Microsoft Defender for IoT | Microsoft Learn
+description: Calculate detected enterprise IoT devices to assess standalone licensing needs and learn how to cancel EIoT monitoring support in Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/manage-subscriptions-enterprise
-author: limwainstein
-ms.author: lwainstein
+platformId: a44e095e-14d0-d53e-d9fb-8aab533012c4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Calculate detected enterprise IoT devices to assess standalone licensing needs and learn how to cancel EIoT monitoring support in Microsoft Defender for IoT.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - msecd-doc-authoring-1014
 - enterprise-iot
 - sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: dd047512-f05a-0807-b469-c9e7d1ab1e1d
 document_version_independent_id: d1580c5b-a6ef-06bc-2a8f-83e698e29e3e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/manage-subscriptions-enterprise.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/manage-subscriptions-enterprise
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/manage-subscriptions-enterprise.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a44e095e-14d0-d53e-d9fb-8aab533012c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/manage-subscriptions-enterprise.md
 ---
 
-# Manage EIoT monitoring support - Microsoft Defender for IoT | Microsoft Learn
+# Manage EIoT monitoring support - Microsoft Defender for IoT
 
 Enterprise IoT security monitoring with Defender for IoT is supported by a Microsoft 365 E5 (ME5) or E5 Security license, or extra standalone, per-device licenses purchased as add-ons to Microsoft Defender for Endpoint.
 

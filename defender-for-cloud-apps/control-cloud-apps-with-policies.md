@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Control cloud apps with policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how Microsoft Defender for Cloud Apps policies help detect risky behavior, policy violations, and suspicious activity, and how to create and manage different policy types for monitoring and remediation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/control-cloud-apps-with-policies
+platformId: 6de41106-c2e0-3a0d-ec74-77a595c60d70
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Learn how Microsoft Defender for Cloud Apps policies help detect risky behavior, policy violations, and suspicious activity, and how to create and manage different policy types for monitoring and remediation.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: b2c73e91-07f0-8343-3544-a636e2f29820
 document_version_independent_id: b2c73e91-07f0-8343-3544-a636e2f29820
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/control-cloud-apps-with-policies.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: control-cloud-apps-with-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/control-cloud-apps-with-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6de41106-c2e0-3a0d-ec74-77a595c60d70
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/control-cloud-apps-with-policies.md
 ---
 
-# Control cloud apps with policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Control cloud apps with policies - Microsoft Defender for Cloud Apps
 
 Policies allow you to define the way you want your users to behave in the cloud. They enable you to detect risky behavior, violations, or suspicious data points and activities in your cloud environment. If your organization requires automated response, you can integrate remediation workflows to achieve complete risk mitigation. There are multiple types of policies that correlate to the different types of information you want to gather about your cloud environment and the types of remediation actions you may want to take.
 
@@ -64,7 +55,7 @@ The following types of policies can be created:
 | ![Icon for the anomaly detection policy type in Defender for Cloud Apps.](media/anomaly-detection-policy.png) | Anomaly detection policy | Threat detection | Anomaly detection policies enable you to look for unusual activities on your cloud. Detection is based on the risk factors you set to alert you when something happens that is different from the baseline of your organization or from the user's regular activity. [Learn about anomaly detection policies](anomaly-detection-policy) |
 | ![Icon for the OAuth app policy type in Defender for Cloud Apps.](media/oauth-policy.png) | OAuth app policy | Threat detection | OAuth app policies enable you to investigate which permissions each OAuth app requested and automatically approve or revoke it. OAuth app policies are built-in policies that come with Defender for Cloud Apps and can't be created. [Learn about app permission policies](app-permission-policy) |
 | ![Icon for the malware detection policy type in Defender for Cloud Apps.](media/malware-detection-policy.png) | Malware detection policy | Threat detection | Malware detection policies enable you to identify malicious files in your cloud storage and automatically approve or revoke it. Malware detection policy is a built-in policy that comes with Defender for Cloud Apps and can't be created. [Learn about malware detection policies](anomaly-detection-policy#malware-detection) |
-| ![Icon for the file policy type in Defender for Cloud Apps.](media/file-policy.png) | File policy | Information protection | File policies enable you to scan your cloud apps for specified files or file types (shared, shared with external domains), data (proprietary information, personal data, credit card information, and other types of data) and apply governance actions to the files (governance actions are cloud-app specific). [Learn about data protection policies](data-protection-policies)**File policies retire on January 6, 2027.**[Migrate to Microsoft Purview DLP or auto-labeling policies](migrate-file-policies-to-purview). |
+| ![Icon for the file policy type in Defender for Cloud Apps.](media/file-policy.png) | File policy | Information protection | File policies enable you to scan your cloud apps for specified files or file types (shared, shared with external domains), data (proprietary information, personal data, credit card information, and other types of data) and apply governance actions to the files (governance actions are cloud-app specific). [Learn about data protection policies](data-protection-policies) Data Loss Prevention (DLP) file policies in Microsoft Defender for Cloud Apps are being retired:- SharePoint and OneDrive workloads: January 6, 2027.- Non-Microsoft workloads: April 30, 2027.To maintain file-based data protection, [Migrate file policies to Microsoft Purview](migrate-file-policies-to-purview). |
 | ![Icon for the access policy type in Defender for Cloud Apps.](media/proxy-policy.png) | Access policy | Conditional Access | Access policies provide you with real-time monitoring and control over user logins to your cloud apps. [Learn about access policies](access-policy-aad) |
 | ![Icon for the session policy type in Defender for Cloud Apps.](media/proxy-policy.png) | Session policy | Conditional Access | Session policies provide you with real-time monitoring and control over user activity in your cloud apps. [Learn about session policies](session-policy-aad) |
 | ![Icon for the cloud discovery policy type in Defender for Cloud Apps.](media/discovery-policy.png) | App discovery policy | Shadow IT | App discovery policies enable you to set alerts that notify you when new apps are detected within your organization. [Learn about cloud discovery policies](cloud-discovery-policies) |

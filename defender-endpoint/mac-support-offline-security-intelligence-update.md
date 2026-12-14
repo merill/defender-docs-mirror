@@ -1,50 +1,45 @@
 ---
-layout: Conceptual
 title: Configure offline security intelligence updates for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to set up offline security intelligence updates in Microsoft Defender for Endpoint on macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-support-offline-security-intelligence-update
-author: paulinbar
-ms.author: painbar
+platformId: 308ec2e0-03d5-2ec0-e230-7945576b96fa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to set up offline security intelligence updates in Microsoft Defender for Endpoint on macOS.
+ms.reviewer: sihamilt
 ms.service: defender-endpoint
 ms.subservice: macos
-ms.reviewer: sihamilt
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 0fa974b4-5b77-a9a9-1f82-0b4ac8c4e69d
 document_version_independent_id: 0fa974b4-5b77-a9a9-1f82-0b4ac8c4e69d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-support-offline-security-intelligence-update.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-support-offline-security-intelligence-update
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-support-offline-security-intelligence-update.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 308ec2e0-03d5-2ec0-e230-7945576b96fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-support-offline-security-intelligence-update.md
 ---
 
-# Configure offline security intelligence updates for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure offline security intelligence updates for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint
 
 ## Overview
 

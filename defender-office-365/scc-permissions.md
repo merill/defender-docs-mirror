@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about the roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/scc-permissions
-author: chrisda
-ms.author: chrisda
+platformId: 3ed78244-fd96-6ff7-c1a4-a6ba9ccf017b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
 ms.collection:
 - m365-security
 - tier1
 ms.localizationpriority: medium
-description: Admins can learn about the roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview.
 ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
 ms.service: defender-office-365
-ms.date: 2026-07-10T00:00:00.0000000Z
+ms.date: 2026-07-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: dbcc6d3d-676e-c501-2ea9-fedd214e8202
 document_version_independent_id: dbcc6d3d-676e-c501-2ea9-fedd214e8202
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/scc-permissions.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: scc-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/scc-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/439169bb-ca98-4939-bfdf-143f64c492d8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/eab1aabc-e18c-405b-ac29-e35eb0b15e3b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/27ece40b-27ae-490b-850a-e99fc3e2c052
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/574d2eb1-e22a-49c0-b4eb-64e86dbeee6b
-platformId: 3ed78244-fd96-6ff7-c1a4-a6ba9ccf017b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/scc-permissions.md
 ---
 
-# Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview - Microsoft Defender for Office 365 | Microsoft Learn
+# Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview - Microsoft Defender for Office 365
 
 Tip
 
@@ -107,6 +98,7 @@ To view the **Permissions** tab as described in this article, you need to be an 
 | **Content Explorer Content Viewer** | View the contents of files in content explorer, and the prompts and response in Data Security Posture Management for AI (classic) and the preview version of Data Security Posture Management. | Data Classification Content Viewer |
 | **Content Explorer List Viewer** | View all items in content explorer in list format only. | Data Classification List Viewer |
 | **Data Catalog Curators** | Perform create, read, modify, and delete actions on catalog data objects and establish relationships between objects. | Data Map Reader  Data Map Writer |
+| **Data Classification Contributors** | Role assigned by Purview to a Purview managed agent to carry out long-running Purview operations, such as to scan and classify content. | Data Classification Contributor |
 | **Data Estate Insights Admins** | Provides admin access to all insights reports across platforms and providers. | Data Map Reader  Insights Reader  Insights Writer |
 | **Data Estate Insights Readers** | Provides read-only access to all insights reports across platforms and providers. | Data Map Reader  Insights Reader |
 | **Data Governance** | Grants access to data governance roles within Microsoft Purview. | Data Governance Administrator |

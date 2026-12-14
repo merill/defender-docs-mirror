@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Troubleshoot issues and find answers on FAQs related to Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshooting and FAQ - Microsoft Defender for Endpoint on iOS
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ios-troubleshoot
-author: paulinbar
-ms.author: painbar
+platformId: 221eb2d9-e431-f4e8-657e-8694c2e74b47
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshooting and FAQ - Microsoft Defender for Endpoint on iOS
 ms.service: defender-endpoint
+ms.subservice: ios
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-ios
 ms.topic: faq
-ms.subservice: ios
-ms.date: 2025-01-22T00:00:00.0000000Z
+ms.date: 2025-01-22T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 09c174d7-daf1-01ec-d257-29bda223471d
 document_version_independent_id: 09c174d7-daf1-01ec-d257-29bda223471d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/ios-troubleshoot.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ios-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/ios-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 221eb2d9-e431-f4e8-657e-8694c2e74b47
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/ios-troubleshoot.md
 ---
 
-# Troubleshoot issues and find answers on FAQs related to Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot issues and find answers on FAQs related to Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint
 
 This article provides troubleshooting information to help you address issues that might arise with Microsoft Defender for Endpoint on iOS.
 

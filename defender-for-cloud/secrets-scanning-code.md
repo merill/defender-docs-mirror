@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Protect code repository secrets with Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to protect code repository secrets with Defender for Cloud's secret detections.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/secrets-scanning-code
+platformId: 44671075-f411-0fc7-dbd7-6dc0dea30922
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to protect code repository secrets with Defender for Cloud's secret detections.
 ms.topic: overview
-ms.date: 2024-11-04T00:00:00.0000000Z
+ms.date: 2024-11-04T00:00:00Z
 ms.custom: sfi-ropc-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1e4a773b-0a14-254a-9820-a76aeb8a087a
 document_version_independent_id: 6adf0984-cd46-fdb6-aac6-0cec0e99ef85
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/secrets-scanning-code.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/secrets-scanning-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/secrets-scanning-code.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-platformId: 44671075-f411-0fc7-dbd7-6dc0dea30922
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/secrets-scanning-code.md
 ---
 
-# Protect code repository secrets with Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Protect code repository secrets with Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 Defender for Cloud notifies organizations about exposed secrets in code repositories from GitHub and Azure DevOps. Secret detection helps you to quickly detect, prioritize, and remediate exposed secrets such as tokens, passwords, keys, or credentials stored in any file within the code repository.
 

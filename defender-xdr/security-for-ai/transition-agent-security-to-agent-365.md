@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Transition Microsoft Copilot Studio and Microsoft Foundry agent security capabilities to Microsoft Agent 365 - Microsoft Defender XDR | Microsoft Learn
+description: Learn what actions to take as AI agent security capabilities in Microsoft Defender for Cloud Apps and Microsoft Defender for Cloud transition to a Microsoft Agent 365 license on July 1, 2026.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/transition-agent-security-to-agent-365
-author: guywi-ms
-ms.author: guywild
+platformId: b751d333-6346-974b-9b43-18d63e43b625
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn what actions to take as AI agent security capabilities in Microsoft Defender for Cloud Apps and Microsoft Defender for Cloud transition to a Microsoft Agent 365 license on July 1, 2026.
 ms.reviewer: gayasalomon
 ms.service: microsoft-defender
-ms.date: 2026-06-02T00:00:00.0000000Z
+ms.date: 2026-06-02T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 06245857-3075-715d-8726-c0a2d783b4b9
 document_version_independent_id: 06245857-3075-715d-8726-c0a2d783b4b9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-for-ai/transition-agent-security-to-agent-365.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/transition-agent-security-to-agent-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-for-ai/transition-agent-security-to-agent-365.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: b751d333-6346-974b-9b43-18d63e43b625
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-for-ai/transition-agent-security-to-agent-365.md
 ---
 
-# Transition Microsoft Copilot Studio and Microsoft Foundry agent security capabilities to Microsoft Agent 365 - Microsoft Defender XDR | Microsoft Learn
+# Transition Microsoft Copilot Studio and Microsoft Foundry agent security capabilities to Microsoft Agent 365 - Microsoft Defender XDR
 
 Effective July 1, 2026, AI agent security capabilities for Microsoft Copilot Studio and Microsoft Foundry agents require a Microsoft Agent 365 license. These capabilities are no longer covered by existing Defender for Cloud Apps or Defender for Cloud licenses. Tenants without an Agent 365-eligible license lose access to these capabilities on July 1, 2026.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Configure GCP plans - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to configure Microsoft Defender for Cloud plans for your Google Cloud Platform (GCP) projects.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-google-plans
+platformId: bdf61915-4e3c-1c82-213c-685f590428ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to configure Microsoft Defender for Cloud plans for your Google Cloud Platform (GCP) projects.
 ms.topic: install-set-up-deploy
-ms.date: 2026-01-14T00:00:00.0000000Z
+ms.date: 2026-01-14T00:00:00Z
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: c20c52ac-3c4f-2c79-7d6f-c934713f8775
 document_version_independent_id: 147a63b1-4c59-8e00-6f8b-fe3bbfed1c0d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/configure-google-plans.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/configure-google-plans
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/configure-google-plans.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: bdf61915-4e3c-1c82-213c-685f590428ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/configure-google-plans.md
 ---
 
-# Configure GCP plans - Microsoft Defender for Cloud | Microsoft Learn
+# Configure GCP plans - Microsoft Defender for Cloud
 
 When you onboard your Google Cloud Platform (GCP) projects to Microsoft Defender for Cloud, select the plans to enable for your projects. Each plan provides different security features and capabilities. By default, all plans are **On**, but turn off unnecessary plans.
 

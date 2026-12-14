@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Overview of partner integration - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about The different partners that integrate with Defender for Cloud to enhance your security posture and protect your Azure resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/partner-integrations
+platformId: 083107e7-9dfe-acb4-4cf9-0921baef261c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about The different partners that integrate with Defender for Cloud to enhance your security posture and protect your Azure resources.
 ms.topic: concept-article
-ms.date: 2025-12-01T00:00:00.0000000Z
+ms.date: 2025-12-01T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5d397f3d-e3a7-9efc-c2cb-2641f2f62e58
 document_version_independent_id: d819d1dd-594c-61e7-039c-16223079b8b1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/partner-integrations.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/partner-integrations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/partner-integrations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 083107e7-9dfe-acb4-4cf9-0921baef261c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/partner-integrations.md
 ---
 
-# Overview of partner integration - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of partner integration - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud is a Cloud Native Application Protection Platform (CNAPP) designed to safeguard cloud resources from threats, vulnerabilities, and misconfigurations. Recognizing that many customers employ multiple security solutions, Defender for Cloud offers the capability to both gather insights from and share insights with partner solutions. By integrating Defender for Cloud with their existing security tools, customers can significantly enhance their overall security posture and better protect their resources from potential threats.
 

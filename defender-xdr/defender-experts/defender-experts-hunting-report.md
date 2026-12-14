@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Understand the Defender Experts Hunting report in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: The Defender Experts Hunting service publishes reports to help you understand all the threats the hunting service surfaced in your environment
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-report
-author: poliveria
-ms.author: pauloliveria
+platformId: 52c450d2-c6d0-3b0c-09bb-04325aaeed8b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: The Defender Experts Hunting service publishes reports to help you understand all the threats the hunting service surfaced in your environment
+ms.reviewer: ''
 ms.service: defender-experts-for-hunting
 ms.localizationpriority: medium
 ms.custom:
@@ -21,30 +23,23 @@ ms.collection:
 - tier1
 - essentials-manage
 ms.topic: concept-article
-ms.date: 2026-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-16T00:00:00Z
 document_id: b9303f0d-69c2-d74b-72cd-1af215effbee
 document_version_independent_id: b9303f0d-69c2-d74b-72cd-1af215effbee
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-hunting-report.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-hunting-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-hunting-report.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 52c450d2-c6d0-3b0c-09bb-04325aaeed8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-hunting-report.md
 ---
 
-# Understand the Defender Experts Hunting report in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Understand the Defender Experts Hunting report in Microsoft Defender - Microsoft Defender XDR
 
 **Applies to:**
 

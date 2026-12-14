@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Review Workload Protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Review workload protection in the Workload protections dashboard in Microsoft Defender for Cloud to detect threats and protect your resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/workload-protections-dashboard
+platformId: 519983ea-d0c8-45d9-1e0e-9696692d28aa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Review workload protection in the Workload protections dashboard in Microsoft Defender for Cloud to detect threats and protect your resources.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 11d4d765-67e5-5973-bd60-8e792bac4805
 document_version_independent_id: 299dd79f-8c38-a8bd-fff5-9615a43b82bf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/workload-protections-dashboard.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/workload-protections-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/workload-protections-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 519983ea-d0c8-45d9-1e0e-9696692d28aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/workload-protections-dashboard.md
 ---
 
-# Review Workload Protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Review Workload Protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud helps you detect threats and protect your resources. Use the **Workload protections** dashboard to review this information.
 

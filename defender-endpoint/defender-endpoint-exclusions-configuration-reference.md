@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Exclusions reference for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Compare how to configure Microsoft Defender for Endpoint and Microsoft Defender Antivirus exclusions with each management tool, from Intune to PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-exclusions-configuration-reference
-author: paulinbar
-ms.author: painbar
+platformId: bc98175a-a663-82c5-ea44-18eb3835cc6c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Compare how to configure Microsoft Defender for Endpoint and Microsoft Defender Antivirus exclusions with each management tool, from Intune to PowerShell.
 ms.reviewer: joshbregman
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.topic: how-to
 ms.localizationpriority: medium
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.custom:
 - msecd-doc-authoring-1015
 - partner-contribution
@@ -23,33 +25,22 @@ ms.collection:
 - m365-security
 - tier2
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2e6d445d-1516-9b3c-35f0-e807677dc618
 document_version_independent_id: 2e6d445d-1516-9b3c-35f0-e807677dc618
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-exclusions-configuration-reference.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-exclusions-configuration-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-exclusions-configuration-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: bc98175a-a663-82c5-ea44-18eb3835cc6c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-exclusions-configuration-reference.md
 ---
 
-# Exclusions reference for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Exclusions reference for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint and Microsoft Defender Antivirus support several types of exclusions, and the tool you use to configure them depends on your environment. This reference maps each exclusion type to the management tools that support it, and points to step-by-step instructions for each combination.
 

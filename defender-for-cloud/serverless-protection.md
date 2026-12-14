@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: What is Serverless protection? - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Serverless protection in Microsoft Defender for Cloud helps secure serverless resources across Azure and AWS.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/serverless-protection
+platformId: bf5ea159-8f77-b8e9-b953-5849a763f486
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how Serverless protection in Microsoft Defender for Cloud helps secure serverless resources across Azure and AWS.
 ms.topic: overview
-ms.date: 2026-08-19T00:00:00.0000000Z
+ms.date: 2026-08-19T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e0526dd2-13d8-6c15-fc5a-4c3bcd41e22e
 document_version_independent_id: 36ce191e-61b5-488e-baa0-06991d8ee0d3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/serverless-protection.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/serverless-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/serverless-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: bf5ea159-8f77-b8e9-b953-5849a763f486
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/serverless-protection.md
 ---
 
-# What is Serverless protection? - Microsoft Defender for Cloud | Microsoft Learn
+# What is Serverless protection? - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud, as a cloud-native application protection platform (CNAPP), delivers visibility, security, and posture management for serverless workloads across multicloud environments. It extends coverage to Azure Web Apps, Azure Functions, and Amazon Web Services (AWS) Lambda.
 

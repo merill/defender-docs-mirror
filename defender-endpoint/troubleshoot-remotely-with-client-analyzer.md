@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Run remote MDE Client Analyzer traces via live response - Microsoft Defender for Endpoint | Microsoft Learn
+description: Step-by-step guidelines to start and stop MDE Client Analyzer tracing on Windows devices via live response.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-remotely-with-client-analyzer
-author: chrisda
-ms.author: chrisda
+platformId: 79de6589-044e-2934-63ab-69c0b324cab0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Step-by-step guidelines to start and stop MDE Client Analyzer tracing on Windows devices via live response.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - mde-edr
 ms.topic: troubleshooting
-ms.subservice: edr
-ms.date: 2026-01-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-13T00:00:00Z
 document_id: 08d6ac17-e44a-d319-1d08-5ae1409c4822
 document_version_independent_id: 08d6ac17-e44a-d319-1d08-5ae1409c4822
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-remotely-with-client-analyzer.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-remotely-with-client-analyzer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-remotely-with-client-analyzer.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 79de6589-044e-2934-63ab-69c0b324cab0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-remotely-with-client-analyzer.md
 ---
 
-# Run remote MDE Client Analyzer traces via live response - Microsoft Defender for Endpoint | Microsoft Learn
+# Run remote MDE Client Analyzer traces via live response - Microsoft Defender for Endpoint
 
 On [Windows devices that support live response](live-response#supported-operating-systems), you can start and stop remote trace collection without signing in to the device. You can use this capability in the following scenarios:
 

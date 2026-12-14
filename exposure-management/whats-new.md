@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: This page is updated frequently with the latest updates in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/whats-new
+platformId: d94ea0f3-e909-d861-920c-d8f484d56861
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,39 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: This page is updated frequently with the latest updates in Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: aed2aa1e-1cb3-37e5-da44-4b86bddfddf7
 document_version_independent_id: aed2aa1e-1cb3-37e5-da44-4b86bddfddf7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/whats-new.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d94ea0f3-e909-d861-920c-d8f484d56861
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/whats-new.md
 ---
 
-# What's new in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# What's new in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Microsoft Security Exposure Management (MSEM) is in active development and receives ongoing improvements. To stay up to date with the latest developments, this page provides information about new features, bug fixes, and deprecated functionality.
 

@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Case management in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how case management in the Microsoft Defender portal helps security operations teams manage incident cases and generic cases with tasks, evidence, activity history, and workflow tracking.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/siem-defender-case-management
-author: mberdugo
-ms.author: monaberdugo
+platformId: bfa3327f-94f2-7d1c-a84e-0f15cdb0dc91
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yabershitz
+ms.author: yabershitz
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how case management in the Microsoft Defender portal helps security operations teams manage incident cases and generic cases with tasks, evidence, activity history, and workflow tracking.
 ms.service: microsoft-defender
-ms.date: 2026-08-19T00:00:00.0000000Z
+ms.date: 2026-08-19T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -19,33 +21,22 @@ ms.collection:
 ms.topic: concept-article
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0261d659-21f7-231b-01e7-5d3b840a0f76
 document_version_independent_id: 0261d659-21f7-231b-01e7-5d3b840a0f76
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/siem-defender-case-management.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: siem-defender-case-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/siem-defender-case-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bfa3327f-94f2-7d1c-a84e-0f15cdb0dc91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/siem-defender-case-management.md
 ---
 
-# Case management in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Case management in the Microsoft Defender portal - Microsoft Defender XDR
 
 Microsoft Defender case management helps security operations teams manage SecOps work natively in the Microsoft Defender portal. A case is a security operations work item that brings together investigation context, collaboration, tasks, evidence, activity history, and workflow tracking so teams can manage work without leaving the Defender portal.
 

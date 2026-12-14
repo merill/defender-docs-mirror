@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
 title: Manage incidents and alerts from Defender for Office 365 in Microsoft Defender XDR - Microsoft Defender for Office 365 | Microsoft Learn
+description: SecOps personnel can learn how to use the Incidents queue in Microsoft Defender XDR to manage incidents in Microsoft Defender for Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-sec-ops-manage-incidents-and-alerts
-author: chrisda
-ms.author: chrisda
+platformId: 0b25b936-876e-276a-8d25-ab355e1a985d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-ms.custom:
-- sfi-image-nochange
-description: SecOps personnel can learn how to use the Incidents queue in Microsoft Defender XDR to manage incidents in Microsoft Defender for Office 365.
+ms.custom: sfi-image-nochange
 ms.service: defender-office-365
-ms.date: 2025-12-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-23T00:00:00Z
 document_id: 0fb0cf7d-c6d5-65d8-eef4-fea8d8fc3480
 document_version_independent_id: 0fb0cf7d-c6d5-65d8-eef4-fea8d8fc3480
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-sec-ops-manage-incidents-and-alerts.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-sec-ops-manage-incidents-and-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-sec-ops-manage-incidents-and-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0b25b936-876e-276a-8d25-ab355e1a985d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-sec-ops-manage-incidents-and-alerts.md
 ---
 
-# Manage incidents and alerts from Defender for Office 365 in Microsoft Defender XDR - Microsoft Defender for Office 365 | Microsoft Learn
+# Manage incidents and alerts from Defender for Office 365 in Microsoft Defender XDR - Microsoft Defender for Office 365
 
 Tip
 

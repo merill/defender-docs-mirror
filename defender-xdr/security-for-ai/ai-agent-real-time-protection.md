@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Protect AI agents in real time using Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to block unsafe AI agent actions in real time and configure real-time protection rules in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection
+platformId: 73fadc8f-aa21-1c5c-2ed6-d59cde94cfa5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: j0shbregman
 ms.author: joshbregman
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to block unsafe AI agent actions in real time and configure real-time protection rules in Microsoft Defender.
 ms.reviewer: itaicohen
 ms.service: microsoft-defender
 ms.update-cycle: 180-days
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0153dfe6-e4fc-b51c-6bfe-cceb57a8af13
 document_version_independent_id: 0153dfe6-e4fc-b51c-6bfe-cceb57a8af13
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-for-ai/ai-agent-real-time-protection.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/ai-agent-real-time-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-for-ai/ai-agent-real-time-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c389ea6b-b6a0-46df-93a1-1e21f25e19e7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ada1b6-705b-4ed7-aad0-bffd1bd03dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-platformId: 73fadc8f-aa21-1c5c-2ed6-d59cde94cfa5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-for-ai/ai-agent-real-time-protection.md
 ---
 
-# Protect AI agents in real time using Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Protect AI agents in real time using Microsoft Defender - Microsoft Defender XDR
 
 Deployed AI agents operate autonomously, invoking tools, accessing data, and taking actions in response to natural‑language input. Microsoft Defender provides real-time protection to prevent AI agents from performing unsafe actions during runtime, and lets you control that protection using policies and rules.
 

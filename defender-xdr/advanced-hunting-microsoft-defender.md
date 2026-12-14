@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Advanced hunting with Microsoft Sentinel data in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use advanced hunting in the portal unifying Defender XDR and Sentinel data
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-microsoft-defender
-author: poliveria
+platformId: b7cd008b-8c9f-ae32-38b8-d6ce55fb23f1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Karinschwabacher13
 ms.author: kschwabacher
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use advanced hunting in the portal unifying Defender XDR and Sentinel data
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -23,35 +25,24 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1030
 ms.topic: concept-article
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-10-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 485b66a5-0967-f695-8102-d7278977a3af
 document_version_independent_id: 485b66a5-0967-f695-8102-d7278977a3af
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-microsoft-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-microsoft-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-microsoft-defender.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: b7cd008b-8c9f-ae32-38b8-d6ce55fb23f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-microsoft-defender.md
 ---
 
-# Advanced hunting with Microsoft Sentinel data in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Advanced hunting with Microsoft Sentinel data in Microsoft Defender - Microsoft Defender XDR
 
 Advanced hunting enables you to view and query all the data sources available within the [unified Microsoft Defender portal](/en-us/defender-xdr/microsoft-365-defender-portal). These data sources include Microsoft Defender XDR and various Microsoft security services. If you onboard Microsoft Sentinel to the Defender portal, you can also access and use all your existing Microsoft Sentinel workspace content, including queries and functions.
 

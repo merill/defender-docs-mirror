@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Fetch Microsoft Defender alerts from an MSSP customer tenant - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how an MSSP retrieves Microsoft Defender alerts from a customer tenant by using a supported SIEM integration or Microsoft Graph security API.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/fetch-alerts-mssp
-author: chrisda
-ms.author: chrisda
+platformId: 3538590e-63a0-209d-2483-0fcdec41ab2a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how an MSSP retrieves Microsoft Defender alerts from a customer tenant by using a supported SIEM integration or Microsoft Graph security API.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,35 +21,24 @@ ms.collection:
 ms.topic: how-to
 ms.subservice: reference
 ms.custom: api, msecd-doc-authoring-1015
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f449e1eb-d45a-57ec-6816-1ee322c349fd
 document_version_independent_id: f449e1eb-d45a-57ec-6816-1ee322c349fd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/fetch-alerts-mssp.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/fetch-alerts-mssp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/fetch-alerts-mssp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 3538590e-63a0-209d-2483-0fcdec41ab2a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/fetch-alerts-mssp.md
 ---
 
-# Fetch Microsoft Defender alerts from an MSSP customer tenant - Microsoft Defender for Endpoint | Microsoft Learn
+# Fetch Microsoft Defender alerts from an MSSP customer tenant - Microsoft Defender for Endpoint
 
 Note
 

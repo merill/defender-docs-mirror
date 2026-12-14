@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Integrate the Armis OT data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to set up the Armis OT data connector in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/armis-data-connector
+platformId: 3e2df2d2-2228-0925-d789-d13b2eff142e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to set up the Armis OT data connector in Microsoft Security Exposure Management.
 ms.topic: how-to
-ms.date: 2026-07-07T00:00:00.0000000Z
+ms.date: 2026-07-07T00:00:00Z
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 668cfe1b-4027-35f7-9ac0-ed24a1f9a003
 document_version_independent_id: 668cfe1b-4027-35f7-9ac0-ed24a1f9a003
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/armis-data-connector.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: armis-data-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/armis-data-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 3e2df2d2-2228-0925-d789-d13b2eff142e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/armis-data-connector.md
 ---
 
-# Integrate the Armis OT data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Integrate the Armis OT data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 The Armis OT data connector lets you bring OT data from Armis into Microsoft Security Exposure Management.
 

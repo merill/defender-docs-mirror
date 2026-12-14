@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Stream Microsoft Defender for Endpoint events to your Storage account - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure Microsoft Defender for Endpoint to stream Advanced Hunting events to your Storage account.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/raw-data-export-storage
-author: paulinbar
-ms.author: painbar
+platformId: 98a651a0-f657-dd57-1434-e1f384c64252
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure Microsoft Defender for Endpoint to stream Advanced Hunting events to your Storage account.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -22,34 +24,23 @@ ms.custom:
 - api
 - sfi-ga-nochange
 - sfi-image-nochange
-ms.date: 2024-06-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-06-28T00:00:00Z
 document_id: d3857c42-0179-ea34-6f64-fb39d02beea3
 document_version_independent_id: d3857c42-0179-ea34-6f64-fb39d02beea3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/raw-data-export-storage.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/raw-data-export-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/raw-data-export-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 98a651a0-f657-dd57-1434-e1f384c64252
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/raw-data-export-storage.md
 ---
 
-# Stream Microsoft Defender for Endpoint events to your Storage account - Microsoft Defender for Endpoint | Microsoft Learn
+# Stream Microsoft Defender for Endpoint events to your Storage account - Microsoft Defender for Endpoint
 
 Note
 

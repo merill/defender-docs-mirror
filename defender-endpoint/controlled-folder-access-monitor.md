@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Monitor controlled folder access activity - Microsoft Defender for Endpoint | Microsoft Learn
+description: Monitor controlled folder access events with audit mode, advanced hunting, the device timeline, and Windows Event Viewer in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-monitor
-author: chrisda
-ms.author: chrisda
+platformId: 5c9089ea-b742-332c-4316-64cec805b170
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Monitor controlled folder access events with audit mode, advanced hunting, the device timeline, and Windows Event Viewer in Microsoft Defender for Endpoint.
+ms.reviewer: sugamar, moeghasemi
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
-ms.reviewer: sugamar, moeghasemi
-ms.custom:
-- asr
+ms.custom: asr
 ms.topic: how-to
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
-ms.date: 2026-06-10T00:00:00.0000000Z
+ms.date: 2026-06-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 28539121-1616-1e14-bc73-bd9d49d11839
 document_version_independent_id: 28539121-1616-1e14-bc73-bd9d49d11839
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/controlled-folder-access-monitor.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: controlled-folder-access-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/controlled-folder-access-monitor.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5c9089ea-b742-332c-4316-64cec805b170
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/controlled-folder-access-monitor.md
 ---
 
-# Monitor controlled folder access activity - Microsoft Defender for Endpoint | Microsoft Learn
+# Monitor controlled folder access activity - Microsoft Defender for Endpoint
 
 A critical part of any deployment of [controlled folder access](controlled-folder-access-overview) (CFA) is monitoring the effect on devices. Monitoring helps you identify apps that CFA blocks, find false positives, and protect important folders from ransomware without affecting productivity. Use the methods in this article to view CFA events in your Microsoft Defender for Endpoint organization.
 

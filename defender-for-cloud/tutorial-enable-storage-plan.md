@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender for Storage - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to enable Microsoft Defender for Storage on your Azure subscription for Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-storage-plan
+platformId: f0e35c1b-13c3-5039-08c2-ba3659744335
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Learn how to enable Microsoft Defender for Storage on your Azure subscription for Microsoft Defender for Cloud.
 ms.topic: install-set-up-deploy
-ms.date: 2025-05-13T00:00:00.0000000Z
+ms.date: 2025-05-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 04e30b72-8912-e63e-2c86-33ec209f2eac
 document_version_independent_id: 6c904b0a-1653-d769-7c4f-67ac7ce27965
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/tutorial-enable-storage-plan.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/tutorial-enable-storage-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/tutorial-enable-storage-plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: f0e35c1b-13c3-5039-08c2-ba3659744335
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/tutorial-enable-storage-plan.md
 ---
 
-# Deploy Microsoft Defender for Storage - Microsoft Defender for Cloud | Microsoft Learn
+# Deploy Microsoft Defender for Storage - Microsoft Defender for Cloud
 
 Microsoft Defender for Storage is an Azure-native solution. It offers an advanced layer of intelligence for detecting and mitigating threats in storage accounts. It uses [Microsoft Defender Threat Intelligence](https://www.microsoft.com/security/business/siem-and-xdr/microsoft-defender-threat-intelligence/), Microsoft Defender Antivirus technologies, and sensitive data discovery. It helps protect the Azure Blob Storage, Azure Files, and Azure Data Lake Storage services.
 

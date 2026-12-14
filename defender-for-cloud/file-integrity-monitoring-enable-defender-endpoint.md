@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable File Integrity Monitoring - Microsoft Defender for Cloud | Microsoft Learn
+description: Configure File Integrity Monitoring in Microsoft Defender for Cloud. Use the Defender for Endpoint scanning to collect monitoring data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/file-integrity-monitoring-enable-defender-endpoint
+platformId: f28dd0a5-001f-794c-3876-c565c5a78058
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: RoySingero
+ms.author: t-roysinger
 ms.service: defender-for-cloud
-description: Configure File Integrity Monitoring in Microsoft Defender for Cloud. Use the Defender for Endpoint scanning to collect monitoring data.
 ms.topic: how-to
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 435e1a40-0037-f9fa-2c63-24b0e267705b
 document_version_independent_id: 10426ecb-0886-4281-3828-8baa3cca8d2a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/file-integrity-monitoring-enable-defender-endpoint.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/file-integrity-monitoring-enable-defender-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/file-integrity-monitoring-enable-defender-endpoint.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: f28dd0a5-001f-794c-3876-c565c5a78058
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/file-integrity-monitoring-enable-defender-endpoint.md
 ---
 
-# Enable File Integrity Monitoring - Microsoft Defender for Cloud | Microsoft Learn
+# Enable File Integrity Monitoring - Microsoft Defender for Cloud
 
 In Defender for Servers Plan 2 in Microsoft Defender for Cloud, the [File Integrity Monitoring](file-integrity-monitoring-overview) feature helps to keep enterprise assets and resources secure. It scans and analyzes operating system files, Windows registries, application software, and Linux system files for changes that might indicate an attack.
 
@@ -148,3 +139,5 @@ To disable File Integrity Monitoring, follow these steps:
 ## Considerations and limitations
 
 The current Linux sensor doesn't distinguish between *Create* and *Modify* actions. It identifies both as *Modify* actions. As a result, when a new file is created, the event is logged as a *Modify* event rather than a Create event.
+
+File Integrity Monitoring (FIM) over agentless for custom paths is not supported for Azure Arc-onboarded machines.

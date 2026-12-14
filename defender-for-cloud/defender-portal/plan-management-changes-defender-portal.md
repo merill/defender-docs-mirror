@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: What changes when managing cloud security plans in the Defender portal - Microsoft Defender for Cloud | Microsoft Learn
+description: Understand how billing, configuration scope, and cloud security plans change when you manage plans in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/plan-management-changes-defender-portal
+platformId: 987fefc1-754a-3e91-4dfc-bec0a0e69be9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: kerencarmeli80
+ms.author: kerencarmeli
 ms.service: defender-for-cloud
-description: Understand how billing, configuration scope, and cloud security plans change when you manage plans in the Microsoft Defender portal.
 ms.topic: concept-article
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6bbdef1a-16bd-baa5-124e-d3d4dd3a658e
 document_version_independent_id: 231176ed-e608-c735-011a-63279dd26ad8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-portal/plan-management-changes-defender-portal.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-portal/plan-management-changes-defender-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-portal/plan-management-changes-defender-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 987fefc1-754a-3e91-4dfc-bec0a0e69be9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-portal/plan-management-changes-defender-portal.md
 ---
 
-# What changes when managing cloud security plans in the Defender portal - Microsoft Defender for Cloud | Microsoft Learn
+# What changes when managing cloud security plans in the Defender portal - Microsoft Defender for Cloud
 
 Important
 

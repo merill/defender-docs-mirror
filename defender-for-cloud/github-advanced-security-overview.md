@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: GitHub Advanced Security Integration with Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how GitHub Advanced Security integrates with Microsoft Defender for Cloud to provide unified code-to-runtime security from development to production.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/github-advanced-security-overview
+platformId: 3cb3ddb7-4112-6344-baa2-05b192441c7f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how GitHub Advanced Security integrates with Microsoft Defender for Cloud to provide unified code-to-runtime security from development to production.
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: ea99f91a-5e66-3468-9e19-e1a8164461a1
 document_version_independent_id: 01e551ae-81df-6c55-6a33-aab9f9a70c4d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/github-advanced-security-overview.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/github-advanced-security-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/github-advanced-security-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 3cb3ddb7-4112-6344-baa2-05b192441c7f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/github-advanced-security-overview.md
 ---
 
-# GitHub Advanced Security Integration with Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# GitHub Advanced Security Integration with Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 GitHub Advanced Security (GHAS) integration with Microsoft Defender for Cloud links your source code to your running cloud workloads and vice versa —so security teams can prioritize the vulnerabilities that actually reach production, and engineering teams can fix them without leaving GitHub.
 

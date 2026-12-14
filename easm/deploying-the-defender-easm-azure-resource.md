@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Create a Defender EASM Azure Resource | Microsoft Learn
+description: This article explains how to create a Microsoft Defender External Attack Surface Management (Defender EASM) Azure resource by using the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/deploying-the-defender-easm-azure-resource
+platformId: e6a39723-931f-180e-fdf5-069d0ef5a673
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,44 +13,32 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: This article explains how to create a Microsoft Defender External Attack Surface Management (Defender EASM) Azure resource by using the Azure portal.
-ms.date: 2022-07-14T00:00:00.0000000Z
+ms.date: 2022-07-14T00:00:00Z
 ms.topic: quickstart
 ms.custom: references_regions
-locale: en-us
 document_id: 2cd27500-4271-db61-48ec-c180d1f19c7f
 document_version_independent_id: 0f5b14ae-fc60-3c26-56c4-241416dd9f62
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/deploying-the-defender-easm-azure-resource.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/deploying-the-defender-easm-azure-resource
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/deploying-the-defender-easm-azure-resource.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: e6a39723-931f-180e-fdf5-069d0ef5a673
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/deploying-the-defender-easm-azure-resource.md
 ---
 
-# Create a Defender EASM Azure Resource | Microsoft Learn
+# Create a Defender EASM Azure Resource
 
 This article explains how to create a Microsoft Defender External Attack Surface Management (Defender EASM) Azure resource by using the Azure portal. Users can begin their usage of Defender EASM with a 30-day free trial. Once the trial is nearing expiration, you will be notified via banners and push notifications.
 

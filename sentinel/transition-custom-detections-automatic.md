@@ -1,28 +1,29 @@
 ---
-layout: Conceptual
 title: Automatically migrate Microsoft Sentinel analytics rules to custom detections | Microsoft Learn
+description: Learn how to use the migration tool in SOC optimization recommendations to migrate Microsoft Sentinel analytics rules to custom detections in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-automatic
-author: mberdugo
-ms.author: monaberdugo
+platformId: c7a0632c-0222-8205-7dcb-bb197eafef14
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to use the migration tool in SOC optimization recommendations to migrate Microsoft Sentinel analytics rules to custom detections in Microsoft Defender.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -34,32 +35,21 @@ ms.collection:
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-ms.date: 2026-11-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-22T00:00:00Z
 document_id: ad771d6b-bf51-50fb-24e1-7ba2a7dcb78c
 document_version_independent_id: fd18f79f-e4e6-0b15-fb46-1a302d99ae12
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-custom-detections-automatic.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/transition-custom-detections-automatic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/transition-custom-detections-automatic.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c7a0632c-0222-8205-7dcb-bb197eafef14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/transition-custom-detections-automatic.md
 ---
 
-# Automatically migrate Microsoft Sentinel analytics rules to custom detections | Microsoft Learn
+# Automatically migrate Microsoft Sentinel analytics rules to custom detections
 
 Use the migration tool in Microsoft Defender SOC optimization to convert eligible Microsoft Sentinel analytics rules to custom detections. Migrate one rule, selected rules, or all eligible rules in a recommendation, then compare the results before completing migration.
 

@@ -1,53 +1,45 @@
 ---
-layout: Conceptual
 title: Connect Microsoft Defender for IoT with Microsoft Sentinel - Microsoft Defender for IoT | Microsoft Learn
+description: This tutorial describes how to integrate Microsoft Sentinel and Microsoft Defender for IoT with the Microsoft Sentinel data connector to secure your entire environment. Detect and respond to threats, including multistage attacks that may cross IT and OT boundaries.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/iot-solution
-author: limwainstein
-ms.author: lwainstein
+platformId: ce1a83b1-6625-f2f4-a886-42bbad34fd75
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: This tutorial describes how to integrate Microsoft Sentinel and Microsoft Defender for IoT with the Microsoft Sentinel data connector to secure your entire environment. Detect and respond to threats, including multistage attacks that may cross IT and OT boundaries.
 ms.topic: tutorial
-ms.date: 2022-06-20T00:00:00.0000000Z
+ms.date: 2022-06-20T00:00:00Z
 ms.custom: enterprise-iot
 ms.subservice: sentinel-integration
-locale: en-us
 document_id: 9dc1b8ae-4872-e043-217e-f9b18d3012f2
 document_version_independent_id: 20daebdd-e1fa-e0a1-e98c-b196cf94f9b5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/iot-solution.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/iot-solution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/iot-solution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ce1a83b1-6625-f2f4-a886-42bbad34fd75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/iot-solution.md
 ---
 
-# Connect Microsoft Defender for IoT with Microsoft Sentinel - Microsoft Defender for IoT | Microsoft Learn
+# Connect Microsoft Defender for IoT with Microsoft Sentinel - Microsoft Defender for IoT
 
 ​Microsoft Defender for IoT enables you to secure your entire OT and Enterprise IoT environment, whether you need to protect existing devices or build security into new innovations.
 

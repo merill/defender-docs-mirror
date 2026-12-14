@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint Cloud-delivered protection demonstration - Microsoft Defender for Endpoint | Microsoft Learn
+description: See how Cloud-delivered protection can automatically detect and delete malicious files.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-cloud-delivered-protection
-author: limwainstein
-ms.author: lwainstein
+platformId: 4d4fac6c-483e-0c3e-c08c-c49d7757afff
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: See how Cloud-delivered protection can automatically detect and delete malicious files.
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
@@ -19,32 +21,23 @@ ms.collection:
 - demo
 ms.topic: article
 ms.subservice: ngp
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-20T00:00:00Z
 document_id: bd69c535-62c4-403a-e3b2-4f585e0002cf
 document_version_independent_id: bd69c535-62c4-403a-e3b2-4f585e0002cf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-demonstration-cloud-delivered-protection.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-demonstration-cloud-delivered-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-demonstration-cloud-delivered-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4d4fac6c-483e-0c3e-c08c-c49d7757afff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-demonstration-cloud-delivered-protection.md
 ---
 
-# Microsoft Defender for Endpoint Cloud-delivered protection demonstration - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint Cloud-delivered protection demonstration - Microsoft Defender for Endpoint
 
 Cloud-delivered protection for Microsoft Defender Antivirus, also referred to as Microsoft Advanced Protection Service (MAPS), provides you with strong, fast protection in addition to our standard real-time protection.
 

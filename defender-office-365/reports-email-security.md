@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: View email security reports - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can find and use email security reports available in the Microsoft Defender portal, including the Threat protection status report.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/reports-email-security
-author: chrisda
-ms.author: chrisda
+platformId: f012a7d7-64f1-f899-50fb-9b0d67ae69af
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 3a137e28-1174-42d5-99af-f18868b43e86
 ms.collection:
 - m365-security
 - tier2
-description: Admins can find and use email security reports available in the Microsoft Defender portal, including the Threat protection status report.
 ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
 - sfi-image-nochange
 - msecd-doc-authoring-1016
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0f73004c-e3ca-6461-0085-9ff3b88119f6
 document_version_independent_id: 0f73004c-e3ca-6461-0085-9ff3b88119f6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/reports-email-security.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reports-email-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/reports-email-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: f012a7d7-64f1-f899-50fb-9b0d67ae69af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/reports-email-security.md
 ---
 
-# View email security reports - Microsoft Defender for Office 365 | Microsoft Learn
+# View email security reports - Microsoft Defender for Office 365
 
 Tip
 

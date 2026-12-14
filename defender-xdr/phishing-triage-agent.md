@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot Phishing Triage Agent in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how the Security Copilot Phishing Triage Agent in Microsoft Defender uses AI to triage and classify user-reported phishing emails, set up the agent, provide feedback, and monitor its performance.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/phishing-triage-agent
-author: guywi-ms
-ms.author: guywild
+platformId: 816d27f7-f13f-1a2c-20b1-5b1de9a1af1b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how the Security Copilot Phishing Triage Agent in Microsoft Defender uses AI to triage and classify user-reported phishing emails, set up the agent, provide feedback, and monitor its performance.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,37 +20,26 @@ ms.collection:
 - security-copilot
 - magic-ai-copilot
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.update-cycle: 180-days
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 8528362c-f271-05b9-f99c-83f19ffa69e9
 document_version_independent_id: 8528362c-f271-05b9-f99c-83f19ffa69e9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/phishing-triage-agent.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phishing-triage-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/phishing-triage-agent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 816d27f7-f13f-1a2c-20b1-5b1de9a1af1b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/phishing-triage-agent.md
 ---
 
-# Microsoft Security Copilot Phishing Triage Agent in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Security Copilot Phishing Triage Agent in Microsoft Defender - Microsoft Defender XDR
 
 Note
 
@@ -89,7 +80,7 @@ To run the Phishing Triage Agent in your environment, you need:
 | Products | - Security Copilot and provisioned capacity in Security Compute Units (SCU). See [Get started with Security Copilot](/en-us/copilot/security/get-started-security-copilot) or check whether you're entitled to SCUs as part of the [Microsoft Security Copilot inclusion model](/en-us/copilot/security/security-copilot-inclusion) - Microsoft Defender for Office 365 Plan 2 deployed |
 | Microsoft Defender required features | - Unified role-based access control (URBAC) enabled for Defender for Office 365. See Activate URBAC settings for more information.  - Enable **Monitor reported messages in Outlook** in **User reported settings**. See User reported settings for more information  - The alert policy **Email reported by user as malware or phish** must be turned on. See [Alert policies in the Microsoft Defender portal](alert-policies) for more information |
 | Plugins | The Phishing Triage Agent automatically activates these Security Copilot plugins: - Microsoft Defender XDR- Microsoft Threat Intelligence- Phishing Triage Agent |
-| Alert-tuning rules | The Phishing Triage Agent doesn't triage alerts that are resolved by [alert tuning](investigate-alerts#tune-an-alert). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert. |
+| Alert-tuning rules | The Phishing Triage Agent doesn't triage alerts that are resolved by [alert tuning](alert-tuning). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert. |
 
 ### Activate URBAC settings
 
@@ -115,7 +106,7 @@ The Phishing Triage Agent addresses phishing incidents that include alerts with 
 
 Important
 
-The Phishing Triage Agent doesn't triage alerts resolved by [alert tuning](investigate-alerts#tune-an-alert). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
+The Phishing Triage Agent doesn't triage alerts resolved by [alert tuning](alert-tuning). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
 
 ## Permissions required
 

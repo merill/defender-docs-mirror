@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use Microsoft Sentinel situational awareness workbooks in multitenant management - Microsoft Defender XDR | Microsoft Learn
+description: Access and use the out-of-the-box Situational Awareness workbook across multiple tenants in the Microsoft Defender portal. Monitor tenant health, trends, and metrics from a single multitenant view.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-workbooks
-author: mberdugo
-ms.author: monaberdugo
+platformId: b4adb025-8f12-c723-8279-fc73b765914d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: SimOulSab
+ms.author: soulisabag
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Access and use the out-of-the-box Situational Awareness workbook across multiple tenants in the Microsoft Defender portal. Monitor tenant health, trends, and metrics from a single multitenant view.
 ms.service: defender-xdr
 ms.reviewer: tbeerthuis
 ms.collection:
@@ -18,36 +20,25 @@ ms.collection:
 - tier1
 - usx-security
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: fbda474c-9f81-92e8-90e4-560ef38cb189
 document_version_independent_id: fbda474c-9f81-92e8-90e4-560ef38cb189
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-workbooks.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-workbooks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-workbooks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: b4adb025-8f12-c723-8279-fc73b765914d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-workbooks.md
 ---
 
-# Use Microsoft Sentinel situational awareness workbooks in multitenant management - Microsoft Defender XDR | Microsoft Learn
+# Use Microsoft Sentinel situational awareness workbooks in multitenant management - Microsoft Defender XDR
 
 Microsoft Sentinel lets you manage and view workbooks across multiple tenants from one page. You can use the built-in Situational Awareness workbook to track tenant health, trends, and key metrics. This article shows how to access and use workbooks in multitenant management. Before you begin, make sure you meet the prerequisites for using workbooks in multitenant management.
 

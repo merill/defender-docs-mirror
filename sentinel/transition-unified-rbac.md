@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Update permissions and roles with Defender RBAC - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to import Microsoft Sentinel roles into Microsoft Defender XDR Defender RBAC and activate the required Defender workloads before transitioning an existing Microsoft Sentinel deployment to ISOC.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-unified-rbac
+platformId: cb206c17-83a8-4436-9718-c8628d1dd5e9
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: robicz
 ms.author: robicz
 breadcrumb_path: breadcrumb/toc.json
@@ -9,20 +13,17 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to import Microsoft Sentinel roles into Microsoft Defender XDR Defender RBAC and activate the required Defender workloads before transitioning an existing Microsoft Sentinel deployment to ISOC.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -30,33 +31,22 @@ ms.collection:
 - usx-security
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.date: 2026-10-19T00:00:00.0000000Z
+ms.date: 2026-10-19T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: f503a003-2692-481b-7123-009ef4402bd9
 document_version_independent_id: 76ac1cb7-84a3-54cc-8322-76771492e67d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-unified-rbac.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/transition-unified-rbac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/transition-unified-rbac.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: cb206c17-83a8-4436-9718-c8628d1dd5e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/transition-unified-rbac.md
 ---
 
-# Update permissions and roles with Defender RBAC - Microsoft Defender XDR | Microsoft Learn
+# Update permissions and roles with Defender RBAC - Microsoft Defender XDR
 
 Before you transition an existing Microsoft Sentinel deployment to Integrated Security Operations Center (ISOC), make sure users who currently access Microsoft Defender data through the Microsoft Sentinel workspace have the corresponding Microsoft Defender workload access.
 

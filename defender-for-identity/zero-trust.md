@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Zero Trust with Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+description: Explains how Microsoft Defender for Identity fits into an overall Zero Trust strategy when deploying Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/zero-trust
+platformId: 193431c9-8f36-6591-5cf5-4e68acfc2fde
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: zerotrust-services
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Explains how Microsoft Defender for Identity fits into an overall Zero Trust strategy when deploying Microsoft Defender XDR.
-ms.date: 2024-05-12T00:00:00.0000000Z
+ms.date: 2024-05-12T00:00:00Z
 ms.topic: article
 ms.reviewer: rlitinsky
-locale: en-us
 document_id: f0db8663-7086-6ae7-9535-6ca10a3eddc6
 document_version_independent_id: f0db8663-7086-6ae7-9535-6ca10a3eddc6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/zero-trust.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 193431c9-8f36-6591-5cf5-4e68acfc2fde
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/zero-trust.md
 ---
 
-# Zero Trust with Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+# Zero Trust with Microsoft Defender for Identity - Microsoft Defender for Identity
 
 [Zero Trust](/en-us/security/zero-trust/zero-trust-overview) is a security strategy for designing and implementing the following sets of security principles:
 

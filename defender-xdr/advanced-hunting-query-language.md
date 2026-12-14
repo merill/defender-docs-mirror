@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Learn the advanced hunting query language in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Create your first threat hunting query and learn about common operators and other aspects of the advanced hunting query language
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-query-language
-author: poliveria
-ms.author: pauloliveria
+platformId: d8f98474-9009-c350-a384-52f25fcb24fa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Create your first threat hunting query and learn about common operators and other aspects of the advanced hunting query language
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -22,35 +24,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: effc9f1b-280e-3b4f-0247-39c2d5f46778
 document_version_independent_id: effc9f1b-280e-3b4f-0247-39c2d5f46778
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-query-language.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-query-language
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-query-language.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/26e1a60c-4ce1-41de-b2d1-e5f3b7e68e6e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad3bd485-5ca9-4865-afde-baec02586899
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d8f98474-9009-c350-a384-52f25fcb24fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-query-language.md
 ---
 
-# Learn the advanced hunting query language in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Learn the advanced hunting query language in Microsoft Defender - Microsoft Defender XDR
 
 Advanced hunting is based on the [Kusto query language](/en-us/azure/kusto/query/). You can use Kusto operators and statements to construct queries that locate information in a specialized [advanced hunting schema](advanced-hunting-schema-tables).
 

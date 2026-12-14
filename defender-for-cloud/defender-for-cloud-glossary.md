@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Defender for Cloud glossary - Microsoft Defender for Cloud | Microsoft Learn
+description: The glossary provides a brief description of important Defender for Cloud platform terms and concepts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-glossary
+platformId: 867c5d45-43bc-e464-ace7-3ed035c60e0f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: The glossary provides a brief description of important Defender for Cloud platform terms and concepts.
-ms.date: 2024-09-09T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ms.topic: glossary
 ai-usage: ai-assisted
-locale: en-us
+ms.custom: msecd-doc-authoring-1032
 document_id: 8ceddde6-e8cb-82f3-8858-3c79687f819f
 document_version_independent_id: bf74066d-3a4c-d38a-d867-4ba2a5ab1929
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-cloud-glossary.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-cloud-glossary
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-cloud-glossary.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-platformId: 867c5d45-43bc-e464-ace7-3ed035c60e0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-cloud-glossary.md
 ---
 
-# Defender for Cloud glossary - Microsoft Defender for Cloud | Microsoft Learn
+# Defender for Cloud glossary - Microsoft Defender for Cloud
 
 This glossary provides a brief description of important terms and concepts for the Microsoft Defender for Cloud platform. Select the **Learn more** links to go to related terms in the glossary. This glossary can help you to learn and use the product tools quickly and effectively.
 
@@ -243,7 +235,7 @@ Microsoft Defender for Cloud is a Cloud Security Posture Management (CSPM) and C
 
 ### **MDE**
 
-Microsoft Defender for Endpoint is an enterprise endpoint security platform designed to help enterprise networks prevent, detect, investigate, and respond to advanced threats. [Protect your endpoints with Defender for Cloud's integrated EDR solution: Microsoft Defender for Endpoint](integration-defender-for-endpoint).
+Microsoft Defender for Endpoint is an enterprise endpoint security platform designed to help enterprise networks prevent, detect, investigate, and respond to advanced threats. [Learn about Defender for Endpoint protection included in Defender for Servers](integration-defender-for-endpoint).
 
 ### **MDVM**
 

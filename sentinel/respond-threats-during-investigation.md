@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Respond to Threat Actors During Investigations and Threat Hunts in Microsoft Sentinel | Microsoft Learn
+description: Take response actions against threat actors directly from Microsoft Sentinel investigations and threat hunts. Use playbooks with the entity trigger to respond without leaving the investigation context.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/respond-threats-during-investigation
-author: guywi-ms
-ms.author: guywild
+platformId: 0f66a9d4-2104-5fe1-9abe-b01db463d641
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Take response actions against threat actors directly from Microsoft Sentinel investigations and threat hunts. Use playbooks with the entity trigger to respond without leaving the investigation context.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 409b5d32-371e-a57e-4ae7-9fdef00c0e80
 document_version_independent_id: 9908c137-e004-49eb-94a6-4148e28432d7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/respond-threats-during-investigation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/respond-threats-during-investigation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/respond-threats-during-investigation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 0f66a9d4-2104-5fe1-9abe-b01db463d641
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/respond-threats-during-investigation.md
 ---
 
-# Respond to Threat Actors During Investigations and Threat Hunts in Microsoft Sentinel | Microsoft Learn
+# Respond to Threat Actors During Investigations and Threat Hunts in Microsoft Sentinel
 
 This article shows you how to take response actions against threat actors on the spot, during the course of an incident investigation or threat hunt, without pivoting or context switching out of the investigation or hunt. You accomplish this using playbooks based on the new entity trigger.
 

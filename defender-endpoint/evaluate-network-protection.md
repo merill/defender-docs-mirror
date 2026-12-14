@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Evaluate network protection - Microsoft Defender for Endpoint | Microsoft Learn
+description: See how network protection works by testing common scenarios that it protects against.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/evaluate-network-protection
-author: limwainstein
-ms.author: lwainstein
+platformId: 071d50be-a5b3-aba6-13cf-5c47fbb57111
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: See how network protection works by testing common scenarios that it protects against.
+ms.reviewer: yongrhee
 ms.service: defender-endpoint
+ms.subservice: asr
 ms.localizationpriority: medium
 ms.topic: how-to
-ms.reviewer: yongrhee
-ms.subservice: asr
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 912db662-838c-15ac-610b-df9cb0737149
 document_version_independent_id: 912db662-838c-15ac-610b-df9cb0737149
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/evaluate-network-protection.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: evaluate-network-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/evaluate-network-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 071d50be-a5b3-aba6-13cf-5c47fbb57111
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/evaluate-network-protection.md
 ---
 
-# Evaluate network protection - Microsoft Defender for Endpoint | Microsoft Learn
+# Evaluate network protection - Microsoft Defender for Endpoint
 
 ## Overview
 

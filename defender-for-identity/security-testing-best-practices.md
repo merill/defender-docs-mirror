@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Offensive Security Testing for Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+description: Learn about best practices for Offensive Security Testing for Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-testing-best-practices
+platformId: 424fd10d-357e-e0f9-1900-87c1474ef7ad
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn about best practices for Offensive Security Testing for Microsoft Defender for Identity.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: article
 ms.reviewer: martin77s
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 14e58f10-a76f-dffc-302b-7812bf222291
 document_version_independent_id: 14e58f10-a76f-dffc-302b-7812bf222291
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/security-testing-best-practices.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-testing-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/security-testing-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 424fd10d-357e-e0f9-1900-87c1474ef7ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-testing-best-practices.md
 ---
 
-# Offensive Security Testing for Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+# Offensive Security Testing for Microsoft Defender for Identity - Microsoft Defender for Identity
 
 Before you begin offensive security testing, review these best practices for identity security detections in Microsoft Defender.
 

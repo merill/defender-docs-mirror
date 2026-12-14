@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Configure cloud protection in Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure Microsoft Defender Antivirus cloud protection, automatic sample submission, and cloud blocking levels by using supported management tools.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/cloud-protection-configure
+platformId: 0f3c7d77-c1b8-530d-f87f-c3422fa6af63
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure Microsoft Defender Antivirus cloud protection, automatic sample submission, and cloud blocking levels by using supported management tools.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
-ms.date: 2026-09-10T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-09-10T00:00:00Z
+ms.reviewer: ''
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.subservice: ngp
 ms.collection:
@@ -22,33 +24,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 553354c3-28b8-81ce-0672-2d2b92e99446
 document_version_independent_id: 553354c3-28b8-81ce-0672-2d2b92e99446
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/cloud-protection-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-protection-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/cloud-protection-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 0f3c7d77-c1b8-530d-f87f-c3422fa6af63
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/cloud-protection-configure.md
 ---
 
-# Configure cloud protection in Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure cloud protection in Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 [Cloud protection in Microsoft Defender Antivirus](cloud-protection-microsoft-defender-antivirus) delivers accurate, real-time, and intelligent protection. Use this article to turn on cloud protection and configure how aggressively Microsoft Defender Antivirus blocks suspicious files. Cloud protection is enabled by default, and we recommend keeping it turned on.
 

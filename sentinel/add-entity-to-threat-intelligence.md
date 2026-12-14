@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Add entities to threat intelligence - Microsoft Sentinel | Microsoft Learn
+description: Learn how to add a malicious entity discovered in an incident investigation to your threat intelligence in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/add-entity-to-threat-intelligence
-author: poliveria
-ms.author: pauloliveria
+platformId: e2b3301a-85f6-861d-b582-9c974d5dc72d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to add a malicious entity discovered in an incident investigation to your threat intelligence in Microsoft Sentinel.
 ms.reviewer: yoninave
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0637ee3e-03d8-9caa-23a9-2bd9a553304d
 document_version_independent_id: 2791e13b-2461-ba60-7656-5ecea1a2af3c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/add-entity-to-threat-intelligence.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/add-entity-to-threat-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/add-entity-to-threat-intelligence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: e2b3301a-85f6-861d-b582-9c974d5dc72d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/add-entity-to-threat-intelligence.md
 ---
 
-# Add entities to threat intelligence - Microsoft Sentinel | Microsoft Learn
+# Add entities to threat intelligence - Microsoft Sentinel
 
 This article shows how to add entities discovered in an incident investigation as threat intelligence indicators in Microsoft Sentinel, and how to find and use those indicators afterward.
 

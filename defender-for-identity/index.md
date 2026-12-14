@@ -1,41 +1,36 @@
 ---
-layout: Landing
 title: Microsoft Defender for Identity documentation - Microsoft Defender for Identity | Microsoft Learn
+description: Microsoft Defender for Identity cloud service helps protect your enterprise hybrid environments from multiple types of advanced targeted cyber attacks and insider threats.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/
+platformId: c1d8f9b8-afc9-2ff1-4855-1125518e728b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: landing
 summary: Microsoft Defender for Identity cloud service helps protect your enterprise hybrid environments from multiple types of advanced targeted cyber attacks and insider threats.
+schema: Landing
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Microsoft Defender for Identity cloud service helps protect your enterprise hybrid environments from multiple types of advanced targeted cyber attacks and insider threats.
 services: service
 ms.topic: landing-page
-ms.date: 2019-09-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2019-09-23T00:00:00Z
 document_id: 02a63773-9b9e-6409-b576-d7832f3c6c1f
 document_version_independent_id: 02a63773-9b9e-6409-b576-d7832f3c6c1f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/index.yml
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: c1d8f9b8-afc9-2ff1-4855-1125518e728b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/index.yml
 ---
 
 # Microsoft Defender for Identity documentation

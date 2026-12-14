@@ -1,49 +1,44 @@
 ---
-layout: Conceptual
 title: Use Microsoft Defender for Endpoint sensitivity labels to protect your data and prioritize security incident response - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how Microsoft Defender for Endpoint sensitivity labels help protect sensitive data and prioritize incident investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/information-protection-investigation
-author: chrisda
-ms.author: chrisda
+platformId: 0e3d9740-917a-90ba-caca-660cdb297120
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender for Endpoint sensitivity labels help protect sensitive data and prioritize incident investigation.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - ContentEngagementFY23
 - tier2 - EngageScoreSep2022
 ms.topic: how-to
-ms.subservice: edr
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: a769c13c-5f1e-d492-1cdf-f07947badd12
 document_version_independent_id: a769c13c-5f1e-d492-1cdf-f07947badd12
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/information-protection-investigation.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: information-protection-investigation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/information-protection-investigation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 0e3d9740-917a-90ba-caca-660cdb297120
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/information-protection-investigation.md
 ---
 
-# Use Microsoft Defender for Endpoint sensitivity labels to protect your data and prioritize security incident response - Microsoft Defender for Endpoint | Microsoft Learn
+# Use Microsoft Defender for Endpoint sensitivity labels to protect your data and prioritize security incident response - Microsoft Defender for Endpoint
 
 A typical advanced persistent threat (APT) lifecycle involves data exfiltration, where data is *taken* from the organization. Sensitivity labels help security teams know where to start. They show which data has the highest priority to protect.
 

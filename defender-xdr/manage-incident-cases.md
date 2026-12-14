@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Manage incident cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to assign, update, resolve, and review incident cases in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-incident-cases
-author: guywi-ms
-ms.author: guywild
+platformId: 7d2adba6-3ae0-423e-3568-482c6a49ef69
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yluxenburg
+ms.author: yluxenburg
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to assign, update, resolve, and review incident cases in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-12-01T00:00:00.0000000Z
+ms.date: 2026-12-01T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,29 +22,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 078cecfd-6e2e-350a-83de-8c0af96ef2e4
 document_version_independent_id: 078cecfd-6e2e-350a-83de-8c0af96ef2e4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/manage-incident-cases.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-incident-cases
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/manage-incident-cases.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 7d2adba6-3ae0-423e-3568-482c6a49ef69
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/manage-incident-cases.md
 ---
 
-# Manage incident cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Manage incident cases in the Microsoft Defender portal - Microsoft Defender XDR
 
 Use incident cases to track incident ownership, severity, status, classification, tasks, comments, activity history, custom fields, and resolution details.
 

@@ -1,50 +1,40 @@
 ---
-layout: FAQ
 title: Software developer FAQ - Microsoft Defender XDR | Microsoft Learn
+description: This page provides answers to common questions we receive from software developers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/developer-faq
-summary: >
-  <p>This page provides answers to common questions we receive from software developers. For general guidance about submitting malware or incorrectly detected files, read the submission guide.</p>
-author: guywi-ms
-ms.author: guywild
+platformId: 98b20a41-cf53-4839-9dca-080ffa3dc61a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>This page provides answers to common questions we receive from software developers. For general guidance about submitting malware or incorrectly detected files, read the submission guide.</p>
+schema: FAQ
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2022-03-18T00:00:00.0000000Z
-description: This page provides answers to common questions we receive from software developers.
+ms.date: 2022-03-18T00:00:00Z
 ms.service: defender-xdr
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection: m365-security
 ms.topic: faq
-locale: en-us
 document_id: 10a7d99b-9658-2c8d-1bd0-72e77c0145ab
 document_version_independent_id: 10a7d99b-9658-2c8d-1bd0-72e77c0145ab
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/developer-faq.yml
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/developer-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 98b20a41-cf53-4839-9dca-080ffa3dc61a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/developer-faq.yml
 ---
 
-# Software developer FAQ - Microsoft Defender XDR | Microsoft Learn
+# Software developer FAQ - Microsoft Defender XDR
 
 This page provides answers to common questions we receive from software developers. For general guidance about submitting malware or incorrectly detected files, read the submission guide.
 

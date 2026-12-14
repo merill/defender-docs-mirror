@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: About regular quick and full scans with Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about recurring (scheduled) scans, including when they should run and whether they run as full or quick scans
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/schedule-antivirus-scans
-author: chrisda
-ms.author: chrisda
+platformId: 3712fb18-f41f-5c4e-ffc6-4d499887f4d2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about recurring (scheduled) scans, including when they should run and whether they run as full or quick scans
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.reviewer: pauhijbr, ksarens, yongrhee, bsabetghadam
 ms.subservice: ngp
 ms.topic: how-to
@@ -22,33 +24,22 @@ ms.collection:
 - tier3
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 777b0ec3-4daf-4989-13c2-8f23c107c09c
 document_version_independent_id: 777b0ec3-4daf-4989-13c2-8f23c107c09c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/schedule-antivirus-scans.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: schedule-antivirus-scans
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/schedule-antivirus-scans.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 3712fb18-f41f-5c4e-ffc6-4d499887f4d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/schedule-antivirus-scans.md
 ---
 
-# About regular quick and full scans with Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# About regular quick and full scans with Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 You can set up regular, scheduled antivirus scans on devices. These scheduled scans are in addition to always-on, real-time protection and [on-demand antivirus](run-scan-microsoft-defender-antivirus) scans. When you schedule a scan, you can specify the type of scan, when the scan should occur, and if the scan should occur after a [Microsoft Defender Antivirus protection update](manage-protection-updates-microsoft-defender-antivirus) or when a device isn't being used. You can also set up special scans to complete remediation actions if needed.
 

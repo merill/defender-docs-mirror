@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Encrypt Defender for Cloud Apps data at rest with your own key - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article provides instructions for using your own key to encrypt data at rest stored in Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/ems-cloud-app-security-govt-service-byok
+platformId: 0e8f3c51-9297-30c6-81cf-ad498c230895
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article provides instructions for using your own key to encrypt data at rest stored in Defender for Cloud Apps.
 ms.topic: how-to
 ms.custom:
 - msecd-doc-authoring-1016
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 - sfi-image-nochange
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: f9e74fcb-5a44-f581-d60f-ac525602256a
 document_version_independent_id: f9e74fcb-5a44-f581-d60f-ac525602256a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/ems-cloud-app-security-govt-service-byok.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ems-cloud-app-security-govt-service-byok
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/ems-cloud-app-security-govt-service-byok.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-platformId: 0e8f3c51-9297-30c6-81cf-ad498c230895
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/ems-cloud-app-security-govt-service-byok.md
 ---
 
-# Encrypt Defender for Cloud Apps data at rest with your own key - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Encrypt Defender for Cloud Apps data at rest with your own key - Microsoft Defender for Cloud Apps
 
 This article describes how to configure Defender for Cloud Apps to use your own key to encrypt the data it collects, while it's at rest. If you're looking for documentation about applying encryption to data stored in cloud apps, see [Microsoft Purview integration](azip-integration).
 
@@ -77,7 +68,8 @@ Perform the following steps to register the Microsoft Defender for Cloud Apps - 
     
     # Update Service Principal
     $servicePrincipalId = Get-MgServicePrincipal -Filter "AppId eq '6a12de16-95c8-4e42-a451-7dbbc34634cd'" | Select Id
-    $params = @{accountEnabled = $true
+    $params = @{
+    	accountEnabled = $true
     }
     
     Update-MgServicePrincipal -ServicePrincipalId $servicePrincipalId.Id -BodyParameter $params

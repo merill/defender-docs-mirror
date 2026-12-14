@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: CI/CD example for Defender CLI - Microsoft Security Exposure Management | Microsoft Learn
+description: Sample GitHub Actions workflow for running agentic code scans with Defender CLI in a CI/CD pipeline.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/defender-cli-cicd
+platformId: 86ff7126-caf6-3480-4aa9-aaef472eafb5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,36 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Sample GitHub Actions workflow for running agentic code scans with Defender CLI in a CI/CD pipeline.
 ms.topic: how-to
-ms.date: 2026-06-01T00:00:00.0000000Z
+ms.date: 2026-06-01T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8ceb6ea0-ba88-e081-520f-e5efd1f5d6bb
 document_version_independent_id: 8ceb6ea0-ba88-e081-520f-e5efd1f5d6bb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/defender-cli-cicd.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-cli-cicd
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/defender-cli-cicd.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-platformId: 86ff7126-caf6-3480-4aa9-aaef472eafb5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/defender-cli-cicd.md
 ---
 
-# CI/CD example for Defender CLI - Microsoft Security Exposure Management | Microsoft Learn
+# CI/CD example for Defender CLI - Microsoft Security Exposure Management
 
 This sample GitHub Actions workflow downloads Defender CLI at runtime, passes credentials as environment variables, and runs both a file system scan and an AI scan submission. Use it as a baseline and adapt the trigger, path scope, and secret names to match your repository standards.
 

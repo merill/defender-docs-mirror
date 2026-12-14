@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for IoT billing - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how you're billed for the Microsoft Defender for IoT service.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/billing
-author: limwainstein
-ms.author: lwainstein
+platformId: c58c2470-04f8-82e8-d7ef-19ba5c46ddf8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how you're billed for the Microsoft Defender for IoT service.
 ms.topic: concept-article
-ms.date: 2025-11-05T00:00:00.0000000Z
+ms.date: 2025-11-05T00:00:00Z
 ms.custom: enterprise-iot
-locale: en-us
 document_id: 6c8da745-e678-0248-ba65-6355e95fc783
 document_version_independent_id: fb427162-f847-6d3e-4dab-ac62ddbafe01
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/billing.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/billing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/billing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: c58c2470-04f8-82e8-d7ef-19ba5c46ddf8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/billing.md
 ---
 
-# Microsoft Defender for IoT billing - Microsoft Defender for IoT | Microsoft Learn
+# Microsoft Defender for IoT billing - Microsoft Defender for IoT
 
 Note
 

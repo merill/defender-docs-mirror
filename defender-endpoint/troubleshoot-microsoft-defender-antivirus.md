@@ -1,33 +1,23 @@
 ---
-layout: FAQ
 title: Microsoft Defender Antivirus event IDs and error codes - Microsoft Defender for Endpoint | Microsoft Learn
+description: Look up the causes and solutions for Microsoft Defender Antivirus event IDs and errors.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus
-summary: >
-  <p>If you encounter a problem with Microsoft Defender Antivirus, you can search the below sections in this article to find a matching issue and potential solution.</p>
-
-  <p><strong>Applies to:</strong></p>
-
-  <ul>
-
-  <li><a href="microsoft-defender-endpoint">Microsoft Defender for Endpoint Plan 1</a></li>
-
-  <li><a href="microsoft-defender-endpoint">Microsoft Defender for Endpoint Plan 2</a></li>
-
-  <li>Microsoft Defender Antivirus</li>
-
-  </ul>
-author: chrisda
-ms.author: chrisda
+platformId: b345c3eb-493d-44a5-8291-bca1c17a47c8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: "<p>If you encounter a problem with Microsoft Defender Antivirus, you can search the below sections in this article to find a matching issue and potential solution.</p>\n<p><strong>Applies to:</strong></p>\n<ul>\n<li><a href=\"microsoft-defender-endpoint\">Microsoft Defender for Endpoint Plan 1</a></li>\n<li><a href=\"microsoft-defender-endpoint\">Microsoft Defender for Endpoint Plan 2</a></li>\n<li>Microsoft Defender Antivirus</li>\n</ul>"
+schema: FAQ
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Look up the causes and solutions for Microsoft Defender Antivirus event IDs and errors.
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.topic: troubleshooting
-ms.date: 2026-05-11T00:00:00.0000000Z
+ms.date: 2026-05-11T00:00:00Z
 ai-usage: ai-assisted
 ms.localizationpriority: medium
 ms.custom:
@@ -39,29 +29,21 @@ ms.collection:
 - tier3
 - mde-ngp
 search.appverid: met150
-locale: en-us
 document_id: d8085501-06a5-2199-8446-0f1e47747cf3
 document_version_independent_id: d8085501-06a5-2199-8446-0f1e47747cf3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-microsoft-defender-antivirus.yml
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-microsoft-defender-antivirus.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: b345c3eb-493d-44a5-8291-bca1c17a47c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-microsoft-defender-antivirus.yml
 ---
 
-# Microsoft Defender Antivirus event IDs and error codes - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus event IDs and error codes - Microsoft Defender for Endpoint
 
 If you encounter a problem with Microsoft Defender Antivirus, you can search the below sections in this article to find a matching issue and potential solution.
 

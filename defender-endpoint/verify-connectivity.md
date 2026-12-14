@@ -1,49 +1,44 @@
 ---
-layout: Conceptual
 title: Verify client connectivity to Microsoft Defender for Endpoint service URLs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to verify client connectivity to Defender for Endpoint service URLs
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/verify-connectivity
-author: paulinbar
-ms.author: painbar
+platformId: 65bd90ad-9545-2759-0d1f-e2cf94dab0be
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to verify client connectivity to Defender for Endpoint service URLs
-ms.service: defender-endpoint
 ms.reviewer: mkaminska
+ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.topic: how-to
-ms.subservice: onboard
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: bcf32b08-9cf7-2544-c7ba-898d0b3d7eee
 document_version_independent_id: bcf32b08-9cf7-2544-c7ba-898d0b3d7eee
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/verify-connectivity.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: verify-connectivity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/verify-connectivity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 65bd90ad-9545-2759-0d1f-e2cf94dab0be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/verify-connectivity.md
 ---
 
-# Verify client connectivity to Microsoft Defender for Endpoint service URLs - Microsoft Defender for Endpoint | Microsoft Learn
+# Verify client connectivity to Microsoft Defender for Endpoint service URLs - Microsoft Defender for Endpoint
 
 Check that clients are able to connect to the Defender for Endpoint service URLs using the Defender for Endpoint Client Analyzer to ensure that endpoints are able to communicate telemetry to the service.
 

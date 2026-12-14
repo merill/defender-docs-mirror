@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Create indicators based on certificates - Microsoft Defender for Endpoint | Microsoft Learn
+description: Create indicators based on certificates that define the detection, prevention, and exclusion of entities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/indicator-certificates
-author: limwainstein
-ms.author: lwainstein
+platformId: ecaba023-9a65-573b-810c-c820a00dfdf2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Create indicators based on certificates that define the detection, prevention, and exclusion of entities.
+ms.reviewer: ''
 ms.service: defender-endpoint
+ms.subservice: asr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
 ms.topic: how-to
-ms.subservice: asr
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 4e7649e6-c27d-0094-4ee3-8c72a861da10
 document_version_independent_id: 4e7649e6-c27d-0094-4ee3-8c72a861da10
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/indicator-certificates.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: indicator-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/indicator-certificates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ecaba023-9a65-573b-810c-c820a00dfdf2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/indicator-certificates.md
 ---
 
-# Create indicators based on certificates - Microsoft Defender for Endpoint | Microsoft Learn
+# Create indicators based on certificates - Microsoft Defender for Endpoint
 
 This article shows you how to create certificate-based indicators in Microsoft Defender for Endpoint to allow or block signed applications. Some common use cases include:
 

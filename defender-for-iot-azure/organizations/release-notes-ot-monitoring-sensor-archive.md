@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: OT monitoring software versions archive for Microsoft Defender for IoT for organizations - Microsoft Defender for IoT | Microsoft Learn
+description: This article lists Microsoft Defender for IoT on-premises OT monitoring software versions archive released more than six months ago, including release and support dates and highlights for new features.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/release-notes-ot-monitoring-sensor-archive
-author: limwainstein
-ms.author: lwainstein
+platformId: 836927df-1ae2-e760-017d-fecd6011a1e9
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: This article lists Microsoft Defender for IoT on-premises OT monitoring software versions archive released more than six months ago, including release and support dates and highlights for new features.
 ms.topic: concept-article
-ms.date: 2025-04-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-06T00:00:00Z
 document_id: e31b6efc-504f-a7a8-c4ed-01c5f89ab193
 document_version_independent_id: ca9085f9-446a-f1c5-a9c7-0af704f4a49e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/release-notes-ot-monitoring-sensor-archive.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/release-notes-ot-monitoring-sensor-archive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/release-notes-ot-monitoring-sensor-archive.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 836927df-1ae2-e760-017d-fecd6011a1e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/release-notes-ot-monitoring-sensor-archive.md
 ---
 
-# OT monitoring software versions archive for Microsoft Defender for IoT for organizations - Microsoft Defender for IoT | Microsoft Learn
+# OT monitoring software versions archive for Microsoft Defender for IoT for organizations - Microsoft Defender for IoT
 
 This article serves as an archive for OT monitoring software versions released for Microsoft Defender for IoT for organizations more than six months ago.
 

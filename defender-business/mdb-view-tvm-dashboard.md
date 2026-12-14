@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: View Your Microsoft Defender Vulnerability Management Dashboard in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Use your Microsoft Defender Vulnerability Management dashboard to see important items to address in Defender for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-view-tvm-dashboard
-author: chrisda
-ms.author: chrisda
+platformId: cade0aef-4965-b19f-3f08-e0f5e73ad459
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use your Microsoft Defender Vulnerability Management dashboard to see important items to address in Defender for Business.
 ms.topic: concept-article
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2025-09-11T00:00:00.0000000Z
+ms.date: 2025-09-11T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
 - m365-security
 - tier1
 ms.custom: intro-get-started
-locale: en-us
 document_id: 58a03fb4-1e1d-33ec-8526-468e2f305d96
 document_version_independent_id: 58a03fb4-1e1d-33ec-8526-468e2f305d96
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-view-tvm-dashboard.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-view-tvm-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-view-tvm-dashboard.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: cade0aef-4965-b19f-3f08-e0f5e73ad459
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-view-tvm-dashboard.md
 ---
 
-# View Your Microsoft Defender Vulnerability Management Dashboard in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# View Your Microsoft Defender Vulnerability Management Dashboard in Microsoft Defender for Business - Microsoft Defender for Business
 
 Defender for Business includes a vulnerability management dashboard that is designed to save your security team time and effort. In addition to providing an exposure score, that dashboard enables you to view information about exposed devices and see relevant security recommendations. You can use your Defender Vulnerability Management dashboard to:
 

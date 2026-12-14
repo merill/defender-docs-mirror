@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Troubleshoot solutions in Microsoft Sentinel | Microsoft Learn
+description: Troubleshoot Microsoft Sentinel data ingestion, analytics, packaging, and agent integration issues, and prepare information for Support.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/troubleshoot-sentinel-solutions
-author: guywi-ms
-ms.author: guywild
+platformId: f31fbca8-91e6-7dd3-2d8e-8652a5e386cf
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Troubleshoot Microsoft Sentinel data ingestion, analytics, packaging, and agent integration issues, and prepare information for Support.
 ms.topic: troubleshooting
-ms.date: 2025-09-17T00:00:00.0000000Z
+ms.date: 2025-09-17T00:00:00Z
 ms.reviewer: noak
-locale: en-us
 document_id: 25e97f74-bcbe-4c05-7b7f-36150f1becc3
 document_version_independent_id: 6c401daf-6056-3aff-d275-3eb987874ffa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/troubleshoot-sentinel-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/troubleshoot-sentinel-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/troubleshoot-sentinel-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: f31fbca8-91e6-7dd3-2d8e-8652a5e386cf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/troubleshoot-sentinel-solutions.md
 ---
 
-# Troubleshoot solutions in Microsoft Sentinel | Microsoft Learn
+# Troubleshoot solutions in Microsoft Sentinel
 
 Use this guide to diagnose issues, validate configurations, and understand support responsibilities for your Microsoft Sentinel solution.
 

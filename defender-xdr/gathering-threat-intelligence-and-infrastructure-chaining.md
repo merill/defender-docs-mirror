@@ -1,50 +1,42 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Gather threat intelligence and perform infrastructure chaining in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn'
+description: Learn how to gather threat intelligence and chain together indicators of compromise using Microsoft Threat Intelligence in the Microsoft Defender portal. Walk through a historical investigation of the MyPillow Magecart breach.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/gathering-threat-intelligence-and-infrastructure-chaining
-author: poliveria
-ms.author: pauloliveria
+platformId: 9a3eb140-517f-a57e-85fe-46cebf7185f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to gather threat intelligence and chain together indicators of compromise using Microsoft Threat Intelligence in the Microsoft Defender portal. Walk through a historical investigation of the MyPillow Magecart breach.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-ms.custom:
-- cx-ti
+ms.custom: cx-ti
 ms.topic: tutorial
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 686f0f6f-a37c-999d-cd41-e0c9e6207921
 document_version_independent_id: 686f0f6f-a37c-999d-cd41-e0c9e6207921
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/gathering-threat-intelligence-and-infrastructure-chaining.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: gathering-threat-intelligence-and-infrastructure-chaining
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/gathering-threat-intelligence-and-infrastructure-chaining.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 9a3eb140-517f-a57e-85fe-46cebf7185f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/gathering-threat-intelligence-and-infrastructure-chaining.md
 ---
 
-# Tutorial: Gather threat intelligence and perform infrastructure chaining in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Tutorial: Gather threat intelligence and perform infrastructure chaining in Microsoft Defender - Microsoft Defender XDR
 
 This tutorial walks you through how to perform several types of indicator searches and gather threat and adversary intelligence using Microsoft Threat Intelligence in the Microsoft Defender portal.
 

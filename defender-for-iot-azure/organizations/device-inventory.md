@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Device inventory - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the Defender for IoT device inventory features available from the Azure portal, and OT sensor console.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/device-inventory
-author: limwainstein
-ms.author: lwainstein
+platformId: d50beabe-85b1-74e8-0075-cd11b3d620eb
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the Defender for IoT device inventory features available from the Azure portal, and OT sensor console.
-ms.date: 2023-02-19T00:00:00.0000000Z
+ms.date: 2023-02-19T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: a0fb36f7-3008-168d-abe5-7f6c404f2066
 document_version_independent_id: 06644ddc-83b5-9448-60da-ed15224bd7e9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/device-inventory.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/device-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/device-inventory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: d50beabe-85b1-74e8-0075-cd11b3d620eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/device-inventory.md
 ---
 
-# Device inventory - Microsoft Defender for IoT | Microsoft Learn
+# Device inventory - Microsoft Defender for IoT
 
 Defender for IoT's device inventory helps you identify details about specific devices, such as manufacturer, type, serial number, firmware, and more. Gathering details about your devices helps your teams proactively investigate vulnerabilities that can compromise your most critical assets.
 

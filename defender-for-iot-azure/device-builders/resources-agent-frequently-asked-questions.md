@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for IoT for device builders frequently asked questions - Microsoft Defender for IoT | Microsoft Learn
+description: Find answers to the most frequently asked questions about Microsoft Defender for IoT agent.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/resources-agent-frequently-asked-questions
-author: limwainstein
-ms.author: lwainstein
+platformId: a47bc0cc-5409-7d61-fabe-37c0d201fcce
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Find answers to the most frequently asked questions about Microsoft Defender for IoT agent.
 ms.topic: faq
-ms.date: 2023-01-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-01-01T00:00:00Z
 document_id: 008ea26b-1774-eec6-14e8-e41e2491bff0
 document_version_independent_id: f3d7f649-e0b6-1d21-8f0a-0d2fb2e9f88f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/resources-agent-frequently-asked-questions.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/resources-agent-frequently-asked-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/resources-agent-frequently-asked-questions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: a47bc0cc-5409-7d61-fabe-37c0d201fcce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/resources-agent-frequently-asked-questions.md
 ---
 
-# Microsoft Defender for IoT for device builders frequently asked questions - Microsoft Defender for IoT | Microsoft Learn
+# Microsoft Defender for IoT for device builders frequently asked questions - Microsoft Defender for IoT
 
 This article provides a list of frequently asked questions and answers about the Defender for IoT agent.
 

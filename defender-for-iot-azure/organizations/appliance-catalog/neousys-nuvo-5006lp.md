@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Neousys Nuvo-5006LP (SMB) - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the Neousys Nuvo-5006LP appliance for OT monitoring with Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/neousys-nuvo-5006lp
-author: limwainstein
-ms.author: lwainstein
+platformId: 5c8117e3-9401-94fc-5f0a-eda5abcc9171
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the Neousys Nuvo-5006LP appliance for OT monitoring with Microsoft Defender for IoT.
-ms.date: 2022-04-24T00:00:00.0000000Z
+ms.date: 2022-04-24T00:00:00Z
 ms.topic: reference
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: a593642e-72f5-53bc-dafc-de2840612bfc
 document_version_independent_id: 83e8766d-1040-dd96-1e32-5dd706ac2e4b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/appliance-catalog/neousys-nuvo-5006lp.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/appliance-catalog/neousys-nuvo-5006lp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/appliance-catalog/neousys-nuvo-5006lp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 5c8117e3-9401-94fc-5f0a-eda5abcc9171
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/appliance-catalog/neousys-nuvo-5006lp.md
 ---
 
-# Neousys Nuvo-5006LP (SMB) - Microsoft Defender for IoT | Microsoft Learn
+# Neousys Nuvo-5006LP (SMB) - Microsoft Defender for IoT
 
 This article describes the Neousys Nuvo-5006LP appliance for OT sensors.
 

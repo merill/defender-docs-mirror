@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Partner applications in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: View supported partner applications to enhance the detection, investigation, and threat intelligence capabilities of the platform
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/partner-applications
-author: paulinbar
-ms.author: painbar
+platformId: 37600383-2ce6-3384-d083-27399f0bcd7f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: View supported partner applications to enhance the detection, investigation, and threat intelligence capabilities of the platform
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
@@ -18,30 +20,23 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: article
-ms.date: 2026-06-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-08T00:00:00Z
 document_id: e2307049-88c8-7b80-453f-cb8f7e45ef4f
 document_version_independent_id: e2307049-88c8-7b80-453f-cb8f7e45ef4f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/partner-applications.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: partner-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/partner-applications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 37600383-2ce6-3384-d083-27399f0bcd7f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/partner-applications.md
 ---
 
-# Partner applications in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Partner applications in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Defender for Endpoint supports third-party applications to help enhance the detection, investigation, and threat intelligence capabilities of the platform.
 

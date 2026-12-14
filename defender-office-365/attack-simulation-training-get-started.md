@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Get started using Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn the basics of Attack simulation training in Microsoft Defender for Office 365, including supported attack scenarios, licensing requirements, and how simulations help identify vulnerable users.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-get-started
-author: chrisda
-ms.author: chrisda
+platformId: a1dc427b-40ca-c987-64c2-e0ef4713c484
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier2
@@ -19,37 +22,25 @@ ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
 - msecd-doc-authoring-1016
-description: Learn the basics of Attack simulation training in Microsoft Defender for Office 365, including supported attack scenarios, licensing requirements, and how simulations help identify vulnerable users.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 040318d5-e67c-8744-98c4-d154d63de827
 document_version_independent_id: 040318d5-e67c-8744-98c4-d154d63de827
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/attack-simulation-training-get-started.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-simulation-training-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/attack-simulation-training-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: a1dc427b-40ca-c987-64c2-e0ef4713c484
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/attack-simulation-training-get-started.md
 ---
 
-# Get started using Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+# Get started using Attack simulation training - Microsoft Defender for Office 365
 
 Tip
 

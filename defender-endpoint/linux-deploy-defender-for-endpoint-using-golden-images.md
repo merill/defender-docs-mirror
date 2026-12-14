@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender for Endpoint on Linux using golden images - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use preconfigured virtual machine templates (golden images) for rapid, consistent Microsoft Defender for Endpoint deployment on Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-deploy-defender-for-endpoint-using-golden-images
-author: paulinbar
-ms.author: painbar
+platformId: 5a912d32-4244-bfc8-b3be-e40440888471
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use preconfigured virtual machine templates (golden images) for rapid, consistent Microsoft Defender for Endpoint deployment on Linux.
 ms.service: defender-endpoint
-ms.reviewer: meghapriya
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: install-set-up-deploy
-ms.subservice: linux
-ms.date: 2026-10-05T00:00:00.0000000Z
+ms.date: 2026-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3ea4d58e-c2c0-3ad8-dce0-673b9b1019d0
 document_version_independent_id: 3ea4d58e-c2c0-3ad8-dce0-673b9b1019d0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-deploy-defender-for-endpoint-using-golden-images.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-deploy-defender-for-endpoint-using-golden-images
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-deploy-defender-for-endpoint-using-golden-images.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 5a912d32-4244-bfc8-b3be-e40440888471
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-deploy-defender-for-endpoint-using-golden-images.md
 ---
 
-# Deploy Microsoft Defender for Endpoint on Linux using golden images - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy Microsoft Defender for Endpoint on Linux using golden images - Microsoft Defender for Endpoint
 
 Golden images are preconfigured virtual machine templates used to rapidly and consistently deploy multiple identical systems across an organization. Microsoft Defender for Endpoint on Linux supports golden image deployment across cloud and on-premises environments, with improved handling of machine identifiers and hostnames, ensuring reliable telemetry and device correlation.
 

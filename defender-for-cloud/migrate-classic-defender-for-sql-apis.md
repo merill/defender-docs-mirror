@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate from classic Defender for SQL APIs - Microsoft Defender for Cloud | Microsoft Learn
+description: Migrate classic Defender for SQL Vulnerability Assessment and Advanced Threat Protection configurations before the APIs retire.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/migrate-classic-defender-for-sql-apis
+platformId: b894f741-f59f-128c-7832-4d7b787eb84f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Migrate classic Defender for SQL Vulnerability Assessment and Advanced Threat Protection configurations before the APIs retire.
 ms.topic: how-to
-ms.date: 2026-08-16T00:00:00.0000000Z
+ms.date: 2026-08-16T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5f8750a5-8c5d-0753-7dde-123821d5b350
 document_version_independent_id: 6ca356a3-e869-8659-c784-212226b37286
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/migrate-classic-defender-for-sql-apis.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/migrate-classic-defender-for-sql-apis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/migrate-classic-defender-for-sql-apis.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/00675be6-8413-445a-927c-01fdfb06925d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bad69977-db6a-44f3-b752-d2bee7de49ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3f4c9937-0bf4-403a-90e9-153dbfe1b4c3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31d7aff-61be-45e2-a324-a578cf0c3360
-platformId: b894f741-f59f-128c-7832-4d7b787eb84f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/migrate-classic-defender-for-sql-apis.md
 ---
 
-# Migrate from classic Defender for SQL APIs - Microsoft Defender for Cloud | Microsoft Learn
+# Migrate from classic Defender for SQL APIs - Microsoft Defender for Cloud
 
 Classic Defender for SQL APIs for Vulnerability Assessment and Advanced Threat Protection will be retired on **August 16, 2027**. If you use these APIs, migrate to the supported configuration model and update any dependent scripts or automation before the retirement date.
 

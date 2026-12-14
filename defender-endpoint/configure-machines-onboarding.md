@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Get devices onboarded to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Track onboarding of Intune-managed devices to Microsoft Defender for Endpoint and increase onboarding rate.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-machines-onboarding
-author: paulinbar
-ms.author: painbar
+platformId: 365eea15-5e1c-8902-1552-32350ee405b2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Track onboarding of Intune-managed devices to Microsoft Defender for Endpoint and increase onboarding rate.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 99712f9c-e9c2-793a-8d52-dcbb0608d58f
 document_version_independent_id: 99712f9c-e9c2-793a-8d52-dcbb0608d58f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-machines-onboarding.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-machines-onboarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-machines-onboarding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 365eea15-5e1c-8902-1552-32350ee405b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-machines-onboarding.md
 ---
 
-# Get devices onboarded to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Get devices onboarded to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Each onboarded device adds an additional endpoint detection and response (EDR) sensor and increases visibility over breach activity in your network. Onboarding also ensures that a device can be checked for vulnerable components, for security configuration issues, and can receive critical remediation actions during attacks.
 

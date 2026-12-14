@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Query the enterprise exposure graph in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to query the enterprise exposure graph to understand security risk in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/query-enterprise-exposure-graph
+platformId: 1c454bc3-6f82-3336-f777-5bf5cc35c148
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,38 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to query the enterprise exposure graph to understand security risk in Microsoft Security Exposure Management.
 ms.topic: reference
-ms.date: 2025-07-30T00:00:00.0000000Z
+ms.date: 2025-07-30T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5316a3d9-e300-ffaf-600d-c33abd17292e
 document_version_independent_id: 5316a3d9-e300-ffaf-600d-c33abd17292e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/query-enterprise-exposure-graph.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: query-enterprise-exposure-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/query-enterprise-exposure-graph.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/26e1a60c-4ce1-41de-b2d1-e5f3b7e68e6e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad3bd485-5ca9-4865-afde-baec02586899
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 1c454bc3-6f82-3336-f777-5bf5cc35c148
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/query-enterprise-exposure-graph.md
 ---
 
-# Query the enterprise exposure graph in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Query the enterprise exposure graph in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Use the enterprise exposure graph in [Microsoft Security Exposure Management](microsoft-security-exposure-management) to proactively hunt for enterprise exposure threats across endpoints, cloud environments, and hybrid infrastructures in [advanced hunting](https://security.microsoft.com/v2/advanced-hunting) in the Microsoft Defender portal. With the integration of Defender for Cloud in the Defender portal, the exposure graph now includes cloud node types and entities from Azure, AWS, and GCP environments.
 

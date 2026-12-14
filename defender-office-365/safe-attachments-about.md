@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Safe Attachments - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about the Safe Attachments feature in Microsoft Defender for Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about
-author: chrisda
-ms.author: chrisda
+platformId: 0fe2a341-15ad-2741-c39b-7be7b815c998
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: overview
 ms.localizationpriority: medium
 ms.assetid: 6e13311e-92ae-495e-a619-56d770199170
 ms.collection:
 - m365-security
 - tier1
-description: Admins can learn about the Safe Attachments feature in Microsoft Defender for Office 365.
 ms.service: defender-office-365
-ms.custom:
-- msecd-doc-authoring-1015
-ms.date: 2026-07-17T00:00:00.0000000Z
+ms.custom: msecd-doc-authoring-1015
+ms.date: 2026-07-17T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bb283624-fc2d-2ed8-bd53-88f82e8a5d5c
 document_version_independent_id: bb283624-fc2d-2ed8-bd53-88f82e8a5d5c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/safe-attachments-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: safe-attachments-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/safe-attachments-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 0fe2a341-15ad-2741-c39b-7be7b815c998
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/safe-attachments-about.md
 ---
 
-# Safe Attachments - Microsoft Defender for Office 365 | Microsoft Learn
+# Safe Attachments - Microsoft Defender for Office 365
 
 Tip
 

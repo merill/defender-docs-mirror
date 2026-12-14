@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Training campaigns in Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to create Training campaigns in Attack simulation training in Microsoft Defender for Office 365 Plan 2.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-training-campaigns
-author: chrisda
-ms.author: chrisda
+platformId: 6c2872a9-080d-1164-b107-7e3d1558f3b7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-description: Admins can learn how to create Training campaigns in Attack simulation training in Microsoft Defender for Office 365 Plan 2.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 4eac6066-9f79-56c6-cec1-c8a8e9083e38
 document_version_independent_id: 4eac6066-9f79-56c6-cec1-c8a8e9083e38
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/attack-simulation-training-training-campaigns.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-simulation-training-training-campaigns
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/attack-simulation-training-training-campaigns.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 6c2872a9-080d-1164-b107-7e3d1558f3b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/attack-simulation-training-training-campaigns.md
 ---
 
-# Training campaigns in Attack simulation training - Microsoft Defender for Office 365 | Microsoft Learn
+# Training campaigns in Attack simulation training - Microsoft Defender for Office 365
 
 Tip
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Migrate File Integrity Monitoring from MMA or AMA to Defender for Endpoint - Microsoft Defender for Cloud | Microsoft Learn
+description: Migrate File Integrity Monitoring in Defender for Servers Plan 2 from the Microsoft Monitoring Agent or Azure Monitor Agent.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/migrate-file-integrity-monitoring
+platformId: c94f41b6-43cf-f592-d7a7-61ca93b0c77b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: RoySingero
+ms.author: t-roysinger
 ms.service: defender-for-cloud
-description: Migrate File Integrity Monitoring in Defender for Servers Plan 2 from the Microsoft Monitoring Agent or Azure Monitor Agent.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6fa3cb73-f57e-813c-5363-b8ea2597d601
 document_version_independent_id: a11995ff-bb29-0387-738e-f3f6b1690db8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/migrate-file-integrity-monitoring.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/migrate-file-integrity-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/migrate-file-integrity-monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c94f41b6-43cf-f592-d7a7-61ca93b0c77b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/migrate-file-integrity-monitoring.md
 ---
 
-# Migrate File Integrity Monitoring from MMA or AMA to Defender for Endpoint - Microsoft Defender for Cloud | Microsoft Learn
+# Migrate File Integrity Monitoring from MMA or AMA to Defender for Endpoint - Microsoft Defender for Cloud
 
 [File integrity monitoring](file-integrity-monitoring-overview) in Defender for Servers Plan 2 uses the Microsoft Defender for Endpoint agent to collect data from machines according to collection rules.
 

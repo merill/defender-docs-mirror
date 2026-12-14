@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Learn about OAuth app policies with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn about app governance policies with Microsoft Defender for Cloud Apps in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-app-policies-overview
+platformId: 4d0db2f9-49be-5708-a6e0-83694d76be68
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: overview
-description: Learn about app governance policies with Microsoft Defender for Cloud Apps in Microsoft Defender XDR.
 ms.reviewer: shragar
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 91aa926a-1312-c4e7-0108-90a0fef1d884
 document_version_independent_id: 91aa926a-1312-c4e7-0108-90a0fef1d884
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-app-policies-overview.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-app-policies-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-app-policies-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 4d0db2f9-49be-5708-a6e0-83694d76be68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-app-policies-overview.md
 ---
 
-# Learn about OAuth app policies with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Learn about OAuth app policies with app governance - Microsoft Defender for Cloud Apps
 
 App governance uses machine learning-based detection algorithms to detect anomalous app behavior in your organization and generates alerts that you can see, investigate, and resolve. Beyond this built-in detection capability, you can use a set of default policy templates or create your own app policies that generate other alerts.
 

@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Manage tenants in other Microsoft cloud environments - Microsoft Defender XDR | Microsoft Learn
+description: Learn how multitenant management in Microsoft Defender supports cross-cloud visibility for GCC High and DoD tenants to view and manage tenants in Microsoft GCC and Commercial cloud environments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-cross-cloud
-author: guywi-ms
-ms.author: guywild
+platformId: a764fd7c-f2df-9e4b-b1a7-5c48bd42bfd9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: SimOulSab
+ms.author: soulisabag
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how multitenant management in Microsoft Defender supports cross-cloud visibility for GCC High and DoD tenants to view and manage tenants in Microsoft GCC and Commercial cloud environments.
 ms.service: defender-xdr
 ms.collection:
 - m365-security
 - highpri
 - tier1
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 3f8c00f7-4b0b-de26-8efe-0b9b7cfb506a
 document_version_independent_id: 3f8c00f7-4b0b-de26-8efe-0b9b7cfb506a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-cross-cloud.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-cross-cloud
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-cross-cloud.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a764fd7c-f2df-9e4b-b1a7-5c48bd42bfd9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-cross-cloud.md
 ---
 
-# Manage tenants in other Microsoft cloud environments - Microsoft Defender XDR | Microsoft Learn
+# Manage tenants in other Microsoft cloud environments - Microsoft Defender XDR
 
 Important
 

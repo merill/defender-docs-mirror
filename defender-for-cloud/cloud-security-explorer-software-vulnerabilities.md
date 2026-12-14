@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Build Cloud Security Explorer Queries for Software Vulnerabilities - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to build Cloud Security Explorer queries in Microsoft Defender for Cloud to identify software vulnerabilities in virtual machines and container images.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/cloud-security-explorer-software-vulnerabilities
+platformId: 56ee4874-7762-24f8-1358-e5d2a01eb207
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to build Cloud Security Explorer queries in Microsoft Defender for Cloud to identify software vulnerabilities in virtual machines and container images.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5b5783d2-b578-f1a0-e0ff-1d7a2aeb6976
 document_version_independent_id: e9751c5e-9d15-79bc-3636-bb7d30e00fe1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/cloud-security-explorer-software-vulnerabilities.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/cloud-security-explorer-software-vulnerabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/cloud-security-explorer-software-vulnerabilities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 56ee4874-7762-24f8-1358-e5d2a01eb207
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/cloud-security-explorer-software-vulnerabilities.md
 ---
 
-# Build Cloud Security Explorer Queries for Software Vulnerabilities - Microsoft Defender for Cloud | Microsoft Learn
+# Build Cloud Security Explorer Queries for Software Vulnerabilities - Microsoft Defender for Cloud
 
 You can use Cloud Security Explorer to identify software vulnerabilities. The following examples show how to build queries for virtual machines (VMs) and container images.
 

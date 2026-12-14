@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Find your Microsoft Sentinel data connector | Microsoft Learn
+description: Learn about specific configuration steps for Microsoft Sentinel data connectors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/data-connectors-reference
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: b9a0c2e6-d209-bd1b-535c-5d399bfdf1aa
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about specific configuration steps for Microsoft Sentinel data connectors.
 ms.reviewer: krishsa
 ms.topic: reference
-ms.date: 2026-02-05T00:00:00.0000000Z
+ms.date: 2026-02-05T00:00:00Z
 ms.custom: linux-related-content
 ms.collection: usx-security
-locale: en-us
 document_id: 4e0c4324-36d4-bb3e-2fe3-c54c6ea4dbac
 document_version_independent_id: fb650b9e-432a-d00b-3b5c-6a015ebdef60
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/data-connectors-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/data-connectors-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/data-connectors-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b9a0c2e6-d209-bd1b-535c-5d399bfdf1aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/data-connectors-reference.md
 ---
 
-# Find your Microsoft Sentinel data connector | Microsoft Learn
+# Find your Microsoft Sentinel data connector
 
 This article lists all supported, out-of-the-box data connectors and links to each connector's deployment steps.
 
@@ -1738,6 +1728,384 @@ New detections will automatically be forwarded.
 
 - **Workspace ID**: &lt;variable value provided at install time&gt;
 - **Primary Key**: &lt;variable value provided at install time&gt;
+
+**Armis Alerts Activities (using Azure Functions)**
+
+**Supported by:**[Armis Corporation](https://support.armis.com/)
+
+The [Armis](https://www.armis.com/) Alerts Activities connector gives the capability to ingest Armis Alerts and Activities into Microsoft Sentinel through the Armis REST API. Refer to the API documentation: `https://<YourArmisInstance>.armis.com/api/v1/docs` for more information. The connector provides the ability to get alert and activity information from the Armis platform and to identify and prioritize threats in your environment. Armis uses your existing infrastructure to discover and identify devices without having to deploy any agents.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `Armis_Alerts_CL` | Yes | Yes |
+| `Armis_Activities_CL` | Yes | Yes |
+
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+
+**Prerequisites:**
+
+- **Microsoft.Web/sites permissions**: Read and write permissions to Azure Functions to create a Function App is required. For more information, see [Azure Functions](/en-us/azure/azure-functions/).
+- **REST API Credentials/permissions**: **Armis Secret Key** is required. See the documentation to learn more about API on the `https://<YourArmisInstance>.armis.com/api/v1/doc`
+
+**Setup Instructions:**
+
+> 
+> **NOTE:** This connector uses Azure Functions to connect to the Armis API to pull its logs into Microsoft Sentinel. This might result in additional data ingestion costs. Check the [Azure Functions pricing page](https://azure.microsoft.com/pricing/details/functions/) for details.
+
+**(Optional Step)** Securely store workspace and API authorization key(s) or token(s) in Azure Key Vault. Azure Key Vault provides a secure mechanism to store and retrieve key values. [Follow these instructions](/en-us/azure/app-service/app-service-key-vault-references) to use Azure Key Vault with an Azure Function App.
+
+> 
+> **NOTE:** This data connector depends on a parser based on a Kusto Function to work as expected which is deployed as part of the solution. To view the function code in Log Analytics, open Log Analytics/Microsoft Sentinel Logs blade, click Functions and search for the alias ArmisActivities/ArmisAlerts and load the function code. The function usually takes 10-15 minutes to activate after solution installation/update.
+
+STEP 1 - Configuration steps for the Armis API
+
+Follow these instructions to create an Armis API secret key.
+
+1. Log into your Armis instance
+2. Navigate to Settings -&gt; API Management
+3. If the secret key has not already been created, press the Create button to create the secret key
+4. To access the secret key, press the Show button
+5. The secret key can now be copied and used during the Armis Alerts Activities connector configuration
+
+STEP 2 - App Registration steps for the Application in Microsoft Entra ID
+
+This integration requires an App registration in the Azure portal. Follow the steps in this section to create a new application in Microsoft Entra ID:
+
+1. Sign in to the [Azure portal](https://portal.azure.com/).
+2. Search for and select **Microsoft Entra ID**.
+3. Under **Manage, select App registrations &gt; New registration**.
+4. Enter a display **Name** for your application.
+5. Select **Register** to complete the initial app registration.
+6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of Armis Alerts Activities Data Connector.
+
+**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+
+STEP 3 - Add a client secret for application in Microsoft Entra ID
+
+Sometimes called an application password, a client secret is a string value required for the execution of Armis Alerts Activities Data Connector. Follow the steps in this section to create a new Client Secret:
+
+1. In the Azure portal, in **App registrations**, select your application.
+2. Select **Certificates & secrets &gt; Client secrets &gt; New client secret**.
+3. Add a description for your client secret.
+4. Select an expiration for the secret or specify a custom lifetime. Limit is 24 months.
+5. Select **Add**.
+6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of Armis Alerts Activities Data Connector.
+
+**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+
+STEP 4 - Get Object ID of your application in Microsoft Entra ID
+
+After creating your app registration, follow the steps in this section to get Object ID:
+
+1. Go to **Microsoft Entra ID**.
+2. Select **Enterprise applications** from the left menu.
+3. Find your newly created application in the list (you can search by the name you provided).
+4. Click on the application.
+5. On the overview page, copy the **Object ID. This is the AzureEntraObjectId** needed for your ARM template role assignment.
+
+STEP 5 - Assign role of Contributor to application in Microsoft Entra ID
+
+Follow the steps in this section to assign the role:
+
+1. In the Azure portal, Go to **Resource Group** and select your resource group.
+2. Go to **Access control (IAM)** from left panel.
+3. Click on **Add, and then select Add role assignment**.
+4. Select **Contributor** as role and click on next.
+5. In **Assign access to**, select `User, group, or service principal`.
+6. Click on **add members and type your app name** that you have created and select it.
+7. Now click on **Review + assign and then again click on Review + assign**.
+
+**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+
+STEP 6 - Create a Keyvault
+
+Follow these instructions to create a new Keyvault.
+
+1. In the Azure portal, Go to **Key vaults**. Click create.
+2. Select Subsciption, Resource Group and provide unique name of keyvault.
+
+> 
+> **NOTE: Create a separate key vault for each API key** within one workspace.
+
+STEP 7 - Create Access Policy in Keyvault
+
+Follow these instructions to create access policy in Keyvault.
+
+1. Go to keyvaults, select your keyvault, go to Access policies on left side panel. Click create.
+2. Select all keys & secrets permissions. Click next.
+3. In the principal section, search by application name which was generated in STEP - 2. Click next.
+
+> 
+> **NOTE: Ensure the Permission model in the Access Configuration of Key Vault is set to 'Vault access policy'**
+
+STEP 8 - Choose ONE from the following two deployment options to deploy the connector and the associated Azure Function
+
+> 
+> **IMPORTANT:** Before deploying the Armis Device data connector, have the Armis API Authorization Key(s) readily available..
+
+**Option 1 - Azure Resource Manager (ARM) Template**
+
+Use this method for automated deployment of the Armis connector.
+
+1. Click the **Deploy to Azure** button below.
+
+    [aka.ms](https://aka.ms/sentinel-ArmisAlertsActivitiesAPI-azuredeploy)[aka.ms](https://aka.ms/sentinel-ArmisAlertsActivitiesAPI-azuredeploy-gov)
+2. Select the preferred **Subscription, Resource Group and Location**.
+3. Enter the below information : Function Name Workspace Name Armis Secret Key Armis URL (https://&lt;armis-instance&gt;.armis.com/api/v1/) Armis Alert Table Name Armis Activity Table Name Severity (Default: Low) Armis Schedule KeyVault Name Azure Client Id Azure Client Secret Azure Entra ObjectID Tenant Id
+4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
+5. Click **Purchase** to deploy.
+
+**Option 2 - Manual Deployment of Azure Functions**
+
+Use the following step-by-step instructions to deploy the Armis Alerts Activities data connector manually with Azure Functions (Deployment via Visual Studio Code).
+
+1. Deploy a Function App
+
+> 
+> **NOTE:** You will need to [prepare VS code](/en-us/azure/azure-functions/functions-create-first-function-python#prerequisites) for Azure function development.
+
+1. Download the [Azure Function App](https://aka.ms/sentinel-ArmisAlertsActivities320-functionapp) file. Extract archive to your local development computer.
+2. Start VS Code. Choose File in the main menu and select Open Folder.
+3. Select the top level folder from extracted files.
+4. Choose the Azure icon in the Activity bar, then in the **Azure: Functions area, choose the Deploy to function app** button. If you aren't already signed in, choose the Azure icon in the Activity bar, then in the **Azure: Functions area, choose Sign in to Azure** If you're already signed in, go to the next step.
+5. Provide the following information at the prompts:
+
+    a. **Select folder:** Choose a folder from your workspace or browse to one that contains your function app.
+
+    b. **Select Subscription:** Choose the subscription to use.
+
+    c. Select **Create new Function App in Azure** (Don't choose the Advanced option)
+
+    d. **Enter a globally unique name for the function app:** Type a name that is valid in a URL path. The name you type is validated to make sure that it's unique in Azure Functions. (e.g. ARMISXXXXX).
+
+    e. **Select a runtime:** Choose Python 3.12
+
+    f. Select a location for new resources. For better performance and lower costs choose the same [region](https://azure.microsoft.com/regions/) where Microsoft Sentinel is located.
+6. Deployment will begin. A notification is displayed after your function app is created and the deployment package is applied.
+7. Go to Azure Portal for the Function App configuration.
+8. Configure the Function App
+9. In the Function App, select the Function App Name and select **Configuration**.
+10. In the **Application settings tab, select + New application setting**.
+11. Add each of the following application settings individually, with their respective values (case-sensitive): Workspace Name Armis Secret Key Armis URL (https://&lt;armis-instance&gt;.armis.com/api/v1/) Armis Alert Table Name Armis Activity Table Name Severity (Default: Low) Armis Schedule KeyVault Name Azure Client Id Azure Client Secret Azure Entra ObjectID Tenant Id logAnalyticsUri (optional)
+
+- Use logAnalyticsUri to override the log analytics API endpoint for dedicated cloud. For example, for public cloud, leave the value empty; for Azure GovUS cloud environment, specify the value in the following format: `https://<CustomerId>.ods.opinsights.azure.us`.
+
+1. Once all application settings have been entered, click **Save**.
+
+**Armis Audit Logs (via Codeless Connector Framework)**
+
+**Supported by:**[Armis Corporation](https://support.armis.com/)
+
+The [Armis](https://www.armis.com/) Audit Logs data connector enables you to ingest audit logs from your Armis instance into Microsoft Sentinel through the Armis REST API using the Codeless Connector Framework (CCF). The connector polls for new audit logs every 15 minutes.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `ArmisAuditLog_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **Armis Base URL**: The URL of your Armis instance (for example, https://your-tenant.armis.com).
+- **Armis Secret Key**: An Armis API secret key, created in Armis under Settings -&gt; API Management.
+
+**Setup Instructions:**
+
+**STEP 1 - Configuration steps for the Armis API**
+
+Follow these instructions to create an Armis API secret key.
+
+1. Log into your Armis instance
+2. Navigate to **Settings -&gt; API Management**
+3. If the secret key has not already been created, press the **Create** button to create the secret key
+4. To access the secret key, press the **Show** button
+5. The secret key can now be copied and used during the Armis Audit Logs connector configuration
+
+**STEP 2 - Connect Armis Audit Logs to Microsoft Sentinel**
+
+Provide the following details to start collecting Armis audit logs:
+
+1. **Armis Base URL** - The URL of your Armis instance, for example `https://your-tenant.armis.com`, without a trailing slash.
+2. **Armis Secret Key** - The API secret key created in STEP 1.
+
+- **Armis Base URL**: (Enter your Armis instance URL (e.g. https://your-tenant.armis.com))
+- **Armis Secret Key**: (Enter your Armis Secret Key)
+- Enable/Disable Connection
+
+**STEP 3 - Validate data collection**
+
+Confirm that Armis audit logs are flowing into Microsoft Sentinel.
+
+1. **Check the connection status: Once connected, the connector shows as Connected** on this page.
+2. **Validate the data**: Use the sample queries on this page to confirm that audit logs are being received. The connector polls every 15 minutes, so the first logs can take a few minutes to appear.
+
+**Armis Devices (using Azure Functions)**
+
+**Supported by:**[Armis Corporation](https://support.armis.com/)
+
+The [Armis](https://www.armis.com/) Device connector gives the capability to ingest Armis Devices into Microsoft Sentinel through the Armis REST API. Refer to the API documentation: `https://<YourArmisInstance>.armis.com/api/v1/docs` for more information. The connector provides the ability to get device information from the Armis platform. Armis uses your existing infrastructure to discover and identify devices without having to deploy any agents. Armis can also integrate with your existing IT & security management tools to identify and classify each and every device, managed or unmanaged in your environment.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `Armis_Devices_CL` | Yes | Yes |
+
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+
+**Prerequisites:**
+
+- **Microsoft.Web/sites permissions**: Read and write permissions to Azure Functions to create a Function App is required. For more information, see [Azure Functions](/en-us/azure/azure-functions/).
+- **REST API Credentials/permissions**: **Armis Secret Key** is required. See the documentation to learn more about API on the `https://<YourArmisInstance>.armis.com/api/v1/doc`
+
+**Setup Instructions:**
+
+> 
+> **NOTE:** This connector uses Azure Functions to connect to the Armis API to pull its logs into Microsoft Sentinel. This might result in additional data ingestion costs. Check the [Azure Functions pricing page](https://azure.microsoft.com/pricing/details/functions/) for details.
+
+**(Optional Step)** Securely store workspace and API authorization key(s) or token(s) in Azure Key Vault. Azure Key Vault provides a secure mechanism to store and retrieve key values. [Follow these instructions](/en-us/azure/app-service/app-service-key-vault-references) to use Azure Key Vault with an Azure Function App.
+
+> 
+> **NOTE: This data connector depends on a parser based on a Kusto Function to work as expected. [Follow these steps](https://aka.ms/sentinel-ArmisDevice-parser) to create the Kusto functions alias, ArmisDevice**
+
+STEP 1 - Configuration steps for the Armis API
+
+Follow these instructions to create an Armis API secret key.
+
+1. Log into your Armis instance
+2. Navigate to Settings -&gt; API Management
+3. If the secret key has not already been created, press the Create button to create the secret key
+4. To access the secret key, press the Show button
+5. The secret key can now be copied and used during the Armis Device connector configuration
+
+STEP 2 - App Registration steps for the Application in Microsoft Entra ID
+
+This integration requires an App registration in the Azure portal. Follow the steps in this section to create a new application in Microsoft Entra ID:
+
+1. Sign in to the [Azure portal](https://portal.azure.com/).
+2. Search for and select **Microsoft Entra ID**.
+3. Under **Manage, select App registrations &gt; New registration**.
+4. Enter a display **Name** for your application.
+5. Select **Register** to complete the initial app registration.
+6. When registration finishes, the Azure portal displays the app registration's Overview pane. You see the **Application (client) ID and Tenant ID**. The client ID and Tenant ID is required as configuration parameters for the execution of Armis Device Data Connector.
+
+**Reference link:**[/azure/active-directory/develop/quickstart-register-app](/en-us/azure/active-directory/develop/quickstart-register-app)
+
+STEP 3 - Add a client secret for application in Microsoft Entra ID
+
+Sometimes called an application password, a client secret is a string value required for the execution of Armis Device Data Connector. Follow the steps in this section to create a new Client Secret:
+
+1. In the Azure portal, in **App registrations**, select your application.
+2. Select **Certificates & secrets &gt; Client secrets &gt; New client secret**.
+3. Add a description for your client secret.
+4. Select an expiration for the secret or specify a custom lifetime. Limit is 24 months.
+5. Select **Add**.
+6. *Record the secret's value for use in your client application code. This secret value is never displayed again after you leave this page.* The secret value is required as configuration parameter for the execution of Armis Device Data Connector.
+
+**Reference link:**[/azure/active-directory/develop/quickstart-register-app#add-a-client-secret](/en-us/azure/active-directory/develop/quickstart-register-app#add-a-client-secret)
+
+STEP 4 - Get Object ID of your application in Microsoft Entra ID
+
+After creating your app registration, follow the steps in this section to get Object ID:
+
+1. Go to **Microsoft Entra ID**.
+2. Select **Enterprise applications** from the left menu.
+3. Find your newly created application in the list (you can search by the name you provided).
+4. Click on the application.
+5. On the overview page, copy the **Object ID. This is the AzureEntraObjectId** needed for your ARM template role assignment.
+
+STEP 5 - Assign role of Contributor to application in Microsoft Entra ID
+
+Follow the steps in this section to assign the role:
+
+1. In the Azure portal, Go to **Resource Group** and select your resource group.
+2. Go to **Access control (IAM)** from left panel.
+3. Click on **Add, and then select Add role assignment**.
+4. Select **Contributor** as role and click on next.
+5. In **Assign access to**, select `User, group, or service principal`.
+6. Click on **add members and type your app name** that you have created and select it.
+7. Now click on **Review + assign and then again click on Review + assign**.
+
+**Reference link:**[/azure/role-based-access-control/role-assignments-portal](/en-us/azure/role-based-access-control/role-assignments-portal)
+
+STEP 6 - Create a Keyvault
+
+Follow these instructions to create a new Keyvault.
+
+1. In the Azure portal, Go to **Key vaults**. Click create.
+2. Select Subsciption, Resource Group and provide unique name of keyvault.
+
+> 
+> **NOTE: Create a separate key vault for each API key** within one workspace.
+
+STEP 7 - Create Access Policy in Keyvault
+
+Follow these instructions to create access policy in Keyvault.
+
+1. Go to keyvaults, select your keyvault, go to Access policies on left side panel. Click create.
+2. Select all keys & secrets permissions. Click next.
+3. In the principal section, search by application name which was generated in STEP - 2. Click next.
+
+> 
+> **NOTE: Ensure the Permission model in the Access Configuration of Key Vault is set to 'Vault access policy'**
+
+STEP 8 - Choose ONE from the following two deployment options to deploy the connector and the associated Azure Function
+
+> 
+> **IMPORTANT:** Before deploying the Armis Device data connector, have the Armis API Authorization Key(s) readily available..
+
+**Option 1 - Azure Resource Manager (ARM) Template**
+
+Use this method for automated deployment of the Armis connector.
+
+1. Click the **Deploy to Azure** button below.
+
+    [aka.ms](https://aka.ms/sentinel-ArmisDevice-azuredeploy)[aka.ms](https://aka.ms/sentinel-ArmisDevice-azuredeploy-gov)
+2. Select the preferred **Subscription, Resource Group and Location**.
+3. Enter the below information : Function Name Location Workspace Name Armis Secret Key Armis URL (https://&lt;armis-instance&gt;.armis.com/api/v1/) Armis Device Table Name Armis Schedule KeyVault Name Azure Client Id Azure Client Secret Azure Entra ObjectID Tenant Id
+4. Mark the checkbox labeled **I agree to the terms and conditions stated above**.
+5. Click **Purchase** to deploy.
+
+**Option 2 - Manual Deployment of Azure Functions**
+
+Use the following step-by-step instructions to deploy the Armis Device data connector manually with Azure Functions (Deployment via Visual Studio Code).
+
+1. Deploy a Function App
+
+> 
+> **NOTE:** You will need to [prepare VS code](/en-us/azure/azure-functions/functions-create-first-function-python#prerequisites) for Azure function development.
+
+1. Download the [Azure Function App](https://aka.ms/sentinel-ArmisDevice320-functionapp) file. Extract archive to your local development computer.
+2. Start VS Code. Choose File in the main menu and select Open Folder.
+3. Select the top level folder from extracted files.
+4. Choose the Azure icon in the Activity bar, then in the **Azure: Functions area, choose the Deploy to function app** button. If you aren't already signed in, choose the Azure icon in the Activity bar, then in the **Azure: Functions area, choose Sign in to Azure** If you're already signed in, go to the next step.
+5. Provide the following information at the prompts:
+
+    a. **Select folder:** Choose a folder from your workspace or browse to one that contains your function app.
+
+    b. **Select Subscription:** Choose the subscription to use.
+
+    c. Select **Create new Function App in Azure** (Don't choose the Advanced option)
+
+    d. **Enter a globally unique name for the function app:** Type a name that is valid in a URL path. The name you type is validated to make sure that it's unique in Azure Functions. (e.g. ARMISXXXXX).
+
+    e. **Select a runtime:** Choose Python 3.12
+
+    f. Select a location for new resources. For better performance and lower costs choose the same [region](https://azure.microsoft.com/regions/) where Microsoft Sentinel is located.
+6. Deployment will begin. A notification is displayed after your function app is created and the deployment package is applied.
+7. Go to Azure Portal for the Function App configuration.
+8. Configure the Function App
+9. In the Function App, select the Function App Name and select **Configuration**.
+10. In the **Application settings tab, select + New application setting**.
+11. Add each of the following application settings individually, with their respective values (case-sensitive): Location Workspace Name Armis Secret Key Armis URL (https://&lt;armis-instance&gt;.armis.com/api/v1/) Armis Device Table Name Armis Schedule KeyVault Name Azure Client Id Azure Client Secret Azure Entra ObjectID Tenant Id logAnalyticsUri (optional)
+
+- Use logAnalyticsUri to override the log analytics API endpoint for dedicated cloud. For example, for public cloud, leave the value empty; for Azure GovUS cloud environment, specify the value in the following format: `https://<CustomerId>.ods.opinsights.azure.us`.
+
+1. Once all application settings have been entered, click **Save**.
 
 **Atlassian Confluence Audit (via Codeless Connector Framework)**
 
@@ -4518,7 +4886,7 @@ The Corelight Sensor authenticates to the Logs Ingestion API with a Microsoft En
 #### Create the application
 
 1. In the Azure portal, go to **Microsoft Entra ID &gt; App registrations &gt; New registration**.
-2. Enter a name, for example `Corelight Sentinel Connector`.
+2. Enter a name, for example `Corelight Microsoft Sentinel Connector`.
 3. Under **Supported account types, select Accounts in this organizational directory only**.
 4. Leave **Redirect URI empty and select Register**.
 5. On the application **Overview page, copy the Application (client) ID and the Directory (tenant) ID**.
@@ -5248,6 +5616,31 @@ Custom logs are collected from both Windows and Linux agents.
 
 - Install Agent: &lt;variable value provided at install time&gt;
 
+**Cybereinforce (via Codeless Connector Framework)**
+
+**Supported by:**[Cybereinforce Support](https://cybereinforce.com/support.html)
+
+The [Cybereinforce](https://cybereinforce.com) connector brings events from every Cybereinforce product into Microsoft Sentinel: Browser protection (URL blocks, threat-intelligence matches, devices, rules), Email Security (inbox decisions, quarantine), Host Enforcement, Brand Protection and platform audit events. The Product column tells them apart. Microsoft Sentinel collects new events every 5 minutes with your Cybereinforce MicrosoftToken, the only value you enter.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `CybereinforceCTE_CL` | Yes | Yes |
+
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+
+**Prerequisites:**
+
+- **Cybereinforce MicrosoftToken**: Generated by a Cybereinforce Tenant Administrator in the admin console: Deployment -&gt; Tokens & Deployment -&gt; Integrations - MicrosoftToken.
+
+**Setup Instructions:**
+
+1. Get your Cybereinforce MicrosoftToken 1.1. Sign in to the [Cybereinforce admin console](https://cybereinforce.com/admin/) as a Tenant Administrator. 1.2. Open **Deployment -&gt; Tokens & Deployment, find Integrations - MicrosoftToken and click Generate MicrosoftToken**. 1.3. Click **Copy MicrosoftToken**. The token identifies your tenant, so no tenant ID is needed.
+2. Connect To start collecting, click **Add new instance, paste the MicrosoftToken and click Connect**. The first events appear within about 30 minutes.
+
+- Data Connectors Grid (configure in portal)
+
 **Cybersixgill Actionable Alerts (using Azure Functions)**
 
 **Supported by:**[Cybersixgill](https://www.cybersixgill.com/contact-us/)
@@ -5360,6 +5753,48 @@ Return to Microsoft Sentinel and open the **Cyble Vision Alerts data connector c
 - **Query Interval (in minutes)**: (Enter Time in Minutes (e.g., 10))
 - Enable/Disable Connection
 
+**Cyble Vision IOC**
+
+**Supported by:**[Cyble Support](https://cyble.com/)
+
+The **Cyble Vision IOC** CCF Data Connector ingests Indicators of Compromise (IPs, domains, URLs, email addresses and file hashes) from the Cyble Vision Threat Intelligence API into the native [ThreatIntelIndicators](/en-us/azure/azure-monitor/reference/tables/threatintelindicators) table using the Codeless Connector Framework. Indicators are written with `SourceSystem == "CybleVisionIOC"`, so they participate in Microsoft Sentinel threat-intelligence matching (TI Map analytics rules), hunting and enrichment like any other threat-intelligence source.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| [`ThreatIntelIndicators`](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | Yes | No |
+
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+
+**Prerequisites:**
+
+- **Cyble Vision API token**: An API Token from Cyble Vision Platform with access to the Threat Intelligence IOC API is required.
+
+**Setup Instructions:**
+
+**Step 1 - Generating API Token from Cyble Platform**
+
+Navigate to [Cyble Platform](https://cyble.ai/utilities/access-apis) and log in using your Cyble Vision credentials.
+
+Once logged in, go to the left-hand panel and scroll down to **Utilities. Click on Access APIs. On the top-right corner of the page, click the + (Add) icon to generate a new API key. Provide an alias (a friendly name for your key) and click Generate**. Copy the generated API token and store it securely.
+
+**STEP 2 - Configure the Data Connector**
+
+Return to Microsoft Sentinel and open the **Cyble Vision IOC data connector configuration page. Paste your Cyble API Token into the API Token** field and set the polling interval.
+
+Indicators are written to the native **ThreatIntelIndicators** table. Query them with: `ThreatIntelIndicators | where SourceSystem == "CybleVisionIOC"`
+
+- **API Token**: (Enter your API Token)
+- **Minimum Risk Score (0-100)**:
+- **Maximum Risk Score (0-100)**:
+- **Confidence Rating**:
+- **Behaviour Tags (optional)**: (All behaviour tags)
+- **Threat Actors (optional)**: (All threat actors)
+- **Malwares (optional)**: (All malwares)
+- **Query Interval (in minutes)**: (Enter Time in Minutes (e.g., 60))
+- Enable/Disable Connection
+
 **Cyborg Security HUNTER Hunt Packages**
 
 **Supported by:**[Cyborg Security](https://hunter.cyborgsecurity.io/customer-support)
@@ -5412,13 +5847,13 @@ The [Cyera DSPM](https://api.cyera.io/) data connector allows you to connect to 
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `CyeraClassifications_CL` | No | No |
-| `CyeraAssets_CL` | No | No |
-| `CyeraAssets_MS_CL` | No | No |
-| `CyeraIssues_CL` | No | No |
-| `CyeraIdentities_CL` | No | No |
+| `CyeraClassifications_CL` | Yes | Yes |
+| `CyeraAssets_CL` | Yes | Yes |
+| `CyeraAssets_MS_CL` | Yes | Yes |
+| `CyeraIssues_CL` | Yes | Yes |
+| `CyeraIdentities_CL` | Yes | Yes |
 
-**Data collection rule support:** Not currently supported
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -7160,6 +7595,83 @@ Connect using OAuth2 credentials
 
 - **API URL (optional)**: (https://api.shield.ermessecurity.com)
 
+**ESET Connect Data Connector (via Codeless Connector Framework)**
+
+**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+
+The ESET Connect data connector enables comprehensive security monitoring by ingesting threat detections and incident data from multiple ESET products through the ESET Connect REST API. All detections from ESET PROTECT, ESET Inspect, and ESET Cloud Office Security are unified into the Detections table, with ESET PROTECT and Inspect providing basic endpoint detections via the /v1/detections API, while ESET Cloud Office Security delivers enhanced email security detections through the /v2/detections API. Additionally, incident management data from ESET Inspect is collected into the Incidents table via the /v2/incidents endpoint, providing enhanced incident correlation and management capabilities. The connector uses ESET Connect API credentials with username and password authentication, requiring an API user account with appropriate permissions for your selected products. Before using this connector, ensure you have an ESET Connect API user account, access to your selected ESET products (EP/EI/ECOS), appropriate API permissions for data access, and note that ESET Cloud Office Security is not supported in the Japan region.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `IntegrationTableV2_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **ESET Connect API access**: Access to ESET Connect API with appropriate permissions for selected products is required.
+
+**Setup Instructions:**
+
+**1. Connector Management**
+
+Manage your ESET Connect connector instances
+
+ESET Connect Instances
+
+Manage multiple ESET Connect connector instances. Each instance can monitor different ESET products and connect to different environments or regions.
+
+- Data Connectors Grid (configure in portal)
+
+**ESET Protect Platform**
+
+**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+
+The ESET Protect Platform data connector enables users to inject detections data from [ESET Protect Platform](https://www.eset.com/int/business/protect-platform/) using the provided [Integration REST API](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/ESET%20Protect%20Platform/Data%20Connectors). Integration REST API runs as scheduled Azure Function App.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `IntegrationTable_CL` | Yes | Yes |
+| `IntegrationTableIncidents_CL` | Yes | Yes |
+
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+
+**Prerequisites:**
+
+- **Microsoft.Web/sites permissions**: Read and write permissions to Azure Functions to create a Function App is required. For more information, see [Azure Functions](/en-us/azure/azure-functions/).
+- **Permission to register an application in Microsoft Entra ID**: Sufficient permissions to register an application with your Microsoft Entra tenant are required.
+- **Permission to assign a role to the registered application**: Permission to assign the Monitoring Metrics Publisher role to the registered application in Microsoft Entra ID is required.
+
+**Setup Instructions:**
+
+> 
+> **NOTE:** The ESET Protect Platform data connector uses Azure Functions to connect to the ESET Protect Platform via Eset Connect API to pull detections logs into Microsoft Sentinel. This process might result in additional data ingestion costs. See details on the [Azure Functions pricing page](https://azure.microsoft.com/pricing/details/functions/).
+
+> 
+> **NOTE:** The newest version of the ESET PROTECT Platform and Microsoft Sentinel integration pulls not only detections logs but also newly created incidents. If your integration was set up before 20.06.2025, please follow [these steps](https://help.eset.com/eset_connect/update_ms_sentinel_integration.html) to update it.
+
+**Step 1 - Create an API user**
+
+Use this [instruction](https://help.eset.com/eset_connect/create_api_user_account.html) to create an ESET Connect API User account with **Login and Password**.
+
+**Step 2 - Create a registered application**
+
+Create a Microsoft Entra ID registered application by following the steps in the [Register a new application instruction.](/en-us/entra/identity-platform/quickstart-register-app)
+
+**Step 3 - Deploy the ESET Protect Platform data connector using the Azure Resource Manager (ARM) template**
+
+1. Click the **Deploy to Azure** button below.
+
+    [aka.ms](https://aka.ms/sentinel-EsetProtectionPlatform-azuredeploy)
+2. Select the name of the **Log Analytics workspace associated with your Microsoft Sentinel. Select the same Resource Group** as the Resource Group of the Log Analytics workspace.
+3. Type the parameters of the registered application in Microsoft Entra ID: **Azure Client ID, Azure Client Secret, Azure Tenant ID, Object ID. You can find the Object ID** on Azure Portal by following this path Microsoft Entra ID -&gt; Manage (on the left-side menu) -&gt; Enterprise applications -&gt; Object ID column (the value next to your registered application name).
+4. Provide the ESET Connect API user account **Login and Password obtained in Step 1**.
+5. Select one or more ESET products (ESET PROTECT, ESET Inspect, ESET Cloud Office Security) from which detections are retrieved.
+
 **Exchange Security Insights On-Premises Collector (Azure Monitor)**
 
 **Supported by:**[Community](https://github.com/Azure/Azure-Sentinel/issues)
@@ -8625,6 +9137,8 @@ The Google Cloud Platform Resource Manager data connector provides the capabilit
 
 The Google Kubernetes Engine (GKE) Logs enable you to capture cluster activity, workload behavior, and security events, allowing you to monitor Kubernetes workloads, analyze performance, and detect potential threats across GKE clusters.
 
+**Use one collector per Pub/Sub subscription.** Never share a subscription across Google/GCP data connectors, such as this connector and GCP Pub/Sub Audit Logs. Collectors compete for messages, and the wrong collector can acknowledge a message without ingesting it, causing data loss in Microsoft Sentinel. We strongly recommend using the [provided Terraform setup scripts](https://github.com/Azure/Azure-Sentinel/tree/master/DataConnectors/GCP/Terraform/sentinel_resources_creation) to create GCP resources with a dedicated subscription for each connector.
+
 **Log Analytics table(s):**
 
 | Table | DCR support | Lake-only ingestion |
@@ -8638,7 +9152,21 @@ The Google Kubernetes Engine (GKE) Logs enable you to capture cluster activity, 
 - **Tenant ID: A unique identifier that is used as an input in the Terraform configuration within a GCP environment.**: &lt;variable value provided at install time&gt;
 
 1. Enable Kubernetes Engine Logging In your GCP account, navigate to the Kubernetes Engine section. Enable Cloud Logging for your clusters. Within Cloud Logging, ensure that the specific logs you want to ingest—such as API server, scheduler, controller manager, HPA decision, and application logs—are enabled for effective monitoring and security analysis.
-2. Connect new collectors To enable GKE Logs for Microsoft Sentinel, click the **Add new collector button, fill in the required information in the context pane, and click Connect**.
+
+How logs are routed The connector checks the full Cloud Logging `logName` (for example, `projects/PROJECT_ID/logs/cloudaudit.googleapis.com%2Factivity`) against each table's filter. `%2F` is an encoded slash.
+
+| Sentinel table | Filter on`logName` |
+| --- | --- |
+| `GKEAudit` | Has `cloudaudit.googleapis.com%2Factivity`, `cloudaudit.googleapis.com%2Fdata_access`, or `container.googleapis.com%2Fcluster-autoscaler-visibility` |
+| `GKEAPIServer` | Has `container.googleapis.com%2Fapiserver` |
+| `GKEScheduler` | Has `container.googleapis.com%2Fscheduler` |
+| `GKEControllerManager` | Contains `container.googleapis.com%2Fcontroller-manager` |
+| `GKEHPADecision` | Has `container.googleapis.com%2Fhpa-controller` |
+| `GKEApplication` | Has `stdout` or `stderr` |
+
+Logs that match none of these filters are not ingested into these tables. When querying the stored log name, use `logName` in `GKEAudit` and `LogName` in the other five tables.
+
+1. Connect one collector per Pub/Sub subscription One collector routes logs to all six GKE tables. If upgrading from the six-collector configuration, save the connection settings and disconnect all existing GKE collectors for this subscription before connecting the replacement. Keep the GCP subscription and topic in place so messages can queue during the switch. Click **Add new collector, enter the settings, and click Connect** once.
 
 **Google Security Command Center**
 
@@ -8650,9 +9178,9 @@ The Google Cloud Platform (GCP) Security Command Center is a comprehensive secur
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `{{graphQueriesTableName}}` | No | No |
+| [`GoogleCloudSCC`](/en-us/azure/azure-monitor/reference/tables/GoogleCloudSCC) | Yes | Yes |
 
-**Data collection rule support:** Not currently supported
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Setup Instructions:**
 
@@ -9171,7 +9699,8 @@ Step1: Create new SIEM integration
 10. In the `Advanced` tab, copy and paste the following script and then click Save.
 
 ```javascript
-		setClaim('tenant_id', TenantData.Get("CybrTenantID"));	setClaim('aud', 'cyberark.isp.audit');
+		setClaim('tenant_id', TenantData.Get("CybrTenantID"));
+		setClaim('aud', 'cyberark.isp.audit');
 ```
 
 1. Click `Save`. Step 3: Create a service user in Identity Administration
@@ -11782,32 +12311,43 @@ Use the following step-by-step instructions to deploy the Cognyte Luminar data c
 11. Add each of the following application settings individually, with their respective string values (case-sensitive): Application ID Tenant ID Client Secret Luminar API Client ID Luminar API Account ID Luminar API Client Secret Limit TimeInterval - Use logAnalyticsUri to override the log analytics API endpoint for dedicated cloud. For example, for public cloud, leave the value empty; for Azure GovUS cloud environment, specify the value in the following format: `https://<CustomerId>.ods.opinsights.azure.us`
 12. Once all application settings have been entered, click **Save**.
 
-**MailGuard 365**
+**MailGuard 365 Connector (Push)**
 
 **Supported by:**[MailGuard 365](https://www.mailguard365.com/support)
 
-MailGuard 365 Enhanced Email Security for Microsoft 365. Exclusive to the Microsoft marketplace, MailGuard 365 is integrated with Microsoft 365 security (incl. Defender) for enhanced protection against advanced email threats like phishing, ransomware and sophisticated BEC attacks.
+The MailGuard 365 connector provides the capability to push mail-security event data from MailGuard 365 directly into Microsoft Sentinel using the Codeless Connector Framework (CCF) Push pattern. This connector ingests message metadata, sender/recipient details, spam/virus scoring, and attachment information into a custom Log Analytics table for analysis, alerting, and visualization.
 
 **Log Analytics table(s):**
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `MailGuard365_Threats_CL` | Yes | Yes |
+| `MG365ThreatData_CL` | No | No |
 
-**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **Microsoft Entra**: Permission to create an app registration in Microsoft Entra ID. Typically requires Entra ID Application Developer role or higher.
+- **Microsoft Azure**: Permission to assign Monitoring Metrics Publisher role on data collection rule (DCR). Typically requires Azure RBAC Owner or User Access Administrator role.
 
 **Setup Instructions:**
 
-**Configure and connect MailGuard 365**
+**1. Create ARM Resources and Provide the Required Permissions**
 
-1. In the MailGuard 365 Console, click **Settings** on the navigation bar.
-2. Click the **Integrations** tab.
-3. Click the **Enable Microsoft Sentinel**.
-4. Enter your workspace id and primary key from the fields below, click **Finish**.
-5. For additional instructions, please contact MailGuard 365 support.
+This connector enables MailGuard 365 to push mail-security event data directly to Microsoft Sentinel via the Azure Monitor Ingestion API.
 
-- **Workspace ID**: &lt;variable value provided at install time&gt;
-- **Primary Key**: &lt;variable value provided at install time&gt;
+Automated Configuration and Secure Data Ingestion with Entra Application Clicking "Deploy" will create a Log Analytics table and a Data Collection Rule (DCR), then create a dedicated Entra application, link the DCR to it, and generate a client secret. This lets MailGuard 365 push data securely to the DCR using an Entra token.
+
+**2. Configure MailGuard 365**
+
+Copy the following values into MailGuard 365 admin console → Settings → Integration so MailGuard 365 knows where to push data for this tenant.
+
+- **Tenant ID (Directory ID)**: &lt;variable value provided at install time&gt;
+- **Entra App Registration Application ID**: &lt;variable value provided at install time&gt;
+- **Entra App Registration Secret**: &lt;variable value provided at install time&gt;
+- **Data Collection Endpoint Uri**: &lt;variable value provided at install time&gt;
+- **Data Collection Rule Immutable ID**: &lt;variable value provided at install time&gt;
+- **Stream Name**: &lt;variable value provided at install time&gt; Configure MailGuard 365 Enter the values above into your MailGuard 365 admin console under Settings → Integration, to enable message data push to Microsoft Sentinel.
 
 **MailRisk by Secure Practice**
 
@@ -13880,9 +14420,9 @@ For detailed instructions, refer to the [documentation](https://help.miro.com/hc
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `MiroAIInteractionLogs_CL` | No | No |
+| `MiroAIInteractionLogs_CL` | Yes | Yes |
 
-**Data collection rule support:** Not currently supported
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14375,7 +14915,7 @@ Use the following step-by-step instructions to deploy the MuleSoft Cloudhub data
 
 **Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
 
-The Mulesoft CloudHub data connector enables you to ingest alerts from Mulesoft CloudHub into Microsoft Sentinel through the CloudHub REST API v2. This connector supports configurable endpoints to accommodate different Mulesoft regions and deployment environments including US Commercial Cloud, EU Cloud, Government Cloud, and on-premises deployments. It uses multi-stream support so you can connect to multiple Mulesoft environments simultaneously. Configure the connector with your Anypoint Platform credentials, environment ID, and optional application name filter to begin collecting data. Use the `MuleSoftCloudhub` parser to query ingested alerts. Refer to [Mulesoft CloudHub API documentation](https://anypoint.mulesoft.com/exchange/portals/anypoint-platform/) for more information about the CloudHub APIs.
+Collect MuleSoft CloudHub 1.0 or CloudHub 2.0 alert configuration snapshots into Microsoft Sentinel using Connected App OAuth2. Select the CloudHub deployment platform for each connection. CloudHub 1.0 uses the CloudHub API and requires CloudHub 1.0 entitlement; CloudHub 2.0 uses the organization/environment-scoped AMC Application Manager API. API version v2 does not identify the CloudHub deployment platform. Both platforms write to MulesoftCloudhubAlerts\_CL, with CloudHubVersion set to 1.0 or 2.0. The connector polls every 24 hours and may collect unchanged configurations again; it does not collect fired-alert history, application logs or on-premises Runtime Manager alerts. The MuleSoftCloudhub parser also retains access to historical data in the former 2.0 table. See the [CloudHub API](https://docs.mulesoft.com/cloudhub/cloudhub-api), [AMC API](https://dev-portal.mulesoft.com/apis/amc-application-manager.html) and [Connected App setup](https://docs.mulesoft.com/access-management/creating-connected-apps-dev).
 
 **Log Analytics table(s):**
 
@@ -14387,76 +14927,42 @@ The Mulesoft CloudHub data connector enables you to ingest alerts from Mulesoft 
 
 **Prerequisites:**
 
-- **Mulesoft CloudHub API access**: **Mulesoft CloudHub API** access with read permissions is required.
+- **Mulesoft CloudHub API access**: Access to the selected CloudHub deployment platform and Read Alerts permission for the target business group/environment are required. CloudHub 1.0 additionally requires CloudHub 1.0 entitlement. Both platforms use Connected App OAuth2 with an app that acts on its own behalf, not environment client credentials. CloudHub 2.0 also requires the organization/business group ID.
 
 **Setup Instructions:**
 
-**1. Mulesoft CloudHub Connections**
+**Configuration**
 
-Manage connections to your Mulesoft CloudHub environments
+This connector supports MuleSoft CloudHub 1.0 and CloudHub 2.0.
 
 Prerequisites
 
-Before configuring this connector, ensure you have:
+1. Choose the **CloudHub deployment platform** used by the environment, not the API version. Customers with both platforms can create separate connections for each.
+2. Both platforms use **Connected App OAuth2. Create a Connected App under Access Management &gt; Connected Apps with App acts on its own behalf (client credentials). Grant Runtime Manager &gt; Read Alerts** for the target business group and environment. Use its client ID and secret, not an Anypoint username/password or the environment's client credentials.
+3. **CloudHub 1.0** requires CloudHub 1.0 entitlement.
+4. **CloudHub 2.0** also requires the ID of the organization/business group owning the environment. It uses the AMC API, not `/cloudhub/api/v2/alerts`.
+5. Find the environment ID under **Access Management &gt; Business Groups &gt; Environments**. The environment and business group must match the app's Read Alerts scope.
 
-1. **Mulesoft Anypoint Platform Account** with appropriate permissions
-2. **Environment Access** to the CloudHub environment you want to monitor
-3. **API Access Credentials** (username and password)
-4. **Environment ID** from your Mulesoft CloudHub console
-
-### Finding Your Environment ID
-
-1. Log in to [Anypoint Platform](https://anypoint.mulesoft.com/)
-2. Navigate to **Access Management &gt; Environments**
-3. Select your target environment
-4. Copy the Environment ID from the URL or environment details
+See [Connected App setup](https://docs.mulesoft.com/access-management/creating-connected-apps-dev).
 
 > 
-> Note: This connector requires read access to the CloudHub API. Contact your Mulesoft administrator if you don't have the necessary permissions.
+> Note: Both platforms provide alert configuration snapshots, not fired-alert history. Select the platform that owns the environment. CloudHub 2.0-only access does not enable the CloudHub 1.0 API.
 
 - Data Connectors Grid (configure in portal)
-
-**2. Monitor and Validate**
-
-Monitor data ingestion and validate connectivity
-
-Post-Connection Steps
-
-1. **Monitor Connection Status**: Check the connector status in the Data connectors page
-2. **Validate Data Flow**: Use the sample queries provided to verify data is being collected
-3. **Review Logs**: Check Azure Monitor logs for any connection or authentication issues
-
-### Data Collection Schedule
-
-- **Alerts**: Polled every 5 minutes from `/v2/alerts` endpoint
-
-### Expected Timeline
-
-- **Initial Data**: Allow 10-15 minutes for initial data to appear
-- **Alerts Data**: Available in the `MuleSoftCloudhub` table
-
-### Troubleshooting
-
-- **Authentication errors**: Verify credentials and environment access
-- **No data**: Ensure alerts exist in the specified environment
-- **Partial data**: Check environment ID and application filter settings
-
-> 
-> Note: **Sample Query**: `MuleSoftCloudhub | where TimeGenerated > ago(24h) | summarize count() by EventSeverity`
 
 **MuleSoft CloudHub Logs (Push Connector via Codeless Connector Framework)**
 
 **Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
 
-MuleSoft CloudHub Log4j push-based connector for receiving application logs directly from MuleSoft CloudHub via Log4j HTTP appender. This connector allows customers to stream logs in real-time as recommended by MuleSoft, avoiding API rate limiting and duplicate data issues. Configure your MuleSoft applications with the provided Log4j HTTP appender configuration to stream logs to Microsoft Sentinel.
+Receive MuleSoft CloudHub application logs through the Azure Monitor Logs Ingestion API. Configure each application with a compatible custom asynchronous Log4j appender, or forward through an external collector that supports this API and the connector's schema. This connector deploys the receiving resources; it does not include a sender, discover applications, or call the CloudHub application/log APIs. Use the setup steps below to configure and validate your sender.
 
 **Log Analytics table(s):**
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `MuleSoftCloudhubLogs` | No | No |
+| `MuleSoftCloudhubLogs_CL` | Yes | Yes |
 
-**Data collection rule support:** Not currently supported
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -14466,77 +14972,46 @@ MuleSoft CloudHub Log4j push-based connector for receiving application logs dire
 
 **Setup Instructions:**
 
-**1. Create ARM Resources and Provide the Required Permissions**
+**1. Deploy the receiving resources**
 
-This connector receives data from external security systems that push logs to Microsoft Sentinel. The external system must be configured to send raw event data to the Microsoft Sentinel Ingestion API. Clicking on **Deploy** will trigger the creation of Log Analytics tables and a Data Collection Rule (DCR). It will then create an Entra application, link the DCR to it, and set the entered secret in the application. This setup enables data to be sent securely to the DCR using an Entra token.
+Select Deploy to provision the receiving resources and obtain the configuration values below. Deployment does not configure MuleSoft applications or start forwarding logs. Your sender needs an Entra access token and Monitoring Metrics Publisher access on the DCR. See the [Logs Ingestion API overview](/en-us/azure/azure-monitor/logs/logs-ingestion-api-overview).
 
-[Learn more about the connector setup process](https://review.learn.microsoft.com/azure/sentinel/create-push-codeless-connector)
+Deploy the Log Analytics table, Data Collection Endpoint (DCE), Data Collection Rule (DCR), and Entra application with ingestion permissions.
 
-Azure Resource Deployment
+Sender configuration
 
-The deployment process will create the following resources:
-
-- Log Analytics custom table(s)
-- Data Collection Endpoint (DCE)
-- Data Collection Rule (DCR)
-- Entra ID Application Registration
-- Role assignments for data ingestion
-
-Configuration Values
-
-After deployment, copy the following values to configure your external security system:
+Copy these values into your compatible appender or external collector. The DCR value below is its immutable ID, not its ARM resource ID. Use Entra application credentials, not MuleSoft Connected App credentials.
 
 - **Tenant ID (Directory ID)**: &lt;variable value provided at install time&gt;
 - **Entra App Registration Application ID**: &lt;variable value provided at install time&gt;
 - **Entra App Registration Secret**: &lt;variable value provided at install time&gt;
 - **Data Collection Endpoint Url**: &lt;variable value provided at install time&gt;
 - **Data Collection Rule Immutable ID**: &lt;variable value provided at install time&gt;
-- **Stream Name (MuleSoftCloudhubLogs)**: &lt;variable value provided at install time&gt;
+- **Stream Name**: &lt;variable value provided at install time&gt;
 
 > 
-> Note: Keep these values secure. You will need them to configure your external security system.
+> Note: Store the client secret in protected application or collector configuration. Do not hardcode it in log4j2.xml or include it in logs.
 
-**2. Configure your external system to push logs**
+**2. Configure application log forwarding**
 
-Use the following parameters to configure your external security system to send logs to the workspace.
+1. Choose a custom asynchronous Log4j appender that supports Azure Monitor Logs Ingestion, or send logs to an external collector that implements it. No ready-made sender is supplied with this connector; a generic HTTP appender alone does not implement Entra token refresh or schema mapping.
+2. Add the appender dependency to your Mule application's `pom.xml` and configure `src/main/resources/log4j2.xml` using that appender's instructions. Repeat for each application, or use your deployment automation. Follow the guide for your platform: [CloudHub 1.0](https://docs.mulesoft.com/cloudhub/custom-log-appender) or [CloudHub 2.0](https://docs.mulesoft.com/cloudhub-2/ch2-integrate-log-system). Do not use the 1.0 file/appender configuration unchanged on 2.0.
+3. Configure the sender with the tenant ID, client ID, protected client secret, DCE URL, DCR immutable ID and stream name from step 1. It must acquire and refresh an Entra token with scope `https://monitor.azure.com/.default`, then POST a JSON array to `{DCE}/dataCollectionRules/{DCR-immutable-ID}/streams/Custom-MuleSoftCloudhubLogs_CL?api-version=2023-01-01` with `Authorization: Bearer <token>` and `Content-Type: application/json`.
+4. Map records to the DCR fields: `EventTime` (UTC timestamp), `Level`, `Logger`, `Message`, `Thread`, `Exception`, `ApplicationDomainName`, `InstanceId`, `WorkerId`, `Environment`, `Region`, and `ApplicationData` (JSON object). Configure batching, retry/backoff and delivery monitoring in the sender. See [Logs Ingestion API examples](/en-us/azure/azure-monitor/logs/tutorial-logs-ingestion-code).
+5. Deploy a test application and verify forwarding before rolling out to other applications or disabling existing logging.
 
-### Configuration Steps
+**3. Verify ingestion**
 
-1. Access your external security system's configuration interface.
-2. Navigate to the data forwarding, integration, or SIEM settings.
-3. Select **Azure Monitor or Microsoft Sentinel** as the destination.
-4. Select **Data Collection Endpoint** as the authentication method.
-5. Configure the required fields using the values from the previous step:
-    - **Tenant ID**: Copy from above
-    - **Application (Client) ID**: Copy from above
-    - **Client Secret**: Copy from above
-    - **Data Collection Endpoint**: Copy from above
-    - **Data Collection Rule Immutable ID**: Copy from above
-    - **Stream Name**: Copy the appropriate stream name from above
-6. Save the configuration and enable/start the forwarder.
-
-### Validation
-
-> 
-> **Note: Data will appear in the MuleSoftCloudhubLogs** table in your Log Analytics workspace within a few minutes.
-
-To verify data is being received, run the following query in your Log Analytics workspace:
+Generate a uniquely identifiable test log and confirm its message and application context in `MuleSoftCloudhubLogs_CL`:
 
 ```kusto
-MuleSoftCloudhubLogs
+MuleSoftCloudhubLogs_CL
 | where TimeGenerated > ago(1h)
+| project TimeGenerated, ApplicationDomainName, Level, Message
 | take 10
 ```
 
-### Troubleshooting
-
-If data is not appearing:
-
-- Verify the configuration values are correct
-- Check that the forwarder/integration is enabled and running
-- Review logs in your external security system for any errors
-- Ensure network connectivity from your system to Azure
-- Verify the Entra application has the correct permissions
+If the record is missing, inspect sender delivery errors: check the Entra token for 401, DCR permissions for 403, and the stream name and JSON field types for 400. Confirm connectivity to the DCE and token endpoint. Receiving-resource deployment alone does not confirm end-to-end ingestion.
 
 **NC Protect**
 
@@ -15124,7 +15599,7 @@ The [Okta Single Sign-On (SSO)](https://www.okta.com/products/single-sign-on/) d
 
 **Setup Instructions:**
 
-To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required information below and click on Connect.
+To enable the Okta Single Sign-On for Microsoft Sentinel, provide the required information below and click on Connect. Rate-limit handling checks every response with an 85% remaining-quota threshold, using the X-Rate-Limit-Limit, X-Rate-Limit-Remaining, and X-Rate-Limit-Reset response headers. The reset value is interpreted as Unix seconds for retry timing; Retry-After is not required when the reset header is present.
 
 - Data Connectors Grid (configure in portal)
 
@@ -15713,9 +16188,9 @@ Plugin Connector used in addition to Exchange Security Insights Online Collector
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `ExchangeOnlineMessageTracking_CL` | No | No |
+| `ExchangeOnlineMessageTracking_CL` | Yes | Yes |
 
-**Data collection rule support:** Not currently supported
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -15902,7 +16377,7 @@ Enter your USTA base URL and a long-lived API key, then select Connect. The conn
 
 **Proofpoint On Demand Email Security (via Codeless Connector Framework)**
 
-**Supported by:**[Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
+**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
 
 Proofpoint On Demand Email Security data connector provides the capability to get Proofpoint on Demand Email Protection data, allows users to check message traceability, monitoring into email activity, threats,and data exfiltration by attackers and malicious insiders. The connector provides ability to review events in your org on an accelerated basis, get event log files in hourly increments for recent activity.
 
@@ -15944,7 +16419,7 @@ Proofpoint Websocket API service requires Remote Syslog Forwarding license. Plea
 
 **Proofpoint On Demand Email Security (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:**[Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
 
 Proofpoint On Demand Email Security data connector provides the capability to get Proofpoint on Demand Email Protection data, allows users to check message traceability, monitoring into email activity, threats,and data exfiltration by attackers and malicious insiders. The connector provides ability to review events in your org on an accelerated basis, get event log files in hourly increments for recent activity.
 
@@ -15986,7 +16461,7 @@ Proofpoint Websocket API service requires Remote Syslog Forwarding license. Plea
 
 **Proofpoint TAP (via Codeless Connector Framework)**
 
-**Supported by:**[Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
+**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
 
 The [Proofpoint Targeted Attack Protection (TAP)](https://www.proofpoint.com/us/products/advanced-threat-protection/targeted-attack-protection) connector provides the capability to ingest Proofpoint TAP logs and events into Microsoft Sentinel. The connector provides visibility into Message and Click events in Microsoft Sentinel to view dashboards, create custom alerts, and to improve monitoring and investigation capabilities.
 
@@ -16024,7 +16499,7 @@ Configuration steps for the Proofpoint TAP API
 
 **Proofpoint TAP (via Codeless Connector Framework)**
 
-**Supported by:**[Microsoft Corporation](https://support.microsoft.com/)
+**Supported by:**[Proofpoint, Inc.](https://proofpoint.my.site.com/community/s/)
 
 The [Proofpoint Targeted Attack Protection (TAP)](https://www.proofpoint.com/us/products/advanced-threat-protection/targeted-attack-protection) connector provides the capability to ingest Proofpoint TAP logs and events into Microsoft Sentinel. The connector provides visibility into Message and Click events in Microsoft Sentinel to view dashboards, create custom alerts, and to improve monitoring and investigation capabilities.
 
@@ -16092,6 +16567,69 @@ Provide your Pulumi Cloud organization name and access token to start ingesting 
 
 - Data Connectors Grid (configure in portal)
 
+**QCrypton PQC Engine**
+
+**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+
+The QCrypton PQC Engine data connector ingests runtime cryptographic telemetry from PQC Engine instances deployed on F5 BIG-IP into Microsoft Sentinel through the QCrypton API. PQC Engine is an OpenSSL 3.x provider that adds ML-KEM-768/1024 and ML-DSA-65/87 post-quantum algorithms. This connector streams handshake negotiations, KEM operations, policy enforcement events, and vulnerable algorithm detections into the PQCEngine\_CL table.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `PQCEngine_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **QCrypton API Key**: A QCrypton PQC Engine API key is required. Obtain one from the [QCrypton Portal](https://www.qcrypton.com).
+
+**Setup Instructions:**
+
+**Connect QCrypton PQC Engine to Microsoft Sentinel**
+
+This connector polls the QCrypton PQC Engine API to retrieve runtime cryptographic telemetry and ingest it into the **PQCEngine\_CL** table in your Log Analytics workspace.
+
+1. API Key Obtain your QCrypton API key from the [QCrypton Portal](https://www.qcrypton.com). Navigate to **Settings &gt; API Keys** and generate a key with read access to engine telemetry.
+2. API Server URL Enter the base URL of your QCrypton API server. The default is `https://api.qcrypton.com`. If you use a dedicated or regional instance, enter the URL provided by QCrypton.
+
+- **QCrypton API Key**: (Enter your QCrypton API key)
+- **QCrypton API Server URL**: (https://api.qcrypton.com)
+- Enable/Disable Connection
+
+**QCrypton PQC Proxy (via Codeless Connector Framework)**
+
+**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+
+The [QCrypton PQC Proxy](https://www.qcrypton.com/) data connector ingests TLS handshake telemetry from PQC Proxy instances into Microsoft Sentinel through the QCrypton API. PQC Proxy is a hybrid post-quantum TLS 1.3 reverse proxy (X25519MLKEM768) that terminates TLS in front of any HTTP backend. This connector streams handshake negotiation results, PQC downgrade events, certificate health signals, and connection metrics into the **PQCProxy\_CL** table.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `PQCProxy_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **QCrypton API Key**: A QCrypton API key is required. Obtain one from the [QCrypton Portal](https://portal.qcrypton.com).
+
+**Setup Instructions:**
+
+**Connect QCrypton PQC Proxy to Microsoft Sentinel**
+
+This connector polls the QCrypton API to retrieve TLS handshake telemetry from PQC Proxy instances and ingest them into the **PQCProxy\_CL** table in your Log Analytics workspace.
+
+1. Deploy PQC Proxy Deploy QCrypton PQC Proxy as a sidecar container in front of your HTTP backends. Follow the [deployment guide](https://www.qcrypton.com/docs/pqc-proxy) for Docker, Azure VM, or DigitalOcean.
+2. API Key Obtain your QCrypton API key from the [QCrypton Portal](https://portal.qcrypton.com). Navigate to **Settings &gt; API Keys** and generate a key with read access to proxy telemetry.
+3. API Server URL Enter the base URL of your QCrypton API server. The default is `https://api.qcrypton.com`. If you use a dedicated or regional instance, enter the URL provided by QCrypton.
+
+- **QCrypton API Key**: (Enter your QCrypton API key)
+- **QCrypton API Server URL**: (https://api.qcrypton.com)
+- Enable/Disable Connection
+
 **QCrypton PQC Scanner (via Codeless Connector Framework)**
 
 **Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
@@ -16150,6 +16688,37 @@ This connector polls the QCrypton PQC Scanner Agent API to retrieve post-quantum
 1. Deploy the Scanner Agent Deploy the QCrypton PQC Scanner Agent as an Azure Container App in your VNet. Follow the [deployment guide](https://www.qcrypton.com/docs/scanner-agent) to configure appliance targets (F5 BIG-IP, Check Point, Palo Alto, Cisco, Fortinet) and Azure endpoint discovery.
 2. API Key Obtain your QCrypton API key from the [QCrypton Portal](https://www.qcrypton.com). Navigate to **Settings &gt; API Keys** and generate a key with read access to agent scan findings.
 3. API Server URL Enter the base URL of your QCrypton API server. The default is `https://api.qcrypton.com`. If you use a dedicated or regional instance, enter the URL provided by QCrypton.
+
+- **QCrypton API Key**: (Enter your QCrypton API key)
+- **QCrypton API Server URL**: (https://api.qcrypton.com)
+- Enable/Disable Connection
+
+**QCrypton PQC VPN Overlay (via Codeless Connector Framework)**
+
+**Supported by:**[QCrypton, Inc.](https://www.qcrypton.com/contact.html)
+
+The QCrypton PQC VPN Overlay data connector ingests tunnel telemetry from hybrid post-quantum WireGuard instances into Microsoft Sentinel through the QCrypton API. PQC VPN Overlay extends WireGuard with ML-KEM-768 key encapsulation and ML-DSA-65 digital signatures, providing quantum-resistant tunnels with backward compatibility. This connector streams tunnel lifecycle events, policy enforcement decisions, classical fallback warnings, and HNDL risk indicators into the PQCVPNOverlay\_CL table.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `PQCVPNOverlay_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **QCrypton API Key**: A QCrypton PQC VPN Overlay API key is required. Obtain one from the [QCrypton Portal](https://www.qcrypton.com).
+
+**Setup Instructions:**
+
+**Connect QCrypton PQC VPN Overlay to Microsoft Sentinel**
+
+This connector polls the QCrypton PQC VPN Overlay API to retrieve hybrid post-quantum WireGuard tunnel telemetry and ingest it into the **PQCVPNOverlay\_CL** table in your Log Analytics workspace.
+
+1. API Key Obtain your QCrypton API key (starts with `qk-`) from the [QCrypton Portal](https://www.qcrypton.com). Navigate to **Settings &gt; API Keys** and generate a key with read access to VPN tunnel telemetry.
+2. API Server URL Enter the base URL of your QCrypton API server. The default is `https://api.qcrypton.com`. If you use a dedicated or regional instance, enter the URL provided by QCrypton.
 
 - **QCrypton API Key**: (Enter your QCrypton API key)
 - **QCrypton API Server URL**: (https://api.qcrypton.com)
@@ -16516,21 +17085,17 @@ Follow the instructions to configure the Rapid7 InsightVM connector.
 > 
 > Note: **Note: This data connector depends on a parsers based on a Kusto Function to work as expected [InsightVMAssets](https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMAssets.yaml) and [InsightVMVulnerabilities](https://raw.githubusercontent.com/Azure/Azure-Sentinel/master/Solutions/Rapid7InsightVM/Parsers/InsightVMVulnerabilities.yaml)** which is deployed with the Microsoft Sentinel Solution.
 
-**1. Configuration steps for Rapid7 Insight VM cloud**
+**Important:** The Rapid7 v4 API endpoint may not consistently return all expected logs. To improve results, set the query window with an appropriate buffer beyond your scan interval. For example, if scans run every 60 minutes, set the query window to 75 minutes. The optimal buffer depends on your environment and should be adjusted as needed. We are actively working with the Rapid7 support team to address this API reliability issue.
 
-[Follow the instructions](https://docs.rapid7.com/insight/managing-platform-api-keys/) to obtain the credentials.
+**Existing connections**
 
-1. In Rapid7 InsightVM, generate an **API Key**.
-2. Note your **Region and API Key**.
+This connector now supports multiple instances. Existing pollers continue running but may not appear in the grid. We recommend disconnecting the old version and connect this new version for proper operation. Verify ingestion by querying the `Rapid7InsightVMCloudAssets` and `Rapid7InsightVMCloudVulnerabilities` tables in Log Analytics.
 
-- **Region**: (us, eu, etc.)
-- **API Key**: (API Key) **Important:** The Rapid7 v4 API endpoint may not consistently return all expected logs. To improve results, set the query window with an appropriate buffer beyond your scan interval. For example, if scans run every 60 minutes, set the query window to 75 minutes. The optimal buffer depends on your environment and should be adjusted as needed. We are actively working with the Rapid7 support team to address this API reliability issue.
+**Rapid7 Insight VM connections**
 
-**2. Connect**
+Add a connection for each Rapid7 instance or account. Each connection has an Assets and a Vulnerabilities row. To remove a whole connection, select both of its rows and delete them. Deleting a row removes only that poller.
 
-Enable the Rapid7 Insight VM connector.
-
-- Enable/Disable Connection
+- Data Connectors Grid (configure in portal)
 
 **Recorded Future - Log Ingestion**
 
@@ -16622,7 +17187,7 @@ Creates Microsoft Sentinel incidents from the `RFI_PlaybookAlertResults_V2_CL` t
 
 **Supported by:**[Red Sift](https://community.redsift.com/)
 
-The [Red Sift](https://redsift.com/) connector provides the capability to ingest Red Sift authentication and email forensics events into Microsoft Sentinel using the CCF push model with DCE + DCR.
+The [Red Sift](https://redsift.com/) connector provides the capability to ingest Red Sift authentication, email forensics, OnDMARC source fail, API activity and OnDMARC saved view alert events into Microsoft Sentinel using the CCF push model with DCE + DCR.
 
 **Log Analytics table(s):**
 
@@ -16630,6 +17195,9 @@ The [Red Sift](https://redsift.com/) connector provides the capability to ingest
 | --- | --- | --- |
 | `RedSiftAuth_CL` | No | No |
 | `RedSiftEmailForensics_CL` | No | No |
+| `RedSiftSourceFail_CL` | No | No |
+| `RedSiftApiActivity_CL` | No | No |
+| `RedSiftSavedViewAlert_CL` | No | No |
 
 **Data collection rule support:** Not currently supported
 
@@ -16657,6 +17225,9 @@ Use the following parameters to configure Red Sift to send events to Microsoft S
 - **Data Collection Rule Immutable ID**: &lt;variable value provided at install time&gt;
 - **Auth Events Stream Name**: &lt;variable value provided at install time&gt;
 - **Email Forensics Events Stream Name**: &lt;variable value provided at install time&gt;
+- **Source Fail Events Stream Name**: &lt;variable value provided at install time&gt;
+- **API Activity Events Stream Name**: &lt;variable value provided at install time&gt;
+- **Saved View Alert Events Stream Name**: &lt;variable value provided at install time&gt;
 
 **RedRays SAP Security Findings**
 
@@ -17492,9 +18063,9 @@ The SecurityScorecard Issues (via Codeless Connector Framework) connector ingest
 
 | Table | DCR support | Lake-only ingestion |
 | --- | --- | --- |
-| `SecurityScorecardIssuesHistory_CL` | No | No |
+| `SecurityScorecardIssuesHistory_CL` | Yes | Yes |
 
-**Data collection rule support:** Not currently supported
+**Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
 
 **Prerequisites:**
 
@@ -17740,7 +18311,7 @@ Configure your ServiceNow instance connection and select a CMDB table to collect
 
 **Supported by:**[SilentPush](https://www.silentpush.com/contact/)
 
-Native codeless data connector for monitoring Silent Push threat actor feeds. Supports feed exports in CSV format with a header row (e.g. `*_enriched.csv`). Not compatible with headerless plaintext indicator lists (e.g. `*_ips.txt`, `*_domains.txt`) -- use the SilentPush Export Enrichment playbooks for those instead. The feed is polled once every 24 hours and each poll ingests the full export, so the same indicator can appear once per day. To get the latest row per indicator, use `SLP_Feeds_CL | summarize arg_max(TimeGenerated, *) by indicator`.
+Native codeless data connector for monitoring Silent Push threat actor feeds. Supports feed exports in CSV format with a header row (e.g. `*_enriched.csv`). Not compatible with headerless plaintext indicator lists (e.g. `*_ips.txt`, `*_domains.txt`) -- use the SilentPush Export Enrichment playbooks for those instead. The feed is polled once every 24 hours and each poll ingests the full export, so the same indicator can appear once per day. To get the latest row per indicator, use `SLP_Feeds_CL | summarize arg_max(TimeGenerated, *) by indicator`. The SLP\_Feeds\_CL table uses the workspace's retention settings. If you change the table's retention by hand, reconnecting the connector resets it to the workspace default.
 
 **Log Analytics table(s):**
 
@@ -17889,9 +18460,9 @@ The Snowflake data connector provides the capability to ingest Snowflake [Login 
 To gather data from Snowflake, you need to provide the following resources
 
 1. Account Identifier To gather data from Snowflake, you'll need Snowflake Account Identifier.
-2. Programmatic Access Token To gather data from Snowflake, you'll need the Snowflake Programmatic Access Token
+2. Snowflake OAuth (custom client) To gather data from Snowflake, create a Snowflake OAuth security integration (`TYPE = OAUTH`, `OAUTH_CLIENT = CUSTOM`, `OAUTH_CLIENT_TYPE = 'CONFIDENTIAL'`, `OAUTH_ISSUE_REFRESH_TOKENS = TRUE`) with `OAUTH_REDIRECT_URI = 'https://ms.portal.azure.com/TokenAuthorize/ExtensionName/Microsoft_Azure_Security_Insights'`. Retrieve the client ID and secret with `SELECT SYSTEM$SHOW_OAUTH_CLIENT_SECRETS('<integration_name>');`. Sign in with a user whose default role is not ACCOUNTADMIN, SECURITYADMIN or ORGADMIN (these roles are blocked for Snowflake OAuth) and that can read SNOWFLAKE.ACCOUNT\_USAGE and use its default warehouse.
 
-For detailed instructions on retrieving the Account Identifier and Programmatic Access Token, please refer to the [Connector Tutorial](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Snowflake/Data%20Connectors/Readme.md).
+For detailed instructions on retrieving the Account Identifier and configuring Snowflake OAuth, please refer to the [Connector Tutorial](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Snowflake/Data%20Connectors/Readme.md) and [Configure Snowflake OAuth for custom clients](https://docs.snowflake.com/en/user-guide/oauth-custom).
 
 - Data Connectors Grid (configure in portal)
 
@@ -17923,6 +18494,39 @@ Retrieve API Key
 6. Copy the key and save it in a safe place. You won't be able to view it again once you close this modal
 
 - **SOC Prime API Key**: (API Key)
+- Enable/Disable Connection
+
+**SonicWall Cloud Secure Edge Events**
+
+**Supported by:**[SonicWall](https://www.sonicwall.com/support)
+
+The SonicWall Cloud Secure Edge (CSE) connector ingests CSE events (sign-ins, private access, device trust, Internet Access, malware protection, and Command Center sign-ins) from the CSE events API into the `CSEEvents_CL` table, using the Codeless Connector Framework. Events are polled every 5 minutes and usually reach Microsoft Sentinel within 10 minutes.
+
+Events that occur while the connector is disconnected, being reconnected, or failing (for example after the API key is changed or deleted) are not fetched later. Use the SonicWall CSE backfill tool after any of these to fill the gap.
+
+Each workspace connects to one CSE organization. To collect events from more than one CSE organization, use a separate workspace for each.
+
+Query the data with the `CSEEvents` function installed with this solution.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `CSEEvents_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **CSE API key**: A CSE Command Center API key with read access to events.
+
+**Setup Instructions:**
+
+**Connect SonicWall Cloud Secure Edge to Microsoft Sentinel**
+
+Select the Command Center region, enter the CSE API key, and select Connect.
+
+- **CSE API key**: (API key)
 - Enable/Disable Connection
 
 **Sonrai Data Connector**
@@ -18168,35 +18772,6 @@ Syslog is an event logging protocol that is common to Linux. Applications will s
 | [`Syslog`](/en-us/azure/azure-monitor/reference/tables/Syslog) | Yes | Yes |
 
 **Data collection rule support:**[Workspace transform DCR](/en-us/azure/azure-monitor/logs/tutorial-workspace-transformations-portal)
-
-**TacitRed Compromised Credentials**
-
-**Supported by:**[Data443 Risk Mitigation, Inc.](https://www.data443.com/support)
-
-Ingest compromised credential findings from TacitRed using the Common Connector Framework (CCF).
-
-**Log Analytics table(s):**
-
-| Table | DCR support | Lake-only ingestion |
-| --- | --- | --- |
-| `TacitRed_Findings_CL` | No | No |
-
-**Data collection rule support:** Not currently supported
-
-**Prerequisites:**
-
-- **TacitRed API Key**: API key stored in Azure Key Vault or provided at deployment time.
-
-**Setup Instructions:**
-
-**Connect TacitRed Compromised Credentials**
-
-To enable the TacitRed connector, provide your API key below and click Connect.
-
-For enhanced security, you can enable Key Vault integration to store and retrieve the API key.
-
-- **TacitRed API Key**: (Enter your TacitRed API key)
-- Enable/Disable Connection
 
 **Talon Insights**
 
@@ -18781,6 +19356,14 @@ The TheHive data connector provides the capability to ingest [TheHive](https://t
 
 **Setup Instructions:**
 
+**Upgrade an existing connection**
+
+Disconnect the legacy connection before upgrading.
+
+Before upgrading, open the existing TheHive connector page and select **Disconnect**. After upgrading, add a connection with a unique alias, TheHive base URL, and API key, then verify that data is arriving.
+
+If you already upgraded and cannot see or manage the legacy connection, an empty grid does not mean it stopped. Do not add a connection for the same endpoint until the legacy connection is confirmed disconnected.
+
 **TheHive connections**
 
 Add independent TheHive connections. Select one or more connections to delete them.
@@ -19081,6 +19664,17 @@ The [Trellix Endpoint Security](https://www.trellix.com/) data connector enables
 
 **Setup Instructions:**
 
+**Upgrade an existing connection**
+
+Disconnect the legacy Trellix connection before upgrading.
+
+1. Before upgrading, open the legacy Trellix connector page, select **Disconnect Connector**, and confirm the legacy connection is disconnected.
+2. Upgrade the Trellix solution.
+3. Select **Add Trellix connection and reconnect using a unique Connection Alias**.
+4. In Microsoft Sentinel Logs, verify that new events from your Trellix instance are arriving in `TrellixEvents_CL`.
+
+If you've already upgraded, an empty grid does not mean the legacy connection stopped. Do not add a connection for the same Trellix instance until you confirm the legacy connection is disconnected.
+
 **Trellix Connections**
 
 Add a connection for each Trellix instance or domain. Delete only the selected connection from the grid.
@@ -19269,7 +19863,7 @@ This method provides an automated deployment of the Trend Vision One connector u
 
 **Supported by:**[TrendAI](https://success.trendmicro.com/)
 
-The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) OAT data connector ingests Observed Attack Techniques (OAT) detections from the TrendAI Vision One™ into Microsoft Sentinel. Detections include full process trees, file hashes, network indicators, and MITRE ATT&CK mappings.
+The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) OAT data connector ingests Observed Attack Techniques (OAT) detections from TrendAI Vision One™ into Microsoft Sentinel. Detections include full process trees, file hashes, network indicators, and MITRE ATT&CK mappings.
 
 **Log Analytics table(s):**
 
@@ -19283,27 +19877,15 @@ The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/d
 
 ⚠️ IMPORTANT: Token Rotation & Data Loss
 
-When your API token expires or needs rotation, you must disconnect and reconnect this connector with the new token. **Events generated during the disconnected period will NOT be automatically collected.**
+Each Vision One tenant is configured as an independent connection. Existing connections cannot be edited from this page. To rotate a token or change a connection setting, delete that connection and select **Add Connection** to create it again. Events generated during a disconnected period will not be collected automatically. Existing data in the shared Sentinel table is not deleted.
 
-**To minimize data loss:**
-
-1. Generate a new API token **before** the current one expires
-2. Minimize the disconnect/reconnect window (seconds, not hours)
-3. After reconnection, if needed, manually query the TrendAI Vision One API for events during the gap period using the [OAT Detections API](https://docs.trendmicro.com/documentation/article/trend-vision-one-oat-detections-list_001)
-4. Retrieve your TrendAI Vision One™ API Token
-5. Log in to the TrendAI Vision One™ Console
-6. Navigate to **Administration → API Keys**
-7. Click **Add API Key, select the SIEM** role, and copy the token
-
-- **API Token**: (Paste your TrendAI Vision One™ API token here)
-- **TMV1-Filter (Optional)**: ((riskLevel eq 'high') and (endpointName eq 'my-computer'))
-- Enable/Disable Connection
+- Data Connectors Grid (configure in portal)
 
 **TrendAI Vision One™ - Workbench Alerts (via Codeless Connector Framework)**
 
 **Supported by:**[TrendAI](https://success.trendmicro.com/)
 
-The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) Workbench data connector ingests security alerts from the TrendAI Vision One™ into Microsoft Sentinel.
+The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/detection-response/xdr.html) Workbench data connector ingests security alerts from TrendAI Vision One™ into Microsoft Sentinel.
 
 **Log Analytics table(s):**
 
@@ -19317,21 +19899,9 @@ The [TrendAI Vision One™](https://www.trendmicro.com/en_us/business/products/d
 
 ⚠️ IMPORTANT: Token Rotation & Data Loss
 
-When your API token expires or needs rotation, you must disconnect and reconnect this connector with the new token. **Events generated during the disconnected period will NOT be automatically collected.**
+Each Vision One tenant is configured as an independent connection. Existing connections cannot be edited from this page. To rotate a token or change a connection setting, delete that connection and select **Add Connection** to create it again. Events generated during a disconnected period will not be collected automatically. Existing data in the shared Sentinel table is not deleted.
 
-**To minimize data loss:**
-
-1. Generate a new API token **before** the current one expires
-2. Minimize the disconnect/reconnect window (seconds, not hours)
-3. After reconnection, if needed, manually query the TrendAI Vision One API for events during the gap period using the [Workbench Alerts API](https://docs.trendmicro.com/documentation/article/trend-vision-one-workbench-alerts-list)
-4. Retrieve your TrendAI Vision One™ API Token
-5. Log in to the TrendAI Vision One™ Console
-6. Navigate to **Administration → API Keys**
-7. Click **Add API Key, select the SIEM** role, and copy the token
-
-- **API Token**: (Paste your TrendAI Vision One™ API token here)
-- **TMV1-Filter (Optional)**: (investigationStatus eq 'New' and contains(impactScopeEntityValue,'nimda'))
-- Enable/Disable Connection
+- Data Connectors Grid (configure in portal)
 
 **Tropico Security - Alerts**
 
@@ -20639,6 +21209,53 @@ Ingest WhoisFreaks threat feeds and newly registered domain data into Microsoft 
 Enter your commercial API key and select the feeds enabled by your subscription. Each selected feed is independently provisioned.
 
 - **WhoisFreaks API Key**: (Enter your WhoisFreaks API key)
+- Enable/Disable Connection
+
+**WhoisXML API Domain Feeds (via Codeless Connector Framework)**
+
+**Supported by:**[WhoisXML API](https://whoisxmlapi.com/contact-us)
+
+Brings three WhoisXML API data feeds into Microsoft Sentinel: **Newly Registered Domains 2.0**, **Threat Intelligence** (malicious domains) and **Bulk Registration Risk** (typosquatting groups). The solution's analytics rules match them against your DNS, web proxy, endpoint and email logs.
+
+The connector polls WhoisXML API's feed service at `feeds-api.whoisxmlapi.com`, which checks your API key with WhoisXML API's download server on every delivery, so you receive only the feeds your subscription includes.
+
+Newly registered domains usually reach the feed within one to two days of registration. The Threat Intelligence feed is delivered as daily changes, with every active domain re-sent at least every 10 days so the rules always see the full list. Its listings carry a threat type but no confidence score, and a domain stays listed for up to 90 days after WhoisXML API last observed it, so the rules grade severity by threat type and by how recently the domain was seen.
+
+**Log Analytics table(s):**
+
+| Table | DCR support | Lake-only ingestion |
+| --- | --- | --- |
+| `WhoisXMLNRD_CL` | No | No |
+
+**Data collection rule support:** Not currently supported
+
+**Prerequisites:**
+
+- **WhoisXML API key**: Your WhoisXML API account API key with a subscription to each feed you select.
+
+**Setup Instructions:**
+
+**Connect WhoisXML API feeds to Microsoft Sentinel**
+
+Enter your API key, select the feeds your subscription includes, then select Connect. Only the selected feeds are provisioned.
+
+> 
+> Note: IP allowlist: if your WhoisXML API account restricts its API key to an IP allowlist, add 44.194.11.104 to it first. Requests reach WhoisXML API from that address on your behalf, so anyone who holds your key can then retrieve your feeds through this connector. Keep the key secret. WhoisXML API will tell you before this address changes.
+
+> 
+> Note: Cost: with all three feeds enabled, expect about 0.12 GB of ingestion a day, plus about 1 GB of history spread over the first day after you connect. The Threat Intelligence feed is most of it. Use a separate API key for each workspace. History is kept per API key, not per workspace: a workspace connected with a key that another workspace already polls for the same feeds and tier receives no history of its own, only whatever of that key's history is still being sent when it connects; one that reconnects while another keeps polling does not receive what it missed; and an outage of more than about 30 minutes can cost one of them a whole day's release. The Ingestion volume by table sample query shows your actual volume. To stop a feed's ingestion, select Disconnect, clear that feed, then select Connect.
+
+> 
+> Note: Trial: to request a trial key for the WhoisXML API feeds, write to sales@whoisxmlapi.com.
+
+- **WhoisXML API key**: (Enter your API key)
+
+> 
+> Note: Your lists: the rules read your brand keywords from a watchlist named WhoisXMLBrandKeywordsCustom, domains to ignore from WhoisXMLDomainAllowlistCustom and any hosting platforms you add from WhoisXMLHostingPlatformsCustom, which you create. The WhoisXMLBrandKeywords and WhoisXMLDomainAllowlist lists installed with the solution are examples, and WhoisXMLHostingPlatforms is WhoisXML API's list of hosting platforms; all three are reset on every update.
+
+> 
+> Note: The feed and tier selections are not read back after the page reloads. The Data received chart shows one line per feed. To change them, select Disconnect, change the selections, then select Connect.
+
 - Enable/Disable Connection
 
 **Windows DNS Events via AMA**

@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: View and Organize the Microsoft Defender for Endpoint Alerts Queue - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about how the Microsoft Defender for Endpoint alerts queues work, and how to sort and filter lists of alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/alerts-queue
-author: limwainstein
-ms.author: lwainstein
+platformId: 1b04b7c5-cda2-6ba7-cbf9-263ea40ad7f1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about how the Microsoft Defender for Endpoint alerts queues work, and how to sort and filter lists of alerts.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 - mde-edr
 ms.topic: article
-ms.date: 2025-03-26T00:00:00.0000000Z
-ms.subservice: edr
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: 2c1778d4-7f63-f352-728b-7a25652af065
 document_version_independent_id: 2c1778d4-7f63-f352-728b-7a25652af065
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/alerts-queue.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alerts-queue
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/alerts-queue.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 1b04b7c5-cda2-6ba7-cbf9-263ea40ad7f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/alerts-queue.md
 ---
 
-# View and Organize the Microsoft Defender for Endpoint Alerts Queue - Microsoft Defender for Endpoint | Microsoft Learn
+# View and Organize the Microsoft Defender for Endpoint Alerts Queue - Microsoft Defender for Endpoint
 
 The **Alerts queue** shows a list of alerts that were flagged from devices in your network. By default, the queue displays alerts seen in the last seven days in a grouped view. The most recent alerts are shown at the top of the list.
 

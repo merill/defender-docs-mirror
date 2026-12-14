@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Create a Ticket in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to create a ticket in Defender for Cloud that connects and synchronizes with your ServiceNow account.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/create-ticket-servicenow
+platformId: f63d2baf-df0e-73d0-3cbe-403e08ce6d5e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to create a ticket in Defender for Cloud that connects and synchronizes with your ServiceNow account.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 899f9d82-43cb-d62c-6ab2-11b7a612b655
 document_version_independent_id: 71b620a4-b52d-946b-7a16-b11c8c22654f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/create-ticket-servicenow.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/create-ticket-servicenow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/create-ticket-servicenow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: f63d2baf-df0e-73d0-3cbe-403e08ce6d5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/create-ticket-servicenow.md
 ---
 
-# Create a Ticket in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Create a Ticket in Defender for Cloud - Microsoft Defender for Cloud
 
 The integration between Defender for Cloud and ServiceNow's IT Service Management (ITSM) module allows Defender for Cloud customers to create tickets in Defender for Cloud that connect to a ServiceNow account. When a ticket is connected to a recommendation, the two platforms can facilitate efficient incident management and resolution.
 

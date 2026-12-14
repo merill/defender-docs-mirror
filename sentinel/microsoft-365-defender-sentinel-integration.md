@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Defender XDR integration with Microsoft Sentinel | Microsoft Learn
+description: Learn how using Microsoft Defender XDR together with Microsoft Sentinel lets you use Microsoft Sentinel as your universal incidents queue.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/microsoft-365-defender-sentinel-integration
-author: guywi-ms
-ms.author: guywild
+platformId: 202f4676-5ab0-123a-318e-17e91d67e151
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how using Microsoft Defender XDR together with Microsoft Sentinel lets you use Microsoft Sentinel as your universal incidents queue.
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2026-06-17T00:00:00.0000000Z
+ms.date: 2026-06-17T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: ba38fd25-1d28-82db-a103-cf361c25e5a6
 document_version_independent_id: ff01c550-74b2-4bea-b0cd-fa4dbec06fb1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/microsoft-365-defender-sentinel-integration.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/microsoft-365-defender-sentinel-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/microsoft-365-defender-sentinel-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 202f4676-5ab0-123a-318e-17e91d67e151
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/microsoft-365-defender-sentinel-integration.md
 ---
 
-# Microsoft Defender XDR integration with Microsoft Sentinel | Microsoft Learn
+# Microsoft Defender XDR integration with Microsoft Sentinel
 
 This article describes how Microsoft Defender XDR services integrate with Microsoft Sentinel, whether in the Microsoft Defender portal or in the Azure portal.
 

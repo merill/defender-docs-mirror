@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint for US Government customers - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about the Microsoft Defender for Endpoint for US Government customers requirements and capabilities available
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/gov
-author: limwainstein
-ms.author: lwainstein
+platformId: 3ceb9480-b592-2e19-0949-2e739de263b6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the Microsoft Defender for Endpoint for US Government customers requirements and capabilities available
 ms.service: defender-endpoint
 ms.reviewer: jesquive
 ms.localizationpriority: medium
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
 ms.topic: get-started
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: 893744fe-98f1-1a61-e156-e494b792a19c
 document_version_independent_id: 893744fe-98f1-1a61-e156-e494b792a19c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/gov.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: gov
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/gov.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 3ceb9480-b592-2e19-0949-2e739de263b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/gov.md
 ---
 
-# Microsoft Defender for Endpoint for US Government customers - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint for US Government customers - Microsoft Defender for Endpoint
 
 Important
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: 'Migrate to Microsoft Defender for Office 365 Phase 2: Setup - Microsoft Defender for Office 365 | Microsoft Learn'
+description: Take the steps to begin migrating from a non-Microsoft protection service or device to Microsoft Defender for Office 365 protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/migrate-to-defender-for-office-365-setup
-author: chrisda
-ms.author: chrisda
+platformId: ff0876a9-c3f9-f1c0-d200-f4098e7b3862
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: upgrade-and-migration-article
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +20,24 @@ ms.collection:
 - highpri
 - tier1
 ms.custom: migrationguides
-description: Take the steps to begin migrating from a non-Microsoft protection service or device to Microsoft Defender for Office 365 protection.
 ms.service: defender-office-365
-ms.date: 2026-07-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-24T00:00:00Z
 document_id: 9e9fff95-44bd-62ee-36f1-94e7c3c63887
 document_version_independent_id: 9e9fff95-44bd-62ee-36f1-94e7c3c63887
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/migrate-to-defender-for-office-365-setup.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: migrate-to-defender-for-office-365-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/migrate-to-defender-for-office-365-setup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: ff0876a9-c3f9-f1c0-d200-f4098e7b3862
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/migrate-to-defender-for-office-365-setup.md
 ---
 
-# Migrate to Microsoft Defender for Office 365 Phase 2: Setup - Microsoft Defender for Office 365 | Microsoft Learn
+# Migrate to Microsoft Defender for Office 365 Phase 2: Setup - Microsoft Defender for Office 365
 
 | [\[!\[Phase 1: Prepare.\](media/phase-diagrams/prepare.png)\](media/phase-diagrams/prepare.png#lightbox)](migrate-to-defender-for-office-365-prepare)[Phase 1: Prepare](migrate-to-defender-for-office-365-prepare) | [![Phase 2: Set up.](media/phase-diagrams/setup.png)](media/phase-diagrams/setup.png#lightbox)Phase 2: Set up | [\[!\[Phase 3: Onboard.\](media/phase-diagrams/onboard.png)\](media/phase-diagrams/onboard.png#lightbox)](migrate-to-defender-for-office-365-onboard)[Phase 3: Onboard](migrate-to-defender-for-office-365-onboard) |
 | --- | --- | --- |

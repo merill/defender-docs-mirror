@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Office 365 support for Microsoft Teams - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about Microsoft Teams features in Microsoft Defender for Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-support-teams-about
-author: chrisda
-ms.author: chrisda
+platformId: c70d168c-9de9-47dd-4ddc-47a0cd39fd84
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: overview
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-description: Admins can learn about Microsoft Teams features in Microsoft Defender for Office 365.
 ms.service: defender-office-365
-ms.date: 2026-10-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-28T00:00:00Z
 document_id: d0b8c854-23d3-7deb-f05a-d3f0e1eaab7c
 document_version_independent_id: d0b8c854-23d3-7deb-f05a-d3f0e1eaab7c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-support-teams-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-support-teams-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-support-teams-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c70d168c-9de9-47dd-4ddc-47a0cd39fd84
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-support-teams-about.md
 ---
 
-# Microsoft Defender for Office 365 support for Microsoft Teams - Microsoft Defender for Office 365 | Microsoft Learn
+# Microsoft Defender for Office 365 support for Microsoft Teams - Microsoft Defender for Office 365
 
 Tip
 

@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Manage posture policies (preview) - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to manage posture policies in the Microsoft Defender portal, including policy types, permissions, policy effects, transition guidance, and limitations.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/manage-posture-policies-defender
+platformId: fd196915-2f67-2734-add0-b3f3ff26da5b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to manage posture policies in the Microsoft Defender portal, including policy types, permissions, policy effects, transition guidance, and limitations.
 ms.topic: how-to
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: e47b0a6e-d15a-6101-0669-ed72a6b30aa8
 document_version_independent_id: e47b0a6e-d15a-6101-0669-ed72a6b30aa8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/manage-posture-policies-defender.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-posture-policies-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/manage-posture-policies-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: fd196915-2f67-2734-add0-b3f3ff26da5b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/manage-posture-policies-defender.md
 ---
 
-# Manage posture policies (preview) - Microsoft Security Exposure Management | Microsoft Learn
+# Manage posture policies (preview) - Microsoft Security Exposure Management
 
 Posture policies define which security posture recommendations are evaluated and the scope in which they apply. Organizations can configure policies across different environments to align recommendation evaluation with their business, compliance, and operational requirements.
 

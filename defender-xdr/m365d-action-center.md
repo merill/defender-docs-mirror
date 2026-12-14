@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Go to the Action center to view and approve your automated investigation and remediation tasks - Microsoft Defender XDR | Microsoft Learn
+description: Use the Action center to view details about automated investigation and approve pending actions
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-action-center
-author: guywi-ms
-ms.author: guywild
+platformId: 54ccde70-5a71-58ac-c4ee-3c4cedacb459
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the Action center to view details about automated investigation and approve pending actions
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
@@ -24,33 +26,22 @@ ms.custom:
 - sfi-ga-nochange
 ms.reviewer: evaldm, isco
 ai-usage: ai-assisted
-locale: en-us
 document_id: c1838ec3-0c11-4f5a-c746-e0314047b55c
 document_version_independent_id: c1838ec3-0c11-4f5a-c746-e0314047b55c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-action-center.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-action-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-action-center.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 54ccde70-5a71-58ac-c4ee-3c4cedacb459
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-action-center.md
 ---
 
-# Go to the Action center to view and approve your automated investigation and remediation tasks - Microsoft Defender XDR | Microsoft Learn
+# Go to the Action center to view and approve your automated investigation and remediation tasks - Microsoft Defender XDR
 
 Important
 

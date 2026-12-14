@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Download a CSV report - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to download and export your alerts and recommendations to a CSV file from Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/export-alerts-to-csv
+platformId: d7259c0e-cb5f-a6fe-5f4d-066d955e32ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to download and export your alerts and recommendations to a CSV file from Microsoft Defender for Cloud.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 548f9038-c861-5a4d-3deb-71c9cd6289dc
 document_version_independent_id: 33cb6ab0-5d50-b9ca-7bad-d89b382952a4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/export-alerts-to-csv.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/export-alerts-to-csv
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/export-alerts-to-csv.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: d7259c0e-cb5f-a6fe-5f4d-066d955e32ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/export-alerts-to-csv.md
 ---
 
-# Download a CSV report - Microsoft Defender for Cloud | Microsoft Learn
+# Download a CSV report - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud has the ability to export all alerts and recommendations to a CSV file. This feature is useful when you want to analyze the data in a different tool or share it with others.
 

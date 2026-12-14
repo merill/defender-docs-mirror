@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel graph provider reference | Microsoft Learn
+description: Reference documentation for the Microsoft Sentinel Graph Builder API for building and querying security graphs.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-graph-provider-reference
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: bbf18966-2c61-2936-07ee-3888a1b475e0
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Reference documentation for the Microsoft Sentinel Graph Builder API for building and querying security graphs.
 ms.reviewer: sourinpaul
 ms.topic: reference
-ms.date: 2026-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-18T00:00:00Z
 document_id: 14952120-eef9-4e33-0201-59825f0412f5
 document_version_independent_id: c2cab523-2670-2c85-77ca-1c86540899d7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-graph-provider-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-graph-provider-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-graph-provider-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: bbf18966-2c61-2936-07ee-3888a1b475e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-graph-provider-reference.md
 ---
 
-# Microsoft Sentinel graph provider reference | Microsoft Learn
+# Microsoft Sentinel graph provider reference
 
 The sentinel\_graph class provides a way to interact with the Microsoft Sentinel graph, allowing you to define your graph schema, transform data from the Microsoft Sentinel data lake into nodes and edges, publish a graph, query graph, and run advanced graph algorithms. This class is designed to work with the Spark sessions in Jupyter notebooks running on Microsoft Sentinel spark compute.
 

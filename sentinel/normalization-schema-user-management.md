@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel user management normalization schema reference | Microsoft Learn
+description: This article describes the Microsoft Sentinel user management normalization schema.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-user-management
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 1ce01ba0-ca34-0ea6-1bc3-09ca3b558858
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article describes the Microsoft Sentinel user management normalization schema.
 ms.topic: reference
-ms.date: 2026-09-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-16T00:00:00Z
 document_id: f69a95c9-7f47-605b-2a4b-2d0d1b7ea6a5
 document_version_independent_id: 85118669-7e04-bdcd-55b0-f4495f877116
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-schema-user-management.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-schema-user-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-schema-user-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 1ce01ba0-ca34-0ea6-1bc3-09ca3b558858
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-schema-user-management.md
 ---
 
-# Microsoft Sentinel user management normalization schema reference | Microsoft Learn
+# Microsoft Sentinel user management normalization schema reference
 
 The Microsoft Sentinel user management normalization schema is used to describe user management activities, such as creating a user or a group, changing user attribute, or adding a user to a group. Such events are reported, for example, by operating systems, directory services, identity management systems, and any other system reporting on its local user management activity.
 

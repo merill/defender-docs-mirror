@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Query threat intelligence in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to query built-in Microsoft threat intelligence in advanced hunting with the ThreatIntelEntities table.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/query-threat-intelligence
-author: guywi-ms
-ms.author: guywild
+platformId: c05636a1-3fa0-17d1-b0a4-b597023df803
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to query built-in Microsoft threat intelligence in advanced hunting with the ThreatIntelEntities table.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,23 @@ ms.collection:
 - usx-security
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.date: 2026-08-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-23T00:00:00Z
 document_id: 20e0581f-709f-3e91-3f8b-7fc0e517173e
 document_version_independent_id: 20e0581f-709f-3e91-3f8b-7fc0e517173e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/query-threat-intelligence.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: query-threat-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/query-threat-intelligence.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: c05636a1-3fa0-17d1-b0a4-b597023df803
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/query-threat-intelligence.md
 ---
 
-# Query threat intelligence in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Query threat intelligence in Microsoft Defender - Microsoft Defender XDR
 
 Use the `ThreatIntelEntities` table in advanced hunting to query Microsoft's built-in threat intelligence, including known indicators of compromise (IOCs), threat actors, and malicious infrastructure. Correlate this intelligence with activity in your environment to support threat hunting, custom detections, and response.
 

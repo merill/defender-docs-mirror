@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Sentinel | Microsoft Learn
+description: Learn about the latest new features and announcement in Microsoft Sentinel from the past few months.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/whats-new
+platformId: 80749d36-49ff-af3f-ba1b-9619ec434ed9
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: oshezaf
 ms.author: ofshezaf
 breadcrumb_path: breadcrumb/toc.json
@@ -9,47 +13,37 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the latest new features and announcement in Microsoft Sentinel from the past few months.
 ms.topic: concept-article
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
 ms.custom:
 - build-2025
 - msecd-doc-authoring-1015
-locale: en-us
 document_id: a0ce42b6-085c-9cd1-42f9-dd7efd93ab03
 document_version_independent_id: 2e80dc9f-5f0b-0ce0-5556-cab6577d9a72
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/whats-new.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/whats-new.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 80749d36-49ff-af3f-ba1b-9619ec434ed9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/whats-new.md
 ---
 
-# What's new in Microsoft Sentinel | Microsoft Learn
+# What's new in Microsoft Sentinel
 
 This article lists recent features added for Microsoft Sentinel, and new features in related services that provide an enhanced user experience in Microsoft Sentinel. For new features related to unified security operations in the Defender portal, see [What's new in Microsoft Defender XDR](/en-us/defender-xdr/whats-new).
 

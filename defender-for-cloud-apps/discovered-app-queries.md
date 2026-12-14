@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Discovered app filters and queries - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article provides a list of Defender for Cloud Apps discovered app filters and queries and explains how to work with them.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-app-queries
+platformId: 57d243f3-8224-153b-7b51-2f6ef7e49530
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article provides a list of Defender for Cloud Apps discovered app filters and queries and explains how to work with them.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Mravela 
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: bf71857a-9220-6f39-f279-7a1da0a513bd
 document_version_independent_id: bf71857a-9220-6f39-f279-7a1da0a513bd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/discovered-app-queries.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: discovered-app-queries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/discovered-app-queries.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 57d243f3-8224-153b-7b51-2f6ef7e49530
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/discovered-app-queries.md
 ---
 
-# Discovered app filters and queries - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Discovered app filters and queries - Microsoft Defender for Cloud Apps
 
 When you have a large number of discovered apps, you'll find it useful to filter and query them. You can use basic and advanced filters on the **Discovered apps** page in the Microsoft Defender Portal to narrow results by risk score, app category, compliance, usage, and other criteria. You can also save custom queries or use suggested queries to quickly identify apps that need attention. This article describes what filters are available and how to query your discovered apps.
 

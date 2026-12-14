@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Map Microsoft Defender unified role-based access control (RBAC) permissions - Microsoft Defender XDR | Microsoft Learn
+description: Compare permissions and access to Microsoft Defender XDR Security portal experiences using role-based access control (RBAC)
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/compare-rbac-roles
-author: mberdugo
-ms.author: monaberdugo
+platformId: 9e53b337-e1a7-f0bf-31df-05ed4c3eb568
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Compare permissions and access to Microsoft Defender XDR Security portal experiences using role-based access control (RBAC)
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
-ms.custom:
-- sfi-ga-nochange
+ms.custom: sfi-ga-nochange
 ms.topic: concept-article
-ms.date: 2026-07-30T00:00:00.0000000Z
-ms.reviewer: 
-locale: en-us
+ms.date: 2026-07-30T00:00:00Z
+ms.reviewer: ''
 document_id: 9c491e8a-e592-1f4c-0f2d-183a5dec7c34
 document_version_independent_id: 9c491e8a-e592-1f4c-0f2d-183a5dec7c34
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/compare-rbac-roles.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: compare-rbac-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/compare-rbac-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 9e53b337-e1a7-f0bf-31df-05ed4c3eb568
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/compare-rbac-roles.md
 ---
 
-# Map Microsoft Defender unified role-based access control (RBAC) permissions - Microsoft Defender XDR | Microsoft Learn
+# Map Microsoft Defender unified role-based access control (RBAC) permissions - Microsoft Defender XDR
 
 All permissions listed within the Microsoft Defender unified RBAC model align to existing permissions in the individual RBAC models. After you activate the Microsoft Defender unified RBAC model, the permissions and assignments configured in your imported roles replace the existing roles in the individual RBAC models.
 
@@ -240,6 +234,10 @@ Use the following table to learn how your existing permissions for Microsoft Sen
 | Sentinel Contributor | Defender Unified RBAC Contributor and Responder | Security operations \ Security data \ Security data basics (read) Security operations \ Security data \ Alerts (manage) Security operations \ Security data \ Response (manage) Authorization and settings \ Detection tuning (manage) |
 | N/A | Defender Unified RBAC Scoped Reader | Security operations \ Security data \ Security data basics (read) Applies only to role assignments with Sentinel Scope applied |
 | N/A | Defender Unified RBAC Data Manager | Data operations \ Data management \ Data (manage) |
+
+Note
+
+The Authorization (read) and Authorization (manage) permissions apply only within Defender Unified RBAC. When either permission is assigned, the user also receives Security operations \ Security data \ Security data basics (read) on the Microsoft Sentinel workspace due to the dependency between these permissions. This provides the user with basic read access to the workspace which mapped to Defender Unified RBAC Reader.
 
 The following roles aren't available in unified RBAC and must be managed in the Azure portal: Microsoft Sentinel Playbook Operator, Automation Contributor, and Workbook Contributor.
 

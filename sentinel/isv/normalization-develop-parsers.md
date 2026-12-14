@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
-title: Develop Microsoft Sentinel Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+title: Develop query time Microsoft Sentinel Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+description: This article explains how to develop, test, and deploy Microsoft Sentinel Advanced Security Information Model (ASIM) parsers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/normalization-develop-parsers
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: efa1fd52-d075-caf5-560e-cb2be7ad23cc
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article explains how to develop, test, and deploy Microsoft Sentinel Advanced Security Information Model (ASIM) parsers.
 ms.topic: how-to
-ms.date: 2026-09-07T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bb733d5c-a2e8-6693-c290-74ea489eb3b0
 document_version_independent_id: 7ebc6298-4b00-598c-c254-4b38c9e97347
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/normalization-develop-parsers.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/normalization-develop-parsers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/normalization-develop-parsers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: efa1fd52-d075-caf5-560e-cb2be7ad23cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/normalization-develop-parsers.md
 ---
 
-# Develop Microsoft Sentinel Advanced Security Information Model (ASIM) parsers | Microsoft Learn
+# Develop query time Microsoft Sentinel Advanced Security Information Model (ASIM) parsers
 
 Advanced Security Information Model (ASIM) users use *unifying parsers* instead of table names in their queries, to view data in a normalized format and to include all data relevant to the schema in the query. Unifying parsers, in turn, use *source-specific parsers* to handle the specific details of each source.
 
@@ -64,6 +54,8 @@ Microsoft Sentinel provides built-in, source-specific parsers for many data sour
     - The events might be collected, modified, and forwarded by an intermediary system.
 
 To understand how parsers fit within the ASIM architecture, refer to the [ASIM architecture diagram](../normalization#asim-components).
+
+For more information on ingest time parsers, either custom ones in DCR or Microsoft-managed ones via Parser management, refer to [ingest time normalization](../normalization-ingest-time).
 
 ## Custom ASIM parser development process
 
@@ -161,7 +153,9 @@ When filtering, make sure that you:
 
 Use conditional predicates to implement optional parser parameter filtering, so the parser applies filters only when callers provide values. The following examples show how to implement filtering for a string parameter, where the default value is usually '\*', and for a list parameter, where the default value is usually an empty list.
 
-```kusto
+```
+
+ kusto
 srcipaddr=='*' or ClientIP==srcipaddr
 array_length(domain_has_any) == 0 or Name has_any (domain_has_any)
 ```
@@ -450,7 +444,9 @@ To contribute your parsers:
 
 If warnings listed by the ASIM testing tools are considered valid for a parser, document the accepted warnings in parser YAML file using the Exceptions section. The following YAML example shows how to record accepted parser test warnings in the `Exceptions` section of the parser definition:
 
-```YAML
+```
+
+ YAML
 Exceptions:
 - Field: DnsQuery 
   Warning: Invalid value

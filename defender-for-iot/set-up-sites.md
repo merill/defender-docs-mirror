@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Set up and create sites for site security with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Create and configure sites in the Defender portal's Site security page so security teams can monitor and assess the security status of OT production environments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/set-up-sites
-author: limwainstein
-ms.author: lwainstein
+platformId: a441e0c0-446a-ca1f-b107-2b2c786c8b00
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Create and configure sites in the Defender portal's Site security page so security teams can monitor and assess the security status of OT production environments.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: d9d5f722-4d5a-90c6-9316-34ee67377296
 document_version_independent_id: d9d5f722-4d5a-90c6-9316-34ee67377296
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/set-up-sites.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-sites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/set-up-sites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a441e0c0-446a-ca1f-b107-2b2c786c8b00
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/set-up-sites.md
 ---
 
-# Set up and create sites for site security with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Set up and create sites for site security with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 Microsoft Defender for IoT in the Microsoft Defender portal includes the **Site security** page, which offers an overview of the security state of your entire operational technology (OT) environment. Your organization's security team use this page to regularly monitor the security status of your production sites.
 

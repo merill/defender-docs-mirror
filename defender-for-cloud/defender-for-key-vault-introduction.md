@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Key Vault - the benefits and features - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the benefits and features of Microsoft Defender for Key Vault.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-key-vault-introduction
+platformId: 3c8e36c6-15f3-c151-3ce0-61b259fef3fe
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Learn about the benefits and features of Microsoft Defender for Key Vault.
-ms.date: 2025-08-20T00:00:00.0000000Z
+ms.date: 2025-08-20T00:00:00Z
 ms.topic: overview
 ms.custom: references_regions
 ai-usage: ai-assisted
-locale: en-us
 document_id: 67260cbb-36e2-c0b6-b19c-943531c307bd
 document_version_independent_id: 9cc8930e-3efe-4dda-2f93-c2812836810f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-key-vault-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-key-vault-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-key-vault-introduction.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 3c8e36c6-15f3-c151-3ce0-61b259fef3fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-key-vault-introduction.md
 ---
 
-# Microsoft Defender for Key Vault - the benefits and features - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for Key Vault - the benefits and features - Microsoft Defender for Cloud
 
 Azure Key Vault is a cloud service that safeguards encryption keys and secrets like certificates, connection strings, and passwords.
 

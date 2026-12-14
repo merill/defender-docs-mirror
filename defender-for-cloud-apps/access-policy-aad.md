@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Create access policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how to configure Microsoft Defender for Cloud Apps access policies with Conditional Access app control to control access to cloud apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad
+platformId: 070ea569-5b82-fdca-a3bb-89b0b0dcd129
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Learn how to configure Microsoft Defender for Cloud Apps access policies with Conditional Access app control to control access to cloud apps.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.reviewer: adipavekatz
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Adipkmic
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 47a94209-1960-43b7-54f6-24c167af1720
 document_version_independent_id: 47a94209-1960-43b7-54f6-24c167af1720
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/access-policy-aad.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: access-policy-aad
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/access-policy-aad.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 070ea569-5b82-fdca-a3bb-89b0b0dcd129
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/access-policy-aad.md
 ---
 
-# Create access policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Create access policies - Microsoft Defender for Cloud Apps
 
 Microsoft Defender for Cloud Apps access policies use Conditional Access app control to provide real-time monitoring and control over access to cloud apps. Access policies control access based on user, location, device, and app, and are supported for any device. Before you create an access policy, make sure you meet the prerequisites, including the required licenses and Conditional Access app control configuration.
 

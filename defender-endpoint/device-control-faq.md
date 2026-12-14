@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint Device Control frequently asked questions - Microsoft Defender for Endpoint | Microsoft Learn
+description: Answers frequently asked questions about device control in Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-faq
-author: limwainstein
-ms.author: lwainstein
+platformId: 67e0b911-de3d-fbde-51c7-78064918e03a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Answers frequently asked questions about device control in Defender for Endpoint
+ms.reviewer: tewchen, joshbregman
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
@@ -21,35 +24,23 @@ ms.custom:
 - admindeeplinkDEFENDER
 - sfi-image-nochange
 ms.topic: faq
-ms.date: 2026-01-05T00:00:00.0000000Z
-ms.reviewer: tewchen, joshbregman
-locale: en-us
+ms.date: 2026-01-05T00:00:00Z
 document_id: 9f8e8f61-6cfe-68dc-f286-40f444bea76b
 document_version_independent_id: 9f8e8f61-6cfe-68dc-f286-40f444bea76b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-control-faq.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-control-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-control-faq.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 67e0b911-de3d-fbde-51c7-78064918e03a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-control-faq.md
 ---
 
-# Microsoft Defender for Endpoint Device Control frequently asked questions - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint Device Control frequently asked questions - Microsoft Defender for Endpoint
 
 This article provides answers to frequently asked questions about device control removable storage capabilities in Microsoft Defender for Endpoint.
 

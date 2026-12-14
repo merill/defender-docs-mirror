@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure port mirroring - Microsoft Defender for Identity | Microsoft Learn
+description: Learn about Defender for Identity port mirroring options.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-port-mirroring
+platformId: 247c1f3f-b369-60a4-3750-aa5b627cfb4d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn about Defender for Identity port mirroring options.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: martin77s
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: e2042451-5449-56a3-b522-e415ff51070a
 document_version_independent_id: e2042451-5449-56a3-b522-e415ff51070a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/deploy/configure-port-mirroring.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy/configure-port-mirroring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/deploy/configure-port-mirroring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 247c1f3f-b369-60a4-3750-aa5b627cfb4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-port-mirroring.md
 ---
 
-# Configure port mirroring - Microsoft Defender for Identity | Microsoft Learn
+# Configure port mirroring - Microsoft Defender for Identity
 
 Configure port mirroring for Microsoft Defender for Identity standalone sensors. The standalone sensor uses deep packet inspection over network traffic to and from your domain controllers. For Defender for Identity standalone sensors to see network traffic, you must either configure port mirroring, or use a Network TAP. Port mirroring copies the traffic from one port (the source port) to another port (the destination port).
 

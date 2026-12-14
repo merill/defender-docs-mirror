@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Aggregate Microsoft Sentinel data with summary rules | Microsoft Learn
+description: Learn how to aggregate large sets of Microsoft Sentinel data across log tiers with summary rules.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/summary-rules
-author: guywi-ms
-ms.author: guywild
+platformId: 8fceff5b-c730-099f-ec6b-2f21fff2d8e8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to aggregate large sets of Microsoft Sentinel data across log tiers with summary rules.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 3a1d6ed1-9043-c0e1-adca-b90bb408289e
 document_version_independent_id: a114bb1d-c214-9a56-b484-0d484465f647
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/summary-rules.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/summary-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/summary-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 8fceff5b-c730-099f-ec6b-2f21fff2d8e8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/summary-rules.md
 ---
 
-# Aggregate Microsoft Sentinel data with summary rules | Microsoft Learn
+# Aggregate Microsoft Sentinel data with summary rules
 
 Use [summary rules](/en-us/azure/azure-monitor/logs/summary-rules) in Microsoft Sentinel to aggregate large sets of data in the background for a smoother security operations experience across all log tiers. Summary data is precompiled in custom log tables and provide fast query performance, including queries run on data derived from [low-cost log tiers](billing#data-lake-tier). Summary rules can help optimize your data for:
 

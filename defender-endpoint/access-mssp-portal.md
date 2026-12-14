@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Access the Microsoft Defender XDR MSSP Customer Portal - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how MSSPs access a customer tenant in Microsoft Defender XDR using a tenant-specific portal URL.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/access-mssp-portal
-author: chrisda
-ms.author: chrisda
+platformId: bed3291f-bd9f-92ae-14f6-7782f2cd8236
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how MSSPs access a customer tenant in Microsoft Defender XDR using a tenant-specific portal URL.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: a41eea7a-98d1-ff4d-f44f-a150da92c44a
 document_version_independent_id: a41eea7a-98d1-ff4d-f44f-a150da92c44a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/access-mssp-portal.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: access-mssp-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/access-mssp-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: bed3291f-bd9f-92ae-14f6-7782f2cd8236
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/access-mssp-portal.md
 ---
 
-# Access the Microsoft Defender XDR MSSP Customer Portal - Microsoft Defender for Endpoint | Microsoft Learn
+# Access the Microsoft Defender XDR MSSP Customer Portal - Microsoft Defender for Endpoint
 
 Important
 

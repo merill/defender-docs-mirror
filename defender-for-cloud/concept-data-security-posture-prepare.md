@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Prerequisites for data security posture management - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the requirements and prerequisites for data security posture management in Microsoft Defender for Cloud, including supported resources and regions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-data-security-posture-prepare
+platformId: 88df285e-5eeb-9fa8-d77e-79dcc937414e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: CESANU
 ms.author: cesanu
 ms.service: defender-for-cloud
-description: Learn about the requirements and prerequisites for data security posture management in Microsoft Defender for Cloud, including supported resources and regions.
 ms.topic: concept-article
-ms.date: 2026-10-25T00:00:00.0000000Z
+ms.date: 2026-10-25T00:00:00Z
 ms.custom: references_regions, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: a92c3074-387a-0bc3-8939-bc7ce421e4b1
 document_version_independent_id: 4f6db80f-be36-d7cc-6f90-9fbb5e5914fb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/concept-data-security-posture-prepare.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/concept-data-security-posture-prepare
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/concept-data-security-posture-prepare.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a9a12e3a-5d9d-4197-ad96-b826bc774b60
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6dfd60ec-b0d6-48ef-9c74-057162ea03fb
-platformId: 88df285e-5eeb-9fa8-d77e-79dcc937414e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/concept-data-security-posture-prepare.md
 ---
 
-# Prerequisites for data security posture management - Microsoft Defender for Cloud | Microsoft Learn
+# Prerequisites for data security posture management - Microsoft Defender for Cloud
 
 Review the requirements on this page before you set up [data security posture management](concept-data-security-posture) in Microsoft Defender for Cloud.
 

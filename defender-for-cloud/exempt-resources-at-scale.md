@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Exempt resources at scale - Microsoft Defender for Cloud | Microsoft Learn
+description: Create exemptions at scale in Microsoft Defender for Cloud to exclude resources or recommendations from unhealthy status and secure score impact across subscriptions or management groups.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resources-at-scale
+platformId: 26c1d858-30d8-cc11-dcf2-ce055d8d1ac6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 zone_pivot_group_filename: defender-for-cloud/zone-pivots/zone-pivot-groups.json
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Create exemptions at scale in Microsoft Defender for Cloud to exclude resources or recommendations from unhealthy status and secure score impact across subscriptions or management groups.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 zone_pivot_groups: defender-portal-experience
 ai-usage: ai-assisted
-locale: en-us
 document_id: de44916f-00ca-17de-1abc-57f22891d6d0
 document_version_independent_id: 5b473f1a-43c9-0b26-1b24-32814b8c588f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/exempt-resources-at-scale.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/exempt-resources-at-scale
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/exempt-resources-at-scale.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-platformId: 26c1d858-30d8-cc11-dcf2-ce055d8d1ac6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/exempt-resources-at-scale.md
 ---
 
-# Exempt resources at scale - Microsoft Defender for Cloud | Microsoft Learn
+# Exempt resources at scale - Microsoft Defender for Cloud
 
 ::: zone pivot="azure-portal"
 

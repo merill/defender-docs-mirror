@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Start Investigation API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use this API to start investigation on a device.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/initiate-autoir-investigation
-author: paulinbar
-ms.author: painbar
+platformId: bb4083f4-c3de-737e-592c-5458964ff8f0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use this API to start investigation on a device.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-11T00:00:00Z
 document_id: 1139db93-82d3-6e1e-e316-40cc583edf98
 document_version_independent_id: 1139db93-82d3-6e1e-e316-40cc583edf98
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/initiate-autoir-investigation.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/initiate-autoir-investigation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/initiate-autoir-investigation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: bb4083f4-c3de-737e-592c-5458964ff8f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/initiate-autoir-investigation.md
 ---
 
-# Start Investigation API - Microsoft Defender for Endpoint | Microsoft Learn
+# Start Investigation API - Microsoft Defender for Endpoint
 
 ## API description
 

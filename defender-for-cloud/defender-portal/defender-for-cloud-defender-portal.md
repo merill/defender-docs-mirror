@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Overview of Defender for Cloud in Defender Portal - Microsoft Defender for Cloud | Microsoft Learn
+description: Comprehensive overview of Microsoft Defender for Cloud in the Defender portal, including navigation hub, dashboard features, and unified security management capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/defender-for-cloud-defender-portal
+platformId: aa9aa5e3-3250-972f-7524-2bf860c6002b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: kerencarmeli80
+ms.author: kerencarmeli
 ms.service: defender-for-cloud
-description: Comprehensive overview of Microsoft Defender for Cloud in the Defender portal, including navigation hub, dashboard features, and unified security management capabilities.
 ms.topic: overview
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 97ec41ae-46fa-6726-04f0-7e8e3ae26734
 document_version_independent_id: de601629-1ec7-3a96-d9de-3bb1fd2fe3c1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-portal/defender-for-cloud-defender-portal.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-portal/defender-for-cloud-defender-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-portal/defender-for-cloud-defender-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: aa9aa5e3-3250-972f-7524-2bf860c6002b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-portal/defender-for-cloud-defender-portal.md
 ---
 
-# Overview of Defender for Cloud in Defender Portal - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of Defender for Cloud in Defender Portal - Microsoft Defender for Cloud
 
 Important
 

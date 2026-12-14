@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Assign regulatory compliance standards in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Assign regulatory compliance standards to Azure subscriptions, AWS accounts, and GCP projects in Defender for Cloud, and track compliance results in the Regulatory compliance dashboard.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/assign-regulatory-compliance-standards
+platformId: e81b3db6-f72c-0bc4-00a7-3927609737a3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Assign regulatory compliance standards to Azure subscriptions, AWS accounts, and GCP projects in Defender for Cloud, and track compliance results in the Regulatory compliance dashboard.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1ae00694-6b31-f35f-69b8-8cf183e92a4f
 document_version_independent_id: fb37a202-0c01-02d6-0b54-ccb039b3ee6f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/assign-regulatory-compliance-standards.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/assign-regulatory-compliance-standards
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/assign-regulatory-compliance-standards.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: e81b3db6-f72c-0bc4-00a7-3927609737a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/assign-regulatory-compliance-standards.md
 ---
 
-# Assign regulatory compliance standards in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Assign regulatory compliance standards in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This article shows how to assign regulatory compliance standards to supported scopes in Microsoft Defender for Cloud and review the resulting compliance assessments.
 

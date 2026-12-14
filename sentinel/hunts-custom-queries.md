@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Create custom hunting queries in Microsoft Sentinel - Microsoft Sentinel | Microsoft Learn
+description: Create custom hunting queries in Microsoft Sentinel to proactively investigate suspicious activity across your data sources. Learn how to write, clone, and edit KQL-based hunting queries for threat investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/hunts-custom-queries
-author: mberdugo
-ms.author: monaberdugo
+platformId: 382f6b1c-32e8-c1d6-4ca6-d0d108c97709
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Create custom hunting queries in Microsoft Sentinel to proactively investigate suspicious activity across your data sources. Learn how to write, clone, and edit KQL-based hunting queries for threat investigation.
 ms.reviewer: efratka
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
-locale: en-us
 document_id: bdbb05b7-fb2d-5187-e655-b75daf3c6ef8
 document_version_independent_id: f9d1a533-9a73-7a5c-b9f5-1288042f4ae4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/hunts-custom-queries.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/hunts-custom-queries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/hunts-custom-queries.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 382f6b1c-32e8-c1d6-4ca6-d0d108c97709
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/hunts-custom-queries.md
 ---
 
-# Create custom hunting queries in Microsoft Sentinel - Microsoft Sentinel | Microsoft Learn
+# Create custom hunting queries in Microsoft Sentinel - Microsoft Sentinel
 
 ## Overview
 

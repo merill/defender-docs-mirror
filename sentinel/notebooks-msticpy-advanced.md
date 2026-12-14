@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: Advanced configurations for Jupyter notebooks and MSTICPy in Microsoft Sentinel | Microsoft Learn
+description: Learn about advanced configurations available for Jupyter notebooks with MSTICPy when working in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/notebooks-msticpy-advanced
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: c2ddb27a-9627-2b51-80b4-6d805c7a8830
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about advanced configurations available for Jupyter notebooks with MSTICPy when working in Microsoft Sentinel.
 ms.topic: how-to
 ms.custom: devx-track-python, msecd-doc-authoring-1016
-ms.date: 2026-08-10T00:00:00.0000000Z
+ms.date: 2026-08-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 161fb7f8-b58a-5d20-62f4-df9ba39b4ab6
 document_version_independent_id: 50a40f3d-945f-f4dd-edc7-2d310df8eec2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/notebooks-msticpy-advanced.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/notebooks-msticpy-advanced
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/notebooks-msticpy-advanced.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: c2ddb27a-9627-2b51-80b4-6d805c7a8830
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/notebooks-msticpy-advanced.md
 ---
 
-# Advanced configurations for Jupyter notebooks and MSTICPy in Microsoft Sentinel | Microsoft Learn
+# Advanced configurations for Jupyter notebooks and MSTICPy in Microsoft Sentinel
 
 This article describes how to configure authentication parameters for Azure and Microsoft Sentinel APIs, define autoloading query providers and MSTICPy components, manage Python kernel versions, and set environment variables for your **msticpyconfig.yaml** configuration file when working with Jupyter notebooks and MSTICPy in Microsoft Sentinel.
 

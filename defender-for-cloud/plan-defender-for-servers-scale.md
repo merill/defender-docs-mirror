@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Scale a Defender for Servers deployment - Microsoft Defender for Cloud | Microsoft Learn
+description: Scale protection of Azure, AWS, GCP, and on-premises servers by using Microsoft Defender for Servers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-scale
+platformId: 1b33ab40-31c5-954d-2cfc-c3ca7d59d46c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Scale protection of Azure, AWS, GCP, and on-premises servers by using Microsoft Defender for Servers.
 ms.topic: concept-article
-ms.date: 2026-04-19T00:00:00.0000000Z
+ms.date: 2026-04-19T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7cf5e9f0-399f-4b52-ea71-d589b845e329
 document_version_independent_id: fcca5950-0d2f-b6b1-a680-40364f29aa81
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/plan-defender-for-servers-scale.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/plan-defender-for-servers-scale
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/plan-defender-for-servers-scale.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 1b33ab40-31c5-954d-2cfc-c3ca7d59d46c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/plan-defender-for-servers-scale.md
 ---
 
-# Scale a Defender for Servers deployment - Microsoft Defender for Cloud | Microsoft Learn
+# Scale a Defender for Servers deployment - Microsoft Defender for Cloud
 
 This article helps you scale your Microsoft Defender for Servers deployment.
 

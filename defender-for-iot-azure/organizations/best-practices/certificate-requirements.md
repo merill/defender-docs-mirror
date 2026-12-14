@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: SSL/TLS certificate file requirements - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about requirements for SSL/TLS certificates used with Microsoft Defender for IOT OT sensors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/best-practices/certificate-requirements
-author: limwainstein
-ms.author: lwainstein
+platformId: 7c436ce3-2582-ba4e-1ebc-f72ad50b9c26
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about requirements for SSL/TLS certificates used with Microsoft Defender for IOT OT sensors.
-ms.date: 2023-01-17T00:00:00.0000000Z
+ms.date: 2023-01-17T00:00:00Z
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: 02bee75d-83ef-0468-d0f6-9d69e6ac137c
 document_version_independent_id: 80027d3b-1324-ff65-2a73-589f6e91c617
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/best-practices/certificate-requirements.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/best-practices/certificate-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/best-practices/certificate-requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 7c436ce3-2582-ba4e-1ebc-f72ad50b9c26
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/best-practices/certificate-requirements.md
 ---
 
-# SSL/TLS certificate file requirements - Microsoft Defender for IoT | Microsoft Learn
+# SSL/TLS certificate file requirements - Microsoft Defender for IoT
 
 This article is one in a series of articles describing the [deployment path](../ot-deploy/ot-deploy-path) for OT monitoring with Microsoft Defender for IoT.
 

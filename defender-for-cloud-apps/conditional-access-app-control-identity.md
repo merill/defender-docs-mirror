@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Identity-managed devices with Conditional Access app control - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Configure Conditional Access app control access and session policies to detect whether devices are identity-managed, with guidance for Microsoft Entra and non-Entra scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/conditional-access-app-control-identity
+platformId: 6f94798f-3a07-e354-9f10-4d1d200cc24f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Configure Conditional Access app control access and session policies to detect whether devices are identity-managed, with guidance for Microsoft Entra and non-Entra scenarios.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.reviewer: amitmishaeli
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: AmitMishaeli
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 352f68b7-9c0c-a713-ceb3-20ede5d78bd7
 document_version_independent_id: 352f68b7-9c0c-a713-ceb3-20ede5d78bd7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/conditional-access-app-control-identity.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: conditional-access-app-control-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/conditional-access-app-control-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 6f94798f-3a07-e354-9f10-4d1d200cc24f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/conditional-access-app-control-identity.md
 ---
 
-# Identity-managed devices with Conditional Access app control - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Identity-managed devices with Conditional Access app control - Microsoft Defender for Cloud Apps
 
 This article explains how to configure Conditional Access app control access and session policies that use device-management signals. If you have Microsoft Entra, you can use Intune-compliant or Microsoft Entra hybrid joined device conditions. If you don't have Microsoft Entra, you can use client certificates to identify managed devices.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Optimize and correct threat policies with configuration analyzer - Microsoft Defender for Office 365 | Microsoft Learn
+description: Use Configuration Analyzer to compare your email threat policies with Standard and Strict recommendations, apply suggested changes, and review historical configuration changes.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/optimize-and-correct-security-policies-with-configuration-analyzer
-author: chrisda
-ms.author: chrisda
+platformId: 8c9740c7-c6a7-68c2-8bc4-7968cb43f05a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Configuration Analyzer to compare your email threat policies with Standard and Strict recommendations, apply suggested changes, and review historical configuration changes.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 0bc05260-98f7-abad-c73e-e89a9b358721
 document_version_independent_id: 0bc05260-98f7-abad-c73e-e89a9b358721
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/optimize-and-correct-security-policies-with-configuration-analyzer.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/optimize-and-correct-security-policies-with-configuration-analyzer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/optimize-and-correct-security-policies-with-configuration-analyzer.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 8c9740c7-c6a7-68c2-8bc4-7968cb43f05a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/optimize-and-correct-security-policies-with-configuration-analyzer.md
 ---
 
-# Optimize and correct threat policies with configuration analyzer - Microsoft Defender for Office 365 | Microsoft Learn
+# Optimize and correct threat policies with configuration analyzer - Microsoft Defender for Office 365
 
 ## Overview
 

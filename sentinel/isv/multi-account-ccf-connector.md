@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Support Multiple Connections in a Codeless Connector | Microsoft Learn
+description: Build a Microsoft Sentinel codeless (CCF) data connector that supports multiple source connections in a single workspace, with SailPoint IdentityNow as the example.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/multi-account-ccf-connector
+platformId: 69b78530-8ab3-8831-65d3-4d51d392244e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: mgulledge
 ms.author: mgulledge
 breadcrumb_path: ../breadcrumb/toc.json
@@ -9,48 +13,34 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Build a Microsoft Sentinel codeless (CCF) data connector that supports multiple source connections in a single workspace, with SailPoint IdentityNow as the example.
 ms.topic: how-to
-ms.date: 2026-08-05T00:00:00.0000000Z
+ms.date: 2026-08-05T00:00:00Z
 ms.reviewer: mgulledge
-locale: en-us
 document_id: 09c774aa-5990-78c6-b96b-8385e3b43207
 document_version_independent_id: 87e1a11f-7142-7464-2554-4e3b0955afde
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/multi-account-ccf-connector.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/multi-account-ccf-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/multi-account-ccf-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 69b78530-8ab3-8831-65d3-4d51d392244e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/multi-account-ccf-connector.md
 ---
 
-# Support Multiple Connections in a Codeless Connector | Microsoft Learn
+# Support Multiple Connections in a Codeless Connector
 
 Some data sources must connect to Microsoft Sentinel more than once in the same workspace. A customer might run separate production, staging, and partner accounts with the same vendor. A large enterprise might have regionally or organizationally segmented accounts. A managed security service provider (MSSP) might consolidate several end-customer sources into one workspace. The *multiaccount* pattern in the [Codeless Connector Framework (CCF)](/en-us/azure/sentinel/isv/create-codeless-connector) lets a single connector support many of these connections side by side. Each connection is deployed and managed independently, and all of them appear in one list in the connector UI.
 

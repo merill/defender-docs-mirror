@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Submit malware and good files to Microsoft for analysis - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins and end-users can learn about submitting undetected malware or mis-identified malware attachments to Microsoft for analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/submissions-submit-files-to-microsoft
-author: chrisda
-ms.author: chrisda
+platformId: 758d2538-d952-d135-64ae-a7fafb416f3e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 12eba50e-661d-44b8-ae94-a34bc47fb84d
 ms.collection:
 - m365-security
 - tier1
-description: Admins and end-users can learn about submitting undetected malware or mis-identified malware attachments to Microsoft for analysis.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: ec79b2e5-b881-d8b2-b2df-9e4719e8112c
 document_version_independent_id: ec79b2e5-b881-d8b2-b2df-9e4719e8112c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/submissions-submit-files-to-microsoft.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: submissions-submit-files-to-microsoft
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/submissions-submit-files-to-microsoft.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 758d2538-d952-d135-64ae-a7fafb416f3e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/submissions-submit-files-to-microsoft.md
 ---
 
-# Submit malware and good files to Microsoft for analysis - Microsoft Defender for Office 365 | Microsoft Learn
+# Submit malware and good files to Microsoft for analysis - Microsoft Defender for Office 365
 
 Note
 

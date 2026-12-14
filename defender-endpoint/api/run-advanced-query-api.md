@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Advanced Hunting API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn to use the advanced hunting API to run advanced queries on Microsoft Defender for Endpoint. Find out about limitations and see an example.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/run-advanced-query-api
-author: paulinbar
-ms.author: painbar
+platformId: 5e2d0198-027c-7bac-ed7b-7f81ed783961
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn to use the advanced hunting API to run advanced queries on Microsoft Defender for Endpoint. Find out about limitations and see an example.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -21,32 +23,23 @@ ms.topic: reference
 ms.subservice: reference
 ms.custom: api
 search.appverid: met150
-ms.date: 2026-07-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-28T00:00:00Z
 document_id: b8bb6415-23ed-02e1-95d6-d78a093f012c
 document_version_independent_id: b8bb6415-23ed-02e1-95d6-d78a093f012c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/run-advanced-query-api.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/run-advanced-query-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/run-advanced-query-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 5e2d0198-027c-7bac-ed7b-7f81ed783961
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/run-advanced-query-api.md
 ---
 
-# Advanced Hunting API - Microsoft Defender for Endpoint | Microsoft Learn
+# Advanced Hunting API - Microsoft Defender for Endpoint
 
 Warning
 

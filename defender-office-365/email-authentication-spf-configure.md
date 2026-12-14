@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Set up SPF to identify valid email sources for your Microsoft 365 domain - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to update a Domain Name Service (DNS) record to use Sender Policy Framework (SPF) with your custom domain in Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/email-authentication-spf-configure
-author: chrisda
-ms.author: chrisda
+platformId: 21270561-558b-08b0-f06c-407e31973df7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.localizationpriority: high
 ms.assetid: 71373291-83d2-466f-86ea-fc61493743a6
@@ -19,32 +22,24 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - msecd-doc-authoring-1016
-description: Learn how to update a Domain Name Service (DNS) record to use Sender Policy Framework (SPF) with your custom domain in Office 365.
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: c0251e6c-50f7-e97c-07ec-453a83ec2fa4
 document_version_independent_id: c0251e6c-50f7-e97c-07ec-453a83ec2fa4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/email-authentication-spf-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: email-authentication-spf-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/email-authentication-spf-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 21270561-558b-08b0-f06c-407e31973df7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/email-authentication-spf-configure.md
 ---
 
-# Set up SPF to identify valid email sources for your Microsoft 365 domain - Microsoft Defender for Office 365 | Microsoft Learn
+# Set up SPF to identify valid email sources for your Microsoft 365 domain - Microsoft Defender for Office 365
 
 Tip
 

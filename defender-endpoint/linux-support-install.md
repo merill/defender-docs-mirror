@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Troubleshoot installation issues for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot installation issues for Microsoft Defender for Endpoint on Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-support-install
-author: paulinbar
-ms.author: painbar
+platformId: 2a0abdc1-9d79-c072-7efc-880e959594e7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: gopkr
-description: Troubleshoot installation issues for Microsoft Defender for Endpoint on Linux.
 ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: troubleshooting-general
-ms.subservice: linux
-ms.date: 2024-10-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-11T00:00:00Z
 document_id: 0c6b1aeb-1dcb-1423-4041-aabbfb97cd8d
 document_version_independent_id: 0c6b1aeb-1dcb-1423-4041-aabbfb97cd8d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-support-install.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-support-install
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-support-install.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 2a0abdc1-9d79-c072-7efc-880e959594e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-support-install.md
 ---
 
-# Troubleshoot installation issues for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot installation issues for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 ## Verify that the installation succeeded
 

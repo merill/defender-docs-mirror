@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Automated investigation and response examples - Microsoft Defender for Office 365 | Microsoft Learn
+description: See examples for how to start automated investigation and response (AIR) in Microsoft Defender for Office 365 Plan 2.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/air-examples
-author: chrisda
-ms.author: chrisda
+platformId: 9682455c-449e-df75-d351-8c7dbbc13597
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2025-02-24T00:00:00.0000000Z
-description: See examples for how to start automated investigation and response (AIR) in Microsoft Defender for Office 365 Plan 2.
+ms.date: 2025-02-24T00:00:00Z
 ms.custom:
 - air
 - seo-marvel-mar2020
 ms.service: defender-office-365
-locale: en-us
 document_id: bb9ecf2a-03b9-6119-f82c-b42179d474c7
 document_version_independent_id: bb9ecf2a-03b9-6119-f82c-b42179d474c7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/air-examples.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: air-examples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/air-examples.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9682455c-449e-df75-d351-8c7dbbc13597
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/air-examples.md
 ---
 
-# Automated investigation and response examples - Microsoft Defender for Office 365 | Microsoft Learn
+# Automated investigation and response examples - Microsoft Defender for Office 365
 
 Tip
 

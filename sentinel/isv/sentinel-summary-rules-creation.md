@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Create Summary Rules for Microsoft Sentinel Solutions | Microsoft Learn
+description: This article guides you through the process of creating and publishing summary rules to Microsoft Sentinel solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-summary-rules-creation
-author: mberdugo
-ms.author: monaberdugo
+platformId: 714e725d-ed3a-df07-3216-5ead2e0beedb
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article guides you through the process of creating and publishing summary rules to Microsoft Sentinel solutions.
 ms.reviewer: tbeerthuis
 ms.topic: how-to
-ms.date: 2025-07-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-04T00:00:00Z
 document_id: 9553a5da-be9d-cb69-fd01-70e05a187f94
 document_version_independent_id: 43563cbf-33ef-240a-ad6f-856e8f7c7416
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-summary-rules-creation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-summary-rules-creation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-summary-rules-creation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 714e725d-ed3a-df07-3216-5ead2e0beedb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-summary-rules-creation.md
 ---
 
-# Create Summary Rules for Microsoft Sentinel Solutions | Microsoft Learn
+# Create Summary Rules for Microsoft Sentinel Solutions
 
 Summary rules in Microsoft Sentinel are scheduled queries that aggregate and transform high-volume data into summarized results stored in a custom log table. In essence, a summary rule runs a user-defined KQL (Kusto Query Language) query at a regular interval (for example, every hour or once a day) across a large set of logs, and saves the aggregated output (such as counts, statistics, or filtered records) into a new or existing Log Analytics (LA) table. This mechanism provides concise, precompiled data that is smaller and easier to query than the raw log. For more information, see [Aggregate Microsoft Sentinel data with summary rules](/en-us/azure/sentinel/summary-rules).
 

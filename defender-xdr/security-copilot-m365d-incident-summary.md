@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Summarize incidents with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Generate incident summaries with Microsoft Copilot embedded in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-m365d-incident-summary
-author: guywi-ms
-ms.author: guywild
+platformId: 0f85d502-867d-0ab4-5283-5d6c457aab2c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Generate incident summaries with Microsoft Copilot embedded in Microsoft Defender.
 ms.service: defender-xdr
 ms.topic: how-to
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ms.update-cycle: 180-days
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: 47b1b67c-1739-8ba1-4bea-34652d23e368
 document_version_independent_id: 47b1b67c-1739-8ba1-4bea-34652d23e368
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-copilot-m365d-incident-summary.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot-m365d-incident-summary
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-copilot-m365d-incident-summary.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 0f85d502-867d-0ab4-5283-5d6c457aab2c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-copilot-m365d-incident-summary.md
 ---
 
-# Summarize incidents with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Summarize incidents with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR
 
 Microsoft Defender applies the capabilities of [Security Copilot](/en-us/security-copilot/microsoft-security-copilot) to summarize incidents. Incident summaries provide impactful information and insights to simplify investigation tasks. Investigations are often time-consuming and involve numerous steps.
 

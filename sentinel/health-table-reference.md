@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel health tables reference | Microsoft Learn
+description: Learn about the fields in the SentinelHealth tables, used for health monitoring and analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/health-table-reference
-author: guywi-ms
-ms.author: guywild
+platformId: 5f230b91-9590-eca2-c460-e5338725b7f3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the fields in the SentinelHealth tables, used for health monitoring and analysis.
 ms.reviewer: noak
 ms.topic: reference
-ms.date: 2025-08-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-20T00:00:00Z
 document_id: 272ba48b-8d6d-7aef-fc91-8d95a2433a46
 document_version_independent_id: 36dddfd9-e817-7ac1-f266-a88fc3fbc935
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/health-table-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/health-table-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/health-table-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 5f230b91-9590-eca2-c460-e5338725b7f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/health-table-reference.md
 ---
 
-# Microsoft Sentinel health tables reference | Microsoft Learn
+# Microsoft Sentinel health tables reference
 
 This article describes the fields in the *SentinelHealth* table used for monitoring the health of Microsoft Sentinel resources. With the Microsoft Sentinel [health monitoring feature](health-audit), you can keep tabs on the proper functioning of your SIEM and get information on any health drifts in your environment.
 

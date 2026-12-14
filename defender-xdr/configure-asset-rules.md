@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Create dynamic rules for devices in asset rule management - Microsoft Defender XDR | Microsoft Learn
+description: Use asset rule management in Microsoft Defender for Endpoint to configure dynamic tagging for devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/configure-asset-rules
-author: guywi-ms
-ms.author: guywild
+platformId: 1d206147-1fd5-39fc-6392-b50efbae3055
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use asset rule management in Microsoft Defender for Endpoint to configure dynamic tagging for devices.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: cec1bb9a-699f-339f-df5f-6479cff9f451
 document_version_independent_id: cec1bb9a-699f-339f-df5f-6479cff9f451
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/configure-asset-rules.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-asset-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/configure-asset-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 1d206147-1fd5-39fc-6392-b50efbae3055
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/configure-asset-rules.md
 ---
 
-# Create dynamic rules for devices in asset rule management - Microsoft Defender XDR | Microsoft Learn
+# Create dynamic rules for devices in asset rule management - Microsoft Defender XDR
 
 Important
 

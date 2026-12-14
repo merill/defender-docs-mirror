@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
-title: Update SAP connector and DCR settings - Microsoft Sentinel | Microsoft Learn
+title: Update SAP connector, DCR, and integration package - Microsoft Sentinel | Microsoft Learn
+description: Update Microsoft Sentinel SAP connector settings, data collection rules, and the SAP Integration Suite package.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/update-sap-connector-data-collection-rule
+platformId: 0de85be5-ef93-7428-255c-48bfde10c70d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: MartinPankraz
 ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
@@ -9,50 +13,41 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Update Microsoft Sentinel SAP connector polling settings and data collection rules without disconnecting the connector.
 ms.topic: how-to
-ms.date: 2026-08-10T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
-locale: en-us
 document_id: daaad522-c371-0c00-14f7-db35cca81fb0
 document_version_independent_id: 1b14647c-36a7-43e0-1ca9-47e9f449b94c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/update-sap-connector-data-collection-rule.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/update-sap-connector-data-collection-rule
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/update-sap-connector-data-collection-rule.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 0de85be5-ef93-7428-255c-48bfde10c70d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/update-sap-connector-data-collection-rule.md
 ---
 
-# Update SAP connector and DCR settings - Microsoft Sentinel | Microsoft Learn
+# Update SAP connector, DCR, and integration package - Microsoft Sentinel
 
-Update the SAP data connector or its data collection rule (DCR) independently to tune collection settings without disconnecting SAP systems. You don't need to update both resources. This article shows one option for each resource: Azure API Playground for the connector and the Azure portal template experience for the DCR.
+Updates to the Microsoft Sentinel solution are separate from updates to the integration package in SAP Integration Suite.
+
+Update the SAP data connector or its data collection rule (DCR) independently to tune collection settings without disconnecting SAP systems.
+
+To update the Microsoft Sentinel solution, use the [Content hub](../sentinel-solutions-deploy#install-or-update-content). Updating the solution in Microsoft Sentinel doesn't update the package in SAP Integration Suite.
 
 Important
 
@@ -62,7 +57,23 @@ Important
 
 Changing polling frequency or other defaults can affect SAP and SAP Integration Suite performance, ingestion latency, and Microsoft Sentinel costs. A shorter interval might increase source-system load, while a longer interval might delay detections or create a backlog. Test changes on one connector first, monitor connector health and ingestion volume, and then roll out the change to other systems. For more guidance, see [Run the agentless SAP connector cost-efficiently](https://techcommunity.microsoft.com/blog/microsoftsentinelblog/run-agentless-sap-connector-cost-efficiently/4464781).
 
-## Update a data connector with API Playground
+## Update the SAP Integration Suite package
+
+The agentless connector uses the **Microsoft Sentinel Solution** integration package in SAP Integration Suite. To receive update notifications, copy the package from **Discover**, which uses SAP Business Accelerator Hub, instead of importing it from a ZIP file. For the initial copy and configuration, see [Configure the connector in Microsoft Sentinel and in your SAP system](preparing-sap#configure-the-connector-in-microsoft-sentinel-and-in-your-sap-system).
+
+Tip
+
+If you originally imported the package from a [ZIP file](https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/SAP/Agentless), consider switching to the standard package stream from **Discover** section in Integration Suite to see SAP-provided `Update Available` hints in the UI. Before replacing existing content, export or otherwise preserve the current package and record its configuration, including `LogIngestionURL` and `DCRImmutableID`. Review any customizations and package name conflicts, configure the package imported from SAP's API hub rather than zip, and deploy the required integration flow.
+
+To update a package imported from **Discover** experience (linked to SAP Business Accelerator Hub):
+
+1. In SAP Integration Suite, open the **Design** workspace and find **Microsoft Sentinel Solution**. When an update is available, **Update Available** appears next to the package.
+2. Review the update and any local changes with your SAP administrator. Find details on the change log on the "Documents" tab or on the [release notes](https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/SAP/Agentless). Changes to an integration flow's design can prevent it from receiving updates, and copying an updated package can overwrite changes. For details, see [Adapt standard integration content to your requirements](https://help.sap.com/docs/integration-suite/isuite-integrations-and-apis/adapting-standard-integration-content-to-your-requirements).
+3. Open the package and select **Update Package**. SAP also updates previously deployed artifacts as part of the package update.
+4. Deploy the updated integration artifacts (integration flows etc.).
+5. Check the deployment status, confirm that the **Data Collector** configuration still has the expected values, and verify connector health and new data in the SAP tables. If deployment fails, follow the recovery guidance in [Updates for SAP's integration packages](https://help.sap.com/docs/integration-suite/sap-integration-suite/5e41ce8d978048ec873d235647285dee.html).
+
+## Update a data connector in Sentinel with API Playground
 
 Several options are available for updating a data connector, including REST API clients and scripts. The following procedure shows one option using [Azure API Playground](https://portal.azure.com/?feature.customportal=false#view/Microsoft_Azure_Resources/ArmPlayground.ReactView).
 

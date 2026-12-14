@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender for Endpoint on macOS with Jamf Pro - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use Jamf Pro to deploy Microsoft Defender for Endpoint on macOS and configure onboarding, security settings, permissions, and updates.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-jamfpro-policies
-author: paulinbar
-ms.author: painbar
+platformId: a1f67ead-5751-141a-7f72-3f0efe1432af
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Jamf Pro to deploy Microsoft Defender for Endpoint on macOS and configure onboarding, security settings, permissions, and updates.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: how-to
-ms.subservice: macos
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: d0a5c0da-765c-aac8-97ec-7d54ee8bc24f
 document_version_independent_id: d0a5c0da-765c-aac8-97ec-7d54ee8bc24f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-jamfpro-policies.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-jamfpro-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-jamfpro-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a1f67ead-5751-141a-7f72-3f0efe1432af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-jamfpro-policies.md
 ---
 
-# Configure Microsoft Defender for Endpoint on macOS with Jamf Pro - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender for Endpoint on macOS with Jamf Pro - Microsoft Defender for Endpoint
 
 You can use Jamf Pro, a third-party mobile device management (MDM) platform for Apple devices, to deploy and manage Microsoft Defender for Endpoint on organization-owned macOS devices.
 

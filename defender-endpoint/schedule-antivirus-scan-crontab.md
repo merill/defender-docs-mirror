@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Schedule an antivirus scan using crontab with Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to schedule an automatic scanning time for Microsoft Defender for Endpoint (Linux) to better protect your organization's assets.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/schedule-antivirus-scan-crontab
-author: chrisda
-ms.author: chrisda
+platformId: f12e06d2-c1d5-8c85-bbfe-9ef6b55f4862
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to schedule an automatic scanning time for Microsoft Defender for Endpoint (Linux) to better protect your organization's assets.
-ms.service: defender-endpoint
 ms.reviewer: gopkr
+ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: article
-ms.subservice: linux
-ms.date: 2025-05-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-04T00:00:00Z
 document_id: f45e2538-9992-ef5d-4995-ee5c6ebee791
 document_version_independent_id: f45e2538-9992-ef5d-4995-ee5c6ebee791
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/schedule-antivirus-scan-crontab.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: schedule-antivirus-scan-crontab
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/schedule-antivirus-scan-crontab.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: f12e06d2-c1d5-8c85-bbfe-9ef6b55f4862
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/schedule-antivirus-scan-crontab.md
 ---
 
-# Schedule an antivirus scan using crontab with Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Schedule an antivirus scan using crontab with Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 To run a scan for Linux, see [Supported commands](linux-resources#supported-commands).
 

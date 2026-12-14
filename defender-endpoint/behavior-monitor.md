@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Behavior monitoring in Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how Microsoft Defender Antivirus behavior monitoring detects threats, how to configure and verify it, and how to troubleshoot performance.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/behavior-monitor
-author: chrisda
-ms.author: chrisda
+platformId: 072b70d6-513c-ff87-77ef-6184fba1a852
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender Antivirus behavior monitoring detects threats, how to configure and verify it, and how to troubleshoot performance.
 ms.reviewer: yongrhee
 ms.topic: overview
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-08-13T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 00df094c-af55-5771-f6da-0bb6d2e945b8
 document_version_independent_id: 00df094c-af55-5771-f6da-0bb6d2e945b8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/behavior-monitor.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: behavior-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/behavior-monitor.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 072b70d6-513c-ff87-77ef-6184fba1a852
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/behavior-monitor.md
 ---
 
-# Behavior monitoring in Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# Behavior monitoring in Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 Behavior monitoring is a critical Microsoft Defender Antivirus detection and protection capability. It observes process, file, and service activity in real time and detects threats from suspicious behavior, including threats that don't match known malware signatures.
 

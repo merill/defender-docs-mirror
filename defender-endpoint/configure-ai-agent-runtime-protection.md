@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Set up AI agent runtime protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure Microsoft Defender for Endpoint AI agent runtime protection to detect, audit, and block prompt injection on Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-ai-agent-runtime-protection
+platformId: e109d355-caac-bd16-3663-619ad9e9dd83
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: j0shbregman
 ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure Microsoft Defender for Endpoint AI agent runtime protection to detect, audit, and block prompt injection on Windows devices.
 ms.service: defender-endpoint
 ms.topic: how-to
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: df1c9385-412d-7f1c-0080-21466c20b26c
 document_version_independent_id: df1c9385-412d-7f1c-0080-21466c20b26c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-ai-agent-runtime-protection.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-ai-agent-runtime-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-ai-agent-runtime-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: e109d355-caac-bd16-3663-619ad9e9dd83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-ai-agent-runtime-protection.md
 ---
 
-# Set up AI agent runtime protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint | Microsoft Learn
+# Set up AI agent runtime protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint
 
 Important
 
@@ -58,15 +49,30 @@ For an overview of how runtime protection works, see [AI agent runtime protectio
 
 ## Prerequisites
 
-Before you configure runtime protection, review the following requirements:
+Before you configure runtime protection, make sure you meet the following requirements:
 
-- Your organization has a Microsoft Defender for Endpoint Plan 2, Microsoft 365 E5, Microsoft Agent 365, or Microsoft 365 E7 license.
-- Your devices are [onboarded to Defender for Endpoint](onboard-configure), and Microsoft Defender Antivirus is running in active mode with real-time protection enabled.
-- Your devices are running a supported version of Windows, and Microsoft Defender Antivirus has the latest platform, engine, and security intelligence updates.
-- Your devices have one or more [supported local AI agents](ai-agent-runtime-protection-overview#supported-agents) installed for the runtime protection approach you plan to enable.
-- To deploy the settings with Microsoft Intune, your account has an Intune role with permission to create, update, and assign device configurations, such as [Policy and Profile Manager](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager).
-- To deploy the settings from the Microsoft Defender portal, your account has permission to manage endpoint security policies. For more information, see [Prerequisites for managing endpoint security policies](endpoint-security-policies-configure#prerequisites).
-- To review alerts, your account has a supported Microsoft Entra role, such as Security Reader, Security Operator, or Security Administrator, or a Microsoft Defender custom role with permission to read security data. For more information, see [Required permissions to investigate alerts](/en-us/defender-xdr/investigate-alerts#required-permissions-to-investigate-alerts).
+| Requirement | Details |
+| --- | --- |
+| Operating system | Windows 11 with [KB5132061](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update) or a later cumulative update: version 26H2, build `26300.9974` or later; version 25H2, build `26200.9974` or later; or version 24H2 (Enterprise and Education), build `26100.9974` or later. |
+| Defender version | Microsoft Defender Antivirus platform version `4.18.26090.9` (2609) or later. |
+| Device onboarding | Your devices are [onboarded to Microsoft Defender for Endpoint](onboard-configure). |
+| Antivirus mode | Microsoft Defender Antivirus is running in active mode on your devices, with real-time protection enabled. |
+| Supported agents | Your devices have one or more [supported local AI agents](ai-agent-runtime-protection-overview#supported-agents) installed for the runtime protection approach you plan to enable. |
+| Licensing | Your organization meets the licensing requirements. |
+
+Keep Defender and its security intelligence up to date. On Windows, install current monthly platform and engine updates.
+
+### Licensing
+
+Runtime protection requires a Microsoft Defender for Endpoint Plan 2, Microsoft 365 E5, Microsoft Agent 365, or Microsoft 365 E7 license.
+
+### Permissions
+
+Make sure your account has the permissions for the tasks you plan to perform:
+
+- **Deploy with Microsoft Intune:** Your account has an Intune role with permission to create, update, and assign device configurations, such as [Policy and Profile Manager](/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager).
+- **Deploy with the Microsoft Defender portal:** Your account has permission to manage endpoint security policies. For more information, see [Prerequisites for managing endpoint security policies](endpoint-security-policies-configure#prerequisites).
+- **Review alerts:** Your account has a supported Microsoft Entra role, such as Security Reader, Security Operator, or Security Administrator, or a Microsoft Defender custom role with permission to read security data. For more information, see [Required permissions to investigate alerts](/en-us/defender-xdr/investigate-alerts#required-permissions-to-investigate-alerts).
 
 ## Recommended deployment approach
 
@@ -82,11 +88,42 @@ Microsoft recommends the following phased rollout:
 To enable runtime protection on a single device:
 
 1. Open an elevated PowerShell session (a PowerShell window you opened by selecting **Run as administrator**).
-2. Verify that `AntivirusSignatureVersion` is `1.451.224.0` or later:
+2. Run this read-only script to verify the Windows and Defender Antivirus prerequisites and check that security intelligence version (`AntivirusSignatureVersion`) is `1.451.224.0` or later:
 
     ```powershell
-    Get-MpComputerStatus | Select-Object AntivirusSignatureVersion
+    $os = Get-CimInstance -ClassName Win32_OperatingSystem -ErrorAction Stop
+    $windows = Get-ItemProperty -LiteralPath 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion' -ErrorAction Stop
+    $build = [int]$windows.CurrentBuildNumber
+    $revision = [int]$windows.UBR
+    
+    if ($os.ProductType -ne 1 -or $build -notin @(26100, 26200, 26300) -or $revision -lt 9974) {
+        throw 'Windows 11 version 24H2, 25H2, or 26H2 with KB5132061 or a later cumulative update is required.'
+    }
+    
+    if ($build -eq 26100 -and $windows.EditionID -notmatch '^(Enterprise|Education)') {
+        throw 'Windows 11 version 24H2 requires the Enterprise or Education edition.'
+    }
+    
+    $defender = Get-MpComputerStatus -ErrorAction Stop
+    
+    if ([version]$defender.AMProductVersion -lt [version]'4.18.26090.9') {
+        throw 'Update the Microsoft Defender Antivirus platform to version 4.18.26090.9 or later before continuing.'
+    }
+    
+    if ([version]$defender.AntivirusSignatureVersion -lt [version]'1.451.224.0') {
+        throw 'Update Microsoft Defender Antivirus security intelligence to version 1.451.224.0 or later before continuing.'
+    }
+    
+    [pscustomobject]@{
+        WindowsVersion = $windows.DisplayVersion
+        Edition = $windows.EditionID
+        OSBuild = "$build.$revision"
+        AMProductVersion = $defender.AMProductVersion
+        AntivirusSignatureVersion = $defender.AntivirusSignatureVersion
+    }
     ```
+
+    If a check reports an error, resolve the reported prerequisite before you continue. The Windows check uses the OS build rather than checking for the specific KB, so later cumulative updates on the listed Windows releases also qualify.
 3. Choose which runtime protection method to enable.
 
     You can enable agent-native event inspection, network inspection, or both. Both methods support the same modes: `Disabled`, `Audit`, and `Block`.

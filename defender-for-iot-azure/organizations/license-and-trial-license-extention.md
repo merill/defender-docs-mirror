@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for IoT license overview - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the Defender for IoT license options and details.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/license-and-trial-license-extention
-author: limwainstein
-ms.author: lwainstein
+platformId: 4a402c7e-dfbe-481f-9c84-dab5cf16de34
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the Defender for IoT license options and details.
 ms.topic: concept-article
-ms.date: 2026-05-31T00:00:00.0000000Z
+ms.date: 2026-05-31T00:00:00Z
 ms.custom: enterprise-iot
-locale: en-us
 document_id: 3b66d800-4242-cb74-0527-0bf93aeb3ee2
 document_version_independent_id: 4b8da255-99a5-3d62-ab79-46d182b86630
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/license-and-trial-license-extention.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/license-and-trial-license-extention
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/license-and-trial-license-extention.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 4a402c7e-dfbe-481f-9c84-dab5cf16de34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/license-and-trial-license-extention.md
 ---
 
-# Microsoft Defender for IoT license overview - Microsoft Defender for IoT | Microsoft Learn
+# Microsoft Defender for IoT license overview - Microsoft Defender for IoT
 
 This article provides an overview about the Microsoft Defender for IoT license. It also explains how to purchase and manage your license to use Defender for IoT.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Network access and permissions reference for Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Reference documentation for network connectivity and permissions required by Microsoft Defender for Containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-network-access
+platformId: 91f9a1b6-fc7b-ae9a-e7bc-6eb1a4355faa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Reference documentation for network connectivity and permissions required by Microsoft Defender for Containers.
 ms.topic: reference
-ms.date: 2026-04-16T00:00:00.0000000Z
+ms.date: 2026-04-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2d9b1dcf-7f01-c335-08a2-4d0a5deccf1e
 document_version_independent_id: c2c0a3d7-460b-59ba-6a93-012065f293cc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-containers-network-access.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-containers-network-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-containers-network-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 91f9a1b6-fc7b-ae9a-e7bc-6eb1a4355faa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-containers-network-access.md
 ---
 
-# Network access and permissions reference for Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+# Network access and permissions reference for Defender for Containers - Microsoft Defender for Cloud
 
 This article describes the network connectivity and permission requirements for Microsoft Defender for Containers.
 

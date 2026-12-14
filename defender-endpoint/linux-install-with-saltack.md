@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender for Endpoint on Linux with SaltStack - Microsoft Defender for Endpoint | Microsoft Learn
+description: Describes how to deploy Microsoft Defender for Endpoint on Linux using SaltStack.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-install-with-saltack
-author: paulinbar
-ms.author: painbar
+platformId: 0de0695d-e18b-939d-0ea5-7a8ea0294ab4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: dmcwee, gopkr
-description: Describes how to deploy Microsoft Defender for Endpoint on Linux using SaltStack.
 ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: install-set-up-deploy
-ms.subservice: linux
-ms.date: 2026-05-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-21T00:00:00Z
 document_id: 21afe449-714a-7260-fa55-09eb297c8a5c
 document_version_independent_id: 21afe449-714a-7260-fa55-09eb297c8a5c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-install-with-saltack.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-install-with-saltack
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-install-with-saltack.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 0de0695d-e18b-939d-0ea5-7a8ea0294ab4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-install-with-saltack.md
 ---
 
-# Deploy Microsoft Defender for Endpoint on Linux with SaltStack - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy Microsoft Defender for Endpoint on Linux with SaltStack - Microsoft Defender for Endpoint
 
 You can deploy [Defender for Endpoint on Linux](microsoft-defender-endpoint-linux) by using various tools and methods. This article describes how to deploy Defender for Endpoint on Linux using SaltStack. A successful deployment requires the completion of all of the steps in this article. (To use another method, refer to the Related content section.)
 

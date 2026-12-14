@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Daily Operational Guide - Microsoft Defender for Identity | Microsoft Learn
+description: Learn about the Microsoft Defender for Identity activities that we recommend for your team on a daily basis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily
+platformId: 7ed5925a-4c67-a4a4-3abb-af68acbc8925
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn about the Microsoft Defender for Identity activities that we recommend for your team on a daily basis.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: martin77s
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 88a27fbe-dbc3-bcf8-dae4-40ca76cd38d7
 document_version_independent_id: 88a27fbe-dbc3-bcf8-dae4-40ca76cd38d7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/ops-guide/ops-guide-daily.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ops-guide/ops-guide-daily
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/ops-guide/ops-guide-daily.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7ed5925a-4c67-a4a4-3abb-af68acbc8925
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/ops-guide/ops-guide-daily.md
 ---
 
-# Daily Operational Guide - Microsoft Defender for Identity | Microsoft Learn
+# Daily Operational Guide - Microsoft Defender for Identity
 
 This article reviews the Microsoft Defender for Identity activities we recommend for your team on a daily basis. It covers key tasks such as reviewing identity security dashboards, triaging incidents, tuning alerts, proactive threat hunting, and monitoring deployment health. These daily activities are intended for SOC analysts, security administrators, and identity management teams to help maintain a strong security posture and quickly detect identity-based threats.
 
@@ -94,7 +85,7 @@ If you find either benign true positives or outright false positives, we recomme
 
 We recommend creating new rules as needed as your network grows to make sure that your alert tuning remains relevant and effective.
 
-For more information, see [Tune an alert](/en-us/microsoft-365/security/defender/investigate-alerts#tune-an-alert).
+For more information, see [Tune an alert](/en-us/defender-xdr/alert-tuning).
 
 ## Proactively hunt
 

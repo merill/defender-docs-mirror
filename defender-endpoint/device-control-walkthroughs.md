@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Device control walkthroughs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to work with device control in Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-walkthroughs
-author: limwainstein
-ms.author: lwainstein
+platformId: 0181cade-5db6-be60-3533-3ff4881cf3d4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to work with device control in Defender for Endpoint.
-ms.date: 2025-01-24T00:00:00.0000000Z
-ms.topic: overview
+ms.reviewer: joshbregman
 ms.service: defender-endpoint
 ms.subservice: asr
+ms.date: 2025-01-24T00:00:00Z
+ms.topic: overview
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
-ms.custom:
-- partner-contribution
-ms.reviewer: joshbregman
-locale: en-us
+ms.custom: partner-contribution
 document_id: 3a910d81-c7fe-c3e3-4c17-3f2a2a9f2a92
 document_version_independent_id: 3a910d81-c7fe-c3e3-4c17-3f2a2a9f2a92
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-control-walkthroughs.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-control-walkthroughs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-control-walkthroughs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 0181cade-5db6-be60-3533-3ff4881cf3d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-control-walkthroughs.md
 ---
 
-# Device control walkthroughs - Microsoft Defender for Endpoint | Microsoft Learn
+# Device control walkthroughs - Microsoft Defender for Endpoint
 
 This article describes different ways to see how device control works. Beginning with default settings, each section describes how to configure device control to achieve certain objectives.
 

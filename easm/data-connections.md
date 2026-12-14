@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Configure Defender EASM data connections for Log Analytics and Azure Data Explorer | Microsoft Learn
+description: Learn how to use Defender EASM data connections to export asset data and attack surface insights to Log Analytics or Azure Data Explorer for analysis and investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/data-connections
+platformId: 52e66e82-0fd8-4125-07e4-1c40ad747767
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,47 +13,33 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Learn how to use Defender EASM data connections to export asset data and attack surface insights to Log Analytics or Azure Data Explorer for analysis and investigation.
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 645cb1a3-6328-6792-cb21-281058430420
 document_version_independent_id: 989034ad-d652-43c6-62c7-34df8e880b38
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/data-connections.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/data-connections
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/data-connections.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/26e1a60c-4ce1-41de-b2d1-e5f3b7e68e6e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad3bd485-5ca9-4865-afde-baec02586899
-platformId: 52e66e82-0fd8-4125-07e4-1c40ad747767
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/data-connections.md
 ---
 
-# Configure Defender EASM data connections for Log Analytics and Azure Data Explorer | Microsoft Learn
+# Configure Defender EASM data connections for Log Analytics and Azure Data Explorer
 
 This article discusses the data connections feature in Microsoft Defender External Attack Surface Management (Defender EASM).
 

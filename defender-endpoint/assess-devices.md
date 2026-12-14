@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Review and assess devices in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to review and assess devices discovered by device discovery.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/assess-devices
-author: limwainstein
-ms.author: lwainstein
+platformId: 5c2d5605-047a-a8c4-c49b-8d30f8bf7504
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to review and assess devices discovered by device discovery.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -18,31 +20,24 @@ ms.collection:
 - tier1
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 06c2ecf5-91ca-803c-bd66-d13b3063ff94
 document_version_independent_id: 06c2ecf5-91ca-803c-bd66-d13b3063ff94
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/assess-devices.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: assess-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/assess-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 5c2d5605-047a-a8c4-c49b-8d30f8bf7504
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/assess-devices.md
 ---
 
-# Review and assess devices in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Review and assess devices in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 [Device discovery](device-discovery) allows you to improve your visibility into unmanaged devices, assess their security posture, and take appropriate actions to secure them.
 

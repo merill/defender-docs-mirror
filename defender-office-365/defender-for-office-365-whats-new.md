@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn about the new features and functionality available in the latest release of Microsoft Defender for Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new
-author: chrisda
-ms.author: chrisda
+platformId: a8ee67f9-1346-7d44-f055-b3d2168bb53a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the new features and functionality available in the latest release of Microsoft Defender for Office 365.
 keywords: what's new in Microsoft Defender for Office 365, ga, generally available, capabilities, available, new
 ms.localizationpriority: medium
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.collection:
 - m365-security
 - tier1
@@ -24,33 +26,22 @@ ms.custom:
 ms.reviewer: vippand
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: 046c9b2a-524b-8b29-93c4-6326f2dc5e5f
 document_version_independent_id: 046c9b2a-524b-8b29-93c4-6326f2dc5e5f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/defender-for-office-365-whats-new.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-for-office-365-whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/defender-for-office-365-whats-new.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a8ee67f9-1346-7d44-f055-b3d2168bb53a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/defender-for-office-365-whats-new.md
 ---
 
-# What's new in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# What's new in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 

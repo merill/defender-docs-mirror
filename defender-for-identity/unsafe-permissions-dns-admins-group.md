@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: 'Security assessment: Unsafe permissions on the DnsAdmins group - Microsoft Defender for Identity | Microsoft Learn'
+description: 'This recommendation lists any Group policy objects in your environment that contains password data. '
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/unsafe-permissions-dns-admins-group
+platformId: bd477776-b02f-736c-c2f4-06bd0ddb2737
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: LiorShapiraa
-ms.author: liorshapira
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: 'This recommendation lists any Group policy objects in your environment that contains password data. '
+ms.reviewer: liorshapira
 ms.topic: article
-ms.date: 2024-10-05T00:00:00.0000000Z
-ms.reviewer: LiorShapiraa
-locale: en-us
+ms.date: 2024-10-05T00:00:00Z
 document_id: a5235164-fe76-fbf3-4e2a-1c6666b5c496
 document_version_independent_id: a5235164-fe76-fbf3-4e2a-1c6666b5c496
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/unsafe-permissions-dns-admins-group.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: unsafe-permissions-dns-admins-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/unsafe-permissions-dns-admins-group.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: bd477776-b02f-736c-c2f4-06bd0ddb2737
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/unsafe-permissions-dns-admins-group.md
 ---
 
-# Security assessment: Unsafe permissions on the DnsAdmins group - Microsoft Defender for Identity | Microsoft Learn
+# Security assessment: Unsafe permissions on the DnsAdmins group - Microsoft Defender for Identity
 
 This recommendation lists any member of the DNS Admins group that is not a privileged user. Privileged accounts are accounts that are being members of a privileged group such as Domain admins, Schema admins, Read only domain controllers and so on. 
 

@@ -1,48 +1,40 @@
 ---
-layout: FAQ
 title: Common questions - Defender for Servers - Microsoft Defender for Cloud | Microsoft Learn
+description: Get answers to frequently asked questions about Microsoft Defender for Servers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-defender-for-servers
-summary: >
-  <p>Get answers to common questions about Microsoft Defender for Servers.</p>
+platformId: 7bd1b969-08e0-e36d-008e-97170cf2c136
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Get answers to common questions about Microsoft Defender for Servers.</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Get answers to frequently asked questions about Microsoft Defender for Servers.
 ms.topic: faq
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 27311548-4fee-6cf7-791e-8b3b07749108
 document_version_independent_id: b484d8ec-ad01-0c58-0609-2a0d559b3ff5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-defender-for-servers.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-defender-for-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-defender-for-servers.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 7bd1b969-08e0-e36d-008e-97170cf2c136
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-defender-for-servers.yml
 ---
 
-# Common questions - Defender for Servers - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions - Defender for Servers - Microsoft Defender for Cloud
 
 Get answers to common questions about Microsoft Defender for Servers.
 
@@ -55,6 +47,14 @@ No. They continue running as usual; no onboarding, reinstallation, or migration 
 ### Where do I start with new servers?
 
 Use [Onboard servers](/en-us/defender-endpoint/onboard-server) to choose a method and prepare deployment. For an on-premises connection to Defender for Servers, see [Connection options](quickstart-onboard-machines).
+
+### Does Defender for Servers automatically onboard Windows workstation operating systems?
+
+Important
+
+Following the November 2026 billing policy update, Defender for Servers no longer automatically onboards Windows workstation operating systems, including Azure Virtual Desktop (AVD) workstation scenarios. Use the appropriate Defender for Endpoint onboarding method and workstation licensing. Existing onboarded machines remain onboarded; verify that they have the appropriate license. The change applies to Plan 1 and Plan 2.
+
+See [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems), and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
 
 ### Can I limit Direct onboarding to selected servers?
 
@@ -118,11 +118,11 @@ If the available information doesn't clearly identify a device as a desktop or w
 
 ### What are the licensing requirements for Microsoft Defender for Endpoint?
 
-Licenses for Defender for Endpoint for Servers are included with Defender for Servers.
+Defender for Servers Plan 1 and Plan 2 are bundle plans that include Microsoft Defender for Endpoint Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning).
 
 ### Can I get a discount if I already have a Microsoft Defender for Endpoint license?
 
-If you already have a license for **Microsoft Defender for Endpoint for Servers**, you don't pay for that part of your Microsoft Defender for Servers Plan 1 (P1) or 2 (P2) license.
+If you also have a separate **Microsoft Defender for Endpoint for Servers** license for servers covered by Defender for Servers, request a billing discount for the overlapping MDE protection.
 
 1. To request your discount, in the Azure portal, select **Support and Troubleshooting** &gt; **Help + support**. Select **Create a support request** and fill in the fields.
 
@@ -167,17 +167,17 @@ Disabling the Defender for Servers Plan 2 on your subscription doesn't automatic
 
 Learn how to [disable the Defender for Servers plan](tutorial-enable-servers-plan#disable-defender-for-servers-on-a-subscription).
 
-## Defender for Endpoint integration
+## Defender for Endpoint protection and onboarding
 
 ### Which Microsoft Defender for Endpoint plan is supported in Defender for Servers?
 
-Defender for Servers Plan 1 and Plan 2 provides the capabilities of [Microsoft Defender for Endpoint Plan 2](/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint), including endpoint detection and response (EDR).
+Defender for Servers Plan 1 and Plan 2 include the capabilities of [Microsoft Defender for Endpoint Plan 2](/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint) for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), including endpoint detection and response (EDR).
 
 ### Do I need to buy a separate anti-malware solution for my machines?
 
-No. With Defender for Endpoint integration in Defender for Servers, you'll also get malware protection on your machines. In addition, Defender for Servers Plan 2 provides [agentless malware scanning](agentless-malware-scanning).
+No. Defender for Servers Plan 1 and Plan 2 include Microsoft Defender for Endpoint antimalware protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). Defender for Servers Plan 2 also provides [agentless malware scanning](agentless-malware-scanning).
 
-On new Windows Server operating systems, Microsoft Defender Antivirus is part of the operating system and will be enabled in *active mode*. For machines running Windows Server with the Defender for Endpoint unified solution integration enabled, Defender for Servers deploys [Defender Antivirus](/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-antivirus-windows) in *active mode*. On Linux, Defender for Servers deploys Defender for Endpoint including the anti-malware component, and set the component in *passive mode*.
+For Windows Server machines with the Defender for Endpoint unified solution enabled, Defender for Servers deploys [Defender Antivirus](/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-antivirus-windows) in *active mode*. On Linux, Defender for Servers deploys Defender for Endpoint, including the antimalware component, in *passive mode*.
 
 ### How do I switch from a non-Microsoft EDR tool?
 
@@ -185,7 +185,7 @@ Full instructions for switching from a non-Microsoft endpoint solution are avail
 
 ### What's the "MDE.Windows" / "MDE.Linux" extension running on my machines?
 
-When you turn on the Defender for Servers plan in a subscription, the native Defender for Endpoint integration in Defender for Cloud automatically deploys the Defender for Endpoint agent on supported machines in the subscription as needed. Automatic onboarding installs the MDE.Windows/MDE.Linux extension.
+Defender for Servers includes Microsoft Defender for Endpoint protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). Automatic provisioning can deploy the MDE sensor on these systems when prerequisites are met. Automatic onboarding installs the MDE.Windows or MDE.Linux extension. Windows workstation operating systems aren't automatically onboarded through Defender for Servers. See [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems) and the [billing policy change](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
 
 If the extension isn't showing, check that the machine meets the [prerequisites](enable-defender-for-endpoint#prerequisites), and that Defender for Servers is enabled.
 
@@ -197,7 +197,7 @@ If you delete the **MDE.Windows**/**MDE.Linux** extension, it won't remove Micro
 
 ### What types of virtual machines do Defender for Servers support?
 
-Review [Windows](support-matrix-defender-for-servers#windows-machine-support) and [Linux](/en-us/defender-endpoint/microsoft-defender-endpoint-linux) machines that are supported for Defender for Endpoint integration.
+Review the [server operating-system eligibility list](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), [Windows support table](support-matrix-defender-for-servers#windows-machine-support), and [Linux requirements](/en-us/defender-endpoint/mde-linux-prerequisites#supported-linux-distributions) for Defender for Endpoint protection.
 
 ### How often does Defender for Cloud scan for operating system vulnerabilities, system updates, and endpoint protection issues?
 
@@ -207,9 +207,9 @@ Defender for Cloud typically scans for new data every hour, and refreshes securi
 
 ### What is endpoint protection platform (EPP)?
 
-Microsoft Defender for Servers, EPP refers to the core set of security capabilities that protect endpoints (like servers) from threats. These capabilities are typically delivered through Microsoft Defender for Endpoint.
+EPP refers to the core security capabilities that protect endpoints, including servers, from threats. Defender for Servers Plan 1 and Plan 2 include Defender for Endpoint protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning).
 
-When you enable Microsoft Defender for Servers, it integrates with Microsoft Defender for Endpoint to provide EPP capabilities. This integration allows Defender for Cloud to access data about vulnerabilities, installed software, and alerts from your endpoints.
+Defender for Servers Plan 1 and Plan 2 include Defender for Endpoint Plan 2 capabilities. If a covered server already has Defender for Endpoint Plan 1, it receives Plan 2 capabilities through the included Plan 2 entitlement. Endpoint protection settings control MDE sensor provisioning and access to endpoint data, such as vulnerabilities, installed software, and alerts.
 
 ### How are VM snapshots collected by agentless scanning secured?
 

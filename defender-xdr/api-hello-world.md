@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Hello World for Microsoft Defender XDR REST API - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create an app and use a token to access the Microsoft Defender XDR APIs
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/api-hello-world
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 66f2e878-f9fd-1944-4c7b-dec513c6063c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create an app and use a token to access the Microsoft Defender XDR APIs
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,32 +20,23 @@ ms.collection:
 - must-keep
 ms.topic: reference
 ms.custom: api
-ms.date: 2025-04-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-18T00:00:00Z
 document_id: abcae5a0-1985-3e3e-6af3-a33093df9a0d
 document_version_independent_id: abcae5a0-1985-3e3e-6af3-a33093df9a0d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/api-hello-world.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-hello-world
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/api-hello-world.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 66f2e878-f9fd-1944-4c7b-dec513c6063c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/api-hello-world.md
 ---
 
-# Hello World for Microsoft Defender XDR REST API - Microsoft Defender XDR | Microsoft Learn
+# Hello World for Microsoft Defender XDR REST API - Microsoft Defender XDR
 
 Important
 

@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Technological partners of Microsoft Defender XDR - Microsoft Defender for Endpoint | Microsoft Learn
+description: View technological partners of Microsoft Defender XDR to enhance detection, investigation, and threat intelligence capabilities of the platform.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/technological-partners
-author: paulinbar
-ms.author: painbar
+platformId: 145c4bc4-4f7c-f91b-22cd-e6ffae1eafc1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: View technological partners of Microsoft Defender XDR to enhance detection, investigation, and threat intelligence capabilities of the platform.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
@@ -18,34 +20,23 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: article
-ms.date: 2025-06-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-03T00:00:00Z
 document_id: 2ef6b76f-b6b2-0286-aee3-4c2d2afb7e1a
 document_version_independent_id: 2ef6b76f-b6b2-0286-aee3-4c2d2afb7e1a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/technological-partners.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: technological-partners
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/technological-partners.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 145c4bc4-4f7c-f91b-22cd-e6ffae1eafc1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/technological-partners.md
 ---
 
-# Technological partners of Microsoft Defender XDR - Microsoft Defender for Endpoint | Microsoft Learn
+# Technological partners of Microsoft Defender XDR - Microsoft Defender for Endpoint
 
 Note
 

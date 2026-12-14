@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Address Unwanted Behaviors in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use exclusions, indicators, and other techniques to address false positives, performance issues, and app incompatibilities in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/address-unwanted-behaviors-mde
-author: limwainstein
-ms.author: lwainstein
+platformId: ce0c58e0-8742-2989-50f4-adbe09531303
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use exclusions, indicators, and other techniques to address false positives, performance issues, and app incompatibilities in Microsoft Defender for Endpoint.
-ms.date: 2026-07-03T00:00:00.0000000Z
-ms.topic: how-to
+ms.reviewer: joshbregman
 ms.service: defender-endpoint
 ms.subservice: onboard
+ms.date: 2026-07-03T00:00:00Z
+ms.topic: how-to
 ms.localizationpriority: medium
-ms.reviewer: joshbregman
 ms.custom:
 - msecd-doc-authoring-1016
 - partner-contribution
@@ -24,31 +26,22 @@ ms.collection:
 - m365-security
 - tier2
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7d4981d0-52d4-4515-12ec-00912db4194a
 document_version_independent_id: 7d4981d0-52d4-4515-12ec-00912db4194a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/address-unwanted-behaviors-mde.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: address-unwanted-behaviors-mde
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/address-unwanted-behaviors-mde.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ce0c58e0-8742-2989-50f4-adbe09531303
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/address-unwanted-behaviors-mde.md
 ---
 
-# Address Unwanted Behaviors in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Address Unwanted Behaviors in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint helps prevent and detect malicious processes and files. It protects your organization from threats while keeping productivity intact. Sometimes, unwanted behaviors can occur, such as:
 

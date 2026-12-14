@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Security Operations Guide for Teams protection - Microsoft Defender for Office 365 | Microsoft Learn
+description: A prescriptive playbook for SecOps personnel to manage Microsoft Teams protection in Microsoft Defender for Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-support-teams-sec-ops-guide
-author: chrisda
-ms.author: chrisda
+platformId: 8dc085f8-1b2e-eeb3-1225-714d133654b7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: overview
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-description: A prescriptive playbook for SecOps personnel to manage Microsoft Teams protection in Microsoft Defender for Office 365.
 ms.service: defender-office-365
-ms.date: 2026-10-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-28T00:00:00Z
 document_id: 92aff1cd-08c4-9c50-3fe1-dd32992345be
 document_version_independent_id: 92aff1cd-08c4-9c50-3fe1-dd32992345be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-support-teams-sec-ops-guide.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-support-teams-sec-ops-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-support-teams-sec-ops-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8dc085f8-1b2e-eeb3-1225-714d133654b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-support-teams-sec-ops-guide.md
 ---
 
-# Security Operations Guide for Teams protection - Microsoft Defender for Office 365 | Microsoft Learn
+# Security Operations Guide for Teams protection - Microsoft Defender for Office 365
 
 After you [configure Microsoft Teams protection in Microsoft Defender for Office 365](mdo-support-teams-quick-configure), you need to integrate Teams protection capabilities into your Security Operations (SecOps) response processes. This process is critical to ensure a high-quality, reliable approach to protect, detect, and respond to collaboration-related security threats.
 

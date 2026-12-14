@@ -1,49 +1,39 @@
 ---
-layout: FAQ
 title: Frequently asked questions about app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Get answers to your questions about app governance.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-faq
-summary: >
-  <p>Read this article to quickly get answers to your app governance questions.</p>
+platformId: 2745218f-e080-26d7-2a61-5878f7cc7805
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Read this article to quickly get answers to your app governance questions.</p>
+schema: FAQ
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-16T00:00:00.0000000Z
-description: Get answers to your questions about app governance.
+ms.date: 2026-11-16T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 55381f2a-d12d-f4af-1220-0ddb41a18aea
 document_version_independent_id: 55381f2a-d12d-f4af-1220-0ddb41a18aea
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-faq.yml
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 2745218f-e080-26d7-2a61-5878f7cc7805
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-faq.yml
 ---
 
-# Frequently asked questions about app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Frequently asked questions about app governance - Microsoft Defender for Cloud Apps
 
 Read this article to quickly get answers to your app governance questions.
 

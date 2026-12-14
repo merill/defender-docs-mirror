@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Develop Custom Graph Solutions for Microsoft Sentinel | Microsoft Learn
+description: Build, test, materialize, package, and publish a Microsoft Sentinel custom graph solution to Microsoft Security Store. Get started today.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/develop-custom-graph-platform-solutions
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 89eea3b5-707d-245f-baa7-284376ea046f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Build, test, materialize, package, and publish a Microsoft Sentinel custom graph solution to Microsoft Security Store. Get started today.
 ms.reviewer: smarapareddy
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: b7a02daf-540a-ad0a-5f67-22c392e21ed0
 document_version_independent_id: b1c6204b-6d76-611a-65b1-15faa36d5738
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/develop-custom-graph-platform-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/develop-custom-graph-platform-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/develop-custom-graph-platform-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-platformId: 89eea3b5-707d-245f-baa7-284376ea046f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/develop-custom-graph-platform-solutions.md
 ---
 
-# Develop Custom Graph Solutions for Microsoft Sentinel | Microsoft Learn
+# Develop Custom Graph Solutions for Microsoft Sentinel
 
 Note
 

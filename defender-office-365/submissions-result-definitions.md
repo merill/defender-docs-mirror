@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Submission result definitions - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins and end-users can learn about the results of submitting entities to Microsoft for analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/submissions-result-definitions
-author: chrisda
-ms.author: chrisda
+platformId: 6a25aa30-863f-4dd0-a2c1-982b7ed83e2a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: tzeelamelzer
+ms.author: tzeelamelzer
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: overview
 ms.localizationpriority: medium
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier1
-description: Admins and end-users can learn about the results of submitting entities to Microsoft for analysis.
 ms.service: defender-office-365
-ms.date: 2026-07-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-24T00:00:00Z
 document_id: 776fa719-ac8b-75d1-5918-853b762903e5
 document_version_independent_id: 776fa719-ac8b-75d1-5918-853b762903e5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/submissions-result-definitions.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: submissions-result-definitions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/submissions-result-definitions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 6a25aa30-863f-4dd0-a2c1-982b7ed83e2a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/submissions-result-definitions.md
 ---
 
-# Submission result definitions - Microsoft Defender for Office 365 | Microsoft Learn
+# Submission result definitions - Microsoft Defender for Office 365
 
 In Microsoft 365 organizations with mailboxes in Exchange Online, [user reported settings](submissions-user-reported-messages-custom-mailbox) determine whether user reported email messages are sent to Microsoft for analysis. Even if the messages aren't initially sent to Microsoft, admins can manually send or resend email messages (including user reported email messages) from the **Submissions** page in, email attachments, URLs, and (in Microsoft Defender for Office 365 Plan 2 only) Microsoft Teams messages. For more information, see [How do I report a suspicious email or file to Microsoft?](submissions-report-messages-files-to-microsoft).
 

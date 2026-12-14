@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Monitored activities - Microsoft Defender for Identity | Microsoft Learn
+description: Describes each activity type monitored by Microsoft Defender for Identity
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/monitored-activities
+platformId: 2d32fc6f-63bb-8f7a-a6d7-e857b5f8d1ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Describes each activity type monitored by Microsoft Defender for Identity
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: article
 ms.reviewer: rlitinsky
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 888882ce-80ac-7945-57e3-9c03eedc0929
 document_version_independent_id: 888882ce-80ac-7945-57e3-9c03eedc0929
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/monitored-activities.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitored-activities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/monitored-activities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 2d32fc6f-63bb-8f7a-a6d7-e857b5f8d1ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/monitored-activities.md
 ---
 
-# Monitored activities - Microsoft Defender for Identity | Microsoft Learn
+# Monitored activities - Microsoft Defender for Identity
 
 Microsoft Defender uses identity security capabilities to monitor information generated from your organization's Active Directory, network activities and event activities to detect suspicious activity. The monitored activity information enables Defender to help you determine the validity of each potential threat and correctly triage and respond.
 

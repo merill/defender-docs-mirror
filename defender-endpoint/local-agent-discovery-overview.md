@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Local AI agent discovery with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how Microsoft Defender discovers local AI agents and MCP servers configured on your devices through inventory and investigation capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview
-author: lwainstein
-ms.author: lwainstein
+platformId: 5fbe46e6-1635-6e3d-c6d8-da353b0d5708
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender discovers local AI agents and MCP servers configured on your devices through inventory and investigation capabilities.
 ms.service: defender-endpoint
 ms.topic: overview
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d76258bb-b8c4-0e21-0c6a-94d5623ec4e6
 document_version_independent_id: d76258bb-b8c4-0e21-0c6a-94d5623ec4e6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/local-agent-discovery-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: local-agent-discovery-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/local-agent-discovery-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 5fbe46e6-1635-6e3d-c6d8-da353b0d5708
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/local-agent-discovery-overview.md
 ---
 
-# Local AI agent discovery with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Local AI agent discovery with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Local AI agents run with user-level permissions and can access files, tools, and services on the devices where they operate. Without visibility into which agents are running and what they can reach, security teams can't assess exposure, enforce governance, or respond to agent-related incidents.
 

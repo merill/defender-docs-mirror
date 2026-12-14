@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Investigate Teams Messages in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Describes the Teams message entity panel for Microsoft Teams in Microsoft Defender for Office 365, how it does post-breach work like ZAP and Safe Links and gives admins a single pane of glass on Teams chat and channel threats like suspicious URLs..
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/teams-message-entity-panel
-author: chrisda
-ms.author: chrisda
+platformId: cdf2bc24-bb39-52da-799e-5c49e316f9a0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: high
 ms.assetid: e100fe7c-f2a1-4b7d-9e08-622330b83653
@@ -16,37 +19,29 @@ ms.collection:
 - m365-security
 - tier1
 - highpri
-description: Describes the Teams message entity panel for Microsoft Teams in Microsoft Defender for Office 365, how it does post-breach work like ZAP and Safe Links and gives admins a single pane of glass on Teams chat and channel threats like suspicious URLs..
 ms.service: defender-office-365
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.custom:
 - sfi-ga-nochange
 - sfi-image-nochange
 - msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: 429ce83a-61df-3a50-5d55-a7379bcfd935
 document_version_independent_id: 429ce83a-61df-3a50-5d55-a7379bcfd935
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/teams-message-entity-panel.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-message-entity-panel
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/teams-message-entity-panel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cdf2bc24-bb39-52da-799e-5c49e316f9a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/teams-message-entity-panel.md
 ---
 
-# Investigate Teams Messages in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Investigate Teams Messages in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Like [the Email summary panel](mdo-email-entity-page#the-email-summary-panel), the Microsoft Teams message entity panel brings message details and response actions together in the Microsoft Defender portal. Use the Teams message entity panel to investigate suspicious or malicious chats, channels, and group chats and respond to threats.
 

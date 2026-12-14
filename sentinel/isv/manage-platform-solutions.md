@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Manage Microsoft Sentinel platform solutions | Microsoft Learn
+description: Learn how to configure, update, and uninstall components installed by a Microsoft Sentinel platform solution.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/manage-platform-solutions
-author: mberdugo
-ms.author: monaberdugo
+platformId: b9941716-1c49-b173-b2d9-ba97a928272a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to configure, update, and uninstall components installed by a Microsoft Sentinel platform solution.
 ms.topic: how-to
 ms.reviewer: tbeerthuis
-ms.date: 2025-09-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-18T00:00:00Z
 document_id: e2810df3-94b2-9fcd-7c95-49dd09dff3f7
 document_version_independent_id: fa21d0fd-5aff-f3b6-b7a4-311906600024
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/manage-platform-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/manage-platform-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/manage-platform-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: b9941716-1c49-b173-b2d9-ba97a928272a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/manage-platform-solutions.md
 ---
 
-# Manage Microsoft Sentinel platform solutions | Microsoft Learn
+# Manage Microsoft Sentinel platform solutions
 
 After you install a Microsoft Sentinel platform solution, you manage its components in different places. This article explains how to configure, update, and uninstall the main types of components.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Track and respond to emerging security threats with campaigns view in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Walkthrough of threat campaigns within Microsoft Defender for Office 365 to demonstrate how they can be used to investigate a coordinated email attack against your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/track-and-respond-to-emerging-threats-with-campaigns
-author: chrisda
-ms.author: chrisda
+platformId: 2bcf0d86-9fdb-8fd9-0235-8ed71753dd97
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Walkthrough of threat campaigns within Microsoft Defender for Office 365 to demonstrate how they can be used to investigate a coordinated email attack against your organization.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,32 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: f1ba84e2-c745-88cb-99ab-bb9023022b96
 document_version_independent_id: f1ba84e2-c745-88cb-99ab-bb9023022b96
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/track-and-respond-to-emerging-threats-with-campaigns.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/track-and-respond-to-emerging-threats-with-campaigns
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/track-and-respond-to-emerging-threats-with-campaigns.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 2bcf0d86-9fdb-8fd9-0235-8ed71753dd97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/track-and-respond-to-emerging-threats-with-campaigns.md
 ---
 
-# Track and respond to emerging security threats with campaigns view in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Track and respond to emerging security threats with campaigns view in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 ## Investigate coordinated email attacks using campaigns
 

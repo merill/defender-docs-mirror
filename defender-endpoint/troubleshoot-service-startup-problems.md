@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Defender Antivirus service startup problems - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to troubleshoot Microsoft Defender Antivirus service startup problems.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-service-startup-problems
-author: chrisda
-ms.author: chrisda
+platformId: 09f1a7fb-8a65-790f-5a67-db9312f43ea5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to troubleshoot Microsoft Defender Antivirus service startup problems.
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.topic: troubleshooting-general
-ms.date: 2026-01-08T00:00:00.0000000Z
+ms.date: 2026-01-08T00:00:00Z
 ms.subservice: ngp
 ms.localizationpriority: medium
-ms.collection: 
+ms.collection: ''
 ms.custom: partner-contribution
-locale: en-us
 document_id: 903767b3-92b2-6a96-76b4-2694081fe351
 document_version_independent_id: 903767b3-92b2-6a96-76b4-2694081fe351
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-service-startup-problems.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-service-startup-problems
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-service-startup-problems.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 09f1a7fb-8a65-790f-5a67-db9312f43ea5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-service-startup-problems.md
 ---
 
-# Troubleshoot Microsoft Defender Antivirus service startup problems - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot Microsoft Defender Antivirus service startup problems - Microsoft Defender for Endpoint
 
 In the following screenshot, **Virus & threat protection** displays a red cross, where it says **Threat service has stopped. Restart it now**.
 

@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Create and edit workbooks with Copilot for ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use Copilot for Workbooks with ISOC in Microsoft Defender to create and edit workbooks by using natural-language prompts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-copilot-workbooks
-author: mberdugo
-ms.author: monaberdugo
+platformId: 5b70a9db-b316-f1a6-589f-5faad6affba0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Copilot for Workbooks with ISOC in Microsoft Defender to create and edit workbooks by using natural-language prompts.
 ms.service: microsoft-defender
-ms.date: 2026-09-02T00:00:00.0000000Z
+ms.date: 2026-09-02T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -19,31 +21,22 @@ ms.collection:
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 92cee3a1-1491-a9ac-ed73-ac0a6df4b3cf
 document_version_independent_id: 92cee3a1-1491-a9ac-ed73-ac0a6df4b3cf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-copilot-workbooks.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-copilot-workbooks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-copilot-workbooks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 5b70a9db-b316-f1a6-589f-5faad6affba0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-copilot-workbooks.md
 ---
 
-# Create and edit workbooks with Copilot for ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Create and edit workbooks with Copilot for ISOC in Microsoft Defender - Microsoft Defender XDR
 
 Use Copilot for Workbooks with Integrated Security Operations Center (ISOC) in Microsoft Defender to create and edit workbooks by using natural-language prompts. Describe the dashboard you want, and Copilot generates the KQL, panels, parameters, and layout.
 

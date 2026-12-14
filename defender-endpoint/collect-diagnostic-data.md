@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Collect Microsoft Defender Antivirus diagnostic data - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use MpCmdRun to collect Microsoft Defender Antivirus diagnostic data locally or copy support packages to a central location.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/collect-diagnostic-data
+platformId: 902c7782-0926-19ee-b0f3-80f3e67cf7c9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use MpCmdRun to collect Microsoft Defender Antivirus diagnostic data locally or copy support packages to a central location.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1015
-ms.date: 2026-09-22T00:00:00.0000000Z
+ms.date: 2026-09-22T00:00:00Z
 ms.reviewer: yongrhee
 ms.subservice: ngp
 ms.topic: how-to
@@ -22,33 +24,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4afab059-410a-da21-aea5-e5a40f21f882
 document_version_independent_id: 4afab059-410a-da21-aea5-e5a40f21f882
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/collect-diagnostic-data.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collect-diagnostic-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/collect-diagnostic-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 902c7782-0926-19ee-b0f3-80f3e67cf7c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/collect-diagnostic-data.md
 ---
 
-# Collect Microsoft Defender Antivirus diagnostic data - Microsoft Defender for Endpoint | Microsoft Learn
+# Collect Microsoft Defender Antivirus diagnostic data - Microsoft Defender for Endpoint
 
 Use `MpCmdRun.exe` to collect Microsoft Defender Antivirus diagnostic data when Microsoft support or engineering teams help you troubleshoot device issues. Save the support package on the affected device, or copy packages from multiple devices to a central location.
 

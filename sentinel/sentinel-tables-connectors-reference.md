@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel tables and associated connectors | Microsoft Learn
+description: This article lists the tables ingested into Microsoft Sentinel via data connectors, and the connectors that ingest them.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-tables-connectors-reference
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: efd4bf0a-5ce8-df8d-0d82-990f16171a54
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article lists the tables ingested into Microsoft Sentinel via data connectors, and the connectors that ingest them.
 ms.topic: reference
-ms.date: 2026-02-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-02-02T00:00:00Z
 document_id: c373984c-e5e3-1058-b340-f17d8ffe220a
 document_version_independent_id: f1262e44-8332-e7ba-60a8-97c7899c4cf4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sentinel-tables-connectors-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/sentinel-tables-connectors-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sentinel-tables-connectors-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: efd4bf0a-5ce8-df8d-0d82-990f16171a54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sentinel-tables-connectors-reference.md
 ---
 
-# Microsoft Sentinel tables and associated connectors | Microsoft Learn
+# Microsoft Sentinel tables and associated connectors
 
 The following table lists the tables ingested into Microsoft Sentinel via data connectors, and the connectors that ingest them. Select the table name or the connector name for more information.
 
@@ -104,6 +98,10 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | apifirewall\_log\_1\_CL | [API Protection](/en-us/azure/sentinel/data-connectors-reference#api-protection) | No | No |
 | ARGOS\_CL | [ARGOS Cloud Security](/en-us/azure/sentinel/data-connectors-reference#argos-cloud-security) | No | No |
 | argsentdc\_CL | [Check Point Cyberint Alerts Connector (via Codeless Connector Platform)](/en-us/azure/sentinel/data-connectors-reference#check-point-cyberint-alerts-connector-via-codeless-connector-platform) | Yes | Yes |
+| Armis\_Activities\_CL | [Armis Alerts Activities (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#armis-alerts-activities-using-azure-functions) | Yes | Yes |
+| Armis\_Alerts\_CL | [Armis Alerts Activities (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#armis-alerts-activities-using-azure-functions) | Yes | Yes |
+| Armis\_Devices\_CL | [Armis Devices (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#armis-devices-using-azure-functions) | Yes | Yes |
+| ArmisAuditLog\_CL | [Armis Audit Logs (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#armis-audit-logs-via-codeless-connector-framework) | No | No |
 | [ASimAuditEventLogs](/en-us/azure/azure-monitor/reference/tables/ASimAuditEventLogs) | [Cisco Meraki Events (using REST API) (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#cisco-meraki-events-using-rest-api-via-codeless-connector-framework)[Workday User Activity (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#workday-user-activity-via-codeless-connector-framework) | Yes | Yes |
 | [ASimDnsActivityLogs](/en-us/azure/azure-monitor/reference/tables/ASimDnsActivityLogs) | [Windows DNS Events via AMA](/en-us/azure/sentinel/data-connectors-reference#windows-dns-events-via-ama) | Yes | Yes |
 | [ASimNetworkSessionLogs](/en-us/azure/azure-monitor/reference/tables/ASimNetworkSessionLogs) | [Cisco Meraki Events (using REST API) (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#cisco-meraki-events-using-rest-api-via-codeless-connector-framework)[Windows Firewall Events via AMA](/en-us/azure/sentinel/data-connectors-reference#windows-firewall-events-via-ama) | Yes | Yes |
@@ -221,16 +219,18 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | CrowdStrike\_Additional\_Events\_CL | [CrowdStrike Falcon Data Replicator (User Managed AWS-S3) (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#crowdstrike-falcon-data-replicator-user-managed-aws-s3-via-codeless-connector-framework) | Yes | Yes |
 | CrowdStrikeAlertsV2\_CL | [CrowdStrike API Data Connector (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#crowdstrike-api-data-connector-via-codeless-connector-framework) | Yes | Yes |
 | CrowdStrikeReplicatorV2 | [CrowdStrike Falcon Data Replicator (CrowdStrike Managed AWS-S3) (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#crowdstrike-falcon-data-replicator-crowdstrike-managed-aws-s3-using-azure-functions) | No | No |
+| CSEEvents\_CL | [SonicWall Cloud Secure Edge Events](/en-us/azure/sentinel/data-connectors-reference#sonicwall-cloud-secure-edge-events) | No | No |
 | CyberArk\_AuditEvents\_CL | [Idira Audit](/en-us/azure/sentinel/data-connectors-reference#idira-audit) | Yes | Yes |
 | CyberArkEPM\_Events\_CL | [Idira EPM (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#idira-epm-using-azure-functions)[Idira EPM](/en-us/azure/sentinel/data-connectors-reference#idira-epm) | Yes | Yes |
+| CybereinforceCTE\_CL | [Cybereinforce (via Codeless Connector Platform)](/en-us/azure/sentinel/data-connectors-reference#cybereinforce-via-codeless-connector-platform) | Yes | Yes |
 | CyberpionActionItems\_CL | [IONIX Security Logs (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#ionix-security-logs-via-codeless-connector-framework)[\[DEPRECATED\] IONIX Security Logs (Push)](/en-us/azure/sentinel/data-connectors-reference#deprecated-ionix-security-logs-push) | Yes | Yes |
 | CyberSixgill\_Alerts\_CL | [Cybersixgill Actionable Alerts (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#cybersixgill-actionable-alerts-using-azure-functions) | No | No |
 | CybleVisionAlerts\_CL | [Cyble Vision Alerts](/en-us/azure/sentinel/data-connectors-reference#cyble-vision-alerts) | No | No |
-| CyeraAssets\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | No | No |
-| CyeraAssets\_MS\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | No | No |
-| CyeraClassifications\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | No | No |
-| CyeraIdentities\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | No | No |
-| CyeraIssues\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | No | No |
+| CyeraAssets\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | Yes | Yes |
+| CyeraAssets\_MS\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | Yes | Yes |
+| CyeraClassifications\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | Yes | Yes |
+| CyeraIdentities\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | Yes | Yes |
+| CyeraIssues\_CL | [Cyera DSPM Microsoft Sentinel Data Connector](/en-us/azure/sentinel/data-connectors-reference#cyera-dspm-microsoft-sentinel-data-connector) | Yes | Yes |
 | CyfirmaASCertificatesAlerts\_CL | [CYFIRMA Attack Surface](/en-us/azure/sentinel/data-connectors-reference#cyfirma-attack-surface) | Yes | Yes |
 | CyfirmaASCloudWeaknessAlerts\_CL | [CYFIRMA Attack Surface](/en-us/azure/sentinel/data-connectors-reference#cyfirma-attack-surface) | Yes | Yes |
 | CyfirmaASConfigurationAlerts\_CL | [CYFIRMA Attack Surface](/en-us/azure/sentinel/data-connectors-reference#cyfirma-attack-surface) | Yes | Yes |
@@ -353,7 +353,7 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | eventsnetworkdata\_CL | [Netskope Data Connector](/en-us/azure/sentinel/data-connectors-reference#netskope-data-connector) | No | No |
 | eventspagedata\_CL | [Netskope Data Connector](/en-us/azure/sentinel/data-connectors-reference#netskope-data-connector) | No | No |
 | ExchangeHttpProxy\_CL | [Microsoft Exchange HTTP Proxy Logs](/en-us/azure/sentinel/data-connectors-reference#microsoft-exchange-http-proxy-logs)[\[Deprecated\] Microsoft Exchange Logs and Events](/en-us/azure/sentinel/data-connectors-reference#deprecated-microsoft-exchange-logs-and-events) | Yes | Yes |
-| ExchangeOnlineMessageTracking\_CL | [Plugin 'Message Tracking' for Exchange Security Insights Online Collector (Azure Monitor)](/en-us/azure/sentinel/data-connectors-reference#plugin-message-tracking-for-exchange-security-insights-online-collector-azure-monitor) | No | No |
+| ExchangeOnlineMessageTracking\_CL | [Plugin 'Message Tracking' for Exchange Security Insights Online Collector (Azure Monitor)](/en-us/azure/sentinel/data-connectors-reference#plugin-message-tracking-for-exchange-security-insights-online-collector-azure-monitor) | Yes | Yes |
 | ExtraHop\_Detections\_CL | [ExtraHop Detections Data Connector](/en-us/azure/sentinel/data-connectors-reference#extrahop-detections-data-connector) | Yes | Yes |
 | F5Telemetry\_ASM\_CL | [F5 BIG-IP](/en-us/azure/sentinel/data-connectors-reference#f5-big-ip) | No | No |
 | F5Telemetry\_LTM\_CL | [F5 BIG-IP](/en-us/azure/sentinel/data-connectors-reference#f5-big-ip) | Yes | Yes |
@@ -391,6 +391,7 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | GitHubAuditLogsV3\_CL | [GitHub Enterprise Audit Log (via Azure Storage)](/en-us/azure/sentinel/data-connectors-reference#github-enterprise-audit-log-via-azure-storage) | Yes | Yes |
 | githubscanaudit\_CL | [GitHub (using Webhooks)](/en-us/azure/sentinel/data-connectors-reference#github-using-webhooks) | Yes | Yes |
 | [GKEAudit](/en-us/azure/azure-monitor/reference/tables/GKEAudit) | [Google Kubernetes Engine (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#google-kubernetes-engine-via-codeless-connector-framework) | Yes | Yes |
+| [GoogleCloudSCC](/en-us/azure/azure-monitor/reference/tables/GoogleCloudSCC) | [Google Security Command Center](/en-us/azure/sentinel/data-connectors-reference#google-security-command-center) | Yes | Yes |
 | [GoogleWorkspaceReports](/en-us/azure/azure-monitor/reference/tables/GoogleWorkspaceReports) | [Google Workspace Activities (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#google-workspace-activities-via-codeless-connector-framework) | Yes | Yes |
 | GTI\_Vulnerabilities\_CL | [Google Threat Intelligence Vulnerabilities (CCF)](/en-us/azure/sentinel/data-connectors-reference#google-threat-intelligence-vulnerabilities-ccf) | Yes | Yes |
 | GuardicoreAgents\_CL | [Akamai Guardicore](/en-us/azure/sentinel/data-connectors-reference#akamai-guardicore) | No | No |
@@ -412,6 +413,9 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | ImpervaWAFCloud\_CL | [Imperva Cloud WAF (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#imperva-cloud-waf-using-azure-functions) | Yes | Yes |
 | InfobloxInsight\_CL | [Infoblox IQ for Threat Defense Insight Data Connector via REST API](/en-us/azure/sentinel/data-connectors-reference#infoblox-iq-for-threat-defense-insight-data-connector-via-rest-api) | No | No |
 | InfoSecAnalytics\_CL | [InfoSecGlobal Data Connector](/en-us/azure/sentinel/data-connectors-reference#infosecglobal-data-connector) | No | No |
+| IntegrationTable\_CL | [ESET Protect Platform](/en-us/azure/sentinel/data-connectors-reference#eset-protect-platform) | Yes | Yes |
+| IntegrationTableIncidents\_CL | [ESET Protect Platform](/en-us/azure/sentinel/data-connectors-reference#eset-protect-platform) | Yes | Yes |
+| IntegrationTableV2\_CL | [ESET Connect Data Connector (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#eset-connect-data-connector-via-codeless-connector-framework) | No | No |
 | iocsent\_CL | [Check Point Cyberint IOC Connector](/en-us/azure/sentinel/data-connectors-reference#check-point-cyberint-ioc-connector) | Yes | Yes |
 | Ipinfo\_Abuse\_CL | [IPinfo Abuse Data Connector](/en-us/azure/sentinel/data-connectors-reference#ipinfo-abuse-data-connector) | No | No |
 | Ipinfo\_ASN\_CL | [IPinfo ASN Data Connector](/en-us/azure/sentinel/data-connectors-reference#ipinfo-asn-data-connector) | No | No |
@@ -457,7 +461,6 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | Lockdown\_Data\_CL | [Vectra XDR (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#vectra-xdr-using-azure-functions) | Yes | Yes |
 | Lookout\_CL | [\[DEPRECATED\] Lookout](/en-us/azure/sentinel/data-connectors-reference#deprecated-lookout) | No | No |
 | LookoutMtdV2\_CL | [Lookout Mobile Threat Detection Connector (via Codeless Connector Framework) (Preview)](/en-us/azure/sentinel/data-connectors-reference#lookout-mobile-threat-detection-connector-via-codeless-connector-framework-preview) | Yes | Yes |
-| MailGuard365\_Threats\_CL | [MailGuard 365](/en-us/azure/sentinel/data-connectors-reference#mailguard-365) | Yes | Yes |
 | MailRiskEventEmails\_CL | [MailRisk by Secure Practice](/en-us/azure/sentinel/data-connectors-reference#mailrisk-by-secure-practice) | Yes | Yes |
 | MarkLogicAudit\_CL | [Custom logs via AMA](/en-us/azure/sentinel/data-connectors-reference#custom-logs-via-ama) | No | No |
 | McasShadowItReporting​ | [Microsoft Defender for Cloud Apps](/en-us/azure/sentinel/data-connectors-reference#microsoft-defender-for-cloud-apps) | No | No |
@@ -468,6 +471,7 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | meraki\_CL | [Custom logs via AMA](/en-us/azure/sentinel/data-connectors-reference#custom-logs-via-ama) | Yes | Yes |
 | meshStackEventLogs\_CL | [meshStack Event Logs](/en-us/azure/sentinel/data-connectors-reference#meshstack-event-logs) | No | No |
 | MessageTrackingLog\_CL | [Microsoft Exchange Message Tracking Logs](/en-us/azure/sentinel/data-connectors-reference#microsoft-exchange-message-tracking-logs)[\[Deprecated\] Microsoft Exchange Logs and Events](/en-us/azure/sentinel/data-connectors-reference#deprecated-microsoft-exchange-logs-and-events) | Yes | Yes |
+| MG365ThreatData\_CL | [MailGuard 365 Connector (Push)](/en-us/azure/sentinel/data-connectors-reference#mailguard-365-connector-push) | No | No |
 | [MicrosoftPurviewInformationProtection](/en-us/azure/azure-monitor/reference/tables/MicrosoftPurviewInformationProtection) | [Microsoft Purview Information Protection](/en-us/azure/sentinel/data-connectors-reference#microsoft-purview-information-protection) | Yes | Yes |
 | MimecastAudit\_CL | [Mimecast Audit & Authentication (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#mimecast-audit--authentication-using-azure-functions) | No | No |
 | MimecastDLP\_CL | [Mimecast Secure Email Gateway (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#mimecast-secure-email-gateway-using-azure-functions) | No | No |
@@ -475,13 +479,13 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | MimecastTTPAttachment\_CL | [Mimecast Targeted Threat Protection (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#mimecast-targeted-threat-protection-using-azure-functions) | No | No |
 | MimecastTTPImpersonation\_CL | [Mimecast Targeted Threat Protection (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#mimecast-targeted-threat-protection-using-azure-functions) | No | No |
 | MimecastTTPUrl\_CL | [Mimecast Targeted Threat Protection (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#mimecast-targeted-threat-protection-using-azure-functions) | No | No |
-| MiroAIInteractionLogs\_CL | [Miro AI Interaction Logs (Beta) (Enterprise Plan + Enterprise Guard)](/en-us/azure/sentinel/data-connectors-reference#miro-ai-interaction-logs-beta-enterprise-plan--enterprise-guard) | No | No |
+| MiroAIInteractionLogs\_CL | [Miro AI Interaction Logs (Beta) (Enterprise Plan + Enterprise Guard)](/en-us/azure/sentinel/data-connectors-reference#miro-ai-interaction-logs-beta-enterprise-plan--enterprise-guard) | Yes | Yes |
 | MiroAuditLogs\_CL | [Miro Audit Logs (Enterprise Plan)](/en-us/azure/sentinel/data-connectors-reference#miro-audit-logs-enterprise-plan) | Yes | Yes |
 | MiroContentLogs\_CL | [Miro Content Logs (Enterprise Plan + Enterprise Guard)](/en-us/azure/sentinel/data-connectors-reference#miro-content-logs-enterprise-plan--enterprise-guard) | Yes | Yes |
 | MongoDBAudit\_CL | [Custom logs via AMA](/en-us/azure/sentinel/data-connectors-reference#custom-logs-via-ama) | Yes | Yes |
 | MuleSoft\_Cloudhub\_CL | [MuleSoft Cloudhub](/en-us/azure/sentinel/data-connectors-reference#mulesoft-cloudhub) | No | No |
 | MulesoftCloudhubAlerts\_CL | [Mulesoft CloudHub Alerts Connector (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#mulesoft-cloudhub-alerts-connector-via-codeless-connector-framework) | Yes | Yes |
-| MuleSoftCloudhubLogs | [MuleSoft CloudHub Logs (Push Connector via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#mulesoft-cloudhub-logs-push-connector-via-codeless-connector-framework) | No | No |
+| MuleSoftCloudhubLogs\_CL | [MuleSoft CloudHub Logs (Push Connector via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#mulesoft-cloudhub-logs-push-connector-via-codeless-connector-framework) | Yes | Yes |
 | NCProtectUAL\_CL | [NC Protect](/en-us/azure/sentinel/data-connectors-reference#nc-protect) | No | No |
 | NetcraftTakedown\_CL | [Netcraft Integration Gateway](/en-us/azure/sentinel/data-connectors-reference#netcraft-integration-gateway) | Yes | Yes |
 | Netskope\_WebTx\_metrics\_CL | [Netskope Data Connector](/en-us/azure/sentinel/data-connectors-reference#netskope-data-connector) | No | No |
@@ -524,6 +528,9 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | [PowerAutomateActivity](/en-us/azure/azure-monitor/reference/tables/PowerAutomateActivity) | [Microsoft Power Automate](/en-us/azure/sentinel/data-connectors-reference#microsoft-power-automate) | Yes | Yes |
 | [PowerBIActivity](/en-us/azure/azure-monitor/reference/tables/PowerBIActivity) | [Microsoft PowerBI](/en-us/azure/sentinel/data-connectors-reference#microsoft-powerbi) | Yes | Yes |
 | [PowerPlatformAdminActivity](/en-us/azure/azure-monitor/reference/tables/PowerPlatformAdminActivity) | [Microsoft Power Platform Admin Activity](/en-us/azure/sentinel/data-connectors-reference#microsoft-power-platform-admin-activity) | Yes | Yes |
+| PQCEngine\_CL | [QCrypton PQC Engine](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-engine) | No | No |
+| PQCProxy\_CL | [QCrypton PQC Proxy (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-proxy-via-codeless-connector-framework) | No | No |
+| PQCVPNOverlay\_CL | [QCrypton PQC VPN Overlay (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-vpn-overlay-via-codeless-connector-framework) | No | No |
 | PQReadiness\_CL | [QCrypton PQC Scanner (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-scanner-via-codeless-connector-framework)[QCrypton PQC Scanner Agent](/en-us/azure/sentinel/data-connectors-reference#qcrypton-pqc-scanner-agent) | No | No |
 | prancer\_CL | [Prancer Data Connector](/en-us/azure/sentinel/data-connectors-reference#prancer-data-connector) | No | No |
 | PrismaCloudCompute\_CL | [Palo Alto Prisma Cloud CWPP (using REST API)](/en-us/azure/sentinel/data-connectors-reference#palo-alto-prisma-cloud-cwpp-using-rest-api) | Yes | Yes |
@@ -551,8 +558,11 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | RecordedFutureThreatMap\_V2\_CL | [Recorded Future - Log Ingestion](/en-us/azure/sentinel/data-connectors-reference#recorded-future---log-ingestion) | Yes | Yes |
 | RecordedFutureThreatMapMalware\_V2\_CL | [Recorded Future - Log Ingestion](/en-us/azure/sentinel/data-connectors-reference#recorded-future---log-ingestion) | Yes | Yes |
 | RedRaysExportHealth\_CL | [RedRays SAP Security Findings](/en-us/azure/sentinel/data-connectors-reference#redrays-sap-security-findings) | No | No |
+| RedSiftApiActivity\_CL | [Red Sift Events (CCP Push)](/en-us/azure/sentinel/data-connectors-reference#red-sift-events-ccp-push) | No | No |
 | RedSiftAuth\_CL | [Red Sift Events (CCP Push)](/en-us/azure/sentinel/data-connectors-reference#red-sift-events-ccp-push) | No | No |
 | RedSiftEmailForensics\_CL | [Red Sift Events (CCP Push)](/en-us/azure/sentinel/data-connectors-reference#red-sift-events-ccp-push) | No | No |
+| RedSiftSavedViewAlert\_CL | [Red Sift Events (CCP Push)](/en-us/azure/sentinel/data-connectors-reference#red-sift-events-ccp-push) | No | No |
+| RedSiftSourceFail\_CL | [Red Sift Events (CCP Push)](/en-us/azure/sentinel/data-connectors-reference#red-sift-events-ccp-push) | No | No |
 | RelevanceSystemAlerts\_CL | [Google Threat Intelligence Relevance System Alerts](/en-us/azure/sentinel/data-connectors-reference#google-threat-intelligence-relevance-system-alerts) | Yes | Yes |
 | RFI\_PlaybookAlertResults\_V2\_CL | [Recorded Future Identity - Playbook Alert Importer](/en-us/azure/sentinel/data-connectors-reference#recorded-future-identity---playbook-alert-importer) | Yes | Yes |
 | RSAIDPlus\_AdminLogs\_CL | [RSA ID Plus Admin Logs Connector](/en-us/azure/sentinel/data-connectors-reference#rsa-id-plus-admin-logs-connector) | No | No |
@@ -580,7 +590,7 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | SecurityScorecardFactor\_CL | [\[DEPRECATED\] SecurityScorecard Factor (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#deprecated-securityscorecard-factor-using-azure-functions) | No | No |
 | SecurityScorecardFactorHistory\_CL | [SecurityScorecard Factors (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#securityscorecard-factors-via-codeless-connector-framework) | No | No |
 | SecurityScorecardIssues\_CL | [\[DEPRECATED\] SecurityScorecard Issue (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#deprecated-securityscorecard-issue-using-azure-functions) | No | No |
-| SecurityScorecardIssuesHistory\_CL | [SecurityScorecard Issues (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#securityscorecard-issues-via-codeless-connector-framework) | No | No |
+| SecurityScorecardIssuesHistory\_CL | [SecurityScorecard Issues (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#securityscorecard-issues-via-codeless-connector-framework) | Yes | Yes |
 | SecurityScorecardRatings\_CL | [\[DEPRECATED\] SecurityScorecard Cybersecurity Ratings (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#deprecated-securityscorecard-cybersecurity-ratings-using-azure-functions) | No | No |
 | SecurityScorecardRatingsHistory\_CL | [SecurityScorecard Ratings (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#securityscorecard-ratings-via-codeless-connector-framework) | No | No |
 | Seg\_Cg\_CL | [Mimecast Secure Email Gateway](/en-us/azure/sentinel/data-connectors-reference#mimecast-secure-email-gateway) | Yes | Yes |
@@ -622,7 +632,6 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | [StorageTableLogs](/en-us/azure/azure-monitor/reference/tables/StorageTableLogs) | [Azure Storage Account](/en-us/azure/sentinel/data-connectors-reference#azure-storage-account) | Yes | Yes |
 | SymantecICDx\_CL | [Symantec Integrated Cyber Defense Exchange](/en-us/azure/sentinel/data-connectors-reference#symantec-integrated-cyber-defense-exchange) | No | No |
 | [Syslog](/en-us/azure/azure-monitor/reference/tables/Syslog) | [CTERA Syslog](/en-us/azure/sentinel/data-connectors-reference#ctera-syslog)[Cisco Software Defined WAN](/en-us/azure/sentinel/data-connectors-reference#cisco-software-defined-wan)[Syslog via AMA](/en-us/azure/sentinel/data-connectors-reference#syslog-via-ama)[Syslog via Legacy Agent](/en-us/azure/sentinel/data-connectors-reference#syslog-via-legacy-agent) | Yes | Yes |
-| TacitRed\_Findings\_CL | [TacitRed Compromised Credentials](/en-us/azure/sentinel/data-connectors-reference#tacitred-compromised-credentials) | No | No |
 | Talon\_CL | [Talon Insights](/en-us/azure/sentinel/data-connectors-reference#talon-insights) | No | No |
 | TaniumComplyCompliance\_CL | [Tanium's CCF Push Connector](/en-us/azure/sentinel/data-connectors-reference#taniums-ccf-push-connector) | Yes | Yes |
 | TaniumComplyVulnerabilities\_CL | [Tanium's CCF Push Connector](/en-us/azure/sentinel/data-connectors-reference#taniums-ccf-push-connector) | Yes | Yes |
@@ -644,7 +653,7 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | TheomAlerts\_CL | [Theom](/en-us/azure/sentinel/data-connectors-reference#theom) | No | No |
 | TheomAlertsV2\_CL | [Theom (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#theom-via-codeless-connector-framework) | No | No |
 | ThinkstCanaryIncidents\_CL | [Thinkst Canary](/en-us/azure/sentinel/data-connectors-reference#thinkst-canary) | Yes | Yes |
-| [ThreatIntelIndicators](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | [CrowdStrike Falcon Adversary Intelligence (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#crowdstrike-falcon-adversary-intelligence--using-azure-functions)[Cyjax Threat Intelligence IOC Connector (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#cyjax-threat-intelligence-ioc-connector-using-azure-functions)[Feedly IoC](/en-us/azure/sentinel/data-connectors-reference#feedly-ioc)[GreyNoise Threat Intelligence](/en-us/azure/sentinel/data-connectors-reference#greynoise-threat-intelligence)[JoeSandboxThreatIntelligence (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#joesandboxthreatintelligence-using-azure-functions)[PRODAFT USTA - IoC Threat Intelligence](/en-us/azure/sentinel/data-connectors-reference#prodaft-usta---ioc-threat-intelligence) | Yes | No |
+| [ThreatIntelIndicators](/en-us/azure/azure-monitor/reference/tables/ThreatIntelIndicators) | [CrowdStrike Falcon Adversary Intelligence (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#crowdstrike-falcon-adversary-intelligence--using-azure-functions)[Cyble Vision IOC](/en-us/azure/sentinel/data-connectors-reference#cyble-vision-ioc)[Cyjax Threat Intelligence IOC Connector (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#cyjax-threat-intelligence-ioc-connector-using-azure-functions)[Feedly IoC](/en-us/azure/sentinel/data-connectors-reference#feedly-ioc)[GreyNoise Threat Intelligence](/en-us/azure/sentinel/data-connectors-reference#greynoise-threat-intelligence)[JoeSandboxThreatIntelligence (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#joesandboxthreatintelligence-using-azure-functions)[PRODAFT USTA - IoC Threat Intelligence](/en-us/azure/sentinel/data-connectors-reference#prodaft-usta---ioc-threat-intelligence) | Yes | No |
 | [ThreatIntelligenceIndicator](/en-us/azure/azure-monitor/reference/tables/ThreatIntelligenceIndicator) | [Datalake2Sentinel](/en-us/azure/sentinel/data-connectors-reference#datalake2sentinel)[Luminar IOCs and Leaked Credentials (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#luminar-iocs-and-leaked-credentials-using-azure-functions)[MISP2Sentinel](/en-us/azure/sentinel/data-connectors-reference#misp2sentinel)[Microsoft Defender Threat Intelligence](/en-us/azure/sentinel/data-connectors-reference#microsoft-defender-threat-intelligence)[Mimecast Intelligence for Microsoft - Microsoft Sentinel (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#mimecast-intelligence-for-microsoft---microsoft-sentinel-using-azure-functions)[Premium Microsoft Defender Threat Intelligence](/en-us/azure/sentinel/data-connectors-reference#premium-microsoft-defender-threat-intelligence)[Threat Intelligence Platforms](/en-us/azure/sentinel/data-connectors-reference#threat-intelligence-platforms)[Threat Intelligence Upload API (Preview)](/en-us/azure/sentinel/data-connectors-reference#threat-intelligence-upload-api-preview)[Threat intelligence - TAXII](/en-us/azure/sentinel/data-connectors-reference#threat-intelligence---taxii)[VMRayThreatIntelligence (using Azure Functions)](/en-us/azure/sentinel/data-connectors-reference#vmraythreatintelligence-using-azure-functions) | Yes | No |
 | Tomcat\_CL | [Custom logs via AMA](/en-us/azure/sentinel/data-connectors-reference#custom-logs-via-ama) | Yes | Yes |
 | TransmitSecurityActivity\_V2\_CL | [Transmit Security Data Connector (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#transmit-security-data-connector-via-codeless-connector-framework) | No | No |
@@ -685,6 +694,7 @@ The following table lists the tables ingested into Microsoft Sentinel via data c
 | [W3CIISLog](/en-us/azure/azure-monitor/reference/tables/W3CIISLog) | [IIS Logs of Microsoft Exchange Servers](/en-us/azure/sentinel/data-connectors-reference#iis-logs-of-microsoft-exchange-servers)[\[Deprecated\] Microsoft Exchange Logs and Events](/en-us/azure/sentinel/data-connectors-reference#deprecated-microsoft-exchange-logs-and-events) | Yes | No |
 | web\_assets\_CL | [Holm Security Data Connector](/en-us/azure/sentinel/data-connectors-reference#holm-security-data-connector) | No | No |
 | WhoisFreaksThreat\_CL | [WhoisFreaks Threat & NRD Feeds (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#whoisfreaks-threat--nrd-feeds-via-codeless-connector-framework) | No | No |
+| WhoisXMLNRD\_CL | [WhoisXML API Domain Feeds (via Codeless Connector Framework)](/en-us/azure/sentinel/data-connectors-reference#whoisxml-api-domain-feeds-via-codeless-connector-framework) | No | No |
 | [WindowsEvent](/en-us/azure/azure-monitor/reference/tables/WindowsEvent) | [Windows Forwarded Events](/en-us/azure/sentinel/data-connectors-reference#windows-forwarded-events) | Yes | Yes |
 | [WindowsFirewall](/en-us/azure/azure-monitor/reference/tables/WindowsFirewall) | [Windows Firewall](/en-us/azure/sentinel/data-connectors-reference#windows-firewall) | Yes | Yes |
 | WizAuditLogsV3\_CL | [Wiz for Microsoft Sentinel](/en-us/azure/sentinel/data-connectors-reference#wiz-for-microsoft-sentinel) | No | No |

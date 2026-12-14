@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Authentication architecture for GCP connectors - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Microsoft Defender for Cloud authenticates to Google Cloud using federated identity, short-lived tokens, and workload identity federation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/authentication-architecture-google-cloud
+platformId: f03bbef3-ad06-0642-b04b-c9298e2549e4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how Microsoft Defender for Cloud authenticates to Google Cloud using federated identity, short-lived tokens, and workload identity federation.
 ms.topic: concept-article
-ms.date: 2026-02-11T00:00:00.0000000Z
+ms.date: 2026-02-11T00:00:00Z
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3f256c0b-6f1a-faec-069b-e8b87d7c3a9d
 document_version_independent_id: f52d2122-86e1-cb61-1213-8d6ed328f2d8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/authentication-architecture-google-cloud.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/authentication-architecture-google-cloud
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/authentication-architecture-google-cloud.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f03bbef3-ad06-0642-b04b-c9298e2549e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/authentication-architecture-google-cloud.md
 ---
 
-# Authentication architecture for GCP connectors - Microsoft Defender for Cloud | Microsoft Learn
+# Authentication architecture for GCP connectors - Microsoft Defender for Cloud
 
 When you connect a Google Cloud Platform (GCP) project or organization to Microsoft Defender for Cloud, the service uses federated authentication to securely access GCP APIs without storing long-lived credentials.
 

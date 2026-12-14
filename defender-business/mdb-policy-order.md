@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Understand Policy Order in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Policy order in Microsoft Defender for Business determines which settings devices receive. Learn how priority works and how to change the order of custom policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-policy-order
-author: chrisda
-ms.author: chrisda
+platformId: e2154b6d-953e-2a71-aa19-038d46271c1a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Policy order in Microsoft Defender for Business determines which settings devices receive. Learn how priority works and how to change the order of custom policies.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2025-09-23T00:00:00.0000000Z
+ms.date: 2025-09-23T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
 - m365-security
 - tier1
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 1b191750-6b73-08c3-bd12-c653e4153755
 document_version_independent_id: 1b191750-6b73-08c3-bd12-c653e4153755
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-policy-order.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-policy-order
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-policy-order.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e2154b6d-953e-2a71-aa19-038d46271c1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-policy-order.md
 ---
 
-# Understand Policy Order in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Understand Policy Order in Microsoft Defender for Business - Microsoft Defender for Business
 
 Defender for Business includes [predefined policies](mdb-view-edit-create-policies#default-policies-in-defender-for-business) to help ensure user devices are protected. Your security team can [add new policies](mdb-view-edit-create-policies#create-a-new-policy) as well.
 

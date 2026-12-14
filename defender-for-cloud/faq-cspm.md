@@ -1,46 +1,38 @@
 ---
-layout: FAQ
 title: Common questions - cloud security posture management (CSPM) - Microsoft Defender for Cloud | Microsoft Learn
+description: Frequently asked questions about cloud security posture management (CSPM) for Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-cspm
-summary: >
-  <p>One of Microsoft Defender for Cloud's main pillars for cloud security is Cloud Security Posture Management (CSPM). CSPM provides you with hardening guidance that helps you efficiently and effectively improve your security. CSPM also gives you visibility into your current security situation.</p>
+platformId: baadc530-e236-0f05-7f0a-08ff6be049f6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>One of Microsoft Defender for Cloud's main pillars for cloud security is Cloud Security Posture Management (CSPM). CSPM provides you with hardening guidance that helps you efficiently and effectively improve your security. CSPM also gives you visibility into your current security situation.</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Frequently asked questions about cloud security posture management (CSPM) for Microsoft Defender for Cloud.
 ms.topic: faq
-ms.date: 2025-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-18T00:00:00Z
 document_id: d0256b73-ed3d-c071-2c29-ebd31c6152da
 document_version_independent_id: 553a61a7-2186-c353-b0c5-3f421753574d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-cspm.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-cspm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-cspm.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cd48b104-e308-4e08-a405-66f04a7df418
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ac23bdb5-c078-4620-8ee2-60eba45e97f8
-platformId: baadc530-e236-0f05-7f0a-08ff6be049f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-cspm.yml
 ---
 
-# Common questions - cloud security posture management (CSPM) - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions - cloud security posture management (CSPM) - Microsoft Defender for Cloud
 
 One of Microsoft Defender for Cloud's main pillars for cloud security is Cloud Security Posture Management (CSPM). CSPM provides you with hardening guidance that helps you efficiently and effectively improve your security. CSPM also gives you visibility into your current security situation.
 

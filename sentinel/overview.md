@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: What is Microsoft Sentinel SIEM? | Microsoft Learn
+description: Learn about Microsoft Sentinel, a scalable, cloud-native SIEM and SOAR that uses AI, analytics, and automation for threat detection, investigation, and response.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/overview
-author: guywi-ms
-ms.author: guywild
+platformId: 55389f42-3117-4ffc-0143-0934da118cf7
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about Microsoft Sentinel, a scalable, cloud-native SIEM and SOAR that uses AI, analytics, and automation for threat detection, investigation, and response.
 ms.reviewer: noak
 ms.topic: overview
-ms.date: 2026-01-28T00:00:00.0000000Z
+ms.date: 2026-01-28T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 97d99c58-f56b-e951-06d6-e6d358d89bc9
 document_version_independent_id: 1a65d02b-b41f-34a0-8808-89fd9b9b8bd6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 55389f42-3117-4ffc-0143-0934da118cf7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/overview.md
 ---
 
-# What is Microsoft Sentinel SIEM? | Microsoft Learn
+# What is Microsoft Sentinel SIEM?
 
 Microsoft Sentinel is a cloud-native SIEM solution that delivers scalable, cost-efficient security across multicloud and multiplatform environments. It combines AI, automation, and threat intelligence to support threat detection, investigation, response, and proactive hunting.
 
@@ -176,10 +170,17 @@ Such users use Microsoft Sentinel in the Defender portal only.
 
 New customers who don't have relevant permissions aren't automatically onboarded to the Defender portal, but they do still see redirection links in the Azure portal, together with prompts to have a user with relevant permissions manually onboard the workspace to the Defender portal.
 
+**December 2026 update**
+
+**Automatic connection of new workspaces in tenants already onboarded to the Defender portal**
+
+If at least one workspace in your tenant is connected to the Microsoft Defender portal, every new workspace you onboard to Microsoft Sentinel is automatically connected to the Defender portal. You don't need to connect each new workspace manually.
+
 This table summarizes these experiences:
 
 | Customer type | Experience |
 | --- | --- |
-| **Existing customers** creating new workspaces in a tenant where there is already a workspace enabled for Microsoft Sentinel | Workspaces are not automatically onboarded, and users don't see redirection links |
-| **Azure Lighthouse-delegated users** creating new workspaces in any tenant | Workspaces are not automatically onboarded, and users don't see redirection links |
-| **New customers** onboarding the first workspace in their tenant to Microsoft Sentinel | - **Users who have the required permissions** have their workspace automatically onboarded. Other users of such workspaces see redirection links in the Azure portal. - **Users who don't have the required permissions** don't have their workspace automatically onboarded. All users of such workspaces see redirection links in the Azure portal, and a user with the required permissions must onboard the workspace to the Defender portal. |
+| Existing customers creating new workspaces in a tenant where at least one workspace is connected to the Defender portal | **New (December 2026):** Workspaces are automatically connected to the Defender portal when they're onboarded to Microsoft Sentinel. |
+| Existing customers creating new workspaces in a tenant where a workspace is enabled for Microsoft Sentinel but none is connected to the Defender portal | Workspaces aren't automatically onboarded, and users don't see redirection links. |
+| Azure Lighthouse-delegated users creating new workspaces in any tenant | Workspaces aren't automatically onboarded, and users don't see redirection links. |
+| New customers onboarding the first workspace in their tenant to Microsoft Sentinel | - Users who have the required permissions have their workspace automatically onboarded. Other users of these workspaces see redirection links in the Azure portal. - Users who don't have the required permissions don't have their workspace automatically onboarded. All users of these workspaces see redirection links in the Azure portal, and a user with the required permissions must onboard the workspace to the Defender portal. |

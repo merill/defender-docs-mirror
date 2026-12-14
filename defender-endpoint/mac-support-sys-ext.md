@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Defender for Endpoint macOS extensions - Microsoft Defender for Endpoint | Microsoft Learn
+description: Diagnose and resolve Microsoft Defender for Endpoint system extension approval, profile deployment, and permission issues on macOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-support-sys-ext
-author: paulinbar
-ms.author: painbar
+platformId: e9d35351-31e6-b216-60fd-96f291e5d8a0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Diagnose and resolve Microsoft Defender for Endpoint system extension approval, profile deployment, and permission issues on macOS devices.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: troubleshooting-general
-ms.subservice: macos
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 73c0c3f9-cafe-7b84-856b-e1664827793a
 document_version_independent_id: 73c0c3f9-cafe-7b84-856b-e1664827793a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-support-sys-ext.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-support-sys-ext
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-support-sys-ext.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: e9d35351-31e6-b216-60fd-96f291e5d8a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-support-sys-ext.md
 ---
 
-# Troubleshoot Microsoft Defender for Endpoint macOS extensions - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot Microsoft Defender for Endpoint macOS extensions - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint uses endpoint security and network system extensions to protect macOS devices. If macOS doesn't approve or start an extension, real-time protection, network event inspection, or related features might be unavailable.
 

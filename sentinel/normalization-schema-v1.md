@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel network normalization schema (Legacy version - Public preview) | Microsoft Learn
+description: This article displays the Microsoft Sentinel data normalization schema.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-v1
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 8508ddf3-45d3-63b2-d7cf-7efba80fe014
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article displays the Microsoft Sentinel data normalization schema.
 ms.topic: reference
-ms.date: 2021-11-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-09T00:00:00Z
 document_id: 9490c850-e409-8e24-531d-ca142c019a2d
 document_version_independent_id: 48b05a9f-56f0-5fa1-3c67-e86ff099c495
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-schema-v1.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-schema-v1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-schema-v1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8508ddf3-45d3-63b2-d7cf-7efba80fe014
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-schema-v1.md
 ---
 
-# Microsoft Sentinel network normalization schema (Legacy version - Public preview) | Microsoft Learn
+# Microsoft Sentinel network normalization schema (Legacy version - Public preview)
 
 The network normalization schema is used to describe reported network events, and is used by Microsoft Sentinel to enable unifying analytics.
 

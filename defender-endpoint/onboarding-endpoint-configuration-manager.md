@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Onboarding using Microsoft Configuration Manager - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to onboard to Microsoft Defender for Endpoint using Microsoft Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/onboarding-endpoint-configuration-manager
-author: paulinbar
-ms.author: painbar
+platformId: b0579247-ef3f-6796-60ae-0c472bfde29a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to onboard to Microsoft Defender for Endpoint using Microsoft Configuration Manager
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -22,35 +25,23 @@ ms.custom:
 - admindeeplinkDEFENDER
 - sfi-image-nochange
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: b2817db1-d17c-70b2-6445-554f9e4e2f72
 document_version_independent_id: b2817db1-d17c-70b2-6445-554f9e4e2f72
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/onboarding-endpoint-configuration-manager.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onboarding-endpoint-configuration-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/onboarding-endpoint-configuration-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: b0579247-ef3f-6796-60ae-0c472bfde29a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/onboarding-endpoint-configuration-manager.md
 ---
 
-# Onboarding using Microsoft Configuration Manager - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboarding using Microsoft Configuration Manager - Microsoft Defender for Endpoint
 
 This article acts as an example onboarding method.
 

@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: How to use the Microsoft Defender Experts service - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the different in-portal experiences in Microsoft Defender where you can view and perform Defender Experts notifications and activities
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-start-using
-author: poliveria
-ms.author: pauloliveria
+platformId: 40c89475-12ad-5307-9ffa-c7298a00e414
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn about the different in-portal experiences in Microsoft Defender where you can view and perform Defender Experts notifications and activities
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 audience: ITPro
@@ -20,32 +22,25 @@ ms.collection:
 - essentials-manage
 ms.topic: how-to
 search.appverid: met150
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: 0c842b35-2265-2741-3df5-ae5d6e72d09c
 document_version_independent_id: 0c842b35-2265-2741-3df5-ae5d6e72d09c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mdr-start-using.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mdr-start-using
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mdr-start-using.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 40c89475-12ad-5307-9ffa-c7298a00e414
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mdr-start-using.md
 ---
 
-# How to use the Microsoft Defender Experts service - Microsoft Defender XDR | Microsoft Learn
+# How to use the Microsoft Defender Experts service - Microsoft Defender XDR
 
 **Applies to:**
 

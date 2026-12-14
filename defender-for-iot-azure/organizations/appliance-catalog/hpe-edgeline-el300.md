@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: HPE Edgeline EL300 (SMB) - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the HPE Edgeline EL300 appliance for IoT in SMB rugged deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/hpe-edgeline-el300
-author: limwainstein
-ms.author: lwainstein
+platformId: 79fd5cd7-920d-5316-aa71-f696839e625b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the HPE Edgeline EL300 appliance for IoT in SMB rugged deployments.
-ms.date: 2022-04-24T00:00:00.0000000Z
+ms.date: 2022-04-24T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 31d17205-00e3-0f7f-490b-4bd298e5a150
 document_version_independent_id: 96ccc3e8-3620-3214-4f52-e722652f4940
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/appliance-catalog/hpe-edgeline-el300.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/appliance-catalog/hpe-edgeline-el300
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/appliance-catalog/hpe-edgeline-el300.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 79fd5cd7-920d-5316-aa71-f696839e625b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/appliance-catalog/hpe-edgeline-el300.md
 ---
 
-# HPE Edgeline EL300 (SMB) - Microsoft Defender for IoT | Microsoft Learn
+# HPE Edgeline EL300 (SMB) - Microsoft Defender for IoT
 
 This article describes the HPE Edgeline EL300 appliance for OT sensors.
 

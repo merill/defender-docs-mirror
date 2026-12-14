@@ -1,19 +1,20 @@
 ---
-layout: Conceptual
 title: Manage incidents in the Microsoft Defender portal (legacy) - Microsoft Defender XDR | Microsoft Learn
+description: Discover how to assign, tag, and resolve incidents in Microsoft Defender. Improve your security operations with actionable insights and streamlined processes.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-incidents
-author: mberdugo
-ms.author: monaberdugo
+platformId: 4ea4b224-2d66-6f92-6d87-20274acf9f90
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: yotam segev
-description: Discover how to assign, tag, and resolve incidents in Microsoft Defender. Improve your security operations with actionable insights and streamlined processes.
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365-security
 - usx-security
@@ -26,33 +27,24 @@ ms.topic: how-to
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5fd984c5-ea3f-a3e2-8122-695a2c95ede3
 document_version_independent_id: 5fd984c5-ea3f-a3e2-8122-695a2c95ede3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/manage-incidents.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/manage-incidents.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 4ea4b224-2d66-6f92-6d87-20274acf9f90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/manage-incidents.md
 ---
 
-# Manage incidents in the Microsoft Defender portal (legacy) - Microsoft Defender XDR | Microsoft Learn
+# Manage incidents in the Microsoft Defender portal (legacy) - Microsoft Defender XDR
 
 Incident management is critical to ensuring that incidents are named, assigned, and tagged to optimize time in your incident workflow and more quickly contain and address threats. To perform these tasks, you need access to the [Microsoft Defender portal](https://security.microsoft.com) with an appropriate role assigned through [Microsoft Defender XDR role-based access control (RBAC)](manage-rbac).
 

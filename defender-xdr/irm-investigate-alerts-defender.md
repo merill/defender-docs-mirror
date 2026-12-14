@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Investigate insider risk threats in the Microsoft Defender portal with insights from Microsoft Purview Insider Risk Management - Microsoft Defender XDR | Microsoft Learn
+description: Investigate insider risk threats in the Microsoft Defender portal with insights from Microsoft Purview Insider Risk Management.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/irm-investigate-alerts-defender
-author: guywi-ms
-ms.author: guywild
+platformId: dfa1e0ac-48b2-18d5-5c4f-ced970d4b508
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate insider risk threats in the Microsoft Defender portal with insights from Microsoft Purview Insider Risk Management.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.topic: article
-ms.date: 2025-02-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-17T00:00:00Z
 document_id: a70d52aa-e499-a98c-0e22-4d856b7061b4
 document_version_independent_id: a70d52aa-e499-a98c-0e22-4d856b7061b4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/irm-investigate-alerts-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: irm-investigate-alerts-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/irm-investigate-alerts-defender.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: dfa1e0ac-48b2-18d5-5c4f-ced970d4b508
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/irm-investigate-alerts-defender.md
 ---
 
-# Investigate insider risk threats in the Microsoft Defender portal with insights from Microsoft Purview Insider Risk Management - Microsoft Defender XDR | Microsoft Learn
+# Investigate insider risk threats in the Microsoft Defender portal with insights from Microsoft Purview Insider Risk Management - Microsoft Defender XDR
 
 Important
 

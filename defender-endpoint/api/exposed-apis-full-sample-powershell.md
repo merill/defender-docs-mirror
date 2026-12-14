@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Advanced Hunting with PowerShell API Guide - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use these code samples, querying several Microsoft Defender for Endpoint APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-full-sample-powershell
-author: paulinbar
-ms.author: painbar
+platformId: 9deec812-278b-b9b5-7419-07a983a0ce99
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Use these code samples, querying several Microsoft Defender for Endpoint APIs.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,25 @@ ms.collection:
 - tier3
 - must-keep
 ms.topic: reference
-ms.date: 2025-03-21T00:00:00.0000000Z
+ms.date: 2025-03-21T00:00:00Z
 ms.subservice: reference
 ms.custom: api
-locale: en-us
 document_id: cfecd2e7-3777-0814-7d1d-b2c9ed4ee933
 document_version_independent_id: cfecd2e7-3777-0814-7d1d-b2c9ed4ee933
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/exposed-apis-full-sample-powershell.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/exposed-apis-full-sample-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/exposed-apis-full-sample-powershell.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 9deec812-278b-b9b5-7419-07a983a0ce99
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/exposed-apis-full-sample-powershell.md
 ---
 
-# Advanced Hunting with PowerShell API Guide - Microsoft Defender for Endpoint | Microsoft Learn
+# Advanced Hunting with PowerShell API Guide - Microsoft Defender for Endpoint
 
 Important
 

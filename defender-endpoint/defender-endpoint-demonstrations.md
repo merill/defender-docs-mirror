@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint demonstration scenarios - Microsoft Defender for Endpoint | Microsoft Learn
+description: Lists Microsoft Defender for Endpoint demonstration scenarios that you can run.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstrations
-author: limwainstein
-ms.author: lwainstein
+platformId: 607fdd0e-189e-6815-83b5-32a1eb23641f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Lists Microsoft Defender for Endpoint demonstration scenarios that you can run.
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
@@ -19,32 +21,23 @@ ms.collection:
 - demo
 ms.topic: article
 ms.subservice: ngp
-ms.date: 2026-09-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-09-11T00:00:00Z
 document_id: 8830327a-1d25-4b98-4e3d-dc0953cd5779
 document_version_independent_id: 8830327a-1d25-4b98-4e3d-dc0953cd5779
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-demonstrations.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-demonstrations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-demonstrations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-platformId: 607fdd0e-189e-6815-83b5-32a1eb23641f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-demonstrations.md
 ---
 
-# Microsoft Defender for Endpoint demonstration scenarios - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint demonstration scenarios - Microsoft Defender for Endpoint
 
 Demonstration scenarios help you learn about the capabilities of Microsoft Defender for Endpoint on Windows, Mac, and Linux. Demonstration scenarios are provided for the following Microsoft Defender for Endpoint protection areas:
 

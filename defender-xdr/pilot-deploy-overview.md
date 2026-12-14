@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: How do I pilot and deploy Microsoft Defender? - Microsoft Defender XDR | Microsoft Learn
+description: How to pilot and deploy Microsoft Defender and its components in your production Microsoft 365 tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/pilot-deploy-overview
-author: guywi-ms
-ms.author: guywild
+platformId: eead7c0d-319b-6391-22b7-36a677b97810
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: How to pilot and deploy Microsoft Defender and its components in your production Microsoft 365 tenant.
 ms.service: defender-xdr
-ms.date: 2025-12-11T00:00:00.0000000Z
+ms.date: 2025-12-11T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -21,33 +23,22 @@ ms.collection:
 - highpri
 - tier1
 ms.topic: solution-overview
-locale: en-us
 document_id: 96d24301-eb8f-abac-6855-08babf5342aa
 document_version_independent_id: 96d24301-eb8f-abac-6855-08babf5342aa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/pilot-deploy-overview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pilot-deploy-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/pilot-deploy-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: eead7c0d-319b-6391-22b7-36a677b97810
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/pilot-deploy-overview.md
 ---
 
-# How do I pilot and deploy Microsoft Defender? - Microsoft Defender XDR | Microsoft Learn
+# How do I pilot and deploy Microsoft Defender? - Microsoft Defender XDR
 
 **Applies to:**
 

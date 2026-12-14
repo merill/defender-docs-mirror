@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Connect data sources to UEBA with Microsoft 365 E5 - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to connect supported Microsoft Defender XDR and third-party data sources to user and entity behavior analytics with Microsoft 365 E5.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/extend-ueba
-author: guywi-ms
-ms.author: guywild
+platformId: 57f0aa51-4ad7-d956-bd1a-bd2d398e744a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to connect supported Microsoft Defender XDR and third-party data sources to user and entity behavior analytics with Microsoft 365 E5.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-20T00:00:00.0000000Z
+ms.date: 2026-07-20T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,31 +22,22 @@ ms.collection:
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: dbb40ef5-1da0-671b-d1bb-1a04500bb064
 document_version_independent_id: dbb40ef5-1da0-671b-d1bb-1a04500bb064
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/extend-ueba.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: extend-ueba
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/extend-ueba.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 57f0aa51-4ad7-d956-bd1a-bd2d398e744a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/extend-ueba.md
 ---
 
-# Connect data sources to UEBA with Microsoft 365 E5 - Microsoft Defender XDR | Microsoft Learn
+# Connect data sources to UEBA with Microsoft 365 E5 - Microsoft Defender XDR
 
 User and entity behavior analytics (UEBA) analyzes activity from users and other entities to identify anomalous behavior and provide additional context for security investigations.
 

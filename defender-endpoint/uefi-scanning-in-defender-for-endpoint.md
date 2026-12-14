@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Firmware (UEFI) scanning in Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how Microsoft Defender for Endpoint is extending its protection capabilities to the firmware level with a new Unified Extensible Firmware Interface (UEFI) scanner.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/uefi-scanning-in-defender-for-endpoint
-author: limwainstein
-ms.author: lwainstein
+platformId: eddc94cd-6069-5a4e-286d-25ae86509dd2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender for Endpoint is extending its protection capabilities to the firmware level with a new Unified Extensible Firmware Interface (UEFI) scanner.
 ms.reviewer: yongrhee
 ms.topic: concept-article
 ms.service: defender-endpoint
@@ -21,32 +23,23 @@ ms.custom:
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2025-05-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-01T00:00:00Z
 document_id: 89b4d6a0-cbb7-7570-89ec-12ad99f5b177
 document_version_independent_id: 89b4d6a0-cbb7-7570-89ec-12ad99f5b177
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/uefi-scanning-in-defender-for-endpoint.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: uefi-scanning-in-defender-for-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/uefi-scanning-in-defender-for-endpoint.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: eddc94cd-6069-5a4e-286d-25ae86509dd2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/uefi-scanning-in-defender-for-endpoint.md
 ---
 
-# Firmware (UEFI) scanning in Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Firmware (UEFI) scanning in Defender for Endpoint - Microsoft Defender for Endpoint
 
 Recently, Microsoft Defender for Endpoint extended its protection capabilities to the firmware level with a new [Unified Extensible Firmware Interface (UEFI)](/en-us/windows-hardware/drivers/bringup/unified-extensible-firmware-interface) scanner.
 

@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint alongside other security solutions - Microsoft Defender for Endpoint | Microsoft Learn
+description: See recommendations for running Defender for Endpoint alongside other security solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-side-by-side
+platformId: 71b7d40e-71e3-d22c-d00a-5d4e1d5cd2c7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: See recommendations for running Defender for Endpoint alongside other security solutions.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2025-06-13T00:00:00.0000000Z
+ms.date: 2025-06-13T00:00:00Z
 ms.topic: article
 ms.custom:
 - nextgen
 - partner-contribution
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - m365-security
 - tier2
-locale: en-us
 document_id: a4963cde-84b4-a200-5903-82cfb0d3d73e
 document_version_independent_id: a4963cde-84b4-a200-5903-82cfb0d3d73e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mde-side-by-side.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mde-side-by-side
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mde-side-by-side.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 71b7d40e-71e3-d22c-d00a-5d4e1d5cd2c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mde-side-by-side.md
 ---
 
-# Microsoft Defender for Endpoint alongside other security solutions - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint alongside other security solutions - Microsoft Defender for Endpoint
 
 ## Considerations with concurrent security solutions
 

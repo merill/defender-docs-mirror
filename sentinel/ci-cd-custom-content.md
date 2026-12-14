@@ -1,56 +1,50 @@
 ---
-layout: Conceptual
 title: Manage custom content with repository connections - Microsoft Sentinel | Microsoft Learn
+description: This article explains custom Microsoft Sentinel content like GitHub or Azure DevOps repositories that can utilize source control features.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/ci-cd-custom-content
-author: mberdugo
-ms.author: monaberdugo
+platformId: 2712051d-25c2-1eb5-3ac2-64d2cb729e96
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article explains custom Microsoft Sentinel content like GitHub or Azure DevOps repositories that can utilize source control features.
 ms.topic: article
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.date: 2026-03-30T00:00:00Z
 ai-usage: ai-assisted
 ms.custom:
 - template-concept
 - build-2025
 ms.collection: usx-security
-locale: en-us
 document_id: d5725d71-04cf-5954-36c0-a80587881e69
 document_version_independent_id: d4d04760-ca81-47c6-ca1a-540eada59e7e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/ci-cd-custom-content.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/ci-cd-custom-content
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/ci-cd-custom-content.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 2712051d-25c2-1eb5-3ac2-64d2cb729e96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/ci-cd-custom-content.md
 ---
 
-# Manage custom content with repository connections - Microsoft Sentinel | Microsoft Learn
+# Manage custom content with repository connections - Microsoft Sentinel
 
 Microsoft Sentinel repositories let you deploy and manage custom Sentinel content from an external source control repository for continuous integration/continuous delivery (CI/CD). This automation removes the need for manual processes to update and deploy your custom content across workspaces. A subset of content as code is *detections* as code (DaC). Microsoft Sentinel **Repositories** implements DaC as well.
 

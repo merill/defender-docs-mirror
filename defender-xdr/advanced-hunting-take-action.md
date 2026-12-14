@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Take action on advanced hunting results in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to take response actions on devices, identities, files, and emails directly from advanced hunting query results in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-take-action
-author: poliveria
-ms.author: pauloliveria
+platformId: 22990aae-f2d8-906a-8a13-40d5eeac4889
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to take response actions on devices, identities, files, and emails directly from advanced hunting query results in Microsoft Defender XDR.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -23,33 +25,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-27T00:00:00.0000000Z
+ms.date: 2026-07-27T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 97fbdc49-821e-d686-cb41-9ffb19ed7152
 document_version_independent_id: 97fbdc49-821e-d686-cb41-9ffb19ed7152
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-take-action.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-take-action
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-take-action.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 22990aae-f2d8-906a-8a13-40d5eeac4889
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-take-action.md
 ---
 
-# Take action on advanced hunting results in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Take action on advanced hunting results in Microsoft Defender XDR - Microsoft Defender XDR
 
 Important
 

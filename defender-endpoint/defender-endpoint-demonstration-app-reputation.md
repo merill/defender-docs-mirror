@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint SmartScreen app reputation demonstration - Microsoft Defender for Endpoint | Microsoft Learn
+description: Test how Microsoft Defender for Endpoint SmartScreen helps you identify phishing and malware websites
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-app-reputation
-author: limwainstein
-ms.author: lwainstein
+platformId: 5577a4f1-61c5-a908-71dc-a69f35b916e6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Test how Microsoft Defender for Endpoint SmartScreen helps you identify phishing and malware websites
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.reviewer: yongrhee
@@ -19,30 +21,23 @@ ms.collection:
 - tier2
 - demo
 ms.topic: article
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-20T00:00:00Z
 document_id: ce95a808-980e-84cb-8d38-5349ada0960f
 document_version_independent_id: ce95a808-980e-84cb-8d38-5349ada0960f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-demonstration-app-reputation.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-demonstration-app-reputation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-demonstration-app-reputation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 5577a4f1-61c5-a908-71dc-a69f35b916e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-demonstration-app-reputation.md
 ---
 
-# Microsoft Defender for Endpoint SmartScreen app reputation demonstration - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint SmartScreen app reputation demonstration - Microsoft Defender for Endpoint
 
 Test how Microsoft Defender for Endpoint SmartScreen helps you identify phishing and malware websites based on App reputation.
 

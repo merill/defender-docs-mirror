@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Create ASIM parsers using AI agent skills in Microsoft Sentinel | Microsoft Learn
+description: Use GitHub Copilot or the Microsoft Sentinel VS Code extension skills to create, validate, deploy, and package ASIM parsers in Microsoft Sentinel so you can normalize security data faster.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-create-parsers-ai-agent
+platformId: b5bf99ba-c46d-7452-6e7c-ccd15ef48b9a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: derricklee
 ms.author: derricklee
 breadcrumb_path: breadcrumb/toc.json
@@ -9,50 +13,36 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: Use GitHub Copilot or the Microsoft Sentinel VS Code extension skills to create, validate, deploy, and package ASIM parsers in Microsoft Sentinel so you can normalize security data faster.
 ms.topic: how-to
-ms.date: 2026-11-26T00:00:00.0000000Z
+ms.date: 2026-11-26T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 78942dff-0dd5-e789-6de2-0713a337108f
 document_version_independent_id: 6f99f5d6-f72b-9dfe-c7c9-cf8a80be32e6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-create-parsers-ai-agent.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-create-parsers-ai-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-create-parsers-ai-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/911a44a7-2f6c-477c-810f-dc8b7d425cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/14f2b9d5-6f06-45a8-ac5f-313eaa351153
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: b5bf99ba-c46d-7452-6e7c-ccd15ef48b9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-create-parsers-ai-agent.md
 ---
 
-# Create ASIM parsers using AI agent skills in Microsoft Sentinel | Microsoft Learn
+# Create ASIM parsers using AI agent skills in Microsoft Sentinel
 
 Use [Agent skills](/en-us/agent-framework/agents/skills) to create, validate, deploy, and package Advanced Security Information Model (ASIM) parsers. These skills are available in GitHub Copilot CLI and in the [Microsoft Sentinel VS Code extension](https://marketplace.visualstudio.com/items?itemName=ms-security.ms-sentinel). They automate the parser workflow from source data collection and Kusto Query Language (KQL) parser generation to validation, Log Analytics deployment, and pull request packaging. By the end of this guide, you'll have a working ASIM parser in your workspace, ready for production use.
 

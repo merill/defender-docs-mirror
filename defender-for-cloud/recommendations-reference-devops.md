@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Reference table for all security recommendations for DevOps - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists all Microsoft Defender for Cloud security recommendations that help you harden and protect your DevOps resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-devops
+platformId: 5daf11cf-e2d4-4c02-345d-c1f1f0b20670
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists all Microsoft Defender for Cloud security recommendations that help you harden and protect your DevOps resources.
 ms.topic: reference
-ms.date: 2025-05-18T00:00:00.0000000Z
+ms.date: 2025-05-18T00:00:00Z
 ms.custom: generated
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2bc592d0-b72d-2663-408d-6aad708879e0
 document_version_independent_id: 7c1992f7-984c-d7ae-f713-05a1c85ba9fd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/recommendations-reference-devops.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/recommendations-reference-devops
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/recommendations-reference-devops.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5daf11cf-e2d4-4c02-345d-c1f1f0b20670
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/recommendations-reference-devops.md
 ---
 
-# Reference table for all security recommendations for DevOps - Microsoft Defender for Cloud | Microsoft Learn
+# Reference table for all security recommendations for DevOps - Microsoft Defender for Cloud
 
 This article lists the recommendations you might see in Microsoft Defender for Cloud if you connect an [Azure DevOps](quickstart-onboard-devops), [GitHub](quickstart-onboard-github), or [GitLab](quickstart-onboard-gitlab) environment by using the **Environment settings** page.
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Review and Manage Recommendation Exemptions - Microsoft Defender for Cloud | Microsoft Learn
+description: Recommendation exemptions in Microsoft Defender for Cloud are easy to track. Learn how to review exempted resources, delete exemptions, and fix common errors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/review-exemptions
+platformId: d209a917-09d7-d5bc-6e6f-26867ce40e90
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Recommendation exemptions in Microsoft Defender for Cloud are easy to track. Learn how to review exempted resources, delete exemptions, and fix common errors.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2eb86f4c-68fc-472d-525d-e486a75846af
 document_version_independent_id: 36429e61-e073-77ea-1ddb-87afbd2d5cb2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/review-exemptions.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurepowershell,azurecli
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/review-exemptions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/review-exemptions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3928677-9b71-43a6-875f-004dc4f98b65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6bbc70ca-58b2-4c69-8249-28ec92c08029
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: d209a917-09d7-d5bc-6e6f-26867ce40e90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/review-exemptions.md
 ---
 
-# Review and Manage Recommendation Exemptions - Microsoft Defender for Cloud | Microsoft Learn
+# Review and Manage Recommendation Exemptions - Microsoft Defender for Cloud
 
 In Microsoft Defender for Cloud, you can [exempt protected resources from Defender for Cloud security recommendations](exempt-resource). This article describes how to review, manage, and delete exempted resources.
 

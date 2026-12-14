@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Explore devices in the device inventory - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to view, customize, and manage devices in the Microsoft Defender for Endpoint device inventory.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/machines-view-overview
-author: limwainstein
-ms.author: lwainstein
+platformId: 186f6aa2-b99e-f08b-8364-2ffb7afd020c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to view, customize, and manage devices in the Microsoft Defender for Endpoint device inventory.
 keywords: device inventory, explore devices, view devices, filter devices, device list, device management, device details
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
@@ -19,36 +21,25 @@ ms.collection:
 - tier2
 ms.topic: how-to
 search.appverid: met150
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: b4db3314-8cea-fa8e-2043-fd83a062e1ec
 document_version_independent_id: b4db3314-8cea-fa8e-2043-fd83a062e1ec
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/machines-view-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: machines-view-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/machines-view-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 186f6aa2-b99e-f08b-8364-2ffb7afd020c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/machines-view-overview.md
 ---
 
-# Explore devices in the device inventory - Microsoft Defender for Endpoint | Microsoft Learn
+# Explore devices in the device inventory - Microsoft Defender for Endpoint
 
 The **Device inventory** is the authoritative source for all devices visible to Microsoft Defender for Endpoint. It shows devices that are onboarded (with the full agent installed) and devices discovered on your network through the [device discovery overview](device-discovery).
 

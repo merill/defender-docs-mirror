@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Discover Your Attack Surface | Microsoft Learn
+description: Microsoft has preemptively configured the attack surfaces of many organizations, mapping their initial attack surface by discovering infrastructure that’s connected to known assets.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/discovering-your-attack-surface
+platformId: 431f0f35-6f10-71fa-1982-a7bad1745d0f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,42 +13,32 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Microsoft has preemptively configured the attack surfaces of many organizations, mapping their initial attack surface by discovering infrastructure that’s connected to known assets.
-ms.date: 2022-07-14T00:00:00.0000000Z
+ms.date: 2022-07-14T00:00:00Z
 ms.topic: tutorial
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 340adf3f-3e6a-337d-d377-395ba9694c9c
 document_version_independent_id: 9399de3b-39cd-8ae4-5f00-4b8ef1e664c1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/discovering-your-attack-surface.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/discovering-your-attack-surface
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/discovering-your-attack-surface.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 431f0f35-6f10-71fa-1982-a7bad1745d0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/discovering-your-attack-surface.md
 ---
 
-# Discover Your Attack Surface | Microsoft Learn
+# Discover Your Attack Surface
 
 ## Prerequisites
 

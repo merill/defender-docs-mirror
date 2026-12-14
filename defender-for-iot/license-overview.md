@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Overview of the permanent site license and how to choose one for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about a permanent site license, how to upgrade and the different options available for Microsoft Defender for IoT in the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/license-overview
-author: limwainstein
-ms.author: lwainstein
+platformId: 6ba0abb1-cf73-ec2a-1a92-9b957a9b54a7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about a permanent site license, how to upgrade and the different options available for Microsoft Defender for IoT in the Defender portal.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2024-08-01T00:00:00.0000000Z
+ms.date: 2024-08-01T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 147ff80f-c1b1-702a-6237-f983e65ba3bf
 document_version_independent_id: 147ff80f-c1b1-702a-6237-f983e65ba3bf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/license-overview.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: license-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/license-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 6ba0abb1-cf73-ec2a-1a92-9b957a9b54a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/license-overview.md
 ---
 
-# Overview of the permanent site license and how to choose one for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Overview of the permanent site license and how to choose one for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 Our site-based license model streamlines your licensing needs by covering entire sites instead of individual devices. With this model, you can purchase annual licenses for your operational sites where Operational Technology (OT) devices are deployed. This ensures comprehensive security coverage for all devices within each site.
 

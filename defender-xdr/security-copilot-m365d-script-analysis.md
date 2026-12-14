@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Script analysis with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Use Microsoft Copilot script analysis in Microsoft Defender to investigate scripts and command lines.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-m365d-script-analysis
-author: guywi-ms
-ms.author: guywild
+platformId: a3de7266-362e-38cc-85a7-4668956f5ba9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Microsoft Copilot script analysis in Microsoft Defender to investigate scripts and command lines.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,37 +20,26 @@ ms.collection:
 - security-copilot
 - magic-ai-copilot
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.update-cycle: 180-days
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: da896928-024c-f12d-ffab-bd65f5d916bc
 document_version_independent_id: da896928-024c-f12d-ffab-bd65f5d916bc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-copilot-m365d-script-analysis.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot-m365d-script-analysis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-copilot-m365d-script-analysis.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: a3de7266-362e-38cc-85a7-4668956f5ba9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-copilot-m365d-script-analysis.md
 ---
 
-# Script analysis with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Script analysis with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR
 
 Through AI-powered investigation capabilities from [Microsoft Security Copilot](/en-us/security-copilot/microsoft-security-copilot) in the Microsoft Defender portal, security teams can speed up their analysis of malicious or suspicious scripts and command lines.
 

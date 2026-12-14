@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Containers support matrix in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Review support requirements for container capabilities in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/support-matrix-defender-for-containers
+platformId: 80ba40de-ac32-96a7-c2d1-be9cddbb1953
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Review support requirements for container capabilities in Microsoft Defender for Cloud.
 ms.topic: limits-and-quotas
-ms.date: 2026-06-02T00:00:00.0000000Z
+ms.date: 2026-06-02T00:00:00Z
 ms.custom: references_regions
 ai-usage: ai-assisted
-locale: en-us
 document_id: 64c86ac7-b656-0b18-be4a-81bd0765bc10
 document_version_independent_id: 081d6cd6-7a6f-8597-3f4b-e3ecf91c9231
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/support-matrix-defender-for-containers.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/support-matrix-defender-for-containers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/support-matrix-defender-for-containers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 80ba40de-ac32-96a7-c2d1-be9cddbb1953
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/support-matrix-defender-for-containers.md
 ---
 
-# Containers support matrix in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Containers support matrix in Defender for Cloud - Microsoft Defender for Cloud
 
 Important
 

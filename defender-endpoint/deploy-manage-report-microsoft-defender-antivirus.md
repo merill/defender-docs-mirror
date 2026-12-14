@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Deploy, manage, and report on Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: You can deploy and manage Microsoft Defender Antivirus with Intune, Microsoft Configuration Manager, Group Policy, PowerShell, or WMI.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/deploy-manage-report-microsoft-defender-antivirus
+platformId: 7c4ec7db-3c55-4f84-c0ac-85871aff0fcb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: You can deploy and manage Microsoft Defender Antivirus with Intune, Microsoft Configuration Manager, Group Policy, PowerShell, or WMI.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.custom: nextgen
-ms.reviewer: 
+ms.reviewer: ''
 ms.subservice: ngp
 ms.collection:
 - m365-security
 - tier2
 - mde-ngp
-locale: en-us
 document_id: 61d0aa71-feb4-207a-ff15-9e62dd27e17a
 document_version_independent_id: 61d0aa71-feb4-207a-ff15-9e62dd27e17a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/deploy-manage-report-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-manage-report-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/deploy-manage-report-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 7c4ec7db-3c55-4f84-c0ac-85871aff0fcb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/deploy-manage-report-microsoft-defender-antivirus.md
 ---
 
-# Deploy, manage, and report on Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy, manage, and report on Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 You can manage and report on Microsoft Defender Antivirus using one of several tools, such as:
 

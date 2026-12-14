@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Enable Defender for Open-source Relational Databases on Azure - Microsoft Defender for Cloud | Microsoft Learn
+description: Detect anomalous activity and attempts to exploit Azure Database for PostgreSQL and MySQL with Microsoft Defender for open-source relational databases.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-defender-for-databases-azure
+platformId: 234d8983-50b6-4e22-99a0-37c3319c4eae
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Detect anomalous activity and attempts to exploit Azure Database for PostgreSQL and MySQL with Microsoft Defender for open-source relational databases.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: b84fc073-882c-525d-7989-64ee23944cc9
 document_version_independent_id: 5f7757b9-4b86-979a-8fa1-25f529bf0fa5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/enable-defender-for-databases-azure.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/enable-defender-for-databases-azure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/enable-defender-for-databases-azure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 234d8983-50b6-4e22-99a0-37c3319c4eae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/enable-defender-for-databases-azure.md
 ---
 
-# Enable Defender for Open-source Relational Databases on Azure - Microsoft Defender for Cloud | Microsoft Learn
+# Enable Defender for Open-source Relational Databases on Azure - Microsoft Defender for Cloud
 
 Use Microsoft Defender for open-source relational databases to detect anomalous activity on Azure Database for PostgreSQL and Azure Database for MySQL. This article explains the prerequisites and the steps to enable the plan in Azure.
 

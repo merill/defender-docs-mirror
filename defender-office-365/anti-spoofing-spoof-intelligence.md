@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Review and manage spoof intelligence insight in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to review and manage spoof intelligence in Microsoft 365 to identify legitimate spoofed senders and improve anti-spoofing protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-spoofing-spoof-intelligence
-author: chrisda
-ms.author: chrisda
+platformId: 946b0a20-03dc-e187-1e3f-4e9dfdd0eff6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 978c3173-3578-4286-aaf4-8a10951978bf
@@ -19,37 +22,25 @@ ms.custom:
 - msecd-doc-authoring-1016
 - seo-marvel-apr2020
 - sfi-ga-nochange
-description: Learn how to review and manage spoof intelligence in Microsoft 365 to identify legitimate spoofed senders and improve anti-spoofing protection.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7c412300-28c1-063d-1363-598fed1e2078
 document_version_independent_id: 7c412300-28c1-063d-1363-598fed1e2078
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/anti-spoofing-spoof-intelligence.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anti-spoofing-spoof-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/anti-spoofing-spoof-intelligence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 946b0a20-03dc-e187-1e3f-4e9dfdd0eff6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/anti-spoofing-spoof-intelligence.md
 ---
 
-# Review and manage spoof intelligence insight in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Review and manage spoof intelligence insight in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 

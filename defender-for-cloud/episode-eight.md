@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for IoT - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Defender for IoT discovers devices to monitor and how it fits in the Microsoft Security portfolio.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-eight
+platformId: 097971f3-f070-ba05-fa65-5faa569c3a6d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how Defender for IoT discovers devices to monitor and how it fits in the Microsoft Security portfolio.
 ms.topic: reference
-ms.date: 2025-10-05T00:00:00.0000000Z
+ms.date: 2025-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a1183d40-ac0a-ba92-0dfb-46ef81a3af2a
 document_version_independent_id: 0ff32883-95e2-d4e8-7ec0-ba66f24b8af4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-eight.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-eight
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-eight.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 097971f3-f070-ba05-fa65-5faa569c3a6d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-eight.md
 ---
 
-# Microsoft Defender for IoT - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for IoT - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the Field, Dolev Zemer joins Yuri Diogenes to talk about how Defender for IoT works. Dolev explains the difference between OT Security and IT Security and how Defender for IoT fulfills this gap. Dolev also demonstrates how Defender for IoT discovers devices to monitor and how it fits in the Microsoft Security portfolio.
 

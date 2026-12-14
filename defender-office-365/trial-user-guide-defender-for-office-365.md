@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Office 365 trial user guide - Microsoft Defender for Office 365 | Microsoft Learn
+description: Microsoft Defender for Office 365 solutions trial user guide.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/trial-user-guide-defender-for-office-365
-author: chrisda
-ms.author: chrisda
+platformId: 0a4fc5b3-2255-f6cf-1504-90e689bffc68
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
 ms.collection:
 - m365-security
 - tier1
 ms.localizationpriority: high
 ms.service: defender-office-365
-description: Microsoft Defender for Office 365 solutions trial user guide.
 ms.custom:
 - trial-user guide
 - sfi-image-nochange
-ms.date: 2025-02-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-24T00:00:00Z
 document_id: dcdc3034-8765-4706-fcb0-47e06d09ca30
 document_version_independent_id: dcdc3034-8765-4706-fcb0-47e06d09ca30
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/trial-user-guide-defender-for-office-365.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: trial-user-guide-defender-for-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/trial-user-guide-defender-for-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 0a4fc5b3-2255-f6cf-1504-90e689bffc68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/trial-user-guide-defender-for-office-365.md
 ---
 
-# Microsoft Defender for Office 365 trial user guide - Microsoft Defender for Office 365 | Microsoft Learn
+# Microsoft Defender for Office 365 trial user guide - Microsoft Defender for Office 365
 
 Tip
 

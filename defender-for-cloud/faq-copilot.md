@@ -1,48 +1,38 @@
 ---
-layout: FAQ
 title: Common questions - Copilot in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Frequently asked questions about Copilot for Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-copilot
-summary: >
-  <p>Microsoft Defender for Cloud's integration with Microsoft Security Copilot brings the benefits of AI and automation to your security operations. Copilot helps you prioritize and respond to security incidents faster and more effectively.</p>
+platformId: 1ba43c30-396c-5e9a-9044-34856a2b602a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Microsoft Defender for Cloud's integration with Microsoft Security Copilot brings the benefits of AI and automation to your security operations. Copilot helps you prioritize and respond to security incidents faster and more effectively.</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Frequently asked questions about Copilot for Microsoft Defender for Cloud.
 ms.topic: faq
-ms.date: 2025-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-18T00:00:00Z
 document_id: bb104b12-e754-7c92-c706-139e542dbb2c
 document_version_independent_id: e539e628-02db-b313-e529-a5623cadb0d9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-copilot.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-copilot.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 1ba43c30-396c-5e9a-9044-34856a2b602a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-copilot.yml
 ---
 
-# Common questions - Copilot in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions - Copilot in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud's integration with Microsoft Security Copilot brings the benefits of AI and automation to your security operations. Copilot helps you prioritize and respond to security incidents faster and more effectively.
 

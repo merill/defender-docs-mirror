@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel API request examples for creating Data Collection Rules (DCRs) | Microsoft Learn
+description: See samples of API requests for creating Data Collection Rules and their associations, for use with the Azure Monitor Agent.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/api-dcr-reference
-author: guywi-ms
-ms.author: guywild
+platformId: 4082a4d3-dd6d-7a52-e729-b68036cfb153
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: See samples of API requests for creating Data Collection Rules and their associations, for use with the Azure Monitor Agent.
 ms.reviewer: noak
 ms.topic: reference
-ms.date: 2024-03-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-01T00:00:00Z
 document_id: 0d6198a2-c3b9-97de-8d63-d50b1382a304
 document_version_independent_id: c110cf10-61a9-247e-c9b2-0c508518c8f9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/api-dcr-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/api-dcr-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/api-dcr-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 4082a4d3-dd6d-7a52-e729-b68036cfb153
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/api-dcr-reference.md
 ---
 
-# Microsoft Sentinel API request examples for creating Data Collection Rules (DCRs) | Microsoft Learn
+# Microsoft Sentinel API request examples for creating Data Collection Rules (DCRs)
 
 This article presents some examples of API requests and responses for creating Data Collection Rules (DCRs) and DCR Associations (DCRAs) for use with the Azure Monitor Agent (AMA).
 

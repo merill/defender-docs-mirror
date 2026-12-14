@@ -1,53 +1,43 @@
 ---
-layout: Conceptual
 title: Defender for IoT - Update OT monitoring software - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to update the OT software on your Defender for IoT sensors so that you can manage updates efficiently.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/update-ot-software
-author: limwainstein
-ms.author: lwainstein
+platformId: 9c2b7f8d-fba2-aef1-54d6-9e4bba0b50e8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to update the OT software on your Defender for IoT sensors so that you can manage updates efficiently.
-ms.date: 2025-01-20T00:00:00.0000000Z
+ms.date: 2025-01-20T00:00:00Z
 ms.topic: upgrade-and-migration-article
-locale: en-us
 document_id: f07fc64a-12f4-0792-861a-15309ad19235
 document_version_independent_id: e3bedd28-04b8-16aa-ed9f-44784a6453ed
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/update-ot-software.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/update-ot-software
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/update-ot-software.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 9c2b7f8d-fba2-aef1-54d6-9e4bba0b50e8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/update-ot-software.md
 ---
 
-# Defender for IoT - Update OT monitoring software - Microsoft Defender for IoT | Microsoft Learn
+# Defender for IoT - Update OT monitoring software - Microsoft Defender for IoT
 
 This article describes how to update the OT software on your Defender for IoT sensors so that you can manage updates and stay up to date with the latest version.
 

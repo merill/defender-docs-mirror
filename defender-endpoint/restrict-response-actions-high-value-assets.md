@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Selective response actions on critical assets in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to onboard Tier-0 and high-value assets with restricted security operations in Microsoft Defender for Endpoint to reduce operational risk.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/restrict-response-actions-high-value-assets
-author: paulinbar
-ms.author: painbar
+platformId: 16f33dc7-4838-1b0d-6e4c-2e0b0d58eba5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to onboard Tier-0 and high-value assets with restricted security operations in Microsoft Defender for Endpoint to reduce operational risk.
 ms.service: defender-endpoint
 ms.reviewer: amibarayev
 ms.localizationpriority: medium
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 2c2121fa-787f-6826-55a7-1405bbb5ce63
 document_version_independent_id: 2c2121fa-787f-6826-55a7-1405bbb5ce63
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/restrict-response-actions-high-value-assets.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: restrict-response-actions-high-value-assets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/restrict-response-actions-high-value-assets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 16f33dc7-4838-1b0d-6e4c-2e0b0d58eba5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/restrict-response-actions-high-value-assets.md
 ---
 
-# Selective response actions on critical assets in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Selective response actions on critical assets in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 This article provides an overview of the Selective Response Actions capability in Microsoft Defender for Endpoint. Its target audience is security administrators and IT operations teams responsible for managing Microsoft Defender for Endpoint in environments that include Tier-0 systems and high-value assets (HVAs) such as domain controllers, ADFS servers, and other critical infrastructure.
 

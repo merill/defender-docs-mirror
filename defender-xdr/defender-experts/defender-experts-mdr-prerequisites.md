@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Before you begin using the Microsoft Defender Experts MDR service - Microsoft Defender XDR | Microsoft Learn
+description: To enable us to get started with the Defender Experts managed service, we require the following licensing prerequisites
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-prerequisites
-author: poliveria
-ms.author: pauloliveria
+platformId: bad491e0-4812-fd6c-20b2-e030c0218d48
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: To enable us to get started with the Defender Experts managed service, we require the following licensing prerequisites
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,31 +24,24 @@ ms.custom:
 - cx-ti
 - cx-dex
 - msecd-doc-authoring-1018
-ms.date: 2026-07-29T00:00:00.0000000Z
+ms.date: 2026-07-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 32a44d36-4347-bcc4-9820-58105cfc2022
 document_version_independent_id: 32a44d36-4347-bcc4-9820-58105cfc2022
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mdr-prerequisites.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mdr-prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mdr-prerequisites.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: bad491e0-4812-fd6c-20b2-e030c0218d48
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mdr-prerequisites.md
 ---
 
-# Before you begin using the Microsoft Defender Experts MDR service - Microsoft Defender XDR | Microsoft Learn
+# Before you begin using the Microsoft Defender Experts MDR service - Microsoft Defender XDR
 
 **Applies to:**
 

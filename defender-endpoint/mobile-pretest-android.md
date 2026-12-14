@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender for Endpoint prerelease builds on Android devices using Google Play preproduction tracks - Microsoft Defender for Endpoint | Microsoft Learn
+description: Set up a secure prerelease testing environment for Microsoft Defender for Endpoint on Android using Google Play preproduction tracks. Includes steps for limited user rollout and custom APK deployment in Android Enterprise and MAM scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mobile-pretest-android
-author: paulinbar
-ms.author: painbar
+platformId: aa45f835-4138-67a0-19dc-7cc6c7de4464
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Set up a secure prerelease testing environment for Microsoft Defender for Endpoint on Android using Google Play preproduction tracks. Includes steps for limited user rollout and custom APK deployment in Android Enterprise and MAM scenarios.
 ms.service: defender-endpoint
+ms.subservice: android
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -18,36 +21,24 @@ ms.collection:
 - mde-android
 ms.custom: partner-contribution, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.subservice: android
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: df9c35d5-e49d-4e29-3588-0141bb35de0e
 document_version_independent_id: df9c35d5-e49d-4e29-3588-0141bb35de0e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mobile-pretest-android.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mobile-pretest-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mobile-pretest-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: aa45f835-4138-67a0-19dc-7cc6c7de4464
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mobile-pretest-android.md
 ---
 
-# Deploy Microsoft Defender for Endpoint prerelease builds on Android devices using Google Play preproduction tracks - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy Microsoft Defender for Endpoint prerelease builds on Android devices using Google Play preproduction tracks - Microsoft Defender for Endpoint
 
 Learn how to setup a secure environment to safely test prerelease versions of Microsoft Defender for Endpoint on Android using Google Play preproduction tracks. This guide is useful for deploying prerelease builds or custom Defender for Endpoint Android Package Kit (APK) files to a limited number of users before fully deploying them to all users in your organization.
 

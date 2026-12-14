@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: How Microsoft names threat actors - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft names threat actors using a weather-based taxonomy. Find the full list of tracked actors with previous names and origin details.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming
+platformId: dacb0714-ef45-4030-9983-34910a174611
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: eavena
 ms.author: eravena
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft names threat actors using a weather-based taxonomy. Find the full list of tracked actors with previous names and origin details.
 ms.service: defender-xdr
 ms.mktglfcycl: secure
 ms.sitesec: library
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - m365-security
 - tier2
@@ -22,32 +24,23 @@ ms.custom:
 - msecd-doc-authoring-1012
 ms.topic: article
 ai-usage: ai-assisted
-ms.date: 2026-11-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-12T00:00:00Z
 document_id: 5e5b3874-aec8-372b-d35d-f710fe4a6852
 document_version_independent_id: 5e5b3874-aec8-372b-d35d-f710fe4a6852
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-threat-actor-naming.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-threat-actor-naming
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-threat-actor-naming.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: dacb0714-ef45-4030-9983-34910a174611
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-threat-actor-naming.md
 ---
 
-# How Microsoft names threat actors - Microsoft Defender XDR | Microsoft Learn
+# How Microsoft names threat actors - Microsoft Defender XDR
 
 Microsoft uses a weather-based naming taxonomy for threat actors. This taxonomy provides a more organized, articulate way to reference threat actors so that organizations can better prioritize and protect themselves, and so that security researchers already confronted with an overwhelming amount of threat intelligence data can more easily identify and track threats.
 

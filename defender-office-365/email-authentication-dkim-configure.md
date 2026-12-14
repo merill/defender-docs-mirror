@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: How to use DKIM for email in your custom domain - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how Microsoft 365 uses DomainKeys Identified Mail (DKIM) to sign outbound mail, and how to configure DKIM signing of outbound mail using custom domains.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure
-author: chrisda
-ms.author: chrisda
+platformId: aa3cabc9-cbe7-401b-662c-be5a18bffaae
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.localizationpriority: high
 ms.assetid: 56fee1c7-dc37-470e-9b09-33fff6d94617
@@ -21,36 +24,24 @@ ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
 - sfi-image-nochange
-description: Learn how Microsoft 365 uses DomainKeys Identified Mail (DKIM) to sign outbound mail, and how to configure DKIM signing of outbound mail using custom domains.
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: a8deb074-9a96-15f1-5ff2-c913fdfc9b7c
 document_version_independent_id: a8deb074-9a96-15f1-5ff2-c913fdfc9b7c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/email-authentication-dkim-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: email-authentication-dkim-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/email-authentication-dkim-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: aa3cabc9-cbe7-401b-662c-be5a18bffaae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/email-authentication-dkim-configure.md
 ---
 
-# How to use DKIM for email in your custom domain - Microsoft Defender for Office 365 | Microsoft Learn
+# How to use DKIM for email in your custom domain - Microsoft Defender for Office 365
 
 Tip
 

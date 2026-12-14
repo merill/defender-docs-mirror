@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Sentinel analytics rule migration blockers | Microsoft Learn
+description: Resolve blockers when migrating Microsoft Sentinel analytics rules to Microsoft Defender custom detections. Review report codes and validate changes safely.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-migration-blockers
+platformId: 426920cf-39c8-6adc-c26c-1b1255fe75b5
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: omerbinyamin
 ms.author: omerbinyamin
 breadcrumb_path: breadcrumb/toc.json
@@ -9,51 +13,37 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Resolve blockers when migrating Microsoft Sentinel analytics rules to Microsoft Defender custom detections. Review report codes and validate changes safely.
 ms.localizationpriority: high
 ms.collection: ms-security
 ms.topic: troubleshooting-general
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1032
-ms.date: 2026-11-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-15T00:00:00Z
 document_id: 308b2aea-43e9-b58c-16e6-8dd901269fdf
 document_version_independent_id: c83b4f13-2661-d487-0223-e3ccd4c799dd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-custom-detections-migration-blockers.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/transition-custom-detections-migration-blockers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/transition-custom-detections-migration-blockers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e593268-8d01-46ef-aa78-9d1388e6a294
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/264d03ab-bab8-454b-a56c-0fedead7f602
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 426920cf-39c8-6adc-c26c-1b1255fe75b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/transition-custom-detections-migration-blockers.md
 ---
 
-# Troubleshoot Microsoft Sentinel analytics rule migration blockers | Microsoft Learn
+# Troubleshoot Microsoft Sentinel analytics rule migration blockers
 
 When an analytics rule shows **Migration isn't available**, use its migration report to identify the blocker. Match the report code to the guidance, decide whether a change is safe, and validate the rule before reassessing eligibility.
 

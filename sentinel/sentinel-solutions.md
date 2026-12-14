@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel Content and Solutions Overview | Microsoft Learn
+description: Discover Microsoft Sentinel content and solutions, including data connectors and analysis tools, to enhance your security operations. Learn more today.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-solutions
-author: mberdugo
-ms.author: monaberdugo
+platformId: 65788f9c-b73a-ded5-3900-5d656e6f8539
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Discover Microsoft Sentinel content and solutions, including data connectors and analysis tools, to enhance your security operations. Learn more today.
 ms.reviewer: tbeerthuis
 ms.topic: overview
-ms.date: 2025-05-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-27T00:00:00Z
 document_id: 3f45082a-fa8f-d565-f244-604baf93264d
 document_version_independent_id: f3951f94-0fe6-1868-784e-e2a39652ce4c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sentinel-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/sentinel-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sentinel-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 65788f9c-b73a-ded5-3900-5d656e6f8539
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sentinel-solutions.md
 ---
 
-# Microsoft Sentinel Content and Solutions Overview | Microsoft Learn
+# Microsoft Sentinel Content and Solutions Overview
 
 Microsoft Sentinel content includes Security Information and Event Management (SIEM) solution components that help you ingest data, monitor, alert, and respond to security threats. This article explains the types of content and solutions in Microsoft Sentinel and how they help your security operations.
 

@@ -1,48 +1,38 @@
 ---
-layout: FAQ
 title: Common Questions - Defender for Databases - Microsoft Defender for Cloud | Microsoft Learn
+description: Get answers to frequently asked questions about Microsoft Defender for Databases.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-defender-for-databases
-summary: >
-  <p>Get answers to common questions about Microsoft Defender for Databases.</p>
+platformId: b61581fb-2513-b33f-7b7f-cdd9c47c636c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Get answers to common questions about Microsoft Defender for Databases.</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Get answers to frequently asked questions about Microsoft Defender for Databases.
 ms.topic: faq
-ms.date: 2025-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-18T00:00:00Z
 document_id: 44b778d4-d34f-01bd-d6ca-993c70a5e976
 document_version_independent_id: a3009f44-5891-64cf-4ad3-1a72d74e8c76
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-defender-for-databases.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-defender-for-databases
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-defender-for-databases.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: b61581fb-2513-b33f-7b7f-cdd9c47c636c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-defender-for-databases.yml
 ---
 
-# Common Questions - Defender for Databases - Microsoft Defender for Cloud | Microsoft Learn
+# Common Questions - Defender for Databases - Microsoft Defender for Cloud
 
 Get answers to common questions about Microsoft Defender for Databases.
 

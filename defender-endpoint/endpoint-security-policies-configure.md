@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Manage endpoint security policies in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to create, edit, assign, and verify endpoint security policies for Windows, macOS, and Linux in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/endpoint-security-policies-configure
-author: chrisda
-ms.author: chrisda
+platformId: f2a71774-485f-38d7-c070-87cf95a351ad
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create, edit, assign, and verify endpoint security policies for Windows, macOS, and Linux in the Microsoft Defender portal.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-09-25T00:00:00.0000000Z
+ms.date: 2026-09-25T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: ba9cb9ef-88c8-54eb-9e43-39173233dd35
 document_version_independent_id: ba9cb9ef-88c8-54eb-9e43-39173233dd35
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/endpoint-security-policies-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-security-policies-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/endpoint-security-policies-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: f2a71774-485f-38d7-c070-87cf95a351ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/endpoint-security-policies-configure.md
 ---
 
-# Manage endpoint security policies in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage endpoint security policies in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Typically, you [create and manage endpoint security policies in the Microsoft Intune admin center](/en-us/intune/device-configuration/endpoint-security/manage-policies). Intune can apply these policies to enrolled devices. With Defender for Endpoint security settings management, Intune can also apply supported policies to devices that are onboarded to Defender for Endpoint but aren't enrolled in Intune.
 
@@ -71,7 +62,7 @@ You have the following options to assign the required permissions:
 - [Microsoft Defender Unified role-based access control (RBAC)](/en-us/defender-xdr/manage-rbac):
 
     - *Create and manage policies*: **Authorization and settings/Security settings/Core Security settings (manage)**
-    - *Read-only access to policies*: **Authorization and settings/Security settings/Core Security settings (read)**
+    - Unified RBAC read permissions are not supported for policy inventory. Users assigned **Core Security settings (read)** cannot access the policy inventory based on that permission alone.
 - [Microsoft Intune role-based access control (RBAC)](/en-us/intune/intune-service/fundamentals/role-based-access-control): Microsoft recommends the Intune built-in [Endpoint Security Manager](/en-us/intune/intune-service/fundamentals/role-based-access-control#built-in-roles) role to align the level of permissions between Intune and the Microsoft Defender portal.
 - [Microsoft Entra permissions](/en-us/entra/identity/role-based-access-control/manage-roles-portal): Membership in the **Global Administrator**^\*^, **Security Administrator**, or **Intune Administrator** roles gives users the required permissions *and* permissions for other features in Microsoft 365.
 

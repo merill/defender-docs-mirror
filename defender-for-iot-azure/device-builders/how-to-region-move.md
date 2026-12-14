@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Move an iotSecuritySolutions Resource to Another Region by using the Azure Portal - Microsoft Defender for IoT | Microsoft Learn
+description: Move an iotSecuritySolutions resource from one Azure region to another by using the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/how-to-region-move
-author: limwainstein
-ms.author: lwainstein
+platformId: b90c3142-cd43-0105-2320-bc24b8e2e9a0
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Move an iotSecuritySolutions resource from one Azure region to another by using the Azure portal.
 ms.topic: how-to
 ms.custom: subject-moving-resources, msecd-doc-authoring-1016
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c8a77ab2-a103-7192-3f02-e73eea301104
 document_version_independent_id: 86d68148-fb44-97a0-8b2d-f71c50a15cb9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/how-to-region-move.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/how-to-region-move
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/how-to-region-move.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/816835a3-1c5d-4536-835c-4b59dc9c9d97
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a98c4e96-5248-4755-860b-6c76f1933f0c
-platformId: b90c3142-cd43-0105-2320-bc24b8e2e9a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/how-to-region-move.md
 ---
 
-# Move an iotSecuritySolutions Resource to Another Region by using the Azure Portal - Microsoft Defender for IoT | Microsoft Learn
+# Move an iotSecuritySolutions Resource to Another Region by using the Azure Portal - Microsoft Defender for IoT
 
 There are various scenarios for moving an existing resource from one region to another. For example, you might want to take advantage of features, and services that are only available in specific regions, to meet internal policy and governance requirements, or in response to capacity planning requirements.
 

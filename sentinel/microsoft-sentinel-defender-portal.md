@@ -1,59 +1,49 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel in the Microsoft Defender portal | Microsoft Learn
+description: Learn how Microsoft Sentinel integrates into the Microsoft Defender portal, compare capabilities with the Azure portal experience, and plan your transition.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-defender-portal
-author: guywi-ms
-ms.author: guywild
+platformId: 561d77c0-ef3a-ee02-3b45-ecd664f5299f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how Microsoft Sentinel integrates into the Microsoft Defender portal, compare capabilities with the Azure portal experience, and plan your transition.
 ms.reviewer: soulisabag
 ms.topic: overview
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: d90c1ec3-1323-0cf2-b10a-9bdc104b9f3a
 document_version_independent_id: 591e2fc1-c503-258e-e0b2-fc4394590f5e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/microsoft-sentinel-defender-portal.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/microsoft-sentinel-defender-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/microsoft-sentinel-defender-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: 561d77c0-ef3a-ee02-3b45-ecd664f5299f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/microsoft-sentinel-defender-portal.md
 ---
 
-# Microsoft Sentinel in the Microsoft Defender portal | Microsoft Learn
+# Microsoft Sentinel in the Microsoft Defender portal
 
 Microsoft Defender provides a unified cybersecurity solution that integrates endpoint protection, cloud security, identity protection, email security, threat intelligence, exposure management, and SIEM into a centralized platform powered by a modern data lake. It uses AI-driven defense to help organizations anticipate and stop attacks, ensuring efficient and effective security operations.
 
@@ -201,3 +191,58 @@ To open the automation page in the [Microsoft Defender portal](https://security.
 | **Watchlists** | **Setup & configuration** &gt; **Data management** &gt; **Watchlist** |
 | **Automation** | Automation navigation by package |
 | **Settings** | **Setup & configuration** &gt; **Settings** &gt; **Microsoft Sentinel** |
+
+### Manage redirection to the Defender portal
+
+Microsoft Sentinel is moving to the Microsoft Defender portal. Support for Microsoft Sentinel in the Azure portal ends on **March 31, 2027**. After that date, Microsoft Sentinel is only available in the Defender portal. 
+
+To help your team get ready, Microsoft Sentinel pages in the Azure portal send users to the matching page in the Defender portal.
+
+[!NOTE] Redirection doesn't change your data, your workspaces, your billing or your costs. Billing meters stay the same. 
+
+**Timeline**
+
+- **Until March 31, 2027**, You can turn off redirection temporarily if your team needs more time.
+- **From March 31, 2027,** Support for Microsoft Sentinel in the Azure portal ends. Microsoft Sentinel is available only in the Defender portal.
+
+**How redirection works**
+
+When redirection is on, a user who opens a redirected Microsoft Sentinel page in the Azure portal goes to the matching page in the Defender portal. 
+
+- **Connected workspace:** The user sees the message "This page has moved to the Defender portal" and can continue where they left off.
+
+**Workspace not connected:** The user sees the message "This page has moved to the Defender portal" with steps to connect the workspace. To keep using the page, an admin needs to connect the workspace to the Defender portal. For more information, see [Connect Microsoft Sentinel to the Defender portal](/en-us/azure/sentinel/move-to-defender). 
+
+Both messages include a link to turn off redirection if your team needs more time. 
+
+Redirection is set per user, for each workspace. When you turn off redirection, it's turned off only for you. 
+
+**Turn off redirection**
+
+If you aren't ready to work in the Defender portal yet, you can turn off redirection temporarily. Turning off redirection is available until March 31, 2027. 
+
+[!IMPORTANT] Turning off redirection lasts only **two weeks**. After two weeks, redirection turns back on and you'll be redirected again. To keep it off, turn it off again. 
+
+1. In the Azure portal, go to **Microsoft Sentinel** and select your workspace.
+2. Select **Settings**&gt;**Defender portal redirection**.
+3. Turn off **Redirect to the Defender portal**.
+4. Select what's keeping your team from moving to the Defender portal: 
+
+    1. We plan to move later
+    2. Our team needs time to learn the new experience
+    3. Our workflows or integrations depend on the Azure portal
+    4. We need help setting up access and permissions
+    5. We're missing a feature we need (tell us which feature)
+5. Save your changes.
+
+Redirection is turned off for you on this workspace for two weeks. You can open Microsoft Sentinel pages in the Azure portal without being redirected. 
+
+You can open the Defender portal directly at [security.microsoft.com](https://security.microsoft.com/) at any time. 
+
+**Frequently asked questions**
+
+1. **Does redirection change my data or my costs?** No. Your data, workspaces, billing meters and costs stay the same.
+2. **Can I turn off redirection permanently?** No. Each time you turn it off, it stays off for two weeks, and then you're redirected again. You can turn it off again until March 31, 2027. After that date, Microsoft Sentinel is available only in the Defender portal.
+3. **Who in my organization is affected when I turn off redirection?** Only you. Redirection is set per user, for each workspace. When you turn off redirection, it's turned off only for you. Other users in your organization are still redirected.
+4. **What happens if my workspace isn't connected to the Defender portal?** Users are still redirected. The redirection page explains how to connect your workspace. An admin needs to connect the workspace in the Defender portal to keep using Microsoft Sentinel there.
+5. **Can I still go back to the Azure portal?** Yes, until March 31, 2027. Turn off redirection as described in [Turn off redirection](https://microsofteur-my.sharepoint.com/personal/noak_microsoft_com/_layouts/15/embed.aspx?uniqueId=70f8f7cb-fcc3-4db5-8941-6fc93e0f86d4&amp;access_token=v1.eyJzaXRlaWQiOiJhZDZmZDZlNS01YWFiLTRkNjQtOGIyOC1kNDJiZjI4YTFkZmQiLCJhcHBfZGlzcGxheW5hbWUiOiJNMzY1Q2hhdENsaWVudCIsImFwcGlkIjoiYzBhYjhjZTktZTlhMC00MmU3LWIwNjQtMzNkNDIyZGY0MWYxIiwic25pZCI6Ijg5IiwiYXVkIjoiMDAwMDAwMDMtMDAwMC0wZmYxLWNlMDAtMDAwMDAwMDAwMDAwL21pY3Jvc29mdGV1ci1teS5zaGFyZXBvaW50LmNvbUA3MmY5ODhiZi04NmYxLTQxYWYtOTFhYi0yZDdjZDAxMWRiNDciLCJleHAiOiIxNzk2MjgyMTkyIn0.ChQKBGFjcnMSDGMyLGMzLGM2LGMxMApECgxlbnRyYV9jbGFpbXMSNENQQ2h4TmdHRUFBYUZuaGlTRE5mT1d4MU5sVXlUbTVuVUd0eFpVNTRRVkVxQURBQlFBRT0KMgoKYWN0b3JhcHBpZBIkMDAwMDAwMDMtMDAwMC0wMDAwLWMwMDAtMDAwMDAwMDAwMDAwEgsI7tq_l9bF6D8QBRoNMjAuMjMxLjEzMi4zNCosU0JzVE1aWG91ckpzS3VEOUt4OU56cmRBdnA2TWR5QjEzUmxZbHRwTStTOD0whwE4AUIQolTOtYJwAAA63ZCJwd7xkUoQaGFzaGVkcHJvb2Z0b2tlblILWyJkdmNfY21wIl1aC1siYXBwX3JlcyJdaiQwMDZkMjE5YS1kOTYyLTVhYjctYjU1MS01MDUyNmJiNWFjZjVyKTBoLmZ8bWVtYmVyc2hpcHwxMDAzMjAwM2IzODc3NjBiQGxpdmUuY29tegEyggESCb-I-XLxhq9BEZGrLXzQEdtHkgEDTm9hmgEJS2F0c292aWNoogESbm9ha0BtaWNyb3NvZnQuY29tqgEQMTAwMzIwMDNCMzg3NzYwQrIBXWFsbGZpbGVzLndyaXRlIGNvbnRhaW5lci5zZWxlY3RlZCBncm91cC5yZWFkIGFsbHNpdGVzLndyaXRlIGFsbHByb2ZpbGVzLnJlYWQgYWxscHJvZmlsZXMucmVhZMgBAeIBFnhiSDNfOWx1NlUyTm5nUGtxZU54QVE.D5H2ZzlH5IKlzPtagKTuTTarBk5b20XZ8sE6eb_KqPU&amp;viewer=Markdown&amp;embed=%7B%22htp%22%3Atrue%2C%22nb%22%3Atrue%2C%22o%22%3A%22https%3A%2F%2Fcopilot.cloud.microsoft%22%2C%22theme%22%3A%7B%22isInverted%22%3Afalse%7D%2C%22vo%22%3Atrue%2C%22clickTime%22%3A1796225092866%7D&amp;client_id=Microsoft_Cowork&amp;correlationId=a7912914-d02d-455e-a6f2-35ed8bd7b174#turn-off-redirection). Remember that Microsoft Sentinel in the Azure portal closes on March 31, 2027.

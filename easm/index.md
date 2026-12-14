@@ -1,8 +1,13 @@
 ---
-layout: Landing
 title: Defender External Attack Surface Management | Microsoft Learn
+description: Microsoft Defender External Attack Surface Management (Defender EASM) continuously discovers and maps your digital attack surface to provide an external view of your online infrastructure. This visibility enables security and IT teams to identify unknowns, prioritize risk, eliminate threats, and extend vulnerability and exposure control beyond the firewall.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/
+platformId: ab582447-ecae-d79b-7bfe-9d1ff76d2cbc
+locale: en-us
+uhfHeaderId: azure
+page_type: landing
 summary: Microsoft Defender External Attack Surface Management (Defender EASM) continuously discovers and maps your digital attack surface to provide an external view of your online infrastructure. This visibility enables security and IT teams to identify unknowns, prioritize risk, eliminate threats, and extend vulnerability and exposure control beyond the firewall.
+schema: Landing
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -10,41 +15,28 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Microsoft Defender External Attack Surface Management (Defender EASM) continuously discovers and maps your digital attack surface to provide an external view of your online infrastructure. This visibility enables security and IT teams to identify unknowns, prioritize risk, eliminate threats, and extend vulnerability and exposure control beyond the firewall.
 ms.topic: landing-page
-ms.date: 2024-02-27T00:00:00.0000000Z
+ms.date: 2024-02-27T00:00:00Z
 keywords: external-attack-surface-management
-locale: en-us
 document_id: f506c204-8025-1553-b284-391f8f0266d5
 document_version_independent_id: aca237d4-f442-fed2-1676-a7aea4c4fb12
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/index.yml
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: landing
 toc_rel: toc.json
 asset_id: external-attack-surface-management/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ab582447-ecae-d79b-7bfe-9d1ff76d2cbc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/index.yml
 ---
 
 # Defender External Attack Surface Management

@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Work with incident tasks in Microsoft Sentinel in the Azure portal | Microsoft Learn
+description: Learn how analysts can view, create, and complete incident tasks in the Azure portal to track and manage investigation workflow.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/work-with-tasks
-author: guywi-ms
-ms.author: guywild
+platformId: c282fa1d-1867-1d9e-c09d-bfa5937d8b59
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how analysts can view, create, and complete incident tasks in the Azure portal to track and manage investigation workflow.
 ms.reviewer: idpelleg
 ms.topic: how-to
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1014
 ai-usage: ai-assisted
-locale: en-us
 document_id: 92f0aee9-fbd6-e3aa-6f47-4b118e20bf74
 document_version_independent_id: e8ef334a-411e-b8f2-df83-d2093ac99b00
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/work-with-tasks.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/work-with-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/work-with-tasks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: c282fa1d-1867-1d9e-c09d-bfa5937d8b59
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/work-with-tasks.md
 ---
 
-# Work with incident tasks in Microsoft Sentinel in the Azure portal | Microsoft Learn
+# Work with incident tasks in Microsoft Sentinel in the Azure portal
 
 This article explains how SOC analysts can use incident tasks to manage their incident-handling workflow processes in Microsoft Sentinel in the Azure portal.
 

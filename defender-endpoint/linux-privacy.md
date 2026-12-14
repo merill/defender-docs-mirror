@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Privacy for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Privacy controls, how to configure policy settings that impact privacy and information about the diagnostic data that is collected in Microsoft Defender for Endpoint on Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-privacy
-author: paulinbar
-ms.author: painbar
+platformId: 6379321a-ea85-e4bd-ea39-615cbfb64455
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Privacy controls, how to configure policy settings that impact privacy and information about the diagnostic data that is collected in Microsoft Defender for Endpoint on Linux.
-ms.service: defender-endpoint
 ms.reviewer: gopkr
+ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: article
-ms.subservice: linux
-ms.date: 2024-10-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-11T00:00:00Z
 document_id: e70c32ab-e477-9b32-7146-af9694191beb
 document_version_independent_id: e70c32ab-e477-9b32-7146-af9694191beb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-privacy.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-privacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-privacy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 6379321a-ea85-e4bd-ea39-615cbfb64455
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-privacy.md
 ---
 
-# Privacy for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Privacy for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 Microsoft is committed to provide you with the information and controls you need to make choices about how your data is collected and used when you're using Defender for Endpoint on Linux.
 

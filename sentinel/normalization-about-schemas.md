@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Advanced Security Information Model (ASIM) schemas | Microsoft Learn
+description: This article explains Advanced Security Information Model (ASIM) schemas, and how they help. ASIM normalizes data from many different sources to a uniform presentation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-about-schemas
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: acc04d2b-0519-d800-cfcc-e5eb3b24eab0
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article explains Advanced Security Information Model (ASIM) schemas, and how they help. ASIM normalizes data from many different sources to a uniform presentation.
 ms.topic: article
-ms.date: 2026-09-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-09T00:00:00Z
 document_id: b15321ad-82c4-dbeb-00b8-47ced715869a
 document_version_independent_id: cf9361c1-1f5d-37d8-8dad-4dba77282a92
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-about-schemas.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-about-schemas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-about-schemas.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: acc04d2b-0519-d800-cfcc-e5eb3b24eab0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-about-schemas.md
 ---
 
-# Advanced Security Information Model (ASIM) schemas | Microsoft Learn
+# Advanced Security Information Model (ASIM) schemas
 
 An Advanced Security Information Model ([ASIM](normalization)) schema is a set of fields that represent an activity or entity. Using the fields from a normalized schema in a query ensures that the query works with every normalized source.
 
@@ -140,7 +132,7 @@ Note
 
 Aliases are intended to help an analyst with interactive queries. When using queries in reusable content such asn custom detections, analytic rules, or workbooks, use the aliased field rather than the alias. Using the aliased field ensures better performance, less errors and better query readability.
 
-In some cases, an alias can have the value of one of several fields, depending on which values are available in the event. For example, the [Dvc](normalization-common-fields#dvc) alias, aliases either the [DvcFQDN](normalization-common-fields#dvcfqdn), [DvcId](normalization-common-fields#dvcid), [DvcHostname](normalization-common-fields#dvchostname), or [DvcIpAddr](normalization-common-fields#dvcipaddr) , or [Event Product](normalization-common-fields#eventproduct) fields. When an alias can have several values, its type has to be a string to accommodate all possible aliased values. As a result, when assigning a value to such an alias, make sure to convert the type to string using the KQL function [tostring](/en-us/kusto/query/tostring-function?view=microsoft-sentinel&amp;preserve-view=true).[Native normalized tables](normalization-ingest-time#ingest-time-parsing) don't include aliases, as those would imply duplicate data storage. Instead the [stub parsers](normalization-ingest-time#combining-ingest-time-and-query-time-normalization) add the aliases. To implement aliases in parsers, create a copy of the original value by using the `extend` operator.
+In some cases, an alias can have the value of one of several fields, depending on which values are available in the event. For example, the [Dvc](normalization-common-fields#dvc) alias, aliases either the [DvcFQDN](normalization-common-fields#dvcfqdn), [DvcId](normalization-common-fields#dvcid), [DvcHostname](normalization-common-fields#dvchostname), or [DvcIpAddr](normalization-common-fields#dvcipaddr) , or [Event Product](normalization-common-fields#eventproduct) fields. When an alias can have several values, its type has to be a string to accommodate all possible aliased values. As a result, when assigning a value to such an alias, make sure to convert the type to string using the KQL function [tostring](/en-us/kusto/query/tostring-function?view=microsoft-sentinel&amp;preserve-view=true).[Native normalized tables](normalization-ingest-time#implementing-ingest-time-normalization) don't include aliases, as those would imply duplicate data storage. Instead the [stub parsers](normalization-ingest-time#combining-ingest-time-and-query-time-normalization) add the aliases. To implement aliases in parsers, create a copy of the original value by using the `extend` operator.
 
 ## Logical types
 

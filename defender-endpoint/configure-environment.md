@@ -1,49 +1,44 @@
 ---
-layout: Conceptual
 title: Configure network connectivity to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure firewall and proxy access for Microsoft Defender for Endpoint service URLs, including streamlined and standard connectivity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-environment
+platformId: 3d712430-7f9c-8dc0-ecf1-fc2c516feb68
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure firewall and proxy access for Microsoft Defender for Endpoint service URLs, including streamlined and standard connectivity.
 ms.service: defender-endpoint
-ms.reviewer: 
+ms.reviewer: ''
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.topic: how-to
 ms.subservice: onboard
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 440c7274-8fd3-0587-9b46-d2af3555fa50
 document_version_independent_id: 440c7274-8fd3-0587-9b46-d2af3555fa50
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-environment.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-environment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 3d712430-7f9c-8dc0-ecf1-fc2c516feb68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-environment.md
 ---
 
-# Configure network connectivity to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure network connectivity to Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Important
 

@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Modify content to use the Microsoft Sentinel Advanced Security Information Model (ASIM) | Microsoft Learn
+description: Learn how to convert existing Microsoft Sentinel analytics rules to use ASIM normalized data and understand how normalized content fits into the ASIM architecture.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-modify-content
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: e800ae73-08f5-4dba-2d3b-5b86aef373ff
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: Learn how to convert existing Microsoft Sentinel analytics rules to use ASIM normalized data and understand how normalized content fits into the ASIM architecture.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: af8983f4-77ee-95f8-ec31-78e86f4a40e7
 document_version_independent_id: 132bb95b-7bc8-cac8-edd5-38a18eb8e3ad
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-modify-content.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-modify-content
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-modify-content.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: e800ae73-08f5-4dba-2d3b-5b86aef373ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-modify-content.md
 ---
 
-# Modify content to use the Microsoft Sentinel Advanced Security Information Model (ASIM) | Microsoft Learn
+# Modify content to use the Microsoft Sentinel Advanced Security Information Model (ASIM)
 
 ## Convert Microsoft Sentinel content to use ASIM normalized data
 

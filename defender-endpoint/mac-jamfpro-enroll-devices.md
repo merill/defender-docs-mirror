@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Enroll macOS devices in Jamf Pro for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to enroll macOS devices in Jamf Pro so they can receive Microsoft Defender for Endpoint profiles and deployment policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-jamfpro-enroll-devices
-author: paulinbar
-ms.author: painbar
+platformId: e83e570a-0fee-df0d-e6f4-f69cda6da821
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to enroll macOS devices in Jamf Pro so they can receive Microsoft Defender for Endpoint profiles and deployment policies.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: how-to
-ms.subservice: macos
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: e22c0414-848e-abb5-2afe-0646ac3e8b51
 document_version_independent_id: e22c0414-848e-abb5-2afe-0646ac3e8b51
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-jamfpro-enroll-devices.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-jamfpro-enroll-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-jamfpro-enroll-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: e83e570a-0fee-df0d-e6f4-f69cda6da821
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-jamfpro-enroll-devices.md
 ---
 
-# Enroll macOS devices in Jamf Pro for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Enroll macOS devices in Jamf Pro for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Enroll macOS devices in Jamf Pro so Jamf Pro can deliver the configuration profiles and deployment policies required by Microsoft Defender for Endpoint. You can use invitation-based Device Enrollment or Automated Device Enrollment with a computer PreStage.
 

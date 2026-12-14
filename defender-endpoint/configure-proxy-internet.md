@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Configure proxy connectivity for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure proxy connectivity for Microsoft Defender for Endpoint sensors and Microsoft Defender Antivirus on Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-proxy-internet
-author: paulinbar
-ms.author: painbar
+platformId: 341b787d-f299-8172-4038-22181cc74376
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure proxy connectivity for Microsoft Defender for Endpoint sensors and Microsoft Defender Antivirus on Windows devices.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.topic: how-to
-ms.subservice: onboard
-ms.date: 2026-09-22T00:00:00.0000000Z
+ms.date: 2026-09-22T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 8d5f6697-ce0d-25b6-7ca5-57c2931711a0
 document_version_independent_id: 8d5f6697-ce0d-25b6-7ca5-57c2931711a0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-proxy-internet.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-proxy-internet
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-proxy-internet.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 341b787d-f299-8172-4038-22181cc74376
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-proxy-internet.md
 ---
 
-# Configure proxy connectivity for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure proxy connectivity for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint on Windows uses separate proxy settings for the endpoint detection and response (EDR) sensor and Microsoft Defender Antivirus. When devices must use a proxy to reach their respective cloud services, use this guidance to configure automatic discovery, component-specific static proxy settings, or a system-wide WinHTTP proxy. The guidance also covers proxy configuration for devices that use the Microsoft Monitoring Agent (MMA).
 

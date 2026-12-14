@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: IdentityInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about user account information in the IdentityInfo table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-identityinfo-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 4c3acf5c-d121-efba-212b-514270f9d181
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: izauer-bit
+ms.author: itaizauer
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about user account information in the IdentityInfo table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -22,35 +24,24 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1032
 ms.topic: reference
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4855ee67-f79f-16c5-58c7-562dc836239c
 document_version_independent_id: 4855ee67-f79f-16c5-58c7-562dc836239c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-identityinfo-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-identityinfo-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-identityinfo-table.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 4c3acf5c-d121-efba-212b-514270f9d181
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-identityinfo-table.md
 ---
 
-# IdentityInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# IdentityInfo table in the advanced hunting schema - Microsoft Defender XDR
 
 The `IdentityInfo` table in the [advanced hunting](advanced-hunting-overview) schema contains information about user accounts obtained from various services, including Microsoft Entra ID. Use this reference to construct queries that return information from this table.
 

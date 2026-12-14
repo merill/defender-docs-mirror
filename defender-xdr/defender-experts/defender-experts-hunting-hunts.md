@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Hunts in Microsoft Defender Experts Hunting overview - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Hunts in Microsoft Defender Experts Hunting gives security teams visibility into in-progress and completed expert-led threat investigations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-hunts
+platformId: 733b0483-3bea-d1fb-db69-365eaf8dcbfd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: dpersaud-microsoft
 ms.author: dpersaud
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Hunts in Microsoft Defender Experts Hunting gives security teams visibility into in-progress and completed expert-led threat investigations.
 ms.service: defender-experts-for-hunting
 ms.localizationpriority: medium
 ms.collection:
@@ -21,31 +23,24 @@ ms.custom:
 - msecd-doc-authoring-1028
 - cx-ti
 - cx-ean
-ms.date: 2026-09-22T00:00:00.0000000Z
+ms.date: 2026-09-22T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: 63564ab1-2149-4450-eced-2826b09f5042
 document_version_independent_id: 63564ab1-2149-4450-eced-2826b09f5042
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-hunting-hunts.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-hunting-hunts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-hunting-hunts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 733b0483-3bea-d1fb-db69-365eaf8dcbfd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-hunting-hunts.md
 ---
 
-# Hunts in Microsoft Defender Experts Hunting overview - Microsoft Defender XDR | Microsoft Learn
+# Hunts in Microsoft Defender Experts Hunting overview - Microsoft Defender XDR
 
 **Hunts** is an experience in Microsoft Defender Experts Hunting that gives security teams a centralized view of threat hunts Microsoft experts conduct in their environment. Use Hunts to see expert threat hunting activities while they're both in progress to see what threats we're currently tracking, and after completion to review the outcome and supporting details.
 

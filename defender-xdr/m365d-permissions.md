@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Manage access to Microsoft Defender XDR with Microsoft Entra global roles - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to manage access to Microsoft Defender XDR capabilities with Microsoft Entra global roles.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-permissions
-author: guywi-ms
-ms.author: guywild
+platformId: 550c0ea9-ba9c-200f-ae98-d0b2dbdcf8ae
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to manage access to Microsoft Defender XDR capabilities with Microsoft Entra global roles.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,35 +19,24 @@ ms.collection:
 - tier1
 - essentials-manage
 ms.topic: concept-article
-ms.date: 2024-05-08T00:00:00.0000000Z
+ms.date: 2024-05-08T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: f8c6a706-ab75-fb3e-93a7-f3e2d6d4872c
 document_version_independent_id: f8c6a706-ab75-fb3e-93a7-f3e2d6d4872c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-permissions.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 550c0ea9-ba9c-200f-ae98-d0b2dbdcf8ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-permissions.md
 ---
 
-# Manage access to Microsoft Defender XDR with Microsoft Entra global roles - Microsoft Defender XDR | Microsoft Learn
+# Manage access to Microsoft Defender XDR with Microsoft Entra global roles - Microsoft Defender XDR
 
 Note
 

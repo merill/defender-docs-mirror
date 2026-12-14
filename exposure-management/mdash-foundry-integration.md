@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Set up Microsoft Foundry for Codename MDASH - Agentic code scanner integration - Microsoft Security Exposure Management | Microsoft Learn
+description: Connect Codename MDASH - Agentic code scanner to your Microsoft Foundry project by creating a resource, deploying the required models, and providing the project endpoint and API key.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/mdash-foundry-integration
-author: noa-cafri-microsoft
-ms.author: noacafri
+platformId: fa300fee-25bf-e572-1ee3-fd32d6d42e7d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
+author: jbrotsos
+ms.author: jamesbrotsos
 ms.service: exposure-management
 breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Connect Codename MDASH - Agentic code scanner to your Microsoft Foundry project by creating a resource, deploying the required models, and providing the project endpoint and API key.
 ms.topic: how-to
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-08-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 936465ac-ad48-9fd5-6a96-2875da6d2d41
 document_version_independent_id: 936465ac-ad48-9fd5-6a96-2875da6d2d41
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/mdash-foundry-integration.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdash-foundry-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/mdash-foundry-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/de19c5b8-e208-412e-9238-db3f631dea5b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ea7bf5d6-7154-4ba9-8ebc-59117ccacd49
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: fa300fee-25bf-e572-1ee3-fd32d6d42e7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/mdash-foundry-integration.md
 ---
 
-# Set up Microsoft Foundry for Codename MDASH - Agentic code scanner integration - Microsoft Security Exposure Management | Microsoft Learn
+# Set up Microsoft Foundry for Codename MDASH - Agentic code scanner integration - Microsoft Security Exposure Management
 
 Create an Microsoft Foundry resource to use as part of the agentic code security setup. Microsoft Foundry hosts and serves the AI models that codename MDASH uses during agentic scans.
 

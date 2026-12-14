@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Prioritize, investigate and remediate vulnerabilities with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to review OT vulnerabilities, investigate affected devices, and take recommended remediation actions in Microsoft Defender for IoT in the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/prioritize-vulnerabilities
-author: limwainstein
-ms.author: lwainstein
+platformId: 2695b07d-ec92-b1aa-2d25-3f3f1fdca0d9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to review OT vulnerabilities, investigate affected devices, and take recommended remediation actions in Microsoft Defender for IoT in the Defender portal.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 6a560bc9-1845-fc82-2df4-b001f93ac976
 document_version_independent_id: 6a560bc9-1845-fc82-2df4-b001f93ac976
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/prioritize-vulnerabilities.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: prioritize-vulnerabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/prioritize-vulnerabilities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 2695b07d-ec92-b1aa-2d25-3f3f1fdca0d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/prioritize-vulnerabilities.md
 ---
 
-# Prioritize, investigate and remediate vulnerabilities with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Prioritize, investigate and remediate vulnerabilities with Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 With vulnerability management, Microsoft Defender for IoT in the Defender portal provides extended coverage for operational technology (OT) networks, gathers OT device data into one place, and displays the data with the other devices on your network.
 

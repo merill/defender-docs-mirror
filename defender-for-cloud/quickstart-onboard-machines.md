@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Connect on-premises machines - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to connect your non-Azure machines to Microsoft Defender for Cloud and monitor their security posture using Azure Arc and Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/quickstart-onboard-machines
+platformId: a35bb124-aa91-9bb5-5d5c-ce2d119996a9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to connect your non-Azure machines to Microsoft Defender for Cloud and monitor their security posture using Azure Arc and Defender for Endpoint.
 ms.topic: install-set-up-deploy
-ms.date: 2025-03-13T00:00:00.0000000Z
-ms.custom: mode-other
+ms.date: 2026-12-11T00:00:00Z
+ms.custom: mode-other, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: cb148219-4291-6b26-8ac2-6842cbd9badc
 document_version_independent_id: e8f34ded-655c-1209-3669-7e468b8fbee8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/quickstart-onboard-machines.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/quickstart-onboard-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/quickstart-onboard-machines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: a35bb124-aa91-9bb5-5d5c-ce2d119996a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/quickstart-onboard-machines.md
 ---
 
-# Connect on-premises machines - Microsoft Defender for Cloud | Microsoft Learn
+# Connect on-premises machines - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud monitors the security posture of non-Azure machines, but first you need to connect them to Azure.
 
@@ -83,9 +74,9 @@ To deploy Azure Arc on one machine, follow the instructions in [Quickstart: Conn
 
 To deploy Azure Arc on multiple machines at scale, follow the instructions in [Connect hybrid machines to Azure at scale](/en-us/azure/azure-arc/servers/onboard-service-principal).
 
-## Microsoft Defender for Endpoint integration
+## Defender for Endpoint protection
 
-Defender for Servers uses an [integration with Microsoft Defender for Endpoint](integration-defender-for-endpoint) to provide real-time threat detection, automated response capabilities, vulnerability assessments, software inventory, and more. To ensure servers are secure and receive all the security benefits of Defender for Servers, verify that the [Defender for Endpoint integration](enable-defender-for-endpoint) is enabled on your subscriptions.
+Defender for Servers P1 and P2 include Microsoft Defender for Endpoint protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). In Defender, the endpoint-protection setting controls MDE sensor provisioning. Verify that the setting is enabled and the prerequisites are met to provision the sensor. For details, see [Defender for Endpoint protection in Defender for Servers](integration-defender-for-endpoint).
 
 ## Verify that your machines are connected
 

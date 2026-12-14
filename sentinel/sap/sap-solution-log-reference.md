@@ -1,57 +1,48 @@
 ---
-layout: Conceptual
 title: Log and table reference for the Microsoft Sentinel solution for SAP applications | Microsoft Learn
+description: Learn about the SAP logs, tables, and functions available from the Microsoft Sentinel solution for SAP applications.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-solution-log-reference
-author: mberdugo
-ms.author: monaberdugo
+platformId: ef532e6f-686f-f410-4282-0b7fc15b958d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn about the SAP logs, tables, and functions available from the Microsoft Sentinel solution for SAP applications.
 ms.topic: reference
 ms.custom: mvc
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
-locale: en-us
 document_id: 153f9a52-f1b4-d3b4-600a-564ea273aef4
 document_version_independent_id: 3d927686-8487-dbe0-750b-6b8d02d4fed0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/sap-solution-log-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/sap-solution-log-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/sap-solution-log-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: ef532e6f-686f-f410-4282-0b7fc15b958d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/sap-solution-log-reference.md
 ---
 
-# Log and table reference for the Microsoft Sentinel solution for SAP applications | Microsoft Learn
+# Log and table reference for the Microsoft Sentinel solution for SAP applications
 
 This article describes the logs and tables available as part of the Microsoft Sentinel solution for SAP applications and its data connector.
 

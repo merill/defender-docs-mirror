@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: Get started with OT monitoring - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to set up an OT plan with Microsoft Defender for IoT and configure your network sensors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/getting-started
-author: limwainstein
-ms.author: lwainstein
+platformId: 461d3aae-a710-67c4-798e-354dcd80c2f0
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to set up an OT plan with Microsoft Defender for IoT and configure your network sensors.
 ms.topic: get-started
-ms.date: 2026-05-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-31T00:00:00Z
 document_id: c8b51c7a-dbe0-5ab2-d489-4d4de13ef5bc
 document_version_independent_id: 27b832c9-ee2e-d1eb-d57d-e5f41ede09c6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/getting-started.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/getting-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/getting-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 461d3aae-a710-67c4-798e-354dcd80c2f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/getting-started.md
 ---
 
-# Get started with OT monitoring - Microsoft Defender for IoT | Microsoft Learn
+# Get started with OT monitoring - Microsoft Defender for IoT
 
 This article describes how to set up an OT plan for Microsoft Defender for IoT. Use Defender for IoT to monitor network traffic across your OT networks.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Allow Microsoft Defender for Endpoint Scripts with WDAC - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure WDAC script enforcement to allow built-in Microsoft Defender for Endpoint PowerShell scripts to run in FullLanguage mode.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-wdac-script-enforcement-mde
-author: chrisda
-ms.author: chrisda
+platformId: 075691c4-04ac-110a-c52a-931918fe8145
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure WDAC script enforcement to allow built-in Microsoft Defender for Endpoint PowerShell scripts to run in FullLanguage mode.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
@@ -19,35 +21,24 @@ ms.collection:
 - tier2
 - mde-asr
 ms.custom: msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: aa18e9d7-4f4f-cf27-0f5c-5bd0216ca301
 document_version_independent_id: aa18e9d7-4f4f-cf27-0f5c-5bd0216ca301
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-wdac-script-enforcement-mde.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-wdac-script-enforcement-mde
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-wdac-script-enforcement-mde.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-platformId: 075691c4-04ac-110a-c52a-931918fe8145
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-wdac-script-enforcement-mde.md
 ---
 
-# Allow Microsoft Defender for Endpoint Scripts with WDAC - Microsoft Defender for Endpoint | Microsoft Learn
+# Allow Microsoft Defender for Endpoint Scripts with WDAC - Microsoft Defender for Endpoint
 
 This article explains how to configure allow rules in Windows Defender Application Control (WDAC), also known as [App Control for Business](/en-us/windows/security/application-security/application-control/app-control-for-business/appcontrol), to let built-in Microsoft Defender for Endpoint PowerShell scripts run in **FullLanguage** mode. Without the appropriate WDAC allow rules, MDE features that rely on PowerShell scripts don't work as expected. Before you start, review the prerequisites and planning considerations.
 

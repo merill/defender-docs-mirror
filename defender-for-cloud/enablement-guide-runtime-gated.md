@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Configure gated deployment rules for Kubernetes container images - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to configure gated deployment rules in Microsoft Defender for Containers to audit or block Kubernetes deployments based on container image vulnerability findings.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/enablement-guide-runtime-gated
+platformId: 01dd134b-60c1-7135-98ab-04515f56b9c1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Learn how to configure gated deployment rules in Microsoft Defender for Containers to audit or block Kubernetes deployments based on container image vulnerability findings.
-ms.date: 2026-06-07T00:00:00.0000000Z
+ms.date: 2026-06-07T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 82a309fb-f360-1c52-6c1d-e073e2af2d93
 document_version_independent_id: 88ba05ea-9c59-7b93-da6a-7e24e3ae0f24
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/enablement-guide-runtime-gated.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/enablement-guide-runtime-gated
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/enablement-guide-runtime-gated.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-platformId: 01dd134b-60c1-7135-98ab-04515f56b9c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/enablement-guide-runtime-gated.md
 ---
 
-# Configure gated deployment rules for Kubernetes container images - Microsoft Defender for Cloud | Microsoft Learn
+# Configure gated deployment rules for Kubernetes container images - Microsoft Defender for Cloud
 
 This article shows you how to configure gated deployment rules in Microsoft Defender for Containers.
 

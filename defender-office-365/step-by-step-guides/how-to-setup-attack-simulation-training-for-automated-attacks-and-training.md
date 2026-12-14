@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Set up automated attacks and training in Attack Simulation Training - Microsoft Defender for Office 365 | Microsoft Learn
+description: Automate Attack Simulation Training campaigns and send payloads to target users. Learn how to create automated simulation flows with specific techniques and payloads that run when defined conditions are met.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/how-to-setup-attack-simulation-training-for-automated-attacks-and-training
-author: chrisda
-ms.author: chrisda
+platformId: d5a2214c-26ef-5b86-356d-5590cc25f9d4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Automate Attack Simulation Training campaigns and send payloads to target users. Learn how to create automated simulation flows with specific techniques and payloads that run when defined conditions are met.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: d6de3b45-2139-55a3-15b1-8272410ce124
 document_version_independent_id: d6de3b45-2139-55a3-15b1-8272410ce124
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/how-to-setup-attack-simulation-training-for-automated-attacks-and-training.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/how-to-setup-attack-simulation-training-for-automated-attacks-and-training
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/how-to-setup-attack-simulation-training-for-automated-attacks-and-training.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: d5a2214c-26ef-5b86-356d-5590cc25f9d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/how-to-setup-attack-simulation-training-for-automated-attacks-and-training.md
 ---
 
-# Set up automated attacks and training in Attack Simulation Training - Microsoft Defender for Office 365 | Microsoft Learn
+# Set up automated attacks and training in Attack Simulation Training - Microsoft Defender for Office 365
 
 Attack simulation training lets you run safe attack simulations to test your organization's phishing risk. It also helps teach users how to spot and avoid phishing attacks. This guide shows you how to set up automated flows with specific techniques and payloads that launch when your chosen conditions are met. Before you start, review the prerequisites to confirm you have the required licensing and permissions.
 

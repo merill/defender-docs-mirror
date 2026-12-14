@@ -1,56 +1,45 @@
 ---
-layout: Conceptual
 title: Azure user roles and permissions for Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the Azure user roles and permissions available for OT and Enterprise IoT monitoring with Microsoft Defender for IoT on the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/roles-azure
-author: limwainstein
-ms.author: lwainstein
+platformId: 5e5fd7a1-bf71-1c30-a028-c4039f0ea273
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the Azure user roles and permissions available for OT and Enterprise IoT monitoring with Microsoft Defender for IoT on the Azure portal.
-ms.date: 2023-10-22T00:00:00.0000000Z
+ms.date: 2023-10-22T00:00:00Z
 ms.topic: concept-article
 ms.custom: enterprise-iot
-ms.collection:
-- zerotrust-extra
-locale: en-us
+ms.collection: zerotrust-extra
 document_id: 6f8f12f4-a888-e00a-411a-e1e4feb80ec0
 document_version_independent_id: 8a8d1e16-03cf-814d-6d34-a8f074647f3d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/roles-azure.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/roles-azure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/roles-azure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: 5e5fd7a1-bf71-1c30-a028-c4039f0ea273
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/roles-azure.md
 ---
 
-# Azure user roles and permissions for Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Azure user roles and permissions for Microsoft Defender for IoT - Microsoft Defender for IoT
 
 Microsoft Defender for IoT uses [Azure Role-Based Access Control (RBAC)](/en-us/azure/role-based-access-control/) to provide access to Defender for IoT monitoring services and data on the Azure portal.
 

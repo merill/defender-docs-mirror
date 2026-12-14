@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Multitenant identities - Microsoft Defender XDR | Microsoft Learn
+description: A multi-tenant identity inventory
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/multitenant-identities-inventory
-author: guywi-ms
-ms.author: guywild
+platformId: 32a6e2a1-e939-3c8f-f87e-8a8ae1d2e186
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: A multi-tenant identity inventory
 ms.service: defender-xdr
 ms.topic: article
-ms.date: 2025-06-29T00:00:00.0000000Z
+ms.date: 2025-06-29T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: a1b7ff54-c13e-59e6-6454-4a27313a72ed
 document_version_independent_id: a1b7ff54-c13e-59e6-6454-4a27313a72ed
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/multitenant-identities-inventory.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: multitenant-identities-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/multitenant-identities-inventory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 32a6e2a1-e939-3c8f-f87e-8a8ae1d2e186
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/multitenant-identities-inventory.md
 ---
 
-# Multitenant identities - Microsoft Defender XDR | Microsoft Learn
+# Multitenant identities - Microsoft Defender XDR
 
 The **Identities** page in multitenant management enables you to quickly manage tenants and identities.
 

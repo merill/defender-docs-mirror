@@ -1,28 +1,29 @@
 ---
-layout: Conceptual
 title: Transition MSSP-managed deployments to Microsoft Defender | Microsoft Learn
+description: Learn how managed security service providers can update content deployments, delegated access, and permissions when transitioning from Microsoft Sentinel to ISOC in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-mssp-deployments
-author: mberdugo
-ms.author: monaberdugo
+platformId: 956c4e0a-ae22-00b7-a23c-72800c52e399
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how managed security service providers can update content deployments, delegated access, and permissions when transitioning from Microsoft Sentinel to ISOC in Microsoft Defender.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -33,33 +34,22 @@ ms.collection:
 - msftsolution-secops
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 2ca0f647-cd9a-4c13-e2e6-83ed4b04ff1a
 document_version_independent_id: 02cd359a-c7af-81e7-adfe-31750949bcc6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-mssp-deployments.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/transition-mssp-deployments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/transition-mssp-deployments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 956c4e0a-ae22-00b7-a23c-72800c52e399
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/transition-mssp-deployments.md
 ---
 
-# Transition MSSP-managed deployments to Microsoft Defender | Microsoft Learn
+# Transition MSSP-managed deployments to Microsoft Defender
 
 Managed security service providers (MSSPs) often manage detections, workbooks, automation, and access across multiple customer tenants.
 

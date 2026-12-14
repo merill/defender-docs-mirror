@@ -1,20 +1,21 @@
 ---
-layout: Conceptual
 title: How do I pilot and deploy Microsoft Defender for Endpoint? - Microsoft Defender XDR | Microsoft Learn
+description: How to pilot and deploy Microsoft Defender for Endpoint in your production Microsoft 365 tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/pilot-deploy-defender-endpoint
-author: guywi-ms
-ms.author: guywild
+platformId: 8134b60f-c0f9-5a50-d638-0be75acd2f1c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: How to pilot and deploy Microsoft Defender for Endpoint in your production Microsoft 365 tenant.
 search.appverid: met150
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
-ms.date: 2025-06-19T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-06-19T00:00:00Z
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -25,29 +26,22 @@ ms.collection:
 - highpri
 - tier1
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: e1d2a427-344c-c483-3da0-6a1a0da406ce
 document_version_independent_id: e1d2a427-344c-c483-3da0-6a1a0da406ce
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/pilot-deploy-defender-endpoint.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pilot-deploy-defender-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/pilot-deploy-defender-endpoint.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8134b60f-c0f9-5a50-d638-0be75acd2f1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/pilot-deploy-defender-endpoint.md
 ---
 
-# How do I pilot and deploy Microsoft Defender for Endpoint? - Microsoft Defender XDR | Microsoft Learn
+# How do I pilot and deploy Microsoft Defender for Endpoint? - Microsoft Defender XDR
 
 This article provides a workflow for piloting and deploying Microsoft Defender for Endpoint in your organization. You can use these recommendations to onboard Microsoft Defender for Endpoint as an individual cybersecurity tool or as part of an end-to-end solution with Microsoft Defender.
 

@@ -1,16 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint partner opportunities and scenarios - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how you can extend existing security offerings on top of the open framework and a rich set of APIs to build extensions and integrations with Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/partner-integration
-author: paulinbar
-ms.author: painbar
+platformId: 8db3d9d5-1fac-18a8-c895-e7db9cee7aca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn how you can extend existing security offerings on top of the open framework and a rich set of APIs to build extensions and integrations with Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -18,30 +19,23 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: concept-article
-ms.date: 2026-06-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-08T00:00:00Z
 document_id: e725e620-33ce-453c-85c7-c6756642ed02
 document_version_independent_id: e725e620-33ce-453c-85c7-c6756642ed02
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/partner-integration.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: partner-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/partner-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8db3d9d5-1fac-18a8-c895-e7db9cee7aca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/partner-integration.md
 ---
 
-# Microsoft Defender for Endpoint partner opportunities and scenarios - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint partner opportunities and scenarios - Microsoft Defender for Endpoint
 
 Partners can easily extend their existing security offerings on top of the open framework and a rich and complete set of APIs to build extensions and integrations with Defender for Endpoint.
 

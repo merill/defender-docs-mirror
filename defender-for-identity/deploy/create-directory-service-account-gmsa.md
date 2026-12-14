@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure a gMSA directory service account for Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+description: Create and configure a group managed service account (gMSA) for use as the Directory service account in Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/create-directory-service-account-gmsa
+platformId: f2bb2486-f4ff-6a2d-f103-b0da0f92d430
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Create and configure a group managed service account (gMSA) for use as the Directory service account in Microsoft Defender for Identity.
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ms.topic: how-to
 ms.reviewer: rlitinsky
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: f4a83331-8527-272d-0d91-e53ce52680e0
 document_version_independent_id: f4a83331-8527-272d-0d91-e53ce52680e0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/deploy/create-directory-service-account-gmsa.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy/create-directory-service-account-gmsa
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/deploy/create-directory-service-account-gmsa.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: f2bb2486-f4ff-6a2d-f103-b0da0f92d430
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/create-directory-service-account-gmsa.md
 ---
 
-# Configure a gMSA directory service account for Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+# Configure a gMSA directory service account for Defender for Identity - Microsoft Defender for Identity
 
 Create and configure a [group managed service account (gMSA)](/en-us/windows-server/security/group-managed-service-accounts/getting-started-with-group-managed-service-accounts) for the sensor v2.x to use when reading Active Directory data (querying objects, tracking changes, resolving entities). This is separate from the [action account](manage-action-accounts) used to perform remediation actions like disabling users or resetting passwords. Before you begin, review the prerequisites for creating a gMSA for sensor v2.x deployments.
 
@@ -127,7 +118,8 @@ Import-Module ActiveDirectory
 # Set the group
 if ($gMSA_HostsGroupName -eq 'Domain Controllers') {
     $gMSA_HostsGroup = Get-ADGroup -Identity 'Domain Controllers'
-} else {# If this group is being created at the root of a forest and will be used across multiple domains or subdomains then the -GroupScope parameter should be changed to Universal
+} else {
+	# If this group is being created at the root of a forest and will be used across multiple domains or subdomains then the -GroupScope parameter should be changed to Universal
     $gMSA_HostsGroup = New-ADGroup -Name $gMSA_HostsGroupName -GroupScope DomainLocal -PassThru
     $gMSA_HostNames | ForEach-Object { Get-ADComputer -Identity $_ } |
         ForEach-Object { Add-ADGroupMember -Identity $gMSA_HostsGroupName -Members $_ }

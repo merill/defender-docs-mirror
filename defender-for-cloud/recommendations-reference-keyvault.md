@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Reference table for all Keyvault security recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists all Microsoft Defender for Cloud Keyvault security recommendations that help you harden and protect your resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-keyvault
+platformId: 86d5d35b-7eb2-3a8c-5eca-fd0ce4b8f332
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists all Microsoft Defender for Cloud Keyvault security recommendations that help you harden and protect your resources.
 ms.topic: reference
-ms.date: 2025-04-29T00:00:00.0000000Z
+ms.date: 2025-04-29T00:00:00Z
 ms.custom: generated
 ai-usage: ai-assisted
-locale: en-us
 document_id: 88bc0ef1-25b3-3764-b256-64d56bb48a80
 document_version_independent_id: c1b8e157-0f72-60ce-4266-7081010b7708
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/recommendations-reference-keyvault.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/recommendations-reference-keyvault
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/recommendations-reference-keyvault.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 86d5d35b-7eb2-3a8c-5eca-fd0ce4b8f332
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/recommendations-reference-keyvault.md
 ---
 
-# Reference table for all Keyvault security recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Reference table for all Keyvault security recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This article lists all the Keyvault security recommendations you might see in Microsoft Defender for Cloud.
 

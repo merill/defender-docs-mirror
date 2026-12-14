@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Review Security Initiatives in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to effectively manage and track security initiatives using Microsoft Security Exposure Management to improve your organization's security posture.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/initiatives
+platformId: 82196ae3-203b-b0f7-b623-203a2586e167
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,39 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to effectively manage and track security initiatives using Microsoft Security Exposure Management to improve your organization's security posture.
 ai-usage: ai-assisted
 ms.topic: how-to
-ms.date: 2025-07-30T00:00:00.0000000Z
+ms.date: 2025-07-30T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: fbbb0e89-b35b-7e2c-3cef-5d47c63f9863
 document_version_independent_id: fbbb0e89-b35b-7e2c-3cef-5d47c63f9863
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/initiatives.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: initiatives
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/initiatives.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 82196ae3-203b-b0f7-b623-203a2586e167
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/initiatives.md
 ---
 
-# Review Security Initiatives in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Review Security Initiatives in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 [Microsoft Security Exposure Management](microsoft-security-exposure-management) offers a focused, metric-driven way of tracking exposure in specific security areas using security initiatives. This article describes how to view initiatives and their scores, set target scores, check score trends and history, and review associated metrics and recommendations. Before you start, review the prerequisites for security initiatives.
 

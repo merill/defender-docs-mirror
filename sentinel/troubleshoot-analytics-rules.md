@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Troubleshooting analytics rules in Microsoft Sentinel | Microsoft Learn
+description: Learn how to deal with certain known issues that can affect analytics rules, and understand the meaning of AUTO DISABLED.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/troubleshoot-analytics-rules
-author: guywi-ms
-ms.author: guywild
+platformId: 6504171f-b9b3-30ed-6543-cdf442e5794f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to deal with certain known issues that can affect analytics rules, and understand the meaning of AUTO DISABLED.
 ms.reviewer: noak
 ms.topic: troubleshooting-general
 ms.custom: devx-track-arm-template
-ms.date: 2024-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-26T00:00:00Z
 document_id: 989a4c19-ddce-6018-349b-e0a8b70e9ae7
 document_version_independent_id: 3e156556-c213-0693-757d-58afa2c901e7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/troubleshoot-analytics-rules.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/troubleshoot-analytics-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/troubleshoot-analytics-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 6504171f-b9b3-30ed-6543-cdf442e5794f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/troubleshoot-analytics-rules.md
 ---
 
-# Troubleshooting analytics rules in Microsoft Sentinel | Microsoft Learn
+# Troubleshooting analytics rules in Microsoft Sentinel
 
 Important
 

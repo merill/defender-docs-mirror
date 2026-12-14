@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Protecting VM secrets with Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to protect VM secrets with Defender for Server's agentless secrets scanning in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/secrets-scanning-servers
+platformId: efa6e365-3da1-91d2-af4a-ba55f767f969
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to protect VM secrets with Defender for Server's agentless secrets scanning in Microsoft Defender for Cloud.
 ms.topic: overview
-ms.date: 2025-02-26T00:00:00.0000000Z
+ms.date: 2025-02-26T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 60365b3f-3ef5-6a45-cea3-d8283ea113e1
 document_version_independent_id: 58b46033-373c-776e-29e3-bd4e2f381b4b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/secrets-scanning-servers.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/secrets-scanning-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/secrets-scanning-servers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: efa6e365-3da1-91d2-af4a-ba55f767f969
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/secrets-scanning-servers.md
 ---
 
-# Protecting VM secrets with Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Protecting VM secrets with Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud provides [secrets scanning](secrets-scanning) in a number of scenarios, including scanning for machine secrets.
 

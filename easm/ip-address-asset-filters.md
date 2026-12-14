@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: IP Address Asset Filters - Defender EASM IP address asset filters | Microsoft Learn
+description: This article outlines the filter functionality available in Microsoft Defender External Attack Surface Management for IP address assets specifically, including operators and applicable field values.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/ip-address-asset-filters
+platformId: aebcbd14-c8c6-2aac-2c81-08dcaab9a872
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,47 +13,33 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: This article outlines the filter functionality available in Microsoft Defender External Attack Surface Management for IP address assets specifically, including operators and applicable field values.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: fb8a39c6-fdfe-a6e6-6e4e-4f1f643f9e9f
 document_version_independent_id: 2aa19489-4e9b-5171-6287-cf37bf91d5c8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/ip-address-asset-filters.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/ip-address-asset-filters
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/ip-address-asset-filters.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: aebcbd14-c8c6-2aac-2c81-08dcaab9a872
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/ip-address-asset-filters.md
 ---
 
-# IP Address Asset Filters - Defender EASM IP address asset filters | Microsoft Learn
+# IP Address Asset Filters - Defender EASM IP address asset filters
 
 This article provides a comprehensive reference for all filters that apply specifically to IP address assets in Microsoft Defender External Attack Surface Management. Use these filters when searching your inventory for a specific subset of IP addresses based on criteria such as port status, geolocation, web components, banners, and CVE scores. This article organizes the available filters into two categories: Defined value filters, which provide predefined options, and Freeform filters, which accept custom input. Each category lists the applicable operators and expected value formats.
 

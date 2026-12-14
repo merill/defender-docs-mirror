@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Troubleshoot performance issues - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot high CPU usage related to the real-time protection service in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-performance-issues
-author: paulinbar
-ms.author: painbar
+platformId: ae28f1cf-14bc-fb9c-5f0c-873a683e907c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot high CPU usage related to the real-time protection service in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2025-10-20T00:00:00.0000000Z
+ms.date: 2025-10-20T00:00:00Z
 ms.topic: troubleshooting
 ms.subservice: ngp
 ms.collection:
 - m365-security
 - tier3
 - mde-ngp
-locale: en-us
 document_id: 3a55c747-995d-7a57-06d7-542b1d4e2029
 document_version_independent_id: 3a55c747-995d-7a57-06d7-542b1d4e2029
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-performance-issues.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-performance-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-performance-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: ae28f1cf-14bc-fb9c-5f0c-873a683e907c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-performance-issues.md
 ---
 
-# Troubleshoot performance issues - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot performance issues - Microsoft Defender for Endpoint
 
 If your system is having high CPU usage or performance issues related to the Microsoft Defender Antivirus (Anti-malware Service Executable, MsMpEng.exe, Microsoft Defender Antivirus).
 

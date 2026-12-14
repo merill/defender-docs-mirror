@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Windows security event sets that can be sent to Microsoft Sentinel | Microsoft Learn
+description: Learn about the pre-built sets of Windows security events that you can collect and stream from your Windows systems to your Microsoft Sentinel workspace. 
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/windows-security-event-id-reference
-author: guywi-ms
-ms.author: guywild
+platformId: ba295673-6025-7001-306a-0c957f64a4e3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about the pre-built sets of Windows security events that you can collect and stream from your Windows systems to your Microsoft Sentinel workspace. 
 ms.reviewer: noak
 ms.topic: reference
-ms.date: 2026-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-07T00:00:00Z
 document_id: 4eb77102-37af-a1dd-ddc6-58a9f2ed5a4e
 document_version_independent_id: 4a1dff58-da2f-bf3b-a262-227c5c6edc8f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/windows-security-event-id-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/windows-security-event-id-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/windows-security-event-id-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/691e3042-55ad-4ce1-b5e9-649b1cc47b5c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b7d11190-096c-4ddb-87db-63764f603aac
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ba295673-6025-7001-306a-0c957f64a4e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/windows-security-event-id-reference.md
 ---
 
-# Windows security event sets that can be sent to Microsoft Sentinel | Microsoft Learn
+# Windows security event sets that can be sent to Microsoft Sentinel
 
 When ingesting security events from Windows devices using the [Windows Security Events data connector](data-connectors-reference#windows-security-events-via-ama) (including the legacy version), you can choose which events to collect from among the following sets:
 

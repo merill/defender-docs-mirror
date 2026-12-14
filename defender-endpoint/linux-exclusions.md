@@ -1,50 +1,45 @@
 ---
-layout: Conceptual
 title: Linux exclusions for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure and validate antivirus and global exclusions for files, folders, processes, and file extensions in Microsoft Defender for Endpoint on Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-exclusions
-author: paulinbar
-ms.author: painbar
+platformId: b131a608-0e92-4f7b-3406-626713f27d41
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure and validate antivirus and global exclusions for files, folders, processes, and file extensions in Microsoft Defender for Endpoint on Linux.
-ms.service: defender-endpoint
 ms.reviewer: ratujdange, ardeshmukh
+ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: how-to
-ms.subservice: linux
-ms.date: 2026-09-16T00:00:00.0000000Z
+ms.date: 2026-09-16T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: e889b94c-08af-03af-60af-2d1fa81a6a5e
 document_version_independent_id: e889b94c-08af-03af-60af-2d1fa81a6a5e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-exclusions.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-exclusions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-exclusions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: b131a608-0e92-4f7b-3406-626713f27d41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-exclusions.md
 ---
 
-# Linux exclusions for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Linux exclusions for Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Use exclusions to prevent Microsoft Defender for Endpoint on Linux from scanning or monitoring trusted files, folders, processes, and file extensions. Exclusions can help avoid incorrect detections for files or software unique to your organization.
 

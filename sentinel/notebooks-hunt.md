@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Hunt for security threats with Jupyter notebooks - Microsoft Sentinel | Microsoft Learn
+description: Launch and run notebooks with the Microsoft Sentinel hunting capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/notebooks-hunt
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: aedb8bb9-6914-de50-2b66-21c29533c227
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Launch and run notebooks with the Microsoft Sentinel hunting capabilities.
 ms.topic: how-to
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 462589c4-5ade-8da3-a47d-3fd3eeb66e88
 document_version_independent_id: dea85b4e-30e1-ca95-b329-4a2ee3489346
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/notebooks-hunt.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/notebooks-hunt
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/notebooks-hunt.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: aedb8bb9-6914-de50-2b66-21c29533c227
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/notebooks-hunt.md
 ---
 
-# Hunt for security threats with Jupyter notebooks - Microsoft Sentinel | Microsoft Learn
+# Hunt for security threats with Jupyter notebooks - Microsoft Sentinel
 
 As part of your security investigations and hunting, launch and run Jupyter notebooks to programmatically analyze your data.
 

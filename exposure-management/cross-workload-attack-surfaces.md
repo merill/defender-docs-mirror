@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview of attack surface management in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn about attack surface management in Microsoft Security Exposure Management. s
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/cross-workload-attack-surfaces
+platformId: a9eb3236-5e03-7284-3641-e16d6d2cf76f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,33 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn about attack surface management in Microsoft Security Exposure Management. s
 ms.topic: overview
-ms.date: 2025-10-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-26T00:00:00Z
 document_id: 12be8987-2805-3f32-c3a2-d40a9121ad15
 document_version_independent_id: 12be8987-2805-3f32-c3a2-d40a9121ad15
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/cross-workload-attack-surfaces.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cross-workload-attack-surfaces
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/cross-workload-attack-surfaces.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: a9eb3236-5e03-7284-3641-e16d6d2cf76f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/cross-workload-attack-surfaces.md
 ---
 
-# Overview of attack surface management in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Overview of attack surface management in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 [Microsoft Security Exposure Management](microsoft-security-exposure-management) helps you to visualize, analyze, and remediate cross-workload attack surfaces spanning on-premises, cloud, and hybrid environments. With the integration of Defender for Cloud in the Defender portal, attack surface management includes hybrid attack paths that bridge on-premises and cloud contexts, providing comprehensive visibility across your entire digital estate.
 

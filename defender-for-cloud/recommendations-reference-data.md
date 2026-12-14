@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Reference table for all data security recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists all Microsoft Defender for Cloud data security recommendations that help you harden and protect your resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-data
+platformId: 24719b47-7ab7-373a-f262-f086c079a8c4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists all Microsoft Defender for Cloud data security recommendations that help you harden and protect your resources.
 ms.topic: reference
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.custom: generated
 ai-usage: ai-assisted
-locale: en-us
 document_id: c5fd1c9d-f1f0-173b-7e37-cbb573900993
 document_version_independent_id: db197392-df5b-f86b-a1d9-f18f75f936ad
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/recommendations-reference-data.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/recommendations-reference-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/recommendations-reference-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 24719b47-7ab7-373a-f262-f086c079a8c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/recommendations-reference-data.md
 ---
 
-# Reference table for all data security recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Reference table for all data security recommendations in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This article lists all the data security recommendations you might see in Microsoft Defender for Cloud.
 

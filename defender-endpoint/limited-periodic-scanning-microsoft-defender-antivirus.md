@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Enable the limited periodic Microsoft Defender Antivirus scanning feature - Microsoft Defender for Endpoint | Microsoft Learn
+description: Enable limited periodic scanning on Windows 10 or Windows 11 so Microsoft Defender Antivirus can check for threats alongside another installed antivirus product. Includes important limitations for enterprise use.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/limited-periodic-scanning-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: ba6ee834-abe3-dbe8-5b3b-f840d1b3adb0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Enable limited periodic scanning on Windows 10 or Windows 11 so Microsoft Defender Antivirus can check for threats alongside another installed antivirus product. Includes important limitations for enterprise use.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.reviewer: yongrhee
 ms.subservice: ngp
 ms.collection:
@@ -22,33 +24,22 @@ ms.collection:
 - tier3
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 54159f18-5708-59cb-dfbb-11089d98a33f
 document_version_independent_id: 54159f18-5708-59cb-dfbb-11089d98a33f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/limited-periodic-scanning-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: limited-periodic-scanning-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/limited-periodic-scanning-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: ba6ee834-abe3-dbe8-5b3b-f840d1b3adb0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/limited-periodic-scanning-microsoft-defender-antivirus.md
 ---
 
-# Enable the limited periodic Microsoft Defender Antivirus scanning feature - Microsoft Defender for Endpoint | Microsoft Learn
+# Enable the limited periodic Microsoft Defender Antivirus scanning feature - Microsoft Defender for Endpoint
 
 ## Overview
 

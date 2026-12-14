@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Configure Azure PIM for Microsoft Defender for Office 365 admin access - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn to integrate Azure PIM in order to grant just-in-time, time limited access to users to do elevated privilege tasks in Microsoft Defender for Office 365, lowering risk to your data.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/pim-in-mdo-configure
-author: chrisda
-ms.author: chrisda
+platformId: 9f8e8209-c7f5-44b3-fe82-5839fa6f9dc2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.localizationpriority: high
 ms.assetid: 56fee1c7-dc37-470e-9b09-33fff6d94617
@@ -20,36 +23,24 @@ ms.custom:
 - msecd-doc-authoring-1016
 - seo-marvel-apr2020
 - sfi-image-nochange
-description: Learn to integrate Azure PIM in order to grant just-in-time, time limited access to users to do elevated privilege tasks in Microsoft Defender for Office 365, lowering risk to your data.
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7ecfa8ea-6aae-530c-d4b7-9e37dae0f0ec
 document_version_independent_id: 7ecfa8ea-6aae-530c-d4b7-9e37dae0f0ec
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/pim-in-mdo-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pim-in-mdo-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/pim-in-mdo-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 9f8e8209-c7f5-44b3-fe82-5839fa6f9dc2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/pim-in-mdo-configure.md
 ---
 
-# Configure Azure PIM for Microsoft Defender for Office 365 admin access - Microsoft Defender for Office 365 | Microsoft Learn
+# Configure Azure PIM for Microsoft Defender for Office 365 admin access - Microsoft Defender for Office 365
 
 Privileged Identity Management (PIM) is an Azure feature that gives users access to data for a limited period of time (sometimes called a *time-boxed* period of time). Access is given 'just-in-time' to take the required action, and then access is removed. PIM limits user access to sensitive data, which reduces risk as compared to traditional admin accounts with permanent access to data and other settings. So, how can we use this feature (PIM) with Microsoft Defender for Office 365?
 

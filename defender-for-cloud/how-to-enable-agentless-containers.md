@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Onboard agentless containers for CSPM - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to onboard agentless containers in Defender CSPM.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/how-to-enable-agentless-containers
+platformId: 15606799-e2ea-7218-0040-044d8685437b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to onboard agentless containers in Defender CSPM.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 4c49c395-c030-28ce-21b6-ad01773fd510
 document_version_independent_id: d2930612-c881-1fc7-101b-f91cabd05338
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/how-to-enable-agentless-containers.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/how-to-enable-agentless-containers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/how-to-enable-agentless-containers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 15606799-e2ea-7218-0040-044d8685437b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/how-to-enable-agentless-containers.md
 ---
 
-# Onboard agentless containers for CSPM - Microsoft Defender for Cloud | Microsoft Learn
+# Onboard agentless containers for CSPM - Microsoft Defender for Cloud
 
 Enable agentless container posture in Defender CSPM to gain visibility into Kubernetes clusters and container images without deploying agents.
 

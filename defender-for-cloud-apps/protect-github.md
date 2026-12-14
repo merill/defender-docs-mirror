@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Protect your GitHub Enterprise environment - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Connect GitHub Enterprise Cloud to Microsoft Defender for Cloud Apps by using the API connector to monitor user activity and detect anomalous behavior that could expose sensitive repositories and collaboration data.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-github
+platformId: 69c90d54-2778-3768-33fd-15b4be4ddf6e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: shragar
 ms.author: shragar
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Connect GitHub Enterprise Cloud to Microsoft Defender for Cloud Apps by using the API connector to monitor user activity and detect anomalous behavior that could expose sensitive repositories and collaboration data.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00Z
 ms.topic: how-to
 ms.reviewer: AmitMishaeli
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: f6355912-64ea-ed11-f3ba-85d4cdd0e233
 document_version_independent_id: f6355912-64ea-ed11-f3ba-85d4cdd0e233
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-github.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: protect-github
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/protect-github.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 69c90d54-2778-3768-33fd-15b4be4ddf6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/protect-github.md
 ---
 
-# Protect your GitHub Enterprise environment - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Protect your GitHub Enterprise environment - Microsoft Defender for Cloud Apps
 
 GitHub Enterprise Cloud is a service that helps organizations store and manage their code, as well as track and control changes to their code. Along with the benefits of building and scaling code repositories in the cloud, your organization's most critical assets might be exposed to threats. Exposed assets include repositories with potentially sensitive information, collaboration and partnership details, and more. Preventing exposure of this data requires continuous monitoring to prevent any malicious actors or security-unaware insiders from exfiltrating sensitive information.
 
@@ -113,8 +106,17 @@ Before you connect GitHub Enterprise Cloud to Defender for Cloud Apps, make sure
 
 - Your organization must have a **GitHub Enterprise Cloud** license.
 - Decide which connection level you'll use: **Organization** or **Enterprise**.
-- For **Organization-level** connection, the GitHub account used for connecting to Defender for Cloud Apps must have Owner permissions for your organization. For SSPM capabilities, the provided account must be the owner of the enterprise account.
-- For **Enterprise-level** connection, the GitHub account used for connecting to Defender for Cloud Apps must have Enterprise owner permissions on the enterprise.
+- The GitHub account used to connect to Defender for Cloud Apps must have the following roles, based on the connection level and whether you need SaaS security posture management (SSPM) capabilities:
+
+    | Connection level | Required roles for the connecting account |
+    | --- | --- |
+    | Organization | Organization owner |
+    | Organization with SSPM | Organization owner **and** Enterprise owner |
+    | Enterprise | Enterprise owner |
+
+    Important
+
+    The GitHub connector depends on the account used to connect it. To keep the connector working, keep that account active and retain all roles required for the selected connection level. If the account is removed, suspended, or loses a required role, the connector stops working.
 - To verify owners of your organization, browse to your organization's page, select **People**, and then filter by *Owner*.
 - To verify owners of your enterprise, browse to your enterprise page, select **People**, and then filter by *Owner*.
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Identity – privacy - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how Microsoft Defender for Identity collects data in a manner that protects personal privacy.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/privacy-compliance
+platformId: 8d2ce0e8-9ff0-6c0e-8c89-cefc66106a32
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how Microsoft Defender for Identity collects data in a manner that protects personal privacy.
-ms.date: 2025-09-28T00:00:00.0000000Z
+ms.date: 2025-09-28T00:00:00Z
 ms.topic: article
 ms.reviewer: rlitinsky
-locale: en-us
 document_id: 564fc12f-19b3-f30b-05c1-bd44d314b559
 document_version_independent_id: 564fc12f-19b3-f30b-05c1-bd44d314b559
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/privacy-compliance.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/privacy-compliance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 8d2ce0e8-9ff0-6c0e-8c89-cefc66106a32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/privacy-compliance.md
 ---
 
-# Microsoft Defender for Identity – privacy - Microsoft Defender for Identity | Microsoft Learn
+# Microsoft Defender for Identity – privacy - Microsoft Defender for Identity
 
 This article describes how Microsoft Defender for Identity collects data in a manner that protects personal privacy.
 

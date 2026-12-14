@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Enterprise IoT for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to monitor IoT devices using Microsoft Enterprise IoT in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/enterprise-iot
-author: limwainstein
-ms.author: lwainstein
+platformId: 7915d8a8-0416-b2a2-5b33-755dd23e1812
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to monitor IoT devices using Microsoft Enterprise IoT in the Microsoft Defender portal.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2024-08-25T00:00:00.0000000Z
+ms.date: 2024-08-25T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 006c686d-15cf-c964-b138-0f50d502ef78
 document_version_independent_id: 006c686d-15cf-c964-b138-0f50d502ef78
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/enterprise-iot.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enterprise-iot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/enterprise-iot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 7915d8a8-0416-b2a2-5b33-755dd23e1812
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/enterprise-iot.md
 ---
 
-# Enterprise IoT for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Enterprise IoT for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 The number of IoT devices continues to grow exponentially across enterprise networks in many office buildings. Enterprise IoT devices include devices such as printers, smart TVs, Voice over Internet Protocol (VoIP) devices, conferencing systems and purpose-built, proprietary devices.
 

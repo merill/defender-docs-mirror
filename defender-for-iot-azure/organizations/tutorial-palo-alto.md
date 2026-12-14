@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Integrate Palo Alto with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Defender for IoT has integrated its continuous ICS threat monitoring platform with Palo Alto’s next-generation firewalls to enable blocking of critical threats, faster and more efficiently.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/tutorial-palo-alto
-author: limwainstein
-ms.author: lwainstein
+platformId: 804d6d84-2e25-7e19-4651-3330ab34dbaf
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Defender for IoT has integrated its continuous ICS threat monitoring platform with Palo Alto’s next-generation firewalls to enable blocking of critical threats, faster and more efficiently.
-ms.date: 2023-09-06T00:00:00.0000000Z
+ms.date: 2023-09-06T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 04362d4a-a274-c155-5815-c16683b0b445
 document_version_independent_id: a8208c47-9d2a-d5de-d500-fb54733fff94
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/tutorial-palo-alto.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/tutorial-palo-alto
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/tutorial-palo-alto.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 804d6d84-2e25-7e19-4651-3330ab34dbaf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/tutorial-palo-alto.md
 ---
 
-# Integrate Palo Alto with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Integrate Palo Alto with Microsoft Defender for IoT - Microsoft Defender for IoT
 
 This article describes how to integrate Palo Alto with Microsoft Defender for IoT, in order to view both Palo Alto and Defender for IoT information in a single place, or use Defender for IoT data to configure blocking actions in Palo Alto.
 

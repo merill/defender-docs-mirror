@@ -1,53 +1,45 @@
 ---
-layout: Conceptual
 title: Custom data ingestion and transformation in Microsoft Sentinel | Microsoft Learn
+description: Learn about how Azure Monitor's custom log ingestion and data transformation features can help you get any data into Microsoft Sentinel and shape it the way you want.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/data-transformation
-author: guywi-ms
-ms.author: guywild
+platformId: 34279a80-0988-a983-585c-36536f68fe03
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about how Azure Monitor's custom log ingestion and data transformation features can help you get any data into Microsoft Sentinel and shape it the way you want.
 ms.topic: article
-ms.date: 2026-08-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-10T00:00:00Z
 document_id: 45b0bc79-3d2f-12d4-79c7-0eddee7674a4
 document_version_independent_id: e4dfd062-292a-0dff-8911-bd7faa232906
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/data-transformation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/data-transformation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/data-transformation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 34279a80-0988-a983-585c-36536f68fe03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/data-transformation.md
 ---
 
-# Custom data ingestion and transformation in Microsoft Sentinel | Microsoft Learn
+# Custom data ingestion and transformation in Microsoft Sentinel
 
 [Azure Monitor Logs](/en-us/azure/azure-monitor/logs/data-platform-logs) serves as the data platform for Microsoft Sentinel. All logs ingested into Microsoft Sentinel are stored in a [Log Analytics workspace](/en-us/azure/azure-monitor/logs/log-analytics-workspace-overview), and [log queries](/en-us/azure/azure-monitor/logs/log-query-overview) written in [Kusto Query Language (KQL)](/en-us/kusto/query/kusto-sentinel-overview?view=microsoft-sentinel&amp;preserve-view=true&amp;toc=%2Fazure%2Fsentinel%2FTOC.json&amp;bc=%2Fazure%2Fsentinel%2Fbreadcrumb%2Ftoc.json) are used to detect threats and monitor your network activity.
 

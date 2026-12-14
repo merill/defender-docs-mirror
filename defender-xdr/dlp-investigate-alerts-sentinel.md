@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Investigate data loss prevention alerts with Microsoft Sentinel - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use the Microsoft Defender XDR connector in Microsoft Sentinel to import, correlate, and investigate data loss prevention (DLP) alerts across data sources.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-sentinel
-author: mberdugo
-ms.author: monaberdugo
+platformId: c81ccf9c-bca7-2d91-e306-427793ad9eba
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Microsoft Defender XDR connector in Microsoft Sentinel to import, correlate, and investigate data loss prevention (DLP) alerts across data sources.
 ms.service: defender-xdr
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 538ec90d-ea7a-30e9-131a-52b3b8e5b5a1
 document_version_independent_id: 538ec90d-ea7a-30e9-131a-52b3b8e5b5a1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/dlp-investigate-alerts-sentinel.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-investigate-alerts-sentinel
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/dlp-investigate-alerts-sentinel.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: c81ccf9c-bca7-2d91-e306-427793ad9eba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/dlp-investigate-alerts-sentinel.md
 ---
 
-# Investigate data loss prevention alerts with Microsoft Sentinel - Microsoft Defender XDR | Microsoft Learn
+# Investigate data loss prevention alerts with Microsoft Sentinel - Microsoft Defender XDR
 
 **Applies to:**
 

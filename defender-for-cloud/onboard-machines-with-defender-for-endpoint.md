@@ -1,49 +1,47 @@
 ---
-layout: Conceptual
-title: Use Direct onboarding for on-premises servers - Microsoft Defender for Cloud | Microsoft Learn
+title: Use Direct onboarding for servers - Microsoft Defender for Cloud | Microsoft Learn
+description: Associate existing endpoint-protected servers with Defender for Servers and review the affected population.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboard-machines-with-defender-for-endpoint
+platformId: 301d6f11-4fa0-764c-d257-a94d471374b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Associate existing endpoint-protected servers with Defender for Servers and review the affected population.
 ms.topic: how-to
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.custom: msecd-doc-authoring-1032
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 83692c99-fa1a-4cfc-f334-c43aaea4b3d9
 document_version_independent_id: 7ec06c35-846b-5f11-33f7-01fc5e6039be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/onboard-machines-with-defender-for-endpoint.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/onboard-machines-with-defender-for-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/onboard-machines-with-defender-for-endpoint.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 301d6f11-4fa0-764c-d257-a94d471374b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/onboard-machines-with-defender-for-endpoint.md
 ---
 
-# Use Direct onboarding for on-premises servers - Microsoft Defender for Cloud | Microsoft Learn
+# Use Direct onboarding for servers - Microsoft Defender for Cloud
 
-Use this procedure only when you choose to associate eligible servers already reporting to Defender for Endpoint with Defender for Servers through an Azure subscription. Direct onboarding doesn't install the endpoint agent and isn't required to continue using an existing Defender for Endpoint deployment.
+Direct onboarding brings servers already protected by Microsoft Defender for Endpoint into the cloud security experience in Microsoft Defender. It complements your protected Azure subscriptions and connected AWS and GCP environments by adding individual servers outside them. These servers can be on-premises, in Azure, AWS, GCP, or another cloud. For details, see Who is affected.
+
+With [Defender for Servers Plan 1](defender-for-servers-overview#plan-protection-features), you get server security capabilities, including endpoint detection and response, and pay per server-hour. Your existing Defender for Endpoint agent and configuration stay the same.
+
+Defender for Servers charges are billed through an Azure subscription you select, called the designated subscription. For non-Azure servers, Direct onboarding creates individual mirrored Azure assets; the servers themselves don't move or change subscriptions. Azure servers stay in their existing subscriptions, which continue to bill their Azure usage and workloads.
+
+Direct onboarding doesn't cancel an existing prepaid Defender for Endpoint for Servers license. See Billing for how to request an adjustment.
 
 Note
 
@@ -53,43 +51,50 @@ To connect your non-Azure machines via Azure Arc, see [Connect on-premises serve
 
 Important
 
-The setting applies to existing and future eligible non-Azure servers onboarded to Defender for Endpoint in the same Microsoft Entra tenant. You can't select individual servers or limit it to a pilot group.
+The setting applies tenant-wide to existing and future supported servers onboarded to Defender for Endpoint that aren't in an Azure subscription with Defender for Servers enabled and aren't onboarded through a multicloud connector. This includes on-premises servers and servers in Azure, AWS, GCP, and other clouds. Servers onboarded through Direct onboarding are billed hourly for Defender for Servers through the designated subscription. You can't select individual servers or limit it to a pilot group.
 
 Review the full affected population before enabling the setting, including servers with an existing Azure Arc connection.
 
 ## Prerequisites
 
+- Servers must have the Defender for Endpoint agent installed and be [onboarded to Defender for Endpoint](/en-us/defender-endpoint/onboard-server). Direct onboarding doesn't install the agent.
 - Servers meet [Defender for Endpoint requirements](/en-us/defender-endpoint/minimum-requirements) and report healthy telemetry.
 - The selected Azure subscription and Defender for Endpoint use the same Microsoft Entra tenant.
 - You have the **Owner** role on the selected Azure subscription and the **Security Administrator** role or a higher-privileged role in Microsoft Entra ID.
-- Required features are available through this connection. Review feature limits before choosing a plan.
+- Review connection limits to confirm this method meets your needs.
 
-Important
+## Billing
 
-If you have both Microsoft Defender for Endpoint for Servers licenses and Defender for Servers enabled, request the billing discount to avoid double billing. For steps, see [Can I get a discount if I already have a Microsoft Defender for Endpoint license?](faq-defender-for-servers#can-i-get-a-discount-if-i-already-have-a-microsoft-defender-for-endpoint-license-)
+Direct onboarding doesn't move your existing Defender for Endpoint license or deployment. When a server's Defender for Endpoint sensor is connected through Direct onboarding, Defender for Servers Plan 1 charges are billed per server-hour through the designated subscription, regardless of where the server runs.
+
+For an Azure server, Direct onboarding doesn't change where its Azure usage and workloads are billed:
+
+| Charge | Subscription billed |
+| --- | --- |
+| Defender for Servers Plan 1 through Direct onboarding | The designated subscription selected for Direct onboarding. |
+| Azure server usage and workloads | The subscription containing the Azure server, according to its billing arrangement. |
+
+Direct onboarding doesn't cancel a standalone prepaid Microsoft Defender for Endpoint for Servers license. To account for that license against your hourly Defender for Servers charges and avoid paying twice for Defender for Endpoint, open a support request for a billing adjustment. The adjustment takes effect when approved and isn't retroactive. Follow the [steps to request a discount](faq-defender-for-servers#can-i-get-a-discount-if-i-already-have-a-microsoft-defender-for-endpoint-license-).
 
 ## Configure Direct onboarding
 
 To enable Direct onboarding in the Azure portal:
 
-1. Sign in to the [Azure portal](https://portal.azure.com).
-2. Search for and select **Defender for Cloud**.
-3. Go to **Environment settings** &gt; **Direct onboarding**.
-4. Set **Direct onboarding** to **On**.
-5. Select the subscription you want to use for servers onboarded through Defender for Endpoint.
-6. Select **Save**.
-
-[![Screenshot showing the Direct onboarding toggle in Defender for Cloud portal.](media/onboard-machines-with-defender-for-endpoint/direct-onboarding-subscription.png)](media/onboard-machines-with-defender-for-endpoint/direct-onboarding-subscription.png#lightbox)
+1. Sign in to [Environment settings in the Azure portal](https://ms.portal.azure.com/#view/Microsoft_Azure_Security/SecurityMenuBlade/%7E/EnvironmentSettings).
+2. Select **Direct onboarding**.
+3. Set **Direct onboarding** to **On**.
+4. Select the designated subscription for servers onboarded through Defender for Endpoint.
+5. Select **Save**.
 
 Non-Azure servers might take up to 24 hours to appear in the selected subscription.
 
 ## Verify Direct onboarding
 
-1. In Defender for Cloud, confirm that representative affected servers appear under the selected subscription with the intended plan.
+1. In Defender, confirm that affected servers are represented as individual servers under the designated subscription with Defender for Servers Plan 1. For non-Azure servers, these are mirrored assets; Direct onboarding doesn't connect the AWS or GCP environment.
 2. Check endpoint health separately using the [onboarding checks](/en-us/defender-endpoint/onboard-server#verify-onboarding).
 3. Check for duplicate records. Keep the endpoint agent current; older versions can interfere with correlation when a server uses multiple connection methods.
 
-The following minimum agent versions help Defender for Cloud correlate servers that use multiple connection methods:
+The following minimum agent versions help Defender correlate servers that use multiple connection methods:
 
 | Operating system | Minimum agent version |
 | --- | --- |
@@ -100,9 +105,7 @@ The following minimum agent versions help Defender for Cloud correlate servers t
 
 ## Feature limits
 
-Direct onboarding supports Defender for Servers Plan 1 and a subset of Plan 2 capabilities. Some Plan 2 features still require Azure Arc. Review [plan feature requirements](defender-for-servers-overview#plan-protection-features) for your workloads.
-
-Direct onboarding supports AWS and GCP VMs using the Defender for Endpoint agent. If you also connect the AWS or GCP account through a multicloud connector, use Azure Arc to access Arc-dependent capabilities.
+Direct onboarding uses the existing Defender for Endpoint agent, whether servers are on-premises or in a cloud environment. For AWS or GCP servers onboarded through a multicloud connector, use Azure Arc to access Arc-dependent capabilities.
 
 Direct onboarding doesn't provide Azure management capabilities such as Azure Policy or Guest Configuration. Continue to manage endpoint settings through your existing supported tools.
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Configure outbound spam policies - Microsoft Defender for Office 365 | Microsoft Learn
+description: View, create, modify, and delete outbound spam policies in Microsoft Defender for Office 365 and Exchange Online PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-policies-configure
-author: chrisda
-ms.author: chrisda
+platformId: 71e8a19a-a908-166d-1a30-69df273fdab0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: a44764e9-a5d2-4c67-8888-e7fb871c17c7
@@ -19,37 +22,25 @@ ms.custom:
 - seo-marvel-apr2020
 - sfi-ga-nochange
 - msecd-doc-authoring-1015
-description: View, create, modify, and delete outbound spam policies in Microsoft Defender for Office 365 and Exchange Online PowerShell.
 ms.service: defender-office-365
-ms.date: 2026-08-10T00:00:00.0000000Z
+ms.date: 2026-08-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2b3caecb-302a-b7f5-468c-1ac9f727dd03
 document_version_independent_id: 2b3caecb-302a-b7f5-468c-1ac9f727dd03
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/outbound-spam-policies-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: outbound-spam-policies-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/outbound-spam-policies-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 71e8a19a-a908-166d-1a30-69df273fdab0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/outbound-spam-policies-configure.md
 ---
 
-# Configure outbound spam policies - Microsoft Defender for Office 365 | Microsoft Learn
+# Configure outbound spam policies - Microsoft Defender for Office 365
 
 Tip
 

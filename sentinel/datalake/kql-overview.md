@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: KQL and the Microsoft Sentinel data lake - Microsoft Security | Microsoft Learn
+description: Exploring and interacting with the Microsoft Sentinel data lake using KQL
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/kql-overview
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 316137c4-d54f-404e-956e-6f75e0ec598d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Exploring and interacting with the Microsoft Sentinel data lake using KQL
 ms.reviewer: zeinam
 ms.topic: concept-article
-ms.date: 2025-08-27T00:00:00.0000000Z
+ms.date: 2025-08-27T00:00:00Z
 ms.collection: ms-security
-locale: en-us
 document_id: 4370622a-fa28-8634-f0f2-8a8d5d38458f
 document_version_independent_id: 8ca99fb5-90a7-15a2-e995-150aa8fa0a7d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/kql-overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/kql-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/kql-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 316137c4-d54f-404e-956e-6f75e0ec598d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/kql-overview.md
 ---
 
-# KQL and the Microsoft Sentinel data lake - Microsoft Security | Microsoft Learn
+# KQL and the Microsoft Sentinel data lake - Microsoft Security
 
 With Microsoft Sentinel data lake, you can store and analyze high-volume, low-fidelity logs like firewall or DNS data, asset inventories, and historical records for up to 12 years. Because storage and compute are decoupled, you can query the same copy of data using multiple tools, without moving or duplicating it.
 

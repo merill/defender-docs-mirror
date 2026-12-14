@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Device discovery for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: This article describes device discovery for Microsoft Defender for IoT in the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/device-discovery
-author: limwainstein
-ms.author: lwainstein
+platformId: 5bd576d9-47c0-e6d0-cb51-063a160608d1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: This article describes device discovery for Microsoft Defender for IoT in the Defender portal.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2024-08-19T00:00:00.0000000Z
+ms.date: 2024-08-19T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 3682890f-48ec-cfe0-7c73-976b7d83f0da
 document_version_independent_id: 3682890f-48ec-cfe0-7c73-976b7d83f0da
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/device-discovery.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-discovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/device-discovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 5bd576d9-47c0-e6d0-cb51-063a160608d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/device-discovery.md
 ---
 
-# Device discovery for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# Device discovery for Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 To protect your environment, you need to take inventory of the devices in your network. However, mapping these devices can often be expensive, challenging, and time-consuming.
 

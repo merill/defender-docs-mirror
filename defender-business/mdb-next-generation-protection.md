@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Review or Edit Your Next-Generation Protection Policies in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn how to view and edit your next-generation protection policies in Defender for Business. These policies pertain to antivirus and anti-malware protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-next-generation-protection
-author: chrisda
-ms.author: chrisda
+platformId: e37f4198-0418-eb8c-7765-db504124dd52
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to view and edit your next-generation protection policies in Defender for Business. These policies pertain to antivirus and anti-malware protection.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2025-09-24T00:00:00.0000000Z
+ms.date: 2025-09-24T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
 - m365-security
 - tier1
-locale: en-us
 document_id: 9da093dd-f499-2a8a-6d09-b0c36ede9d67
 document_version_independent_id: 9da093dd-f499-2a8a-6d09-b0c36ede9d67
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-next-generation-protection.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-next-generation-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-next-generation-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e37f4198-0418-eb8c-7765-db504124dd52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-next-generation-protection.md
 ---
 
-# Review or Edit Your Next-Generation Protection Policies in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Review or Edit Your Next-Generation Protection Policies in Microsoft Defender for Business - Microsoft Defender for Business
 
 In Defender for Business, next-generation protection includes robust antivirus and anti-malware protection for computers and mobile devices. Default policies with recommended settings are included in Defender for Business. The default policies are designed to protect your devices and users without hindering productivity. However, you can customize your policies to suit your business needs.
 

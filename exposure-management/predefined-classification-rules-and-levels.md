@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Predefined classifications in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Lists of all the current predefined classifications in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/predefined-classification-rules-and-levels
+platformId: 67e0ff27-3b6d-85bf-b50c-ac0d63be770e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,39 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Lists of all the current predefined classifications in Microsoft Security Exposure Management.
 ms.topic: reference
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.custom: sfi-ga-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: 013c94a3-f10f-b5cd-0bc7-0b7fc0dbb71c
 document_version_independent_id: 013c94a3-f10f-b5cd-0bc7-0b7fc0dbb71c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/predefined-classification-rules-and-levels.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: predefined-classification-rules-and-levels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/predefined-classification-rules-and-levels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 67e0ff27-3b6d-85bf-b50c-ac0d63be770e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/predefined-classification-rules-and-levels.md
 ---
 
-# Predefined classifications in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Predefined classifications in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Microsoft Security Exposure Management keeps your business-critical assets secure and available. Critical assets help the SOC team prioritize efforts to maximize the impact on improving the organization's security posture. This article outlines the built-in critical asset classifiers provided by default, which are automatically updated by Microsoft Security Research teams.
 

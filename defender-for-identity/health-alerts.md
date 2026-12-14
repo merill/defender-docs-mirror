@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Identity security health issues in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+description: Learn about identity security health issues in Microsoft Defender, including causes and resolution steps for sensor and domain-related alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/health-alerts
+platformId: 002e00a7-0e1d-673c-d854-8ddd420d02f6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn about identity security health issues in Microsoft Defender, including causes and resolution steps for sensor and domain-related alerts.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: rlitinsky
 ai-usage: ai-assisted
 ms.custom:
 - msecd-doc-authoring-1015
 - sfi-image-nochange
-locale: en-us
 document_id: 9e62f21a-8115-ea14-653f-edac0578b91f
 document_version_independent_id: 9e62f21a-8115-ea14-653f-edac0578b91f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/health-alerts.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: health-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/health-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 002e00a7-0e1d-673c-d854-8ddd420d02f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/health-alerts.md
 ---
 
-# Identity security health issues in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+# Identity security health issues in Microsoft Defender - Microsoft Defender for Identity
 
 The **Health issues** page in Microsoft Defender lists issues affecting your identity security deployment and sensors. It alerts you to detected problems that might result from configuration or environmental factors.
 

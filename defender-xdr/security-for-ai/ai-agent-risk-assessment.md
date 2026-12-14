@@ -1,129 +1,179 @@
 ---
-layout: Conceptual
-title: AI agent posture risk in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+title: Understand AI agent risk in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to interpret AI agent risk, exposure, blast radius, and security recommendations in Microsoft Defender to prioritize security review.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-risk-assessment
-author: guywi-ms
-ms.author: guywild
+platformId: 3c35c4c3-f22a-d94a-ceb0-c45a8032ee6a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender assesses AI agent posture risk using risk indicators, risk levels, and security recommendations.
 ms.service: microsoft-defender
 ms.reviewer: itaicohen
 ms.topic: concept-article
-ms.date: 2026-10-26T00:00:00.0000000Z
+ms.date: 2026-12-10T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 audience: Admin
 ai-usage: ai-assisted
-locale: en-us
 document_id: 62d4b65b-7b6c-7ea3-dd4b-12ae810c1c92
 document_version_independent_id: 62d4b65b-7b6c-7ea3-dd4b-12ae810c1c92
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-for-ai/ai-agent-risk-assessment.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/ai-agent-risk-assessment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-for-ai/ai-agent-risk-assessment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 3c35c4c3-f22a-d94a-ceb0-c45a8032ee6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-for-ai/ai-agent-risk-assessment.md
 ---
 
-# AI agent posture risk in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Understand AI agent risk in Microsoft Defender - Microsoft Defender XDR
 
-Microsoft Defender assesses posture risk for AI agents in your organization, including agents registered with [Microsoft Agent 365](/en-us/microsoft-agent-365/overview) and local agents discovered on endpoint devices. Each agent is evaluated against risk indicators and assigned an overall risk level based on the likelihood of compromise and the potential impact if compromised.
+AI agent risk in Microsoft Defender helps security administrators prioritize agents for investigation and security improvements. Review overall risk together with runtime risk, exposure, and blast radius to understand the security conditions associated with an agent.
 
-## How AI agent posture risk is assessed
+The inventory includes cloud agents registered with Microsoft Agent 365 and local agents discovered on endpoint devices. Discovery doesn't mean that every risk dimension is supported for an agent. Dynamic agent risk is in preview. For licensing and roles in Microsoft Entra ID Protection, see [Risky agents in Microsoft Entra ID Protection](/en-us/entra/id-protection/concept-risky-agents).
 
-A risk indicator represents a security condition associated with an agent. For example, an indicator might show that an agent is published, can run without human approval, has privileged access, or has active security alerts.
+For Defender onboarding and permissions, see [Enable security for AI agents using Microsoft Defender](get-started-defender-security-for-ai).
 
-Risk indicators can be based on:
+## Agent inventory risk view
 
-- The agent's configuration, tools, access, and settings.
-- Runtime activity of the agent.
-- Endpoint and user context for local agents.
-- Active security alerts associated with the agent.
+The **AI Agents** inventory provides a list of agents and their risk information so that you can compare agents and prioritize investigation. On the **Cloud agents** tab, the **Dynamic agent risk** column displays each agent's overall risk level. Sort this column to show higher-risk agents first.
 
-A risk indicator isn't always something that can be remediated. It might reflect the agent's intended purpose or design. For example, a chatbot might be intentionally accessible without authentication, or an agent might require access to critical business systems to perform its function. Even when not directly actionable, these indicators provide important security context that can help organizations prioritize risk and make informed decisions.
+The **Dynamic agent risk**, **Runtime level**, **Exposure level**, and **Blast radius level** filters help you focus the list. The **Recommendations**, **Exposure indicators**, and **Blast radius indicators** columns provide additional context for each agent.
 
-### How the risk level is determined
+[![Screenshot of the cloud-agent inventory showing overall risk, exposure, blast radius, and security indicators.](media/ai-agent-risk-assessment/agent-inventory-risk-levels.png)](media/ai-agent-risk-assessment/agent-inventory-risk-levels.png#lightbox)
 
-Microsoft Defender combines all active risk indicators to determine the agent's overall risk level.
+Agent names, identifiers, and summary counts in this screenshot are illustrative.
 
-The result depends on:
+Review the agent's available risk dimensions and supporting indicators before choosing an action. For navigation and investigation steps, see [Review AI agent risk and security posture](ai-agent-inventory#review-ai-agent-risk-and-security-posture).
 
-- The severity of each active indicator.
-- The combination of active indicators associated with the agent.
+## Overall agent risk
 
-Indicators that are inactive or not assessed don't affect the risk level.
+Dynamic agent risk continuously assesses an agent's exposure, blast radius, and runtime activity using signals from Microsoft Defender, Microsoft Purview, and Microsoft Entra ID, and combines them into one overall risk level. You can view this report in the Microsoft Entra admin center, Microsoft Defender, Microsoft Purview, and Microsoft Agent 365. Each dimension answers a different question about the agent's risk:
 
-The resulting risk level can be:
+| Dimension | What it assesses |
+| --- | --- |
+| Exposure risk | How susceptible the agent is to attack, based on its configuration, authentication requirements, instructions, and guardrails. Findings appear as exposure indicators, each with a recommendation for how to fix it. |
+| Blast radius | The potential impact if the agent is compromised, based on the identities, tools, data, connected systems, and agents it can reach, and the device it runs on for local agents. |
+| Runtime risk | Security alerts and detections associated with the agent's activity. |
+
+Think of a house. Exposure risk is an unlocked door. Blast radius is what's inside. Runtime risk is someone trying the handle.
+
+For supported agent types, Dynamic agent risk combines these three dimensions into an overall level of low, medium, or high.
+
+Exposure risk looks at the agent's configuration, such as who can use it, whether it requires authentication, and how autonomously it acts. When a configuration condition is confirmed, it becomes an exposure indicator that helps explain the risk level. For example, an agent that runs on a trigger and uses tools that make decisions on its behalf is flagged as running with high autonomy. Each indicator is weighted by the inherent risk of its condition, and the indicators add up to a starting point, so no single indicator sets the level.
+
+Exposure also produces recommendations, such as adding human approval for impactful actions. Each recommendation has its own level, is attached to the indicators it addresses, and adds weight when those conditions combine into a risky pattern. Fixing an indicator removes its whole contribution, while fixing only another part of a combination removes just the extra weight.
+
+Blast radius maps what an attacker could reach if the agent were compromised, including its identities, tools, data, resources, and connected agents, and for a local agent, the device it runs on. It also uses indicators, such as an agent running on a device that Microsoft Defender for Endpoint identifies as critical.
+
+Runtime risk reflects potentially malicious activity, based on alerts and detections from across the three products. It provides evidence of possible exploitation of a weakness identified through exposure assessment, which adds confidence and urgency to an investigation. It can also reveal exposure and blast radius that configuration alone doesn't show, so runtime data feeds back into those dimensions.
+
+An alert counts more when it lines up with a weakness the agent already has. Repeats of the same alert don't stack, and detections that have proven more reliable carry more weight. Blast radius then determines the potential impact. Risk signals help prioritize investigation; they aren't definitive proof of compromise.
+
+Risk follows an agent through its lifecycle. When an agent is created, Dynamic agent risk evaluates its configuration and access to establish exposure risk and blast radius, and it recalculates them as the agent changes. Configuration and access changes are picked up a few times a day. A newly created agent might still be under assessment and not yet appear in every report.
+
+Once the agent is active, Microsoft Defender, Microsoft Purview, and Microsoft Entra ID Protection monitor it for runtime risk where supported. As overall risk changes, any enabled risk-based Conditional Access policy evaluates the new level and can block agents that reach its threshold. Reaching high overall risk requires medium or high runtime risk, or an administrator's confirmation of compromise. Exposure and blast radius alone cap an agent at medium, which lets you fix a risky setup before anyone attacks it and keeps these agents from being blocked by policies that target high risk.
+
+Review agents in priority order, starting with high-risk agents. Microsoft Defender, Microsoft Entra, Microsoft Purview, and Microsoft Agent 365 show the available risk dimensions for supported agent types, so you can start in the portal you work in.
+
+Runtime risk calls for investigation in Microsoft Defender XDR or Microsoft Entra ID Protection. Exposure risk calls for working through the agent's recommendations with its owner. Blast radius calls for removing access, tools, and connections the agent doesn't need. In the Microsoft Entra admin center, administrators can confirm compromise, disable the agent, dismiss the risk, or confirm that the agent is safe.
+
+Over time, an alert's effect on risk fades, and alerts that have been resolved fade faster than open ones, depending on how they are classified. If nothing new happens, the agent settles back to the level that its setup and reach justify. An alert from weeks ago doesn't keep an agent at high risk indefinitely. If the weakness behind it remains, exposure risk keeps the agent on your review list, and if the activity returns, the level rises again within minutes.
+
+Dynamic agent risk assessment is supported for the following:
+
+| **Agent type** | **What risk is assessed** |
+| --- | --- |
+| Agents that act under their own identity (e.g., agents built with Microsoft Foundry or Copilot Studio) | ✅ Overall risk✅ Exposure risk✅ Runtime risk✅ Blast radius |
+| Local agents running on Windows devices | For each instance of the agent:✅ Overall risk✅ Exposure risk✅ Runtime risk✅ Blast radius |
+| Agents that act on behalf of a user (e.g., agents built with Agent Builder in Microsoft 365 Copilot, SharePoint agents, and agents built with Microsoft 365 Agents Toolkit) | ❌ Overall risk✅ Exposure risk❌ Runtime risk✅ Blast radius |
+| Cloud agents running outside of the Microsoft cloud | Not supported |
+| Local agents running on non-Windows devices | ❌ Overall risk✅ Exposure risk❌ Runtime risk✅ Blast radius |
+
+In Microsoft Defender, review **Dynamic agent risk** alongside **Runtime level**, **Exposure level**, and **Blast radius level**. The shared definition and coverage are also available in [How dynamic agent risk works](/en-us/entra/id-protection/concept-risky-agents#how-dynamic-agent-risk-works).
+
+Not every alert associated with an agent contributes to dynamic agent risk. Use the contributing signals shown in the risk experience rather than assuming that every visible alert changes the overall value.
+
+[![Screenshot of Travel Planning Assistant showing High runtime risk, Medium exposure, and Low blast radius.](media/ai-agent-risk-assessment/agent-dynamic-risk-summary.png)](media/ai-agent-risk-assessment/agent-dynamic-risk-summary.png#lightbox)
+
+### When dynamic agent risk isn't available
+
+An overall **N/A** value means that dynamic agent risk isn't applicable to the agent. Exposure and blast-radius values might still be available. Review those values separately; they don't provide an overall dynamic agent risk level.
+
+For assessment coverage by agent type, see [How dynamic agent risk works](/en-us/entra/id-protection/concept-risky-agents#how-dynamic-agent-risk-works) in Microsoft Entra ID Protection.
+
+An unavailable runtime assessment isn't the same as a supported assessment with no contributing risk signals. **None** and **N/A** have different meanings, as described in Risk levels and assessment status.
+
+## Exposure level
+
+Exposure indicators provide context about conditions such as the agent's configuration, instructions, and accessibility. Configuration issues identified by security recommendations can also contribute to exposure.
+
+For example, **Weak Instructions** indicates that an agent's instructions don't contain sufficient guidance to help ensure safe and predictable behavior.
+
+A high exposure level is a reason to review the agent's configuration, active exposure indicators, and security recommendations. Use each recommendation's description and evidence to decide which configuration changes are appropriate. Exposure alone doesn't establish that the agent is compromised.
+
+## Blast radius
+
+The agent's permissions, tools, connected systems, and accessible data provide context for its blast radius.
+
+Review which systems and data the agent can access and whether its permissions allow it to read information, modify records, or perform other operations. For local agents, also consider the device and the access rights and privileges of the user running the agent.
+
+For example, **Privileged Business System Access** indicates write access to key business systems. Access that an agent needs for its intended purpose can still be relevant to the potential impact of compromise.
+
+Blast radius describes potential impact, not damage that has already occurred.
+
+## Local-agent risk
+
+Microsoft Defender considers device and user context when assessing local agents. Local agents often run with broad permissions on the device and can execute under the user's identity, inheriting the user's access rights and privileges.
+
+The **Local agents** inventory shows available risk levels and device-related and user-related indicators. For example, indicators can identify an agent running on a high-risk device or being used by a risky user.
+
+[![Screenshot of the local-agent inventory showing risk levels and device-related and user-related indicators.](media/ai-agent-risk-assessment/local-agent-inventory-risk-levels.png)](media/ai-agent-risk-assessment/local-agent-inventory-risk-levels.png#lightbox)
+
+Device names, device identifiers, accounts, domains, and summary counts in this screenshot are illustrative.
+
+The available indicators, evidence, and recommendations depend on the agent type and available security information. For discovery requirements, see [Discover local AI agents in Microsoft Defender for Endpoint](/en-us/defender-endpoint/discover-local-ai-agents).
+
+## Risk levels and assessment status
+
+An agent's risk level helps you prioritize review. Assessment status provides context about whether Microsoft Defender has enough information to evaluate the agent.
 
 | Risk level | Description |
 | --- | --- |
-| High | The agent has a serious combination of active risk indicators and should be prioritized for review. |
-| Medium | The agent has notable risk that should be reviewed and mitigated. |
-| Low | The agent has a minor active risk. |
-| No known risk | Defender assessed the agent and found no active risk indicators. |
-| Not evaluated | Defender didn't have enough information to assess the agent. |
+| **High** | Prioritize the assessed risk for investigation and mitigation. |
+| **Medium** | Review the assessed risk and address the contributing conditions. |
+| **Low** | Review lower-priority risk in the context of the agent's purpose and access. |
+| **None** | The assessment found no contributing risk for that field. This value doesn't guarantee that the agent is safe. |
+| **N/A** | The risk assessment isn't applicable to that agent or dimension. Don't interpret this value as an absence of risk. |
 
-## Agent risk indicators
+These field values apply to overall risk, runtime, exposure, and blast radius where each assessment is supported. Assessment availability depends on the agent's supported capabilities and available security information. For details, see When dynamic agent risk isn't available.
 
-Agent risk indicators are derived from the agent's configuration, runtime activity, access, tools, settings, and active alerts.
+## Risk indicators
+
+A risk indicator represents a security condition associated with an agent. Exposure and blast-radius indicators can be based on configuration, tools, access, settings, and endpoint and user context.
+
+An indicator isn't always something that can be remediated. It might reflect the agent's intended purpose or design. For example, an agent might require access to critical business systems to perform its function.
 
 Note
 
 Not all risk indicators apply to all agent platforms. Microsoft Defender assesses an indicator only when the required platform support and data are available.
 
-Risk indicators can reflect security conditions such as how users access an agent, what level of autonomy it has, what tools and systems it can use, whether it can access or modify sensitive data, and whether active alerts are associated with the agent.
-
-Examples of agent risk indicators include:
-
-- **Weak Instructions**: Indicates that an agent's instructions don't contain sufficient guidance to help ensure safe and predictable behavior.
-- **High-usage Agent**: Indicates that an agent is used by multiple users and might be important to business operations.
-- **Indirect Prompt Injection Exposure**: Indicates that an agent might be exposed to indirect prompt injection risks.
-- **Privileged Business-system Access**: Indicates that the agent has write access to key business systems.
-- **Active Threat**: Indicates that active security alerts are associated with the agent.
-
-## Local-agent risk indicators
-
-Effective evaluation of local agents depends on the device and user context in which they operate. Local agents often run with broad permissions on the device and can execute under the user's identity, inheriting the user's access rights and privileges. Because of this, Microsoft Defender considers device and user context when assessing local-agent posture risk.
-
-Examples of local-agent risk indicators include:
-
-- **Used by a critical user**: Indicates that the agent is associated with a critical user.
-- **Running on a critical device**: Indicates that the agent is running on a critical device.
-- **Running on a device with vulnerabilities**: Indicates that the agent is running on a device with vulnerabilities.
-- **Privileged Software Development Access**: Indicates that the agent has access to software development systems.
+Use indicators to understand the conditions associated with exposure and blast radius. For examples and recommendation mappings, see [AI agent risk indicators and recommendations](ai-agent-risk-indicators-recommendations).
 
 ## Security recommendations
 
-Security recommendations identify actionable changes that can reduce an agent's exposure or address an unsafe configuration.
+Security recommendations identify actionable changes that can reduce an agent's exposure or address an unsafe configuration. Review the **Security recommendations** tab for available actions.
 
-Recommendations are shown when Microsoft Defender identifies an actionable posture issue for an affected agent.
+A recommendation can show related risk indicators to help explain the condition it addresses. For example, **Configure detailed operational instructions for a published AI agent** is associated with **Published Agent** and **Weak Instructions**.
 
-Each recommendation is mapped to the risk indicators it helps address. This mapping helps show how implementing the recommended control can reduce the agent's overall risk.
+An agent's risk level and its available recommendations answer different questions. A high-risk agent might have no recommendations when none of its active indicators match an available recommendation. A lower-risk agent might receive a recommendation when Microsoft Defender identifies an actionable configuration issue.
 
-[![Screenshot of an AI agent security recommendation in Microsoft Defender showing the risk indicators associated with the recommendation.](media/ai-agent-risk-assessment/ai-agent-recommendation-risk-indicators.png)](media/ai-agent-risk-assessment/ai-agent-recommendation-risk-indicators.png#lightbox)
-
-Recommendations are determined separately from the agent's risk level. A high-risk agent might have no recommendations when none of its active indicators match an available recommendation. A lower-risk agent might receive a recommendation when Defender identifies an actionable configuration issue.
-
-Important
-
-Review an agent's risk level and recommendations together. The risk level represents the agent's overall exposure, while recommendations identify available actions to improve its security posture.
-
-For steps to review risk information and recommendations in the Microsoft Defender portal, see [Discover AI agents and assess security posture using Microsoft Defender](ai-agent-inventory).
+Review the recommendation's description, evidence, and remediation guidance before making a change. For examples, see [AI agent risk indicators and recommendations](ai-agent-risk-indicators-recommendations).

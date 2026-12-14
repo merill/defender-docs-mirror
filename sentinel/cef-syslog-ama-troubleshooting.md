@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Troubleshoot CEF and Syslog via AMA connectors in Microsoft Sentinel | Microsoft Learn
+description: Learn how to troubleshoot issues with CEF and Syslog data collection using the Azure Monitor Agent (AMA) in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/cef-syslog-ama-troubleshooting
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 46e3d448-0da8-d97d-17e0-aadbe15425e5
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to troubleshoot issues with CEF and Syslog data collection using the Azure Monitor Agent (AMA) in Microsoft Sentinel.
 ms.reviewer: krishsa
 ms.topic: troubleshooting
-ms.date: 2026-01-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-12T00:00:00Z
 document_id: 930c7633-0ca8-1f97-5c8f-5ba007d1c8a1
 document_version_independent_id: f59aee00-ffbd-5749-610f-4404cf2c0c17
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/cef-syslog-ama-troubleshooting.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/cef-syslog-ama-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/cef-syslog-ama-troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 46e3d448-0da8-d97d-17e0-aadbe15425e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/cef-syslog-ama-troubleshooting.md
 ---
 
-# Troubleshoot CEF and Syslog via AMA connectors in Microsoft Sentinel | Microsoft Learn
+# Troubleshoot CEF and Syslog via AMA connectors in Microsoft Sentinel
 
 This article provides troubleshooting guidance for Common Event Format (CEF) and Syslog data collection using the Azure Monitor Agent (AMA) in Microsoft Sentinel. Use this guide to diagnose and resolve ingestion issues with your log forwarder machines. The commands and configurations should be run on the log forwarder machines where AMA and RSyslog/Syslog-ng are installed.
 

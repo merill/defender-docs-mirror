@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: How to publish a Microsoft Security Copilot Agent | Microsoft Learn
+description: Learn how to package, configure, and publish a Microsoft Security Copilot agent to the Microsoft Security Store and make it available to customers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/publish-agent-to-security-store
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 82d64f70-7a05-2828-bbbe-7a57b3be3274
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn how to package, configure, and publish a Microsoft Security Copilot agent to the Microsoft Security Store and make it available to customers.
 ms.reviewer: smarapareddy
-ms.date: 2026-06-29T00:00:00.0000000Z
+ms.date: 2026-06-29T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 9c03d547-826a-11d1-03ba-09600594062e
 document_version_independent_id: 02bc2aaa-f1b2-8017-561a-43870147fdc4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/publish-agent-to-security-store.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/publish-agent-to-security-store
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/publish-agent-to-security-store.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 82d64f70-7a05-2828-bbbe-7a57b3be3274
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/publish-agent-to-security-store.md
 ---
 
-# How to publish a Microsoft Security Copilot Agent | Microsoft Learn
+# How to publish a Microsoft Security Copilot Agent
 
 Package and publish your Microsoft Security Copilot agent to the Microsoft Security Store. After building and testing your agent, you'll create a deployment package, configure your offer in Microsoft Partner Center, and submit it for review and certification.
 

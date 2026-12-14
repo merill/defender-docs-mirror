@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Defender Code Security skills overview - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how Defender Code Security skills bring agentic code scan results and local scanning into your coding agent, so you can find and fix vulnerabilities without leaving the terminal.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/defender-code-security-plugin
+platformId: c6ea3fb2-1e4a-39b8-814e-0b00c02a895b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,34 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how Defender Code Security skills bring agentic code scan results and local scanning into your coding agent, so you can find and fix vulnerabilities without leaving the terminal.
 ms.topic: overview
-ms.date: 2026-06-28T00:00:00.0000000Z
+ms.date: 2026-06-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 867f8207-26ec-a503-fa47-5339afb9574a
 document_version_independent_id: 867f8207-26ec-a503-fa47-5339afb9574a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/defender-code-security-plugin.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-code-security-plugin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/defender-code-security-plugin.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c6ea3fb2-1e4a-39b8-814e-0b00c02a895b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/defender-code-security-plugin.md
 ---
 
-# Defender Code Security skills overview - Microsoft Security Exposure Management | Microsoft Learn
+# Defender Code Security skills overview - Microsoft Security Exposure Management
 
 Defender Code Security skills extend your coding agent with capabilities that surface Microsoft Defender agentic (Codename MDASH) scan results and run local security scans inline in chat. Developers can fetch the latest scan findings for their repo, run SAST, SCA, IaC, and secrets scans on their working tree, and accept AI-generated fixes - all without leaving the terminal or opening the portal.
 

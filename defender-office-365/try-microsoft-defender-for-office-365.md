@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Try and evaluate Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to evaluate and try the capabilities of Microsoft Defender for Office 365 without affecting your existing mail flow.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/try-microsoft-defender-for-office-365
-author: chrisda
-ms.author: chrisda
+platformId: e62980eb-ed36-9b99-99b5-b880018ffd71
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to evaluate and try the capabilities of Microsoft Defender for Office 365 without affecting your existing mail flow.
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection:
@@ -19,28 +21,25 @@ ms.custom:
 - sfi-ga-nochange
 - msecd-doc-authoring-1016
 ms.service: defender-office-365
-ROBOTS: 
-ms.date: 2026-07-03T00:00:00.0000000Z
+ROBOTS: ''
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: dedc8766-ee33-e466-ed7a-3dc5845c8a3e
 document_version_independent_id: dedc8766-ee33-e466-ed7a-3dc5845c8a3e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/try-microsoft-defender-for-office-365.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: try-microsoft-defender-for-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/try-microsoft-defender-for-office-365.md
-platformId: e62980eb-ed36-9b99-99b5-b880018ffd71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/try-microsoft-defender-for-office-365.md
 ---
 
-# Try and evaluate Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Try and evaluate Defender for Office 365 - Microsoft Defender for Office 365
 
 As an existing Microsoft 365 customer, the **Trials** and **Evaluation** pages in the Microsoft Defender portal at https://security.microsoft.com allow you to try the features of Microsoft Defender for Office 365 Plan 2 before you buy.
 

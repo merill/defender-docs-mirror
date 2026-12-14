@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Detect and remediate Outlook rules and custom forms injection attacks - Microsoft Defender for Office 365 | Microsoft Learn
+description: Identify indicators of compromise for Outlook rules and custom forms injection attacks in Office 365 and follow step-by-step remediation guidance to investigate affected mailboxes and remove malicious rules or forms.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-outlook-rules-forms-attack
-author: chrisda
-ms.author: chrisda
+platformId: 8cf084a0-d7c9-c65c-98a1-846793cf5fb4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - tier2
 - m365-security
 ms.localizationpriority: medium
-description: Identify indicators of compromise for Outlook rules and custom forms injection attacks in Office 365 and follow step-by-step remediation guidance to investigate affected mailboxes and remove malicious rules or forms.
 ms.custom:
 - msecd-doc-authoring-1016
 - seo-marvel-apr2020
 - sfi-ga-nochange
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: f9ad8274-1e30-b14f-f26f-9abbd62338b1
 document_version_independent_id: f9ad8274-1e30-b14f-f26f-9abbd62338b1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/detect-and-remediate-outlook-rules-forms-attack.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: detect-and-remediate-outlook-rules-forms-attack
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/detect-and-remediate-outlook-rules-forms-attack.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 8cf084a0-d7c9-c65c-98a1-846793cf5fb4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/detect-and-remediate-outlook-rules-forms-attack.md
 ---
 
-# Detect and remediate Outlook rules and custom forms injection attacks - Microsoft Defender for Office 365 | Microsoft Learn
+# Detect and remediate Outlook rules and custom forms injection attacks - Microsoft Defender for Office 365
 
 Tip
 

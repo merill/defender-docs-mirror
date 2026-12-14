@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Manage individual preview features in Microsoft Defender for Endpoint (preview) - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn what the preview features page in Microsoft Defender for Endpoint is and how to turn individual features on or off for your tenant or by safe deployment channel.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-preview-features
+platformId: a8701d5f-952b-8fcd-5f9a-c8a03dd09407
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn what the preview features page in Microsoft Defender for Endpoint is and how to turn individual features on or off for your tenant or by safe deployment channel.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.topic: how-to
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8fb29cfc-db4a-432a-c5c7-49746b36af14
 document_version_independent_id: 8fb29cfc-db4a-432a-c5c7-49746b36af14
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/manage-preview-features.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-preview-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/manage-preview-features.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a8701d5f-952b-8fcd-5f9a-c8a03dd09407
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/manage-preview-features.md
 ---
 
-# Manage individual preview features in Microsoft Defender for Endpoint (preview) - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage individual preview features in Microsoft Defender for Endpoint (preview) - Microsoft Defender for Endpoint
 
 Important
 

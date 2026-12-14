@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Live response command examples - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn to run basic or advanced live response commands for Microsoft Defender for Endpoint, and see examples on how they're used.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/live-response-command-examples
-author: chrisda
-ms.author: chrisda
+platformId: 6f1b122a-9632-c6d4-b5bc-cd8b148c2955
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn to run basic or advanced live response commands for Microsoft Defender for Endpoint, and see examples on how they're used.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-edr
 ms.topic: reference
-ms.subservice: edr
-ms.date: 2025-01-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-24T00:00:00Z
 document_id: 87d1a962-7783-dfd5-d2ff-1f65b8f5e1fa
 document_version_independent_id: 87d1a962-7783-dfd5-d2ff-1f65b8f5e1fa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/live-response-command-examples.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: live-response-command-examples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/live-response-command-examples.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 6f1b122a-9632-c6d4-b5bc-cd8b148c2955
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/live-response-command-examples.md
 ---
 
-# Live response command examples - Microsoft Defender for Endpoint | Microsoft Learn
+# Live response command examples - Microsoft Defender for Endpoint
 
 Learn about common commands used in live response and see examples on how they're typically used.
 

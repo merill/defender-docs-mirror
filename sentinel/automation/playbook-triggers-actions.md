@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Supported triggers and actions in Microsoft Sentinel playbooks | Microsoft Learn
+description: Learn in greater depth how to give your playbooks access to the information in your Microsoft Sentinel alerts and incidents and use that information to take remedial actions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/playbook-triggers-actions
-author: mberdugo
-ms.author: monaberdugo
+platformId: cf918e54-c413-9c07-84e2-06d8657d11bd
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
-description: Learn in greater depth how to give your playbooks access to the information in your Microsoft Sentinel alerts and incidents and use that information to take remedial actions.
 ms.topic: concept-article
-ms.date: 2025-08-21T00:00:00.0000000Z
+ms.date: 2025-08-21T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: 480f2ddb-7248-dc0f-5265-b696e71eb9fd
 document_version_independent_id: c6de63c8-6b19-31d6-5b16-20f0382c88bd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/automation/playbook-triggers-actions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/automation/playbook-triggers-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/automation/playbook-triggers-actions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: cf918e54-c413-9c07-84e2-06d8657d11bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/automation/playbook-triggers-actions.md
 ---
 
-# Supported triggers and actions in Microsoft Sentinel playbooks | Microsoft Learn
+# Supported triggers and actions in Microsoft Sentinel playbooks
 
 This article describes the triggers and actions supported by the [Logic Apps Microsoft Sentinel connector](/en-us/connectors/azuresentinel/). Use the listed triggers and actions in Microsoft Sentinel playbooks to interact with your Microsoft Sentinel data.
 

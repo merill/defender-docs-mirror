@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Create Power BI reports with Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Create a Power Business Intelligence (BI) report on top of Microsoft Defender for Endpoint APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/api-power-bi
-author: paulinbar
-ms.author: painbar
+platformId: 681b0e1f-8ff5-f22f-49a6-0682c87e1356
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: yongrhee
-description: Create a Power Business Intelligence (BI) report on top of Microsoft Defender for Endpoint APIs.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -20,33 +22,24 @@ ms.collection:
 ms.topic: how-to
 ms.subservice: reference
 ms.custom: api, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8e37d725-31cc-23bb-27bf-46c8342df8aa
 document_version_independent_id: 8e37d725-31cc-23bb-27bf-46c8342df8aa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/api-power-bi.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/api-power-bi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/api-power-bi.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 681b0e1f-8ff5-f22f-49a6-0682c87e1356
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/api-power-bi.md
 ---
 
-# Create Power BI reports with Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+# Create Power BI reports with Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint
 
 Note
 

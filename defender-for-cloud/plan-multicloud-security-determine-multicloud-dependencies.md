@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Determine Multicloud CSPM and CWPP Dependencies - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about determining multicloud dependencies when planning multicloud deployment with Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-multicloud-security-determine-multicloud-dependencies
+platformId: 8d7861e4-32e3-dc59-fec0-e9a2ef6780c0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about determining multicloud dependencies when planning multicloud deployment with Microsoft Defender for Cloud.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1013
-locale: en-us
+ms.custom: msecd-doc-authoring-1032
 document_id: 8e774487-bfd7-456f-e5b1-966de2ad73e7
 document_version_independent_id: 96bf1185-ef40-38be-c10a-38bcbf4b1000
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/plan-multicloud-security-determine-multicloud-dependencies.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/plan-multicloud-security-determine-multicloud-dependencies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/plan-multicloud-security-determine-multicloud-dependencies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8d7861e4-32e3-dc59-fec0-e9a2ef6780c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/plan-multicloud-security-determine-multicloud-dependencies.md
 ---
 
-# Determine Multicloud CSPM and CWPP Dependencies - Microsoft Defender for Cloud | Microsoft Learn
+# Determine Multicloud CSPM and CWPP Dependencies - Microsoft Defender for Cloud
 
 This article describes the dependencies and components you need to deploy cloud security posture management (CSPM) and cloud workload protection platform (CWPP) for Amazon Web Services (AWS) and Google Cloud Platform (GCP) resources with Microsoft Defender for Cloud. Identify agents, extensions, and networking requirements before you onboard multicloud connectors.
 
@@ -101,13 +92,13 @@ Defender for Servers offers two plans:
 
 - **Plan 1:**
 
-    - **Microsoft Defender for Endpoint (MDE) integration:** Plan 1 integrates with [Microsoft Defender for Endpoint Plan 2](/en-us/microsoft-365/security/defender-endpoint/defender-endpoint-plan-1-2) to provide a full endpoint detection and response (EDR) solution for machines that run a [range of operating systems](/en-us/microsoft-365/security/defender-endpoint/minimum-requirements). Defender for Endpoint features include:
+    - **Included endpoint protection:** Plan 1 includes [Microsoft Defender for Endpoint Plan 2](/en-us/microsoft-365/security/defender-endpoint/defender-endpoint-plan-1-2) capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), including endpoint detection and response (EDR). In Defender, the endpoint-protection setting controls MDE sensor provisioning and access to endpoint data. Supported operating systems are listed in the [Defender for Endpoint requirements](/en-us/microsoft-365/security/defender-endpoint/minimum-requirements). Defender for Endpoint features include:
 
         - [Reducing the attack surface](/en-us/microsoft-365/security/defender-endpoint/overview-attack-surface-reduction) for machines.
         - Providing [antivirus](/en-us/microsoft-365/security/defender-endpoint/next-generation-protection) capabilities.
         - Threat management, including [threat hunting](/en-us/microsoft-365/security/defender-endpoint/advanced-hunting-overview), [detection](/en-us/microsoft-365/security/defender-endpoint/overview-endpoint-detection-response), [analytics](/en-us/microsoft-365/security/defender-endpoint/threat-analytics), and [automated investigation and response](/en-us/microsoft-365/security/defender-endpoint/overview-endpoint-detection-response).
-    - **Provisioning:** Automatic provisioning of the Defender for Endpoint sensor on every supported machine that's connected to Defender for Cloud.
-    - **Licensing:** Charges Defender for Endpoint licenses per hour instead of per device, lowering costs by protecting virtual machines only when they're in use.
+    - **Provisioning:** When automatic provisioning is enabled, Defender provisions the Defender for Endpoint sensor on [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning) when prerequisites are met.
+    - **Billing:** Defender for Servers is billed per server-hour.
 - **Plan 2:** Includes all the components of Plan 1 along with extra capabilities such as File Integrity Monitoring (FIM), Just-in-time (JIT) VM access, and more.
 
 Review the [features of each plan](defender-for-servers-introduction) before onboarding to Defender for Servers.

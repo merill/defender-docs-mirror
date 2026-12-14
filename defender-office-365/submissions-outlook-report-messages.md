@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Report phishing and suspicious emails in Outlook for admins - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how users report phishing and suspicious emails in supported Outlook clients using the built-in Report button, and how admins configure where those reports are sent and review them in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/submissions-outlook-report-messages
-author: chrisda
-ms.author: chrisda
+platformId: 518913ea-e14e-518f-46d1-0631bde367f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: tzeelamelzer
+ms.author: tzeelamelzer
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-description: Learn how users report phishing and suspicious emails in supported Outlook clients using the built-in Report button, and how admins configure where those reports are sent and review them in Microsoft 365.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: b42e4760-166e-7bff-bc05-7185eb24cdd7
 document_version_independent_id: b42e4760-166e-7bff-bc05-7185eb24cdd7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/submissions-outlook-report-messages.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: submissions-outlook-report-messages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/submissions-outlook-report-messages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 518913ea-e14e-518f-46d1-0631bde367f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/submissions-outlook-report-messages.md
 ---
 
-# Report phishing and suspicious emails in Outlook for admins - Microsoft Defender for Office 365 | Microsoft Learn
+# Report phishing and suspicious emails in Outlook for admins - Microsoft Defender for Office 365
 
 Tip
 

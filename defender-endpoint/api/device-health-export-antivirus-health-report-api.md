@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Antivirus Device Health export device antivirus health reporting - Microsoft Defender for Endpoint | Microsoft Learn
+description: Presents methods to retrieve Microsoft Defender Antivirus device health details.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/device-health-export-antivirus-health-report-api
-author: paulinbar
-ms.author: painbar
+platformId: 8cc589e1-7011-0548-679a-03d929074446
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Presents methods to retrieve Microsoft Defender Antivirus device health details.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-02-05T00:00:00.0000000Z
+ms.date: 2026-02-05T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
@@ -20,33 +22,22 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-locale: en-us
 document_id: 1956950c-19d0-9f87-8f29-0c70b75873fc
 document_version_independent_id: 1956950c-19d0-9f87-8f29-0c70b75873fc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/device-health-export-antivirus-health-report-api.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/device-health-export-antivirus-health-report-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/device-health-export-antivirus-health-report-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: 8cc589e1-7011-0548-679a-03d929074446
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/device-health-export-antivirus-health-report-api.md
 ---
 
-# Microsoft Defender Antivirus Device Health export device antivirus health reporting - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus Device Health export device antivirus health reporting - Microsoft Defender for Endpoint
 
 This API has two methods to retrieve Microsoft Defender Antivirus device antivirus health details:
 

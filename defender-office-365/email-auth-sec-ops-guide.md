@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: SecOps guide for email authentication in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about pass and fail scenarios for email authentication in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/email-auth-sec-ops-guide
-author: chrisda
-ms.author: chrisda
+platformId: 86bf72d4-1938-2d19-0b54-bf30173461de
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier2
 ms.custom: TopSMBIssues, msecd-doc-authoring-1014
 ms.localizationpriority: medium
-description: Admins can learn about pass and fail scenarios for email authentication in Microsoft 365.
 ms.service: defender-office-365
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3c749f7d-9d4d-bf37-2144-7bf1fa94f281
 document_version_independent_id: 3c749f7d-9d4d-bf37-2144-7bf1fa94f281
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/email-auth-sec-ops-guide.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: email-auth-sec-ops-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/email-auth-sec-ops-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 86bf72d4-1938-2d19-0b54-bf30173461de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/email-auth-sec-ops-guide.md
 ---
 
-# SecOps guide for email authentication in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# SecOps guide for email authentication in Microsoft 365 - Microsoft Defender for Office 365
 
 [Email authentication in Microsoft 365](email-authentication-about) is a critical component of securing communication in your organization. When an email is received in Microsoft 365, the service adds an **Authentication-Results** header. This header shows the results of various email authentication checks, including SPF, DKIM, DMARC, and composite authentication (compauth).
 

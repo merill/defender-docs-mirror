@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: BehaviorInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about alert generation events in the BehaviorInfo table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-behaviorinfo-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 74c340de-9f5b-9393-89e7-2f33630a4ec7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about alert generation events in the BehaviorInfo table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2026-01-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-12T00:00:00Z
 document_id: cc049c83-ac9e-8ffd-2cd2-bc15f3a09701
 document_version_independent_id: cc049c83-ac9e-8ffd-2cd2-bc15f3a09701
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-behaviorinfo-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-behaviorinfo-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-behaviorinfo-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 74c340de-9f5b-9393-89e7-2f33630a4ec7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-behaviorinfo-table.md
 ---
 
-# BehaviorInfo table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# BehaviorInfo table in the advanced hunting schema - Microsoft Defender XDR
 
 The `BehaviorInfo` table in the [advanced hunting](advanced-hunting-overview) schema contains information about behaviors from [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/what-is-defender-for-cloud-apps?toc=%2Fdefender-xdr%2Ftoc.json&amp;bc=%2Fdefender-xdr%2Fbreadcrumb%2Ftoc.json) and [User and Entity Behavior Analytics (UEBA)](/en-us/azure/sentinel/identify-threats-with-entity-behavior-analytics). Use this reference to construct queries that return information from this table.
 

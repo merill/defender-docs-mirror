@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Role groups for identity security in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how role groups help manage access to identity security capabilities in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/role-groups
+platformId: be550c6c-ced5-6397-bfca-cd50e16bb225
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how role groups help manage access to identity security capabilities in Microsoft Defender.
-ms.date: 2024-01-15T00:00:00.0000000Z
+ms.date: 2024-01-15T00:00:00Z
 ms.topic: article
 ms.reviewer: LiorShapiraa
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 2674e172-f3c0-8aa2-030c-60e66dc34927
 document_version_independent_id: 2674e172-f3c0-8aa2-030c-60e66dc34927
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/role-groups.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: role-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/role-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: be550c6c-ced5-6397-bfca-cd50e16bb225
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/role-groups.md
 ---
 
-# Role groups for identity security in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+# Role groups for identity security in Microsoft Defender - Microsoft Defender for Identity
 
 Identity security capabilities in Microsoft Defender use role-based security to safeguard data according to your organization's specific security and compliance needs. We recommend that you use role groups to manage access to identity security capabilities in Microsoft Defender, segregating responsibilities across your security team and granting only the amount of access that users need to do their jobs.
 

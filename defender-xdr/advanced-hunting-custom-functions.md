@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use custom functions in advanced hunting - Microsoft Defender XDR | Microsoft Learn
+description: Create reusable custom functions in advanced hunting to simplify and share query logic across hunting queries.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-custom-functions
-author: poliveria
-ms.author: pauloliveria
+platformId: abbe18fb-b125-b198-2cfb-493695b8134e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Create reusable custom functions in advanced hunting to simplify and share query logic across hunting queries.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,31 +23,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 61908bd4-006b-4136-698c-01fe6a286f13
 document_version_independent_id: 61908bd4-006b-4136-698c-01fe6a286f13
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-custom-functions.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-custom-functions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-custom-functions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: abbe18fb-b125-b198-2cfb-493695b8134e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-custom-functions.md
 ---
 
-# Use custom functions in advanced hunting - Microsoft Defender XDR | Microsoft Learn
+# Use custom functions in advanced hunting - Microsoft Defender XDR
 
 **Applies to:**
 

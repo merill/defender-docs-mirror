@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: DeviceFileEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about file-related events in the DeviceFileEvents table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicefileevents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: b549df23-21b8-ac82-3c55-c74a5b3359cb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about file-related events in the DeviceFileEvents table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-28T00:00:00Z
 document_id: 7e39705d-c3d6-1222-211c-90872ab36acd
 document_version_independent_id: 7e39705d-c3d6-1222-211c-90872ab36acd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-devicefileevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-devicefileevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-devicefileevents-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b549df23-21b8-ac82-3c55-c74a5b3359cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-devicefileevents-table.md
 ---
 
-# DeviceFileEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# DeviceFileEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `DeviceFileEvents` table in the [advanced hunting](advanced-hunting-overview) schema contains information about file creation, modification, and other file system events. Use this reference to construct queries that return information from this table.
 

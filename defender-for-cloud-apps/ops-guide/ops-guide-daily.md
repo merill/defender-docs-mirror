@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Daily operational guide - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article provides daily operational recommendations to help security operations teams to plan and run security activities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/ops-guide/ops-guide-daily
+platformId: 17135000-92dc-7085-96be-5a0802583f5a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article provides daily operational recommendations to help security operations teams to plan and run security activities.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: reference
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 387bcbba-1163-51d7-6306-93300570402e
 document_version_independent_id: 387bcbba-1163-51d7-6306-93300570402e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/ops-guide/ops-guide-daily.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ops-guide/ops-guide-daily
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/ops-guide/ops-guide-daily.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 17135000-92dc-7085-96be-5a0802583f5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/ops-guide/ops-guide-daily.md
 ---
 
-# Daily operational guide - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Daily operational guide - Microsoft Defender for Cloud Apps
 
 This article lists daily operational activities that we recommend you perform with Defender for Cloud Apps.
 
@@ -321,7 +312,12 @@ Defender for Cloud Apps file policies and alerts allow you to enforce a wide ran
 
 Important
 
-File policies retire on January 6, 2027. To maintain file-based data protection, [migrate to Microsoft Purview DLP or auto-labeling policies](../migrate-file-policies-to-purview).
+Data Loss Prevention (DLP) file policies in Microsoft Defender for Cloud Apps are being retired:
+
+- SharePoint and OneDrive workloads: January 6, 2027.
+- Non-Microsoft workloads: April 30, 2027.
+
+To maintain file-based data protection, [Migrate file policies to Microsoft Purview](../migrate-file-policies-to-purview).
 
 In addition to triaging alerts and incidents, we recommend that your SOC teams run extra, proactive actions and queries. In the **Cloud apps &gt; Files** page, check for the following questions:
 

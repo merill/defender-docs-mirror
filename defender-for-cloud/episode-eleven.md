@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Threat landscape for Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the new detections that are available for different attacks and how Defender for Containers can help to quickly identify malicious activities in containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-eleven
+platformId: d446f896-65bd-dacf-f012-3182e4c3136d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the new detections that are available for different attacks and how Defender for Containers can help to quickly identify malicious activities in containers.
 ms.topic: reference
-ms.date: 2025-10-05T00:00:00.0000000Z
+ms.date: 2025-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c22da42d-8669-7b05-b1d9-82fbb079e239
 document_version_independent_id: c9b91bda-25e4-af38-7cab-33eae7c37079
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-eleven.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-eleven
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-eleven.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d446f896-65bd-dacf-f012-3182e4c3136d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-eleven.md
 ---
 
-# Threat landscape for Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+# Threat landscape for Defender for Containers - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the Field, Yossi Weizman joins Yuri Diogenes to discuss the evolution of the threat matrix for containers and how attacks against Kubernetes evolve. Yossi also demonstrates new detections that are available for different attacks and explains how Defender for Containers quickly identifies malicious activities in containers.
 

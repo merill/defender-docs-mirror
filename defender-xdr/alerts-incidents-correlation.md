@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Alert correlation and incident merging in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn how alerts are correlated, and how and why incidents might be merged, in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/alerts-incidents-correlation
-author: guywi-ms
-ms.author: guywild
+platformId: d1eda5ea-8eff-c9e3-b513-fb26eba7e10b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how alerts are correlated, and how and why incidents might be merged, in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,31 +20,24 @@ ms.collection:
 - tier1
 - sentinel-only
 ms.topic: concept-article
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 11ef3ff8-0b63-1e8e-c5a3-837e19da4a14
 document_version_independent_id: 11ef3ff8-0b63-1e8e-c5a3-837e19da4a14
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/alerts-incidents-correlation.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alerts-incidents-correlation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/alerts-incidents-correlation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d1eda5ea-8eff-c9e3-b513-fb26eba7e10b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/alerts-incidents-correlation.md
 ---
 
-# Alert correlation and incident merging in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Alert correlation and incident merging in the Microsoft Defender portal - Microsoft Defender XDR
 
 Alert correlation in the Microsoft Defender portal aggregates and correlates alerts collected from all sources that produce them and send them to the portal. Defender creates incidents from these alerts, and then continues to monitor their evolution, merging incidents together if the situation warrants. To learn more about alerts and their sources, and how incidents add value in the Microsoft Defender portal, see [Incidents and alerts in the Microsoft Defender portal](incidents-overview).
 

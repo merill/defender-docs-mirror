@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Roles and permissions in the Microsoft Sentinel platform | Microsoft Learn
+description: Learn how Microsoft Sentinel assigns permissions to users using both Azure and Microsoft Entra ID role-based access control, and identify the allowed actions for each role.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/roles
-author: mberdugo
-ms.author: monaberdugo
+platformId: ccf854cb-1e62-49bf-5162-fac2202861ca
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how Microsoft Sentinel assigns permissions to users using both Azure and Microsoft Entra ID role-based access control, and identify the allowed actions for each role.
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2026-01-07T00:00:00.0000000Z
+ms.date: 2026-01-07T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: a48f0071-6884-c919-f316-1d7aad073de4
 document_version_independent_id: 0213d067-42e7-9f1d-4da6-c0e6819f72c8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/roles.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ccf854cb-1e62-49bf-5162-fac2202861ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/roles.md
 ---
 
-# Roles and permissions in the Microsoft Sentinel platform | Microsoft Learn
+# Roles and permissions in the Microsoft Sentinel platform
 
 This article explains how Microsoft Sentinel assigns permissions to user roles for both Microsoft Sentinel SIEM and Microsoft Sentinel data lake, identifying the allowed actions for each role.
 

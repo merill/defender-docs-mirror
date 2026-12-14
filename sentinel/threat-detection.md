@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Threat detection in Microsoft Sentinel | Microsoft Learn
+description: Understand how threat detection works in Microsoft Sentinel. Learn about different types of analytics rules and templates, and the generation of alerts and incidents.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/threat-detection
-author: guywi-ms
-ms.author: guywild
+platformId: 87b4a10e-3293-4c49-8a8b-214749f53e08
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Understand how threat detection works in Microsoft Sentinel. Learn about different types of analytics rules and templates, and the generation of alerts and incidents.
 ms.reviewer: noak
 ms.topic: concept-article
 ms.custom: devx-track-arm-template
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.collection: usx-security
-locale: en-us
 document_id: b1e5a527-d4ce-7419-1aa8-f8cd82654088
 document_version_independent_id: 671a2924-c21d-b7c7-31e0-587ca5aec785
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/threat-detection.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/threat-detection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/threat-detection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 87b4a10e-3293-4c49-8a8b-214749f53e08
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/threat-detection.md
 ---
 
-# Threat detection in Microsoft Sentinel | Microsoft Learn
+# Threat detection in Microsoft Sentinel
 
 Important
 

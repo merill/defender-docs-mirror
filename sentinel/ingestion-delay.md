@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Handle Ingestion Delay in Microsoft Sentinel | Microsoft Learn
+description: Handle ingestion delay in Microsoft Sentinel scheduled analytics rules.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/ingestion-delay
-author: guywi-ms
-ms.author: guywild
+platformId: ba21aaa5-e770-4f7d-a613-c4e2509f8e25
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Handle ingestion delay in Microsoft Sentinel scheduled analytics rules.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: f513fb85-2173-d379-962a-5d14f77ece7f
 document_version_independent_id: 49d03e8f-37e4-e936-3205-71ae63183976
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/ingestion-delay.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/ingestion-delay
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/ingestion-delay.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ba21aaa5-e770-4f7d-a613-c4e2509f8e25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/ingestion-delay.md
 ---
 
-# Handle Ingestion Delay in Microsoft Sentinel | Microsoft Learn
+# Handle Ingestion Delay in Microsoft Sentinel
 
 Important
 

@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Install and run Defender CLI - Microsoft Security Exposure Management | Microsoft Learn
+description: Download and install Defender CLI, then run agentic code scans from the terminal.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/defender-cli
+platformId: d12a27c5-2994-47ac-0173-6671d7b64406
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,34 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Download and install Defender CLI, then run agentic code scans from the terminal.
 ms.topic: how-to
-ms.date: 2026-08-18T00:00:00.0000000Z
+ms.date: 2026-08-18T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: db945568-f079-d1c3-0314-00fe832909df
 document_version_independent_id: db945568-f079-d1c3-0314-00fe832909df
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/defender-cli.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-cli
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/defender-cli.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d12a27c5-2994-47ac-0173-6671d7b64406
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/defender-cli.md
 ---
 
-# Install and run Defender CLI - Microsoft Security Exposure Management | Microsoft Learn
+# Install and run Defender CLI - Microsoft Security Exposure Management
 
 The Defender CLI is a command-line tool for MDASH and other security scanners in Microsoft Defender. It uses a multi-model, agentic AI system to help security and engineering teams detect and remediate code vulnerabilities. Through the Defender CLI, you can run agentic code scans and apply fixes locally or in CI/CD pipelines. The Defender CLI is distributed as a standalone executable for Windows, macOS, and Linux.
 
@@ -90,7 +85,7 @@ chmod +x defender
 
 By default, scans run asynchronously. This means that when you submit a scan, the scanner doesn't wait around for it to finish. It exits immediately and hands you back a **Job ID**. The Job ID serves as a persistent reference that can subsequently be used to download scan result artifacts, cancel the job, wait for job completion, or query its current status.
 
-In the following commands, replace the `<TARGET_SOURCE>` placeholder with one of the path to your target source code directory, for example `my-code\project1`. If you're running the Defender CLI from within your code's directory, use `.` to refer to the current directory.
+In the following commands, replace the `<TARGET_SOURCE>` placeholder with the path to your target source code directory, for example `my-code\project1`. If you're running the Defender CLI from within your code's directory, use `.` to refer to the current directory.
 
 ```bash
 # Step 1: Submit and get a job ID
@@ -113,7 +108,7 @@ A **scan configuration** selects which AI models run your scan. Two configuratio
 | `Standard` | GPT-5.4, GPT-5.3-Codex, GPT-5.4-Mini | General-purpose agentic code scanning (the standard configuration). |
 | `mai-cyber` (preview) | GPT-5.4, GPT-5.3-Codex, GPT-5.4-Mini + MAI-Cyber-1.1-Flash | You want the baseline models augmented with the cyber-specialized MAI-Cyber-1.1-Flash model. |
 
-See available configuraitons and the current default:
+See available configurations and the current default:
 
 ```bash
 ./defender scan profile model list
@@ -151,7 +146,7 @@ The Defender CLI `status` command provides a quick access to a the jobs tracked 
 
 ## Download the result
 
-Scans run asynchronously by default, and take some time to complete. Instead of repeatedly checking the job status, the `wait` command waits for the job to complete and downloads the results to a SARIF file. For details, see [Review agentic code scan results from the terminal](review-terminal-results).
+Scans run asynchronously by default. Instead of repeatedly checking the job status, the `wait` command waits for the job to complete and downloads the results to a SARIF file. For details, see [Review agentic code scan results from the terminal](review-terminal-results).
 
 The following command waits for scan `<JOB_ID>` to finish, then saves the results to `results.sarif`:
 

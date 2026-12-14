@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: HPE ProLiant DL20 for OT monitoring in enterprise deployments - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the HPE ProLiant DL20 appliance when used for OT monitoring with Microsoft Defender for IoT in enterprise deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/hpe-proliant-dl20-legacy
-author: limwainstein
-ms.author: lwainstein
+platformId: 3a70ff1d-b83a-8c75-b69d-2a31af3f67c2
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the HPE ProLiant DL20 appliance when used for OT monitoring with Microsoft Defender for IoT in enterprise deployments.
-ms.date: 2022-10-30T00:00:00.0000000Z
+ms.date: 2022-10-30T00:00:00Z
 ms.topic: reference
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: dc61f85f-3e1a-5c44-a1dd-8a5be645caa0
 document_version_independent_id: cdf1eb81-b9f4-7fd0-28be-aa72924f6feb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/appliance-catalog/hpe-proliant-dl20-legacy.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/appliance-catalog/hpe-proliant-dl20-legacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/appliance-catalog/hpe-proliant-dl20-legacy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 3a70ff1d-b83a-8c75-b69d-2a31af3f67c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/appliance-catalog/hpe-proliant-dl20-legacy.md
 ---
 
-# HPE ProLiant DL20 for OT monitoring in enterprise deployments - Microsoft Defender for IoT | Microsoft Learn
+# HPE ProLiant DL20 for OT monitoring in enterprise deployments - Microsoft Defender for IoT
 
 This article describes the **HPE ProLiant DL20 Gen10** appliance for OT sensors in an enterprise deployment.
 

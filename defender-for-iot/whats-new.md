@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+description: This article describes new features available in Microsoft Defender for IoT in the Defender portal, including both OT and Enterprise IoT networks.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/whats-new
-author: limwainstein
-ms.author: lwainstein
+platformId: 873a8674-254a-e938-5fd8-f9550e4a9ec9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: This article describes new features available in Microsoft Defender for IoT in the Defender portal, including both OT and Enterprise IoT networks.
 ms.topic: whats-new
 ms.service: defender-for-iot
 ms.localizationpriority: medium
-ms.date: 2025-01-08T00:00:00.0000000Z
+ms.date: 2025-01-08T00:00:00Z
 ms.custom: enterprise-iot
-locale: en-us
 document_id: 60a68b9e-8202-d050-ca47-8b8db9f3e456
 document_version_independent_id: 60a68b9e-8202-d050-ca47-8b8db9f3e456
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/whats-new.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/whats-new.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 873a8674-254a-e938-5fd8-f9550e4a9ec9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/whats-new.md
 ---
 
-# What's new in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT | Microsoft Learn
+# What's new in Microsoft Defender for IoT in the Defender portal - Microsoft Defender for IoT
 
 This article describes features available in Microsoft Defender for IoT in the Defender portal, across both OT and Enterprise IoT networks.
 

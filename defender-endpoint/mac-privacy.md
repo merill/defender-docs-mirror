@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Privacy for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Privacy controls, how to configure policy settings that impact privacy and information about the diagnostic data collected in Microsoft Defender for Endpoint on macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-privacy
-author: paulinbar
-ms.author: painbar
+platformId: fbb8e03e-839b-7cf5-efd4-1339aa744a40
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Privacy controls, how to configure policy settings that impact privacy and information about the diagnostic data collected in Microsoft Defender for Endpoint on macOS.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: article
-ms.subservice: macos
-ms.date: 2025-04-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-16T00:00:00Z
 document_id: 234d11a1-aaef-8a20-a459-3c5c279b3a9c
 document_version_independent_id: 234d11a1-aaef-8a20-a459-3c5c279b3a9c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-privacy.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-privacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-privacy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: fbb8e03e-839b-7cf5-efd4-1339aa744a40
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-privacy.md
 ---
 
-# Privacy for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Privacy for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint
 
 Microsoft is committed to providing you with the information and controls you need to make choices about how your data is collected and used when you're using Microsoft Defender for Endpoint on macOS.
 

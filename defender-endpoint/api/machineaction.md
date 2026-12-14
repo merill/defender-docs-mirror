@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: machineAction resource type - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about the methods and properties of the MachineAction resource type in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/machineaction
-author: paulinbar
-ms.author: painbar
+platformId: bace6047-3ea2-f9b6-587b-e83bc0e73f78
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the methods and properties of the MachineAction resource type in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -18,30 +20,23 @@ ms.collection:
 ms.topic: reference
 ms.custom: api
 ms.subservice: reference
-ms.date: 2025-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-13T00:00:00Z
 document_id: 4ba8e5f6-c6a4-e39a-01dc-fc74d71f166f
 document_version_independent_id: 4ba8e5f6-c6a4-e39a-01dc-fc74d71f166f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/machineaction.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/machineaction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/machineaction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: bace6047-3ea2-f9b6-587b-e83bc0e73f78
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/machineaction.md
 ---
 
-# machineAction resource type - Microsoft Defender for Endpoint | Microsoft Learn
+# machineAction resource type - Microsoft Defender for Endpoint
 
 - For more information, see [Response Actions](../respond-machine-alerts).
 

@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot Dynamic Threat Detection Agent - Microsoft Defender XDR | Microsoft Learn
+description: Investigate incidents and alerts using the Microsoft Security Copilot Dynamic Threat Detection Agent in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/dynamic-threat-detection-agent
-author: poliveria
-ms.author: pauloliveria
+platformId: 354889b2-ef29-f572-4d17-9f4afc3a7243
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate incidents and alerts using the Microsoft Security Copilot Dynamic Threat Detection Agent in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.topic: article
-ms.date: 2025-12-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-22T00:00:00Z
 document_id: f2ce12d1-6a24-08f3-31bc-1b8bd5e759e7
 document_version_independent_id: f2ce12d1-6a24-08f3-31bc-1b8bd5e759e7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/dynamic-threat-detection-agent.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dynamic-threat-detection-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/dynamic-threat-detection-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 354889b2-ef29-f572-4d17-9f4afc3a7243
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/dynamic-threat-detection-agent.md
 ---
 
-# Microsoft Security Copilot Dynamic Threat Detection Agent - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Security Copilot Dynamic Threat Detection Agent - Microsoft Defender XDR
 
 Note
 

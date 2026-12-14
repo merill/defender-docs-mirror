@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Configure the default connection filter policy - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to configure connection filtering in Microsoft 365 to allow or block emails from email servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/connection-filter-policies-configure
-author: chrisda
-ms.author: chrisda
+platformId: dcca7ccb-c0c3-b4e1-9adf-d01e4a33a927
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 6ae78c12-7bbe-44fa-ab13-c3768387d0e3
@@ -19,37 +22,25 @@ ms.custom:
 - msecd-doc-authoring-1016
 - seo-marvel-apr2020
 - sfi-ga-nochange
-description: Admins can learn how to configure connection filtering in Microsoft 365 to allow or block emails from email servers.
 ms.service: defender-office-365
-ms.date: 2026-07-27T00:00:00.0000000Z
+ms.date: 2026-07-27T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4c78fab7-4023-aa17-2f90-331e7a37dfab
 document_version_independent_id: 4c78fab7-4023-aa17-2f90-331e7a37dfab
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/connection-filter-policies-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: connection-filter-policies-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/connection-filter-policies-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: dcca7ccb-c0c3-b4e1-9adf-d01e4a33a927
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/connection-filter-policies-configure.md
 ---
 
-# Configure the default connection filter policy - Microsoft Defender for Office 365 | Microsoft Learn
+# Configure the default connection filter policy - Microsoft Defender for Office 365
 
 Tip
 

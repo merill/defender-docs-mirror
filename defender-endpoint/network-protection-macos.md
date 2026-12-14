@@ -1,57 +1,48 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint network protection for macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure Microsoft Defender for Endpoint network protection on macOS devices to block malicious connections and enforce web protection policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/network-protection-macos
-author: paulinbar
-ms.author: painbar
+platformId: 3dc202bc-684f-bc5c-4e9f-82fcb01fe56a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure Microsoft Defender for Endpoint network protection on macOS devices to block malicious connections and enforce web protection policies.
-ms.service: defender-endpoint
-ms.localizationpriority: medium
-ms.date: 2026-09-18T00:00:00.0000000Z
 ms.reviewer: ericlaw
+ms.service: defender-endpoint
+ms.subservice: macos
+ms.localizationpriority: medium
+ms.date: 2026-09-18T00:00:00Z
 ms.custom:
 - asr
 - sfi-image-nochange
 - msecd-doc-authoring-1015
-ms.subservice: macos
 ms.topic: overview
 ms.collection:
 - m365-security
 - tier2
 - mde-macos
 ai-usage: ai-assisted
-locale: en-us
 document_id: fa7cbe4f-2b28-d34e-5bbf-282055b1104a
 document_version_independent_id: fa7cbe4f-2b28-d34e-5bbf-282055b1104a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/network-protection-macos.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: network-protection-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/network-protection-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 3dc202bc-684f-bc5c-4e9f-82fcb01fe56a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/network-protection-macos.md
 ---
 
-# Microsoft Defender for Endpoint network protection for macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint network protection for macOS - Microsoft Defender for Endpoint
 
 Network protection in Microsoft Defender for Endpoint helps prevent applications and nonbrowser processes on macOS devices from connecting to dangerous domains. It extends web protection beyond Microsoft Defender [SmartScreen](/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/) in Microsoft Edge to supported browsers and other processes.
 

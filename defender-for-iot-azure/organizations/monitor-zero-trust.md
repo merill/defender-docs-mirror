@@ -1,56 +1,45 @@
 ---
-layout: Conceptual
 title: Monitor OT networks with Zero Trust principles - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to use Microsoft Defender for IoT to monitor your operational technology (OT) networks with Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/monitor-zero-trust
-author: limwainstein
-ms.author: lwainstein
+platformId: 4ce8a94b-c743-8338-0c87-722b1dee6f40
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to use Microsoft Defender for IoT to monitor your operational technology (OT) networks with Zero Trust principles.
-ms.date: 2024-05-21T00:00:00.0000000Z
+ms.date: 2024-05-21T00:00:00Z
 ms.topic: tutorial
-ms.collection:
-- zerotrust-services
+ms.collection: zerotrust-services
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: e7a0e423-15b9-3e17-af60-b0c352653ff1
 document_version_independent_id: 2d7f8c7f-a998-26b7-1144-87eb8a5e65b5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/monitor-zero-trust.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/monitor-zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/monitor-zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 4ce8a94b-c743-8338-0c87-722b1dee6f40
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/monitor-zero-trust.md
 ---
 
-# Monitor OT networks with Zero Trust principles - Microsoft Defender for IoT | Microsoft Learn
+# Monitor OT networks with Zero Trust principles - Microsoft Defender for IoT
 
 [Zero Trust](/en-us/security/zero-trust/zero-trust-overview) is a security strategy for designing and implementing the following sets of security principles:
 

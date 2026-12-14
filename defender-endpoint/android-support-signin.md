@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Troubleshoot Issues on Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
+description: Resolve Defender for Endpoint on Android onboarding problems, including Permanent Protection errors on Xiaomi devices. Follow these steps to get devices protected.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-support-signin
-author: paulinbar
-ms.author: painbar
+platformId: 1f6fcda2-e0f8-0c77-de72-a1f820dd54b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Resolve Defender for Endpoint on Android onboarding problems, including Permanent Protection errors on Xiaomi devices. Follow these steps to get devices protected.
 ms.service: defender-endpoint
+ms.subservice: android
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-android
 ms.topic: troubleshooting-general
-ms.subservice: android
-ms.date: 2026-04-12T00:00:00.0000000Z
+ms.date: 2026-04-12T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 387efabe-fa90-d50f-f7d6-5edde8e835f2
 document_version_independent_id: 387efabe-fa90-d50f-f7d6-5edde8e835f2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/android-support-signin.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: android-support-signin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/android-support-signin.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 1f6fcda2-e0f8-0c77-de72-a1f820dd54b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/android-support-signin.md
 ---
 
-# Troubleshoot Issues on Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot Issues on Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint
 
 When onboarding a device, you might see sign in issues after the app is installed. This article provides solutions to help address the sign-in issues.
 

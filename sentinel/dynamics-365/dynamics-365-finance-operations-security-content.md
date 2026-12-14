@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Security content reference for Dynamics 365 Finance and Operations | Microsoft Learn
+description: Learn about the built-in security content provided by the Microsoft Sentinel solution for Dynamics 365 Finance and Operations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/dynamics-365/dynamics-365-finance-operations-security-content
-author: mberdugo
-ms.author: monaberdugo
+platformId: 25c44d68-4abb-f489-8690-cc4ace4b8e2f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: MartinPankraz
+ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: Learn about the built-in security content provided by the Microsoft Sentinel solution for Dynamics 365 Finance and Operations.
 ms.topic: reference
-ms.date: 2024-11-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-14T00:00:00Z
 document_id: 5e627128-fc30-87be-dd0d-bb4044183f0c
 document_version_independent_id: 2bbc0182-e037-bc3e-93bf-e0a47207fdd5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/dynamics-365/dynamics-365-finance-operations-security-content.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/dynamics-365/dynamics-365-finance-operations-security-content
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/dynamics-365/dynamics-365-finance-operations-security-content.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/410e33a0-5420-48ba-a8e2-7fb3dc6a9163
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/437f62ae-23a5-4ffc-9ff2-ac42acc41d76
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 25c44d68-4abb-f489-8690-cc4ace4b8e2f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/dynamics-365/dynamics-365-finance-operations-security-content.md
 ---
 
-# Security content reference for Dynamics 365 Finance and Operations | Microsoft Learn
+# Security content reference for Dynamics 365 Finance and Operations
 
 This article details the security content available for the Microsoft Sentinel solution for Dynamics 365 Finance and Operations.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Resource Manager Detections Overview - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the types of threats Microsoft Defender for Resource Manager detects in suspicious Azure resource management activity.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-resource-manager
+platformId: e38b9880-83d3-9ab8-ae4b-3ccdec7de7c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: CESANU
 ms.author: cesanu
 ms.service: defender-for-cloud
-description: Learn about the types of threats Microsoft Defender for Resource Manager detects in suspicious Azure resource management activity.
 ms.topic: overview
 ms.custom: linux-related-content, msecd-doc-authoring-1032
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: fe4e7eaa-2f77-1a3e-dd52-66cb427caa8e
 document_version_independent_id: 38711941-7cec-ecdc-9a0e-2d11de297ef8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/alerts-resource-manager.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/alerts-resource-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/alerts-resource-manager.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e834929-0ce1-4c1d-9c81-fcb14721edfb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/75670257-a3f0-4627-9981-8046f99219e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e38b9880-83d3-9ab8-ae4b-3ccdec7de7c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/alerts-resource-manager.md
 ---
 
-# Microsoft Defender for Resource Manager Detections Overview - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for Resource Manager Detections Overview - Microsoft Defender for Cloud
 
 Microsoft Defender for Resource Manager is a threat protection plan in Microsoft Defender for Cloud that detects suspicious Azure control plane activity. It monitors management operations performed through the Azure portal, Azure REST APIs, Azure CLI, and other Azure programmatic clients. Detections use specific rules and behavioral analysis.
 

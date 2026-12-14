@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Enable and configure Microsoft Defender for Storage (classic) - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to enable and configure Microsoft Defender for Storage (classic) to protect your storage accounts from potential security threats.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-classic-enable
+platformId: a45cd7e7-82c7-19a6-4cb8-18eba8ee428c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Learn how to enable and configure Microsoft Defender for Storage (classic) to protect your storage accounts from potential security threats.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: devx-track-azurepowershell, devx-track-azurecli, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: e6a43d54-5c0c-9f86-9e47-d08194e93ffe
 document_version_independent_id: fd80896f-8e12-51d8-f3a7-e97c23e0dcc6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-storage-classic-enable.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-storage-classic-enable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-storage-classic-enable.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a45cd7e7-82c7-19a6-4cb8-18eba8ee428c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-storage-classic-enable.md
 ---
 
-# Enable and configure Microsoft Defender for Storage (classic) - Microsoft Defender for Cloud | Microsoft Learn
+# Enable and configure Microsoft Defender for Storage (classic) - Microsoft Defender for Cloud
 
 This article explains how to enable and configure Microsoft Defender for Storage (classic) on your subscriptions using various templates such as PowerShell, REST API, and others.
 

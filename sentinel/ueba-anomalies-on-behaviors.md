@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Investigate anomalies on UEBA behaviors in Microsoft Sentinel | Microsoft Learn
+description: Learn how Microsoft Sentinel enriches UEBA behaviors with anomaly insights and how to query these insights in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/ueba-anomalies-on-behaviors
-author: guywi-ms
-ms.author: guywild
+platformId: 697f16df-44df-b5a6-2973-42692fb245da
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how Microsoft Sentinel enriches UEBA behaviors with anomaly insights and how to query these insights in the Microsoft Defender portal.
 ms.reviewer: mshechter
 ms.topic: how-to
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: fda3fd3c-23c3-da79-9d34-70742c617785
 document_version_independent_id: 20d5cf6e-36a0-e714-2733-585bd703b360
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/ueba-anomalies-on-behaviors.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/ueba-anomalies-on-behaviors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/ueba-anomalies-on-behaviors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 697f16df-44df-b5a6-2973-42692fb245da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/ueba-anomalies-on-behaviors.md
 ---
 
-# Investigate anomalies on UEBA behaviors in Microsoft Sentinel | Microsoft Learn
+# Investigate anomalies on UEBA behaviors in Microsoft Sentinel
 
 Microsoft Sentinel's User and Entity Behavior Analytics (UEBA) anomalies on behaviors capability enriches behavior records with contextual analysis and anomaly insights.
 

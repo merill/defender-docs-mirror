@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Secure by default in Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn more about the secure by default configuration in all organizations with cloud mailboxes.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/secure-by-default
-author: chrisda
-ms.author: chrisda
+platformId: adeeb299-5dc0-6a0a-d0d9-fd0a3bafaae8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-02-13T00:00:00.0000000Z
+ms.date: 2026-02-13T00:00:00Z
 ms.topic: concept-article
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - essentials-security
-description: Learn more about the secure by default configuration in all organizations with cloud mailboxes.
 ms.service: defender-office-365
-locale: en-us
 document_id: 4008b532-e5f4-8df8-cc06-6a96dfa30adc
 document_version_independent_id: 4008b532-e5f4-8df8-cc06-6a96dfa30adc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/secure-by-default.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: secure-by-default
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/secure-by-default.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: adeeb299-5dc0-6a0a-d0d9-fd0a3bafaae8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/secure-by-default.md
 ---
 
-# Secure by default in Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Secure by default in Office 365 - Microsoft Defender for Office 365
 
 Tip
 

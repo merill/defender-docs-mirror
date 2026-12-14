@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: OData queries with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use these examples of Open Data Protocol (OData) queries to help with data access protocols in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-odata-samples
-author: paulinbar
-ms.author: painbar
+platformId: d5af7e97-f63c-07e5-d536-e5fa51b6c03c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: yongrhee
-description: Use these examples of Open Data Protocol (OData) queries to help with data access protocols in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
@@ -21,29 +23,22 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-locale: en-us
 document_id: 0324cfe5-0ed9-8648-4dd1-bc51f7a59403
 document_version_independent_id: 0324cfe5-0ed9-8648-4dd1-bc51f7a59403
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/exposed-apis-odata-samples.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/exposed-apis-odata-samples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/exposed-apis-odata-samples.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: d5af7e97-f63c-07e5-d536-e5fa51b6c03c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/exposed-apis-odata-samples.md
 ---
 
-# OData queries with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# OData queries with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Important
 

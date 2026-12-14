@@ -1,56 +1,50 @@
 ---
-layout: Conceptual
 title: Recommended Microsoft Sentinel playbook use cases, templates, and examples | Microsoft Learn
+description: Learn about sample use cases for Microsoft Sentinel playbooks, as well as example playbooks and recommended playbook templates.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation/playbook-recommendations
-author: mberdugo
-ms.author: monaberdugo
+platformId: 49c2974c-2d2e-74f4-83ee-9f2708cf8af6
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
-description: Learn about sample use cases for Microsoft Sentinel playbooks, as well as example playbooks and recommended playbook templates.
 ms.topic: reference
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 ms.collection: usx-security
 ms.custom:
 - build-2025
 - sfi-image-nochange
-locale: en-us
 document_id: 66e79652-315a-143c-1105-f810c5d26607
 document_version_independent_id: 3134f011-26c5-042c-3494-ec99c6f72d87
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/automation/playbook-recommendations.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/automation/playbook-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/automation/playbook-recommendations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 49c2974c-2d2e-74f4-83ee-9f2708cf8af6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/automation/playbook-recommendations.md
 ---
 
-# Recommended Microsoft Sentinel playbook use cases, templates, and examples | Microsoft Learn
+# Recommended Microsoft Sentinel playbook use cases, templates, and examples
 
 This article lists sample use cases for Microsoft Sentinel playbooks, as well as sample playbooks and recommended playbook templates.
 

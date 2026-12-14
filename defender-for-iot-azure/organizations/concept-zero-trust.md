@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Zero Trust and your OT networks - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about how implementing a Zero Trust security strategy with Microsoft Defender for IoT can protect your operational technology (OT) networks.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/concept-zero-trust
-author: limwainstein
-ms.author: lwainstein
+platformId: e1590823-f666-a8b3-ac62-76bdd222daeb
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about how implementing a Zero Trust security strategy with Microsoft Defender for IoT can protect your operational technology (OT) networks.
-ms.date: 2024-05-22T00:00:00.0000000Z
+ms.date: 2024-05-22T00:00:00Z
 ms.topic: concept-article
-ms.collection:
-- zerotrust-services
-locale: en-us
+ms.collection: zerotrust-services
 document_id: 71540eb3-441f-27b4-99b8-111f25ad6c2c
 document_version_independent_id: ba12a77f-57f2-6dbf-fdc2-f62124500561
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/concept-zero-trust.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/concept-zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/concept-zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: e1590823-f666-a8b3-ac62-76bdd222daeb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/concept-zero-trust.md
 ---
 
-# Zero Trust and your OT networks - Microsoft Defender for IoT | Microsoft Learn
+# Zero Trust and your OT networks - Microsoft Defender for IoT
 
 [Zero Trust](/en-us/security/zero-trust/zero-trust-overview) is a security strategy for designing and implementing the following sets of security principles:
 

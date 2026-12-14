@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Dell Edge 5200 (E500) - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the Dell Edge 5200 appliance for OT monitoring with Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/dell-edge-5200
-author: limwainstein
-ms.author: lwainstein
+platformId: 12699713-3ae9-e4d3-1f5a-6a76cd5e189d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about the Dell Edge 5200 appliance for OT monitoring with Microsoft Defender for IoT.
-ms.date: 2024-04-08T00:00:00.0000000Z
+ms.date: 2024-04-08T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: c7481c90-daac-6058-6395-d68011318c28
 document_version_independent_id: 7601df5d-c60b-f95d-a475-c9bd87318377
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/appliance-catalog/dell-edge-5200.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/appliance-catalog/dell-edge-5200
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/appliance-catalog/dell-edge-5200.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 12699713-3ae9-e4d3-1f5a-6a76cd5e189d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/appliance-catalog/dell-edge-5200.md
 ---
 
-# Dell Edge 5200 (E500) - Microsoft Defender for IoT | Microsoft Learn
+# Dell Edge 5200 (E500) - Microsoft Defender for IoT
 
 This article describes the Dell Edge 5200 appliance for OT sensors.
 

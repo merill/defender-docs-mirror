@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Run the client analyzer on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Run the Defender for Endpoint client analyzer on Linux
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/run-analyzer-linux
-author: chrisda
-ms.author: chrisda
+platformId: 6d3562f9-f147-4f60-4a09-e39a73b208ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Run the Defender for Endpoint client analyzer on Linux
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.subservice: linux
 ms.localizationpriority: medium
 ms.topic: troubleshooting-general
-ms.date: 2026-04-09T00:00:00.0000000Z
+ms.date: 2026-04-09T00:00:00Z
 ms.custom: partner-contribution
 ms.collection:
 - m365-security
@@ -24,29 +26,22 @@ ms.collection:
 search.appverid: met150
 audience: ITPro
 f1.keywords: NOCSH
-locale: en-us
 document_id: 841da821-2004-fb21-fd99-e2aff9c0c4a8
 document_version_independent_id: 841da821-2004-fb21-fd99-e2aff9c0c4a8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/run-analyzer-linux.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: run-analyzer-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/run-analyzer-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 6d3562f9-f147-4f60-4a09-e39a73b208ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/run-analyzer-linux.md
 ---
 
-# Run the client analyzer on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Run the client analyzer on Linux - Microsoft Defender for Endpoint
 
 If you have issues with Microsoft Defender for Endpoint on Linux and need support, you might be asked to provide the output from the Client Analyzer tool. It's a diagnostic tool that helps administrators and support teams troubleshoot issues with Microsoft Defender for Endpoint. It collects detailed information about installation, configuration, service health, logs, connectivity status, etc. This tool is primarily used for checking system health, validating configurations, and helping troubleshoot potential issues.
 

@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Manage hunting queries in Microsoft Sentinel using REST API | Microsoft Learn
+description: This article describes how Microsoft Sentinel hunting features enable you to take advantage Log Analytics’ REST API to manage hunting queries.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/hunting-with-rest-api
-author: guywi-ms
-ms.author: guywild
+platformId: e9accdc9-7f37-88be-6127-ecb309c35501
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article describes how Microsoft Sentinel hunting features enable you to take advantage Log Analytics’ REST API to manage hunting queries.
 ms.reviewer: noak
 ms.topic: reference
 ms.custom: mvc
-ms.date: 2025-11-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-09T00:00:00Z
 document_id: 172c04b4-a843-1256-7eaf-16f9724ecabd
 document_version_independent_id: 60a50710-3d61-9fe0-7efe-d82a5b1d5d35
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/hunting-with-rest-api.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/hunting-with-rest-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/hunting-with-rest-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: e9accdc9-7f37-88be-6127-ecb309c35501
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/hunting-with-rest-api.md
 ---
 
-# Manage hunting queries in Microsoft Sentinel using REST API | Microsoft Learn
+# Manage hunting queries in Microsoft Sentinel using REST API
 
 Microsoft Sentinel, being built in part on Azure Monitor Log Analytics, lets you use Log Analytics’ REST API to manage hunting queries. This document shows you how to create and manage hunting queries using the REST API. Queries created in this way are displayed in the Microsoft Sentinel UI. For more information on the [saved searches API](/en-us/rest/api/loganalytics/savedsearches), see the definitive REST API reference.
 

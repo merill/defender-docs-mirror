@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Add Defender for Cloud data to Power BI - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to connect Power BI to Microsoft Defender for Cloud to gain enhanced value from the data collected by Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/add-data-power-bi
+platformId: 2210f67e-07ac-4cf7-30ed-bf7c18123f06
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to connect Power BI to Microsoft Defender for Cloud to gain enhanced value from the data collected by Defender for Cloud.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1013
-locale: en-us
 document_id: 68c14d64-b724-e334-d6c3-49110e538bbe
 document_version_independent_id: c1bc14c6-489b-628d-84b7-78f409200b3a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/add-data-power-bi.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/add-data-power-bi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/add-data-power-bi.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3928677-9b71-43a6-875f-004dc4f98b65
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6bbc70ca-58b2-4c69-8249-28ec92c08029
-platformId: 2210f67e-07ac-4cf7-30ed-bf7c18123f06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/add-data-power-bi.md
 ---
 
-# Add Defender for Cloud data to Power BI - Microsoft Defender for Cloud | Microsoft Learn
+# Add Defender for Cloud data to Power BI - Microsoft Defender for Cloud
 
 You can connect Microsoft Defender for Cloud data to Microsoft Power BI. Use this setup to track security metrics and spot threats. This article shows how to link Defender for Cloud to Power BI and create clear visuals from your security data. Before you begin, review the prerequisites to ensure you have the required setup and permissions.
 

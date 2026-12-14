@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Codename MDASH - FAQ - Microsoft Security Exposure Management | Microsoft Learn
+description: Frequently asked questions for the Codename MDASH - Agentic code scanner Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/codename-mdash-faq
-author: noa-cafri-microsoft
-ms.author: noacafri
+platformId: 3863cb9f-2dac-5ba3-d786-b13924c5027a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
+author: jbrotsos
+ms.author: jamesbrotsos
 ms.service: exposure-management
 breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Frequently asked questions for the Codename MDASH - Agentic code scanner Microsoft Defender.
 ms.topic: faq
-ms.date: 2026-07-14T00:00:00.0000000Z
+ms.date: 2026-07-14T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 00b8f3db-c3dc-6a4d-ebda-a855cab6f5cd
 document_version_independent_id: 00b8f3db-c3dc-6a4d-ebda-a855cab6f5cd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/codename-mdash-faq.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: codename-mdash-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/codename-mdash-faq.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3863cb9f-2dac-5ba3-d786-b13924c5027a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/codename-mdash-faq.md
 ---
 
-# Codename MDASH - FAQ - Microsoft Security Exposure Management | Microsoft Learn
+# Codename MDASH - FAQ - Microsoft Security Exposure Management
 
 ## What does Codename MDASH do?
 

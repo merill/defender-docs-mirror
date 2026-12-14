@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Anti-phishing policies in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about the anti-phishing policies that are available in the built-in security features for all cloud mailboxes and in Microsoft Defender for Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-policies-about
-author: chrisda
-ms.author: chrisda
+platformId: be84f1d6-f6dd-6e5c-edf1-2e15f7ef01d7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 5a6f2d7f-d998-4f31-b4f5-f7cbf6f38578
@@ -19,35 +22,25 @@ ms.custom:
 - msecd-doc-authoring-1015
 - seo-marvel-apr2020
 - sfi-image-nochange
-description: Admins can learn about the anti-phishing policies that are available in the built-in security features for all cloud mailboxes and in Microsoft Defender for Office 365.
 ms.service: defender-office-365
-ms.date: 2026-08-20T00:00:00.0000000Z
+ms.date: 2026-08-20T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: ec44505e-243f-8310-c320-f9391d4fcbb2
 document_version_independent_id: ec44505e-243f-8310-c320-f9391d4fcbb2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/anti-phishing-policies-about.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anti-phishing-policies-about
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/anti-phishing-policies-about.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: be84f1d6-f6dd-6e5c-edf1-2e15f7ef01d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/anti-phishing-policies-about.md
 ---
 
-# Anti-phishing policies in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Anti-phishing policies in Microsoft 365 - Microsoft Defender for Office 365
 
 Tip
 

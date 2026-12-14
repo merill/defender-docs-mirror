@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Top scoring in industry tests - Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: View the latest scores and analysis of Microsoft Defender. It consistently achieves high scores in independent tests (AV-TEST, AV Comparatives, SE Labs, MITRE ATT&CK). View the latest scores and analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/top-scoring-industry-tests
-author: guywi-ms
-ms.author: guywild
+platformId: 91d3a065-f7ab-1f87-e05c-494b4781d37d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: View the latest scores and analysis of Microsoft Defender. It consistently achieves high scores in independent tests (AV-TEST, AV Comparatives, SE Labs, MITRE ATT&CK). View the latest scores and analysis.
+ms.reviewer: ''
 ms.service: defender-xdr
 ms.localizationpriority: high
 audience: ITPro
-ms.collection: -m365-security-compliance - tier3
+ms.collection: "-m365-security-compliance - tier3"
 ms.topic: concept-article
 search.appverid: met150
-ms.date: 2021-02-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-02-16T00:00:00Z
 document_id: 7e0ce977-ca98-2b82-fa6f-e759aa5379f0
 document_version_independent_id: 7e0ce977-ca98-2b82-fa6f-e759aa5379f0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/top-scoring-industry-tests.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: top-scoring-industry-tests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/top-scoring-industry-tests.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 91d3a065-f7ab-1f87-e05c-494b4781d37d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/top-scoring-industry-tests.md
 ---
 
-# Top scoring in industry tests - Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Top scoring in industry tests - Microsoft Defender - Microsoft Defender XDR
 
 [Microsoft Defender XDR](https://www.microsoft.com/security/business/threat-protection/integrated-threat-protection) technologies consistently achieve high scores in independent tests, demonstrating the strength of its enterprise threat protection capabilities. Microsoft aims to be transparent about these test scores. This page summarizes the results and provides analysis.
 

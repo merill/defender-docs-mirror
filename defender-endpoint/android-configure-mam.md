@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender for Endpoint on Android Using MAM - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure Microsoft Defender for Endpoint risk signals and security features on enrolled or unenrolled Android devices using Intune MAM policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-configure-mam
-author: paulinbar
-ms.author: painbar
+platformId: 39decf8d-8d50-a369-bd2e-0efaeb2c5efc
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure Microsoft Defender for Endpoint risk signals and security features on enrolled or unenrolled Android devices using Intune MAM policies.
 ms.service: defender-endpoint
+ms.subservice: android
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-android
 ms.topic: how-to
-ms.subservice: android
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7cbcbbc2-12d9-efa3-d7dc-e65e6a5d2a48
 document_version_independent_id: 7cbcbbc2-12d9-efa3-d7dc-e65e6a5d2a48
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/android-configure-mam.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: android-configure-mam
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/android-configure-mam.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 39decf8d-8d50-a369-bd2e-0efaeb2c5efc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/android-configure-mam.md
 ---
 
-# Configure Microsoft Defender for Endpoint on Android Using MAM - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender for Endpoint on Android Using MAM - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint on Android supports Microsoft Intune mobile application management (MAM) on devices that are enrolled or aren't enrolled in Intune mobile device management (MDM). Organizations that use another enterprise mobility management solution can also use Intune MAM to protect organizational data in managed apps.
 

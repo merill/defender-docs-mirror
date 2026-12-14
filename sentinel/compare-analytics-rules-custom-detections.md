@@ -1,59 +1,49 @@
 ---
-layout: Conceptual
 title: Compare Microsoft Sentinel analytics rules and Microsoft Defender custom detections - Microsoft Security | Microsoft Learn
+description: Compare the different features supported by Microsoft Sentinel analytics rules and Microsoft Defender custom detections.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/compare-analytics-rules-custom-detections
-author: poliveria
-ms.author: pauloliveria
+platformId: 696a73b8-dda0-ecdd-7f4f-90221bed1c72
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Compare the different features supported by Microsoft Sentinel analytics rules and Microsoft Defender custom detections.
 ms.reviewer: nonutkev
 ms.topic: product-comparison
-ms.date: 2026-10-04T00:00:00.0000000Z
+ms.date: 2026-10-04T00:00:00Z
 ai-usage: ai-assisted
 ms.collection: ms-security
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: e077c24d-c9ad-2350-c27c-0ca841d756bc
 document_version_independent_id: a2c87e85-8daa-bb87-ecbb-87e92b0c29f8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/compare-analytics-rules-custom-detections.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/compare-analytics-rules-custom-detections
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/compare-analytics-rules-custom-detections.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 696a73b8-dda0-ecdd-7f4f-90221bed1c72
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/compare-analytics-rules-custom-detections.md
 ---
 
-# Compare Microsoft Sentinel analytics rules and Microsoft Defender custom detections - Microsoft Security | Microsoft Learn
+# Compare Microsoft Sentinel analytics rules and Microsoft Defender custom detections - Microsoft Security
 
 This article lists and compares the different features supported by Microsoft Sentinel [analytics rules](threat-detection) and Microsoft Defender [custom detections](/en-us/defender-xdr/custom-detections-overview?toc=/azure/sentinel/TOC.json&amp;bc=/azure/sentinel/breadcrumb/toc.json). It also provides additional information, such as plans to support any analytics rules capabilities that aren't available in custom detections, if applicable.
 

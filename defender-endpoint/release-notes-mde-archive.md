@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint release notes archive - Microsoft Defender for Endpoint | Microsoft Learn
+description: Archived platform-specific build and version history for Microsoft Defender for Endpoint on Windows, macOS, and Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/release-notes-mde-archive
-author: limwainstein
-ms.author: lwainstein
+platformId: 8eb90722-3e5f-a986-726c-6d62c90364a4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Archived platform-specific build and version history for Microsoft Defender for Endpoint on Windows, macOS, and Linux.
 ms.service: defender-endpoint
 ms.subservice: reference
 ms.localizationpriority: medium
-ms.date: 2026-08-25T00:00:00.0000000Z
+ms.date: 2026-08-25T00:00:00Z
 ai-usage: ai-assisted
 ms.collection:
 - m365-security
 - tier1
 ms.topic: whats-new
-locale: en-us
 document_id: 32132ff8-becc-1e82-d67d-289d6d176ab5
 document_version_independent_id: 32132ff8-becc-1e82-d67d-289d6d176ab5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/release-notes-mde-archive.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: release-notes-mde-archive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/release-notes-mde-archive.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8eb90722-3e5f-a986-726c-6d62c90364a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/release-notes-mde-archive.md
 ---
 
-# Microsoft Defender for Endpoint release notes archive - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint release notes archive - Microsoft Defender for Endpoint
 
 This page contains archived platform-specific build and version history for Microsoft Defender for Endpoint components. For current releases, see [Microsoft Defender for Endpoint release notes](microsoft-defender-endpoint-releases). For archived feature announcements, see [What's new in Microsoft Defender for Endpoint archive](whats-new-mde-archive).
 

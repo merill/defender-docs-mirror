@@ -1,48 +1,38 @@
 ---
-layout: FAQ
 title: Common questions - Endor Labs integration - Microsoft Defender for Cloud | Microsoft Learn
+description: Get answers to frequently asked questions about the Endor Labs integration.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-endor-labs
-summary: >
-  <p>Get answers to common questions about the Endor Labs integration.</p>
+platformId: 141aa2cb-2fc4-37f7-788a-b9bc3a6fdb2c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Get answers to common questions about the Endor Labs integration.</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Get answers to frequently asked questions about the Endor Labs integration.
 ms.topic: faq
-ms.date: 2025-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-18T00:00:00Z
 document_id: 98b77b0f-5b34-08eb-e2e3-e584f993af84
 document_version_independent_id: 86fa4eb2-7d8a-3c11-1602-b76a70b4df71
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-endor-labs.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-endor-labs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-endor-labs.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 141aa2cb-2fc4-37f7-788a-b9bc3a6fdb2c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-endor-labs.yml
 ---
 
-# Common questions - Endor Labs integration - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions - Endor Labs integration - Microsoft Defender for Cloud
 
 Get answers to common questions about the Endor Labs integration.
 

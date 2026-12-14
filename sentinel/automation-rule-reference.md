@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel automation rules reference | Microsoft Learn
+description: This article displays the supported properties and entities in Microsoft Sentinel automation rules.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/automation-rule-reference
-author: guywi-ms
-ms.author: guywild
+platformId: cb187772-7565-3ef1-78d7-690f35a326a6
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article displays the supported properties and entities in Microsoft Sentinel automation rules.
 ms.reviewer: noak
 ms.topic: reference
-ms.date: 2024-09-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-09-02T00:00:00Z
 document_id: 00fd5a7a-77d7-0741-1f14-a8b682399ed4
 document_version_independent_id: 38f5b520-113e-fd29-d130-a8de4e8b2da8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/automation-rule-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/automation-rule-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/automation-rule-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: cb187772-7565-3ef1-78d7-690f35a326a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/automation-rule-reference.md
 ---
 
-# Microsoft Sentinel automation rules reference | Microsoft Learn
+# Microsoft Sentinel automation rules reference
 
 This article contains reference information about the configuration of automation rules and the supported conditions and properties.
 

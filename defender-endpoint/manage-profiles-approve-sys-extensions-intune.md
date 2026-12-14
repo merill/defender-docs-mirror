@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Approve Microsoft Defender for Endpoint extensions in Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use the Microsoft Intune settings catalog to approve the macOS system extensions required by Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-profiles-approve-sys-extensions-intune
-author: chrisda
-ms.author: chrisda
+platformId: 2a9ff894-9e16-0a24-d549-e658f4c2e336
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the Microsoft Intune settings catalog to approve the macOS system extensions required by Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: b20adb2d-8442-c0e9-aa7c-620d2fe44457
 document_version_independent_id: b20adb2d-8442-c0e9-aa7c-620d2fe44457
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/manage-profiles-approve-sys-extensions-intune.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-profiles-approve-sys-extensions-intune
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/manage-profiles-approve-sys-extensions-intune.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 2a9ff894-9e16-0a24-d549-e658f4c2e336
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/manage-profiles-approve-sys-extensions-intune.md
 ---
 
-# Approve Microsoft Defender for Endpoint extensions in Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+# Approve Microsoft Defender for Endpoint extensions in Microsoft Intune - Microsoft Defender for Endpoint
 
 Use the Microsoft Intune settings catalog to approve the endpoint security and network extensions required by Microsoft Defender for Endpoint on managed macOS devices.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: What is Microsoft Defender XDR? - Microsoft Defender XDR | Microsoft Learn
+description: Microsoft Defender XDR is a coordinated threat protection solution designed to protect devices, identity, data, and applications.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender
-author: guywi-ms
-ms.author: guywild
+platformId: 3cc55dcd-c123-c2e2-a80a-bc31cb61c9fc
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender XDR is a coordinated threat protection solution designed to protect devices, identity, data, and applications.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.custom:
@@ -20,34 +22,23 @@ ms.collection:
 - tier1
 ms.topic: overview
 adobe-target: true
-ms.date: 2026-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-07T00:00:00Z
 document_id: f40be2e8-cf32-599c-2d3f-920c2af1284e
 document_version_independent_id: f40be2e8-cf32-599c-2d3f-920c2af1284e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-365-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-365-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-365-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 3cc55dcd-c123-c2e2-a80a-bc31cb61c9fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-365-defender.md
 ---
 
-# What is Microsoft Defender XDR? - Microsoft Defender XDR | Microsoft Learn
+# What is Microsoft Defender XDR? - Microsoft Defender XDR
 
 Microsoft Defender XDR is a unified pre- and post-breach enterprise defense suite that natively coordinates detection, prevention, investigation, and response across endpoints, identities, email, and applications to provide integrated protection against sophisticated attacks.
 

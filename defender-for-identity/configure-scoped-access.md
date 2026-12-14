@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure scoped access for identity security in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+description: Configure scoped access for identity security capabilities in Microsoft Defender by creating custom unified RBAC roles that limit visibility to specific Active Directory domains or organizational units.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/configure-scoped-access
+platformId: 6a4c467d-55db-96ec-3f6e-73274c4ec8e1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Configure scoped access for identity security capabilities in Microsoft Defender by creating custom unified RBAC roles that limit visibility to specific Active Directory domains or organizational units.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ms. reviewer: LiorShapiraa
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9b70182d-d14a-ae89-79ca-8eaa584b241d
 document_version_independent_id: 9b70182d-d14a-ae89-79ca-8eaa584b241d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/configure-scoped-access.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-scoped-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/configure-scoped-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 6a4c467d-55db-96ec-3f6e-73274c4ec8e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/configure-scoped-access.md
 ---
 
-# Configure scoped access for identity security in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+# Configure scoped access for identity security in Microsoft Defender - Microsoft Defender for Identity
 
 ## Overview
 

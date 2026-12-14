@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use the advanced hunting query resource report - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use advanced hunting query resource report to keep the advanced hunting service responsive
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-limits
-author: poliveria
-ms.author: pauloliveria
+platformId: 89683dce-7c3e-417c-120c-69b3a0913354
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use advanced hunting query resource report to keep the advanced hunting service responsive
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,35 +23,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e361dc03-1d2a-617c-2278-bc2ff1860f14
 document_version_independent_id: e361dc03-1d2a-617c-2278-bc2ff1860f14
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-limits.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-limits.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 89683dce-7c3e-417c-120c-69b3a0913354
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-limits.md
 ---
 
-# Use the advanced hunting query resource report - Microsoft Defender XDR | Microsoft Learn
+# Use the advanced hunting query resource report - Microsoft Defender XDR
 
 Important
 
@@ -69,7 +60,7 @@ You can access the query resources report in two ways:
 
 - In the advanced hunting page, select **Query resources report**:
 
-    [![view the query resources report button in the AH portal](media/advanced-hunting-limits/view-query-resources report.png)](media/advanced-hunting-limits/view-query-resources%20report.png#lightbox)
+    [![view the query resources report button in the AH portal](media/advanced-hunting-limits/view-query-resources%20report.png)](media/advanced-hunting-limits/view-query-resources%20report.png#lightbox)
 - In the **Reports** page, find the new report entry in the **General** section.
 
     [![view the query resources report in the Reports section](media/advanced-hunting-limits/reports-general-query-resources.png)](media/advanced-hunting-limits/reports-general-query-resources.png#lightbox)

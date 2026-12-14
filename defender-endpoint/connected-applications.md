@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Connected applications in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: View connected partner applications that use standard OAuth 2.0 protocol to authenticate and provide tokens for use with Microsoft Defender for Endpoint APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/connected-applications
-author: paulinbar
-ms.author: painbar
+platformId: e22dafe5-c374-ee3d-003b-09f1ee2abb91
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: View connected partner applications that use standard OAuth 2.0 protocol to authenticate and provide tokens for use with Microsoft Defender for Endpoint APIs.
+ms.reviewer: ''
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: concept-article
-ms.subservice: onboard
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: a2c91dd2-7c05-6a61-f40e-986edbe51564
 document_version_independent_id: a2c91dd2-7c05-6a61-f40e-986edbe51564
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/connected-applications.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: connected-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/connected-applications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: e22dafe5-c374-ee3d-003b-09f1ee2abb91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/connected-applications.md
 ---
 
-# Connected applications in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Connected applications in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Connected applications integrates with the Defender for Endpoint platform using APIs.
 

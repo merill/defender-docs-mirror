@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Common threat protection policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This topic outlines the steps to configure many threat protection policies in Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/policies-threat-protection
+platformId: 0a27ba74-552f-4927-8960-ce789cb92591
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This topic outlines the steps to configure many threat protection policies in Defender for Cloud Apps.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Ronen-Refaeli
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: e1bee1a7-a772-a923-1c8d-1bfcdcba1da9
 document_version_independent_id: e1bee1a7-a772-a923-1c8d-1bfcdcba1da9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/policies-threat-protection.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: policies-threat-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/policies-threat-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0a27ba74-552f-4927-8960-ce789cb92591
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/policies-threat-protection.md
 ---
 
-# Common threat protection policies - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Common threat protection policies - Microsoft Defender for Cloud Apps
 
 This article describes common threat protection policies in Defender for Cloud Apps and explains how to configure them. Use these policies to identify high-risk use, detect abnormal user behavior, and prevent threats in your sanctioned cloud apps. Each section covers the prerequisites and steps to set up a specific policy, including both built-in anomaly detections and custom activity policies.
 

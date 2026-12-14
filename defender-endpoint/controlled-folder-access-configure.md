@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Configure controlled folder access - Microsoft Defender for Endpoint | Microsoft Learn
+description: Enable controlled folder access to protect your important files and folders from malicious apps and threats such as ransomware.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/controlled-folder-access-configure
-author: chrisda
-ms.author: chrisda
+platformId: 3c456c3d-cc06-215f-928a-3305a041adc1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Enable controlled folder access to protect your important files and folders from malicious apps and threats such as ransomware.
-ms.service: defender-endpoint
-ms.localizationpriority: medium
 ms.reviewer: sugamar; moeghasemi
+ms.service: defender-endpoint
 ms.subservice: asr
+ms.localizationpriority: medium
 ms.topic: how-to
 ms.collection:
 - m365-security
 - tier3
 - mde-asr
-ms.date: 2026-08-31T00:00:00.0000000Z
+ms.date: 2026-08-31T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5db7cd7d-0bae-6749-f2fb-0e33a8c0cb93
 document_version_independent_id: 5db7cd7d-0bae-6749-f2fb-0e33a8c0cb93
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/controlled-folder-access-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: controlled-folder-access-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/controlled-folder-access-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3c456c3d-cc06-215f-928a-3305a041adc1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/controlled-folder-access-configure.md
 ---
 
-# Configure controlled folder access - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure controlled folder access - Microsoft Defender for Endpoint
 
 [Controlled folder access](controlled-folder-access-overview) (CFA) helps protect your valuable data from malicious apps and threats, such as ransomware, by preventing untrusted apps from changing files in protected folders. You can enable and configure CFA by using any of the methods in this article.
 

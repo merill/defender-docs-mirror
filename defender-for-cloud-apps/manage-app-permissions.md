@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage OAuth apps - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Review third-party OAuth app permissions and decide which apps to allow, ban, or monitor across Microsoft 365, Google Workspace, and Salesforce.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/manage-app-permissions
+platformId: 183c9ab7-5fcb-3596-13ea-1ff1d6f1181b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Review third-party OAuth app permissions and decide which apps to allow, ban, or monitor across Microsoft 365, Google Workspace, and Salesforce.
-ms.date: 2026-11-16T00:00:00.0000000Z
-ms.reviewer: anandd512
+ms.reviewer: andeshpande
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7046b4b5-7dc5-cc6e-afda-474ccb345a68
 document_version_independent_id: 7046b4b5-7dc5-cc6e-afda-474ccb345a68
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/manage-app-permissions.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-app-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/manage-app-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 183c9ab7-5fcb-3596-13ea-1ff1d6f1181b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/manage-app-permissions.md
 ---
 
-# Manage OAuth apps - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Manage OAuth apps - Microsoft Defender for Cloud Apps
 
 Many third-party productivity apps that might be installed by business users in your organization request permission to access user information and data and sign in on behalf of the user in other cloud apps, such as Microsoft 365, Google Workspace and Salesforce. When users install these apps, they often click accept without closely reviewing the details in the prompt, including granting permissions to the app. This lack of permission review is compounded by the fact that IT may not have enough insight to weigh the security risk of an application against the productivity benefit that it provides. Because accepting third-party app permissions is a potential security risk to your organization, monitoring the app permissions your users' grant gives you the necessary visibility and control to protect your users and your applications.
 

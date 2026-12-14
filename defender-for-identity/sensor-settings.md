@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage and update Microsoft Defender for Identity sensors - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how to view, manage, and update Microsoft Defender for Identity sensors in the Microsoft Defender portal, including sensor health, migration state, and delayed updates.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/sensor-settings
+platformId: 96575b4f-b073-d9e8-0134-38e9fcf5b59d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how to view, manage, and update Microsoft Defender for Identity sensors in the Microsoft Defender portal, including sensor health, migration state, and delayed updates.
-ms.date: 2026-10-18T00:00:00.0000000Z
+ms.date: 2026-10-18T00:00:00Z
 ms.topic: how-to
 ms.reviewer: rlitinsky
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: a6713598-ccde-e05f-749d-cd5afd2c3b65
 document_version_independent_id: a6713598-ccde-e05f-749d-cd5afd2c3b65
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/sensor-settings.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sensor-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/sensor-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 96575b4f-b073-d9e8-0134-38e9fcf5b59d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/sensor-settings.md
 ---
 
-# Manage and update Microsoft Defender for Identity sensors - Microsoft Defender for Identity | Microsoft Learn
+# Manage and update Microsoft Defender for Identity sensors - Microsoft Defender for Identity
 
 View, manage, and update Defender for Identity sensors in the Microsoft Defender portal. Use this guidance to monitor sensor status and health, review sensor properties, manage updates, and configure proxy settings.
 

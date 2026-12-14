@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Alerts for Azure Storage - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists the security alerts for Azure Storage visible in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-azure-storage
+platformId: df380070-7e32-3044-93a3-f5c46d7629a4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: This article lists the security alerts for Azure Storage visible in Microsoft Defender for Cloud.
 ms.topic: reference
 ms.custom: linux-related-content
-ms.date: 2025-04-21T00:00:00.0000000Z
+ms.date: 2025-04-21T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5a369127-4391-4bda-6706-526a484ffe66
 document_version_independent_id: f2450142-577d-638b-55eb-f9eeb55f627d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/alerts-azure-storage.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/alerts-azure-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/alerts-azure-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: df380070-7e32-3044-93a3-f5c46d7629a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/alerts-azure-storage.md
 ---
 
-# Alerts for Azure Storage - Microsoft Defender for Cloud | Microsoft Learn
+# Alerts for Azure Storage - Microsoft Defender for Cloud
 
 This article lists the security alerts you might get for Azure Storage from Microsoft Defender for Cloud and any Microsoft Defender plans you enabled. The alerts shown in your environment depend on the resources and services you're protecting, and your customized configuration.
 

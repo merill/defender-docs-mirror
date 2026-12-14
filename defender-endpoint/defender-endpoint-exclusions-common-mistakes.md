@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Exclusions to avoid in Microsoft Defender Antivirus and Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn which folders, file extensions, and processes you shouldn't exclude from Microsoft Defender Antivirus and Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-exclusions-common-mistakes
-author: chrisda
-ms.author: chrisda
+platformId: 42f38760-e8c8-ef5b-45dc-a01ab2489afa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn which folders, file extensions, and processes you shouldn't exclude from Microsoft Defender Antivirus and Defender for Endpoint.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.reviewer: yongrhee
 ms.subservice: ngp
 ms.topic: concept-article
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ai-usage: ai-assisted
 ms.collection:
 - m365-security
 - tier2
 - mde-ngp
-locale: en-us
 document_id: fc20d47a-694d-d024-0b6d-385b2b99e200
 document_version_independent_id: fc20d47a-694d-d024-0b6d-385b2b99e200
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-exclusions-common-mistakes.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-exclusions-common-mistakes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-exclusions-common-mistakes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 42f38760-e8c8-ef5b-45dc-a01ab2489afa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-exclusions-common-mistakes.md
 ---
 
-# Exclusions to avoid in Microsoft Defender Antivirus and Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Exclusions to avoid in Microsoft Defender Antivirus and Defender for Endpoint - Microsoft Defender for Endpoint
 
 Important
 

@@ -1,51 +1,46 @@
 ---
-layout: Conceptual
 title: Troubleshoot ASR rules - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot false positives, false negatives, and other issues with attack surface reduction (ASR) rules in Microsoft Defender Antivirus. Includes self-service diagnostic steps and guidance for collecting data before opening a support case.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-asr
-author: chrisda
-ms.author: chrisda
+platformId: 310daffa-ffdf-10e7-6201-e29dd4d5d2f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot false positives, false negatives, and other issues with attack surface reduction (ASR) rules in Microsoft Defender Antivirus. Includes self-service diagnostic steps and guidance for collecting data before opening a support case.
+ms.reviewer: ''
 ms.service: defender-endpoint
+ms.subservice: asr
 ms.localizationpriority: medium
 audience: ITPro
-ms.date: 2026-07-17T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-17T00:00:00Z
 ms.custom: asr, msecd-doc-authoring-1016
-ms.subservice: asr
 ms.topic: how-to
 ms.collection:
 - m365-security
 - tier3
 - mde-asr
 ai-usage: ai-assisted
-locale: en-us
 document_id: e677262d-eddb-48ab-2196-77228467623c
 document_version_independent_id: e677262d-eddb-48ab-2196-77228467623c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-asr.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-asr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-asr.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-platformId: 310daffa-ffdf-10e7-6201-e29dd4d5d2f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-asr.md
 ---
 
-# Troubleshoot ASR rules - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot ASR rules - Microsoft Defender for Endpoint
 
 Even after you carefully follow the [Attack surface reduction (ASR) rules deployment guide](attack-surface-reduction-rules-deployment), you still might run into issues with ASR rules in Microsoft Defender Antivirus. For example:
 

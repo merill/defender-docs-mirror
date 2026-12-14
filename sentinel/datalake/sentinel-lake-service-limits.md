@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel data lake service limits - Microsoft Security | Microsoft Learn
+description: Service limits for the Microsoft Sentinel data lake service.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-service-limits
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 4021a488-eed0-38ea-4b68-365e3226dc35
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Service limits for the Microsoft Sentinel data lake service.
 ms.reviewer: abhiag
 ms.topic: concept-article
 ms.custom: sentinel-graph
-ms.date: 2025-07-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-09T00:00:00Z
 document_id: 5669114d-8a94-58c0-4fa3-83b5f2c1adf3
 document_version_independent_id: 2c70f9ce-22e6-0c50-b37e-e41fabf23bfa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-lake-service-limits.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-lake-service-limits
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-lake-service-limits.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-platformId: 4021a488-eed0-38ea-4b68-365e3226dc35
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-lake-service-limits.md
 ---
 
-# Microsoft Sentinel data lake service limits - Microsoft Security | Microsoft Learn
+# Microsoft Sentinel data lake service limits - Microsoft Security
 
 The following service parameters and limits apply to the Microsoft Sentinel data lake service.
 

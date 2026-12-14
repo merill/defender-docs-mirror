@@ -1,21 +1,22 @@
 ---
-layout: Conceptual
 title: How do I pilot and deploy Microsoft Defender for Cloud Apps? - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to pilot and deploy Microsoft Defender for Cloud Apps as part of Microsoft Defender XDR to enhance your organization's security posture.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/pilot-deploy-defender-cloud-apps
-author: AbbyMSFT
-ms.author: abbyweisberg
+platformId: f543f160-1b2d-2b52-b571-21d093843453
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to pilot and deploy Microsoft Defender for Cloud Apps as part of Microsoft Defender XDR to enhance your organization's security posture.
 search.appverid: met150
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.reviewer: maelgami
-ms.date: 2025-03-14T00:00:00.0000000Z
+ms.date: 2025-03-14T00:00:00Z
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -26,33 +27,22 @@ ms.collection:
 - highpri
 - tier1
 ms.topic: concept-article
-locale: en-us
 document_id: c091bbb6-1fc4-ca7e-a33c-96f8d1d2ec1e
 document_version_independent_id: c091bbb6-1fc4-ca7e-a33c-96f8d1d2ec1e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/pilot-deploy-defender-cloud-apps.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pilot-deploy-defender-cloud-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/pilot-deploy-defender-cloud-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f543f160-1b2d-2b52-b571-21d093843453
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/pilot-deploy-defender-cloud-apps.md
 ---
 
-# How do I pilot and deploy Microsoft Defender for Cloud Apps? - Microsoft Defender XDR | Microsoft Learn
+# How do I pilot and deploy Microsoft Defender for Cloud Apps? - Microsoft Defender XDR
 
 This article provides a workflow for piloting and deploying Microsoft Defender for Cloud Apps in your organization. Use these recommendations to onboard Microsoft Defender for Cloud Apps as part of an end-to-end solution with Microsoft Defender.
 

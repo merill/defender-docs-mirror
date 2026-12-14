@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Onboard Devices to Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: See how to get devices onboarded to Defender for Business to protect your devices from day one. There are several options to onboard your company's devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-onboard-devices
-author: chrisda
-ms.author: chrisda
+platformId: e7ed86ed-d185-3407-4ae0-a7951d186e9a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: See how to get devices onboarded to Defender for Business to protect your devices from day one. There are several options to onboard your company's devices.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2026-04-26T00:00:00.0000000Z
+ms.date: 2026-04-26T00:00:00Z
 ms.reviewer: efratka, nehabha, muktaagarwal
 ms.collection:
 - SMB
@@ -21,33 +23,22 @@ ms.collection:
 - m365solution-mdb-setup
 - highpri
 - tier1
-locale: en-us
 document_id: 4e770c5a-6276-147b-e471-af4fb0bb98d5
 document_version_independent_id: 4e770c5a-6276-147b-e471-af4fb0bb98d5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-onboard-devices.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-onboard-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-onboard-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e7ed86ed-d185-3407-4ae0-a7951d186e9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-onboard-devices.md
 ---
 
-# Onboard Devices to Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Onboard Devices to Microsoft Defender for Business - Microsoft Defender for Business
 
 This article describes how to onboard devices to Defender for Business.
 

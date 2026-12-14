@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use Microsoft Security Copilot for threat intelligence - Microsoft Defender XDR | Microsoft Learn
+description: Learn about Microsoft Threat Intelligence capabilities embedded in Microsoft Security Copilot, including prompts, promptbooks, and the Microsoft Threat Intelligence plugin.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-and-defender-threat-intelligence
-author: poliveria
-ms.author: pauloliveria
+platformId: a60657b9-5923-08c5-67ba-f4334c835969
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about Microsoft Threat Intelligence capabilities embedded in Microsoft Security Copilot, including prompts, promptbooks, and the Microsoft Threat Intelligence plugin.
 keywords: security copilot, threat intelligence, microsoft threat intelligence, Security Copilot, embedded experience, vulnerability impact assessment, threat actor profile, plugins, Microsoft plugins
 ms.service: defender-xdr
 ms.localizationpriority: medium
@@ -18,37 +20,27 @@ ms.collection:
 - tier1
 - security-copilot
 - magic-ai-copilot
-ms.custom:
-- cx-ti
+ms.custom: cx-ti
 ms.topic: how-to
 ms.update-cycle: 180-days
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5d787902-0bee-ac33-a408-2513a64b8b0c
 document_version_independent_id: 5d787902-0bee-ac33-a408-2513a64b8b0c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-copilot-and-defender-threat-intelligence.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot-and-defender-threat-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-copilot-and-defender-threat-intelligence.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: a60657b9-5923-08c5-67ba-f4334c835969
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-copilot-and-defender-threat-intelligence.md
 ---
 
-# Use Microsoft Security Copilot for threat intelligence - Microsoft Defender XDR | Microsoft Learn
+# Use Microsoft Security Copilot for threat intelligence - Microsoft Defender XDR
 
 Microsoft Security Copilot is a cloud-based AI platform that provides a natural language copilot experience. It can help support security professionals in different scenarios, like incident response, threat hunting, and intelligence gathering. For more information about what it can do, read [What is Microsoft Security Copilot?](/en-us/copilot/security/microsoft-security-copilot).
 

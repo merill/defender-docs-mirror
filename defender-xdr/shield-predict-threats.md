@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Predictive shielding in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Predictive shielding dynamically infers risk, anticipates attacker progression, and hardens your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats
-author: mberdugo
-ms.author: monaberdugo
+platformId: c6784dd6-39ed-6958-98af-cdecba92e3a8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Predictive shielding dynamically infers risk, anticipates attacker progression, and hardens your environment.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,30 +20,23 @@ ms.collection:
 - usx-security
 - usx-security
 ms.topic: concept-article
-ms.date: 2025-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-04T00:00:00Z
 document_id: b4eb1046-f5e4-4a6f-b464-14e9bd89c96e
 document_version_independent_id: b4eb1046-f5e4-4a6f-b464-14e9bd89c96e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/shield-predict-threats.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: shield-predict-threats
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/shield-predict-threats.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c6784dd6-39ed-6958-98af-cdecba92e3a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/shield-predict-threats.md
 ---
 
-# Predictive shielding in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Predictive shielding in Microsoft Defender - Microsoft Defender XDR
 
 Important
 

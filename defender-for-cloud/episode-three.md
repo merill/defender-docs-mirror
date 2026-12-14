@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how about Microsoft Defender for Containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-three
+platformId: 1fb02cb2-8050-aaaf-2e85-e3fff5fd4902
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how about Microsoft Defender for Containers.
 ms.topic: reference
-ms.date: 2025-10-05T00:00:00.0000000Z
+ms.date: 2025-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 83838b5d-8100-b444-41e5-8878b163fbb9
 document_version_independent_id: 25aac70d-f82a-a8bb-9924-6e5f64d75cb2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-three.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-three
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-three.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 1fb02cb2-8050-aaaf-2e85-e3fff5fd4902
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-three.md
 ---
 
-# Microsoft Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for Containers - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the field, Maya Herskovic joins Yuri Diogenes to talk about Microsoft Defender for Containers. Maya explains what's new in Microsoft Defender for Containers, the new capabilities that are available, the new pricing model, and the multicloud coverage. Maya also demonstrates the overall experience of Microsoft Defender for Containers from the recommendations to the alerts that you might receive.
 

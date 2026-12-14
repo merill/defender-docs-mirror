@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for App Service - Benefits and Features - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the capabilities of Microsoft Defender for App Service and how to enable it on your subscription.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-app-service-introduction
+platformId: 382afdea-1c8c-15c1-dd2c-b0db2f2b674d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the capabilities of Microsoft Defender for App Service and how to enable it on your subscription.
-ms.date: 2026-05-14T00:00:00.0000000Z
+ms.date: 2026-05-14T00:00:00Z
 ms.topic: overview
 ms.custom: sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: e5b1396b-0d4e-e597-31f5-4a4dcf8e1c9e
 document_version_independent_id: d3fdd770-d88d-b0b5-cc4e-f05ba971188f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-app-service-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-app-service-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-app-service-introduction.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 382afdea-1c8c-15c1-dd2c-b0db2f2b674d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-app-service-introduction.md
 ---
 
-# Microsoft Defender for App Service - Benefits and Features - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for App Service - Benefits and Features - Microsoft Defender for Cloud
 
 ## Prerequisites
 

@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Step 4. Define Microsoft Defender XDR roles, responsibilities, and oversight - Microsoft Defender XDR | Microsoft Learn
+description: Establish ownership, accountability, and SOC team oversight for Microsoft Defender XDR licenses, configurations, and administration as part of your security operations integration.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/integrate-microsoft-365-defender-secops-roles
-author: guywi-ms
-ms.author: guywild
+platformId: e5bbb575-ad01-705a-e656-c316f42b1ff0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Establish ownership, accountability, and SOC team oversight for Microsoft Defender XDR licenses, configurations, and administration as part of your security operations integration.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - msftsolution-secops
 - tier2
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 7dddd588-0e6a-643a-f94b-9b018c2864be
 document_version_independent_id: 7dddd588-0e6a-643a-f94b-9b018c2864be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/integrate-microsoft-365-defender-secops-roles.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: integrate-microsoft-365-defender-secops-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/integrate-microsoft-365-defender-secops-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e5bbb575-ad01-705a-e656-c316f42b1ff0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/integrate-microsoft-365-defender-secops-roles.md
 ---
 
-# Step 4. Define Microsoft Defender XDR roles, responsibilities, and oversight - Microsoft Defender XDR | Microsoft Learn
+# Step 4. Define Microsoft Defender XDR roles, responsibilities, and oversight - Microsoft Defender XDR
 
 **Applies to:**
 

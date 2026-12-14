@@ -1,53 +1,45 @@
 ---
-layout: Conceptual
 title: Create a DefenderforIoTMicroAgent module twin - Microsoft Defender for IoT | Microsoft Learn
+description: In this tutorial, you'll learn how to create a DefenderIotMicroAgent module twin for new devices.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/tutorial-create-micro-agent-module-twin
-author: limwainstein
-ms.author: lwainstein
+platformId: d43a6dd8-bcb2-fb8d-967e-86d50b061f88
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: In this tutorial, you'll learn how to create a DefenderIotMicroAgent module twin for new devices.
-ms.date: 2022-01-16T00:00:00.0000000Z
+ms.date: 2022-01-16T00:00:00Z
 ms.topic: tutorial
 ms.custom: mode-other
-locale: en-us
 document_id: e5a2a483-2e07-bd77-54bb-4e0a812c0deb
 document_version_independent_id: 427a1623-c111-c060-ade2-b04ce88171b3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/tutorial-create-micro-agent-module-twin.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/tutorial-create-micro-agent-module-twin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/tutorial-create-micro-agent-module-twin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/816835a3-1c5d-4536-835c-4b59dc9c9d97
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a98c4e96-5248-4755-860b-6c76f1933f0c
-platformId: d43a6dd8-bcb2-fb8d-967e-86d50b061f88
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/tutorial-create-micro-agent-module-twin.md
 ---
 
-# Create a DefenderforIoTMicroAgent module twin - Microsoft Defender for IoT | Microsoft Learn
+# Create a DefenderforIoTMicroAgent module twin - Microsoft Defender for IoT
 
 This tutorial will help you learn how to create an individual `DefenderIotMicroAgent` module twin for new devices.
 

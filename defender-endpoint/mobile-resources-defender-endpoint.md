@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Resources for Microsoft Defender for Endpoint for mobile devices - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about the configurations and privacy settings for all the features in Defender for Endpoint on mobile devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mobile-resources-defender-endpoint
-author: paulinbar
-ms.author: painbar
+platformId: 580b7e65-2c70-189e-7dfb-a2e7f9ff911a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the configurations and privacy settings for all the features in Defender for Endpoint on mobile devices.
 ms.service: defender-endpoint
 ms.reviewer: priyankagill
 ms.localizationpriority: medium
@@ -18,32 +20,23 @@ ms.collection:
 - tier3
 ms.topic: concept-article
 ms.subservice: ngp
-ms.date: 2026-07-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-21T00:00:00Z
 document_id: 2959e696-a333-b6bf-ad70-dbb6ef28d40d
 document_version_independent_id: 2959e696-a333-b6bf-ad70-dbb6ef28d40d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mobile-resources-defender-endpoint.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mobile-resources-defender-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mobile-resources-defender-endpoint.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 580b7e65-2c70-189e-7dfb-a2e7f9ff911a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mobile-resources-defender-endpoint.md
 ---
 
-# Resources for Microsoft Defender for Endpoint for mobile devices - Microsoft Defender for Endpoint | Microsoft Learn
+# Resources for Microsoft Defender for Endpoint for mobile devices - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint provides multiple capabilities on mobile devices. Some of these capabilities are set to default, and some require administrator configuration. The following table shows how to configure the resources related to Microsoft Defender for Endpoint on Android and iOS.
 

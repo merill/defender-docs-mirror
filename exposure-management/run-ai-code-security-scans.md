@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Run agentic code scans - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to submit agentic code scans, check job status, view results, and manage jobs using the Defender CLI.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/run-ai-code-security-scans
+platformId: a79d38a8-e34d-1832-5452-0de3fbf99dca
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,34 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to submit agentic code scans, check job status, view results, and manage jobs using the Defender CLI.
 ms.topic: how-to
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5f03d9eb-5841-1fa2-015f-8dbf13e5bea6
 document_version_independent_id: 5f03d9eb-5841-1fa2-015f-8dbf13e5bea6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/run-ai-code-security-scans.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: run-ai-code-security-scans
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/run-ai-code-security-scans.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a79d38a8-e34d-1832-5452-0de3fbf99dca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/run-ai-code-security-scans.md
 ---
 
-# Run agentic code scans - Microsoft Security Exposure Management | Microsoft Learn
+# Run agentic code scans - Microsoft Security Exposure Management
 
 Use the Defender CLI to submit agentic code scans, monitor job status, and view results.
 

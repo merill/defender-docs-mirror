@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Device groups in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Device groups in Defender for Business let you apply security policies to specific devices. Learn how to create, view, and manage device groups in the portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-create-edit-device-groups
-author: chrisda
-ms.author: chrisda
+platformId: c6984848-6b6f-27e9-0366-986cb23aacc6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Device groups in Defender for Business let you apply security policies to specific devices. Learn how to create, view, and manage device groups in the portal.
 ms.topic: how-to
 ms.service: defender-business
 ms.localizationpriority: medium
 ms.reviewer: nehabha
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.collection:
 - SMB
 - m365-security
@@ -22,31 +24,22 @@ ms.collection:
 - tier1
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 94d76a90-9f80-fb38-4c09-3a6826f87096
 document_version_independent_id: 94d76a90-9f80-fb38-4c09-3a6826f87096
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-create-edit-device-groups.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-create-edit-device-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-create-edit-device-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c6984848-6b6f-27e9-0366-986cb23aacc6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-create-edit-device-groups.md
 ---
 
-# Device groups in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Device groups in Microsoft Defender for Business - Microsoft Defender for Business
 
 In Defender for Business, you apply policies to devices through collections called *device groups*.
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Identity Overview - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how Microsoft Defender for Identity helps detect, investigate, and respond to identity-based attacks across on-premises, cloud, and hybrid environments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/what-is
+platformId: e873ac6a-38a1-8a31-cd37-5571c7bfa2c0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how Microsoft Defender for Identity helps detect, investigate, and respond to identity-based attacks across on-premises, cloud, and hybrid environments.
-ms.date: 2026-07-23T00:00:00.0000000Z
+ms.date: 2026-07-23T00:00:00Z
 ms.topic: overview
 ms.reviewer: AbbyMSFT
-locale: en-us
 document_id: 81189541-c7e6-43b6-9766-63da782702e2
 document_version_independent_id: 81189541-c7e6-43b6-9766-63da782702e2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/what-is.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: what-is
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/what-is.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: e873ac6a-38a1-8a31-cd37-5571c7bfa2c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/what-is.md
 ---
 
-# Microsoft Defender for Identity Overview - Microsoft Defender for Identity | Microsoft Learn
+# Microsoft Defender for Identity Overview - Microsoft Defender for Identity
 
 Microsoft Defender for Identity helps organizations detect, investigate, and respond to identity-based attacks across on-premises, cloud, and hybrid environments. Attackers frequently target identities such as users, applications, and service accounts to gain access, escalate privileges, and maintain persistence.
 

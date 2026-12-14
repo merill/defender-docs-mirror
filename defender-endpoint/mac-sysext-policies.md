@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender for Endpoint system extensions on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn where to configure the macOS system extensions, network filter, and Full Disk Access required by Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-sysext-policies
-author: paulinbar
-ms.author: painbar
+platformId: 51dc9ff5-b8d1-e108-4adb-fb369db848bd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn where to configure the macOS system extensions, network filter, and Full Disk Access required by Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -19,29 +21,25 @@ ms.collection:
 - mde-macos
 ms.topic: how-to
 ROBOTS: noindex,nofollow
-ms.subservice: macos
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-09-08T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: f91fff45-1b99-908d-4f96-cdeede9f5ff5
 document_version_independent_id: f91fff45-1b99-908d-4f96-cdeede9f5ff5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-sysext-policies.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-sysext-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-sysext-policies.md
-platformId: 51dc9ff5-b8d1-e108-4adb-fb369db848bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-sysext-policies.md
 ---
 
-# Configure Microsoft Defender for Endpoint system extensions on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender for Endpoint system extensions on macOS - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint on macOS uses endpoint security and network system extensions. For managed deployments, preapprove the extensions and deploy the network filter and Full Disk Access profiles so that Defender for Endpoint can operate without user approval prompts.
 

@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Tutorial - Automatically check and record IP address reputation in incident in Microsoft Sentinel | Microsoft Learn
+description: In this tutorial, learn how to use Microsoft Sentinel automation rules and playbooks to automatically check IP addresses in your incidents against a threat intelligence source and record each result in its relevant incident.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/tutorial-enrich-ip-information
-author: mberdugo
-ms.author: monaberdugo
+platformId: f18be932-27cc-c2ea-0165-2d26029a95c9
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: In this tutorial, learn how to use Microsoft Sentinel automation rules and playbooks to automatically check IP addresses in your incidents against a threat intelligence source and record each result in its relevant incident.
 ms.topic: tutorial
 ms.reviewer: sshuster
-ms.date: 2024-03-14T00:00:00.0000000Z
+ms.date: 2024-03-14T00:00:00Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: d52f56c9-b7be-4a2b-2802-4ad100c6b760
 document_version_independent_id: 9ac19667-73cd-beb9-9fcc-2a9d73f4460a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/tutorial-enrich-ip-information.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/tutorial-enrich-ip-information
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/tutorial-enrich-ip-information.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: f18be932-27cc-c2ea-0165-2d26029a95c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/tutorial-enrich-ip-information.md
 ---
 
-# Tutorial - Automatically check and record IP address reputation in incident in Microsoft Sentinel | Microsoft Learn
+# Tutorial - Automatically check and record IP address reputation in incident in Microsoft Sentinel
 
 One quick and easy way to assess the severity of an incident is to see if any IP addresses in it are known to be sources of malicious activity. Having a way to do this automatically can save you a lot of time and effort.
 

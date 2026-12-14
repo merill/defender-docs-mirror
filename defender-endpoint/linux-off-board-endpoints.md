@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Offboard Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Describes how to offboard Linux servers from Microsoft Defender for Endpoint and optionally uninstall the agent.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-off-board-endpoints
+platformId: 13431c11-40c2-ba2d-2130-0e028bc17899
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Describes how to offboard Linux servers from Microsoft Defender for Endpoint and optionally uninstall the agent.
 ms.service: defender-endpoint
 ms.subservice: linux
 ms.topic: article
@@ -21,32 +23,23 @@ ms.collection:
 - tier3
 - mde-linux
 search.appverid: met150
-ms.date: 2026-08-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-11T00:00:00Z
 document_id: e2822fd1-f801-b9bd-7498-736dd2d9762f
 document_version_independent_id: e2822fd1-f801-b9bd-7498-736dd2d9762f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-off-board-endpoints.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-off-board-endpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-off-board-endpoints.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 13431c11-40c2-ba2d-2130-0e028bc17899
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-off-board-endpoints.md
 ---
 
-# Offboard Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Offboard Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 This article is intended for IT administrators and security professionals who need to offboard or uninstall Microsoft Defender for Endpoint from Linux servers. It explains the difference between offboarding and uninstalling, helps you decide which option is right for your scenario, and provides step-by-step instructions for each method. It also describes how offboarded and uninstalled devices appear in the Microsoft Defender portal.
 

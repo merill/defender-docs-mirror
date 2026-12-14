@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Conceptual explanation of the basics of the Defender-IoT-micro-agent for Eclipse ThreadX - Microsoft Defender for IoT | Microsoft Learn
+description: Learn the basics about the Defender-IoT-micro-agent for Eclipse ThreadX concepts and workflow.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/concept-threadx-security-module
-author: limwainstein
-ms.author: lwainstein
+platformId: 4a653c08-2357-2d48-b556-fa93650f2289
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn the basics about the Defender-IoT-micro-agent for Eclipse ThreadX concepts and workflow.
 ms.topic: concept-article
-ms.date: 2024-04-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-17T00:00:00Z
 document_id: bf114867-3eb7-e6c0-ad24-baa55854c84c
 document_version_independent_id: a0d8b0ab-0f0d-242e-90b7-a2491bc0f311
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/concept-threadx-security-module.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/concept-threadx-security-module
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/concept-threadx-security-module.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/45f51b57-72c2-4c0b-ab6c-cde4f0bed5d8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0888e80f-d6a8-407d-b2ed-e325482a4715
-platformId: 4a653c08-2357-2d48-b556-fa93650f2289
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/concept-threadx-security-module.md
 ---
 
-# Conceptual explanation of the basics of the Defender-IoT-micro-agent for Eclipse ThreadX - Microsoft Defender for IoT | Microsoft Learn
+# Conceptual explanation of the basics of the Defender-IoT-micro-agent for Eclipse ThreadX - Microsoft Defender for IoT
 
 Use this article to get a better understanding of the Defender-IoT-micro-agent for Eclipse ThreadX, including features and benefits as well as links to relevant configuration and reference resources.
 

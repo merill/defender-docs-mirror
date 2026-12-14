@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Overview of custom detections in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Understand how you can use advanced hunting to create custom detections and generate alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/custom-detections-overview
-author: poliveria
-ms.author: pauloliveria
+platformId: 47f92d5e-b9a8-e087-71bc-ec14ad9329e6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Understand how you can use advanced hunting to create custom detections and generate alerts.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,30 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: overview
-ms.date: 2026-05-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-19T00:00:00Z
 document_id: d3bc7958-4828-b13c-3471-db4afa9eef15
 document_version_independent_id: d3bc7958-4828-b13c-3471-db4afa9eef15
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/custom-detections-overview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: custom-detections-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/custom-detections-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 47f92d5e-b9a8-e087-71bc-ec14ad9329e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/custom-detections-overview.md
 ---
 
-# Overview of custom detections in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Overview of custom detections in Microsoft Defender XDR - Microsoft Defender XDR
 
 With custom detections, you can proactively monitor for and respond to various events and system states, including suspected breach activity and misconfigured endpoints. Custom detections are customizable detection rules that automatically trigger alerts and response actions.
 

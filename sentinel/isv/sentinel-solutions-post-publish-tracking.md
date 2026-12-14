@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel Solution Lifecycle in Partner Center | Microsoft Learn
+description: Track your Microsoft Sentinel solution through each publishing phase in Partner Center—from automated validation to live availability in the content hub.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-solutions-post-publish-tracking
-author: mberdugo
-ms.author: monaberdugo
+platformId: de5f1c21-de84-1f28-7fca-6e134a84acd3
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Track your Microsoft Sentinel solution through each publishing phase in Partner Center—from automated validation to live availability in the content hub.
 ms.reviewer: rmoriarty
 ms.topic: concept-article
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 74a8994b-19be-f440-dad7-d656575065a4
 document_version_independent_id: d37c124c-f241-cee2-b021-a24e121546a0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-solutions-post-publish-tracking.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-solutions-post-publish-tracking
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-solutions-post-publish-tracking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-platformId: de5f1c21-de84-1f28-7fca-6e134a84acd3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-solutions-post-publish-tracking.md
 ---
 
-# Microsoft Sentinel Solution Lifecycle in Partner Center | Microsoft Learn
+# Microsoft Sentinel Solution Lifecycle in Partner Center
 
 After your Microsoft Sentinel solution is published, it goes through a series of validation checks before it becomes live in the Content Hub, Azure Marketplace, and Microsoft Security Store.
 

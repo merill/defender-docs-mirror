@@ -1,59 +1,49 @@
 ---
-layout: Conceptual
 title: Work with near-real-time (NRT) detection analytics rules in Microsoft Sentinel | Microsoft Learn
+description: View and create near-real-time (NRT) analytics rules in Microsoft Sentinel for up-to-the-minute threat detection, including key limitations and usage considerations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/create-nrt-rules
-author: guywi-ms
-ms.author: guywild
+platformId: 06e1c17d-26dc-294f-e141-1e00c8d01334
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: View and create near-real-time (NRT) analytics rules in Microsoft Sentinel for up-to-the-minute threat detection, including key limitations and usage considerations.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 97468f8f-f0e4-293d-7a91-556b05b7f2aa
 document_version_independent_id: 6f6704c1-875a-116e-ad3d-7a5aeb0040d2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/create-nrt-rules.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/create-nrt-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/create-nrt-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: 06e1c17d-26dc-294f-e141-1e00c8d01334
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/create-nrt-rules.md
 ---
 
-# Work with near-real-time (NRT) detection analytics rules in Microsoft Sentinel | Microsoft Learn
+# Work with near-real-time (NRT) detection analytics rules in Microsoft Sentinel
 
 Important
 

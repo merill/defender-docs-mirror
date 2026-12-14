@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Best practices for data collection in Microsoft Sentinel | Microsoft Learn
+description: Learn about best practices to employ when connecting data sources to Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/best-practices-data
-author: guywi-ms
-ms.author: guywild
+platformId: 9bba4cb2-e9fc-c611-8e31-86b991fe5703
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about best practices to employ when connecting data sources to Microsoft Sentinel.
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2024-11-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-12T00:00:00Z
 document_id: a023a4b1-52c1-51ad-b4a5-fb1546a42774
 document_version_independent_id: 2a2e7723-4726-76d7-37ff-511ab15207c4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/best-practices-data.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/best-practices-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/best-practices-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9bba4cb2-e9fc-c611-8e31-86b991fe5703
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/best-practices-data.md
 ---
 
-# Best practices for data collection in Microsoft Sentinel | Microsoft Learn
+# Best practices for data collection in Microsoft Sentinel
 
 This section reviews best practices for collecting data using Microsoft Sentinel data connectors. For more information, see [Connect data sources](connect-data-sources), [Microsoft Sentinel data connectors reference](data-connectors-reference), and the [Microsoft Sentinel solutions catalog](sentinel-solutions-catalog).
 

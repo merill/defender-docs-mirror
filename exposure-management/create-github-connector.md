@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Create a GitHub connector for agentic code security - Microsoft Security Exposure Management | Microsoft Learn
+description: Connect your GitHub organization to Microsoft Defender to enable remote on-demand agentic code scans across your repositories.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/create-github-connector
+platformId: e84cf0e4-0258-6982-02a9-4432e573c44f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,38 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Connect your GitHub organization to Microsoft Defender to enable remote on-demand agentic code scans across your repositories.
 ms.topic: how-to
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 29e258da-389d-87fb-81f3-b52057417c54
 document_version_independent_id: 29e258da-389d-87fb-81f3-b52057417c54
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/create-github-connector.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-github-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/create-github-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e84cf0e4-0258-6982-02a9-4432e573c44f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/create-github-connector.md
 ---
 
-# Create a GitHub connector for agentic code security - Microsoft Security Exposure Management | Microsoft Learn
+# Create a GitHub connector for agentic code security - Microsoft Security Exposure Management
 
 The GitHub connector is the recommended onboarding path for agentic code security. It lets you connect your GitHub organization and onboard its repositories through a simple flow. After onboarding your repositories, you can trigger a remote on-demand agentic scan for any onboarded repository.
 

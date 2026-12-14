@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: List exposed devices of one remediation activity - Microsoft Defender for Endpoint | Microsoft Learn
+description: Returns information about exposed devices for the specified remediation task.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-remediation-exposed-devices-activities
-author: paulinbar
-ms.author: painbar
+platformId: 66e688cd-ce05-e8de-f975-1f1c016398f6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Returns information about exposed devices for the specified remediation task.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-13T00:00:00Z
 document_id: 2baacb5b-c394-5771-baf5-9432516ee055
 document_version_independent_id: 2baacb5b-c394-5771-baf5-9432516ee055
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-remediation-exposed-devices-activities.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-remediation-exposed-devices-activities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-remediation-exposed-devices-activities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 66e688cd-ce05-e8de-f975-1f1c016398f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-remediation-exposed-devices-activities.md
 ---
 
-# List exposed devices of one remediation activity - Microsoft Defender for Endpoint | Microsoft Learn
+# List exposed devices of one remediation activity - Microsoft Defender for Endpoint
 
 Important
 

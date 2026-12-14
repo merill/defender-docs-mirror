@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Managing end-to-end lifecycle of deprecated solutions in Microsoft Sentinel | Microsoft Learn
+description: This article walks you through the process of identifying deprecated solutions in Microsoft Sentinel and managing the lifecycle of these solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-solution-deprecation
-author: mberdugo
-ms.author: monaberdugo
+platformId: ee48d4f0-ac81-1bfc-78cc-f4e939701fb2
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article walks you through the process of identifying deprecated solutions in Microsoft Sentinel and managing the lifecycle of these solutions.
 ms.reviewer: tbeerthuis
 ms.topic: concept-article
-ms.date: 2025-12-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-30T00:00:00Z
 document_id: e2060f10-9008-9ce9-e591-a1040a4473e5
 document_version_independent_id: 0acad1a9-dbb2-67b6-cc31-d3b0f277a6d9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sentinel-solution-deprecation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/sentinel-solution-deprecation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sentinel-solution-deprecation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ee48d4f0-ac81-1bfc-78cc-f4e939701fb2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sentinel-solution-deprecation.md
 ---
 
-# Managing end-to-end lifecycle of deprecated solutions in Microsoft Sentinel | Microsoft Learn
+# Managing end-to-end lifecycle of deprecated solutions in Microsoft Sentinel
 
 The document explains how to manage the lifecycle of out-of-the-box solutions in Microsoft Sentinel that the solution author no longer supports. This document explains how to identify the solutions that are marked for deprecation and what actions to take on those solutions.
 

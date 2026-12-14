@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: User experiences in Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about major user experience changes for versions of Microsoft Defender for Endpoint on iOS.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ios-new-ux
-author: paulinbar
-ms.author: painbar
+platformId: bf62ad5e-01e2-0ce4-3240-86a7768e3846
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about major user experience changes for versions of Microsoft Defender for Endpoint on iOS.
-ms.service: defender-endpoint
 ms.reviewer: sunasing; denishdonga
+ms.service: defender-endpoint
+ms.subservice: ios
 ms.localizationpriority: medium
-ms.date: 2026-07-22T00:00:00.0000000Z
+ms.date: 2026-07-22T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
 - mde-ios
 ms.topic: reference
-ms.subservice: ios
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: ad06eab2-824a-0244-aa25-1b3f7bd1ce7b
 document_version_independent_id: ad06eab2-824a-0244-aa25-1b3f7bd1ce7b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/ios-new-ux.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ios-new-ux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/ios-new-ux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bf62ad5e-01e2-0ce4-3240-86a7768e3846
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/ios-new-ux.md
 ---
 
-# User experiences in Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint | Microsoft Learn
+# User experiences in Microsoft Defender for Endpoint on iOS - Microsoft Defender for Endpoint
 
 As part of our ongoing commitment to deliver exceptional user experiences, we're excited to announce a series of upcoming changes to the user interface and overall experience of our **Microsoft Defender for Endpoint** mobile app.
 

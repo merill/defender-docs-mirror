@@ -1,44 +1,38 @@
 ---
-layout: FAQ
 title: Common questions -  Defender for Storage classic - Microsoft Defender for Cloud | Microsoft Learn
+description: Get answers to frequently asked questions about Microsoft Defender for Storage classic.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-defender-for-storage-classic
-summary: >
-  <p>Get answers to common questions about Microsoft Defender for Storage classic.</p>
+platformId: 51edc4b3-96d8-285c-77b1-df3a3f9665d8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Get answers to common questions about Microsoft Defender for Storage classic.</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EitanBr-2025
+ms.author: eitanbremler
 ms.service: defender-for-cloud
-description: Get answers to frequently asked questions about Microsoft Defender for Storage classic.
 ms.topic: faq
-ms.date: 2025-02-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-05T00:00:00Z
 document_id: e3406983-02b2-734a-1ac8-b361f54c5442
 document_version_independent_id: fcb61f53-fdd5-037a-075f-5909c7cb1a51
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-defender-for-storage-classic.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-defender-for-storage-classic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-defender-for-storage-classic.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 51edc4b3-96d8-285c-77b1-df3a3f9665d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-defender-for-storage-classic.yml
 ---
 
-# Common questions -  Defender for Storage classic - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions -  Defender for Storage classic - Microsoft Defender for Cloud
 
 Get answers to common questions about Microsoft Defender for Storage classic.
 

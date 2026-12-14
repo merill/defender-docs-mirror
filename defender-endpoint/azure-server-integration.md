@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: The new Defender server security experience - Microsoft Defender for Endpoint | Microsoft Learn
+description: Review cloud and endpoint information, investigate threats, and check access for servers in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/azure-server-integration
-author: limwainstein
+platformId: 817db59c-37d9-fa07-ed5d-ac8bd80554bc
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Karinschwabacher13
 ms.author: kschwabacher
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Review cloud and endpoint information, investigate threats, and check access for servers in Microsoft Defender.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,35 +19,24 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: concept-article
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 49663056-840a-8b6b-ab4e-826adba83c08
 document_version_independent_id: 49663056-840a-8b6b-ab4e-826adba83c08
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/azure-server-integration.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: azure-server-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/azure-server-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 817db59c-37d9-fa07-ed5d-ac8bd80554bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/azure-server-integration.md
 ---
 
-# The new Defender server security experience - Microsoft Defender for Endpoint | Microsoft Learn
+# The new Defender server security experience - Microsoft Defender for Endpoint
 
 The new Defender server security experience brings Defender for Endpoint and Defender for Servers together in the Microsoft Defender portal. Use it to manage server protection and investigate threats with cloud and endpoint information in one place.
 

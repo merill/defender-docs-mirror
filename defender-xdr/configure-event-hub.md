@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Configure Azure Event Hubs for Microsoft Defender XDR event ingestion - Microsoft Defender XDR | Microsoft Learn
+description: Configure Azure Event Hubs to ingest streaming events from Microsoft Defender XDR for downstream integration and analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/configure-event-hub
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 36a9130d-848b-216a-3af1-31f3fb1bf21e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure Azure Event Hubs to ingest streaming events from Microsoft Defender XDR for downstream integration and analysis.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,33 +19,24 @@ ms.collection:
 - tier2
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5894d0c1-592b-4fca-0e19-7813ab52c869
 document_version_independent_id: 5894d0c1-592b-4fca-0e19-7813ab52c869
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/configure-event-hub.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-event-hub
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/configure-event-hub.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 36a9130d-848b-216a-3af1-31f3fb1bf21e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/configure-event-hub.md
 ---
 
-# Configure Azure Event Hubs for Microsoft Defender XDR event ingestion - Microsoft Defender XDR | Microsoft Learn
+# Configure Azure Event Hubs for Microsoft Defender XDR event ingestion - Microsoft Defender XDR
 
 Note
 

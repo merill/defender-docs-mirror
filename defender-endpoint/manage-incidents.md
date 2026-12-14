@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Manage Microsoft Defender for Endpoint incidents - Microsoft Defender for Endpoint | Microsoft Learn
+description: Manage incidents by assigning it, updating its status, or setting its classification.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/manage-incidents
-author: chrisda
-ms.author: chrisda
+platformId: 452a21a4-5117-e27d-6365-35ce48e5dd92
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Manage incidents by assigning it, updating its status, or setting its classification.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: article
-ms.subservice: edr
-ms.date: 2024-06-05T00:00:00.0000000Z
+ms.date: 2024-06-05T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6c65acc0-38d6-8ebd-dcc1-d4e4edddad30
 document_version_independent_id: 6c65acc0-38d6-8ebd-dcc1-d4e4edddad30
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/manage-incidents.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/manage-incidents.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 452a21a4-5117-e27d-6365-35ce48e5dd92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/manage-incidents.md
 ---
 
-# Manage Microsoft Defender for Endpoint incidents - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage Microsoft Defender for Endpoint incidents - Microsoft Defender for Endpoint
 
 Managing incidents is an important part of every cybersecurity operation. You can manage incidents by selecting an incident from the **Incidents queue** or the **Incidents management pane**.
 

@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Advanced Security Information Model (ASIM) helper functions | Microsoft Learn
+description: This article outlines the Microsoft Sentinel Advanced Security Information Model (ASIM) helper functions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization-functions
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 8a63e29b-6221-f0ee-f68b-a7e3d6f49d96
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
-description: This article outlines the Microsoft Sentinel Advanced Security Information Model (ASIM) helper functions.
 ms.topic: reference
-ms.date: 2021-06-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-06-07T00:00:00Z
 document_id: 22d723b3-1f6b-67ad-d982-0c9129e5e84c
 document_version_independent_id: 7db04074-d724-ef1e-cb4c-11a4e1defb91
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-functions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization-functions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization-functions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 8a63e29b-6221-f0ee-f68b-a7e3d6f49d96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization-functions.md
 ---
 
-# Advanced Security Information Model (ASIM) helper functions | Microsoft Learn
+# Advanced Security Information Model (ASIM) helper functions
 
 Advanced Security Information Model (ASIM) helper functions extend the KQL language providing functionality that helps interact with normalized data and in writing parsers.
 

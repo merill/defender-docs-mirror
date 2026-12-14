@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Integrate Splunk with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: This article describes how to integrate Splunk with Microsoft Defender for IoT for multidimensional visibility across OT protocols and IIoT devices.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/tutorial-splunk
-author: limwainstein
-ms.author: lwainstein
+platformId: 4ee8cce7-1d06-1c75-effd-f83de5459393
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: This article describes how to integrate Splunk with Microsoft Defender for IoT for multidimensional visibility across OT protocols and IIoT devices.
 ms.topic: how-to
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ms.custom: how-to, msecd-doc-authoring-1014
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0c991bf8-6f7f-b733-bbc5-ab5b264c9c01
 document_version_independent_id: 56a37c0c-2e14-53e7-3158-836c0b199c6e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/tutorial-splunk.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/tutorial-splunk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/tutorial-splunk.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 4ee8cce7-1d06-1c75-effd-f83de5459393
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/tutorial-splunk.md
 ---
 
-# Integrate Splunk with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Integrate Splunk with Microsoft Defender for IoT - Microsoft Defender for IoT
 
 This article describes how to integrate Splunk with Microsoft Defender for IoT, in order to view both Splunk and Defender for IoT information in a single place.
 

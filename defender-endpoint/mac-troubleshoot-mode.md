@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: Troubleshooting mode in Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: This article describes how to enable the troubleshooting mode in Microsoft Defender for Endpoint on macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-troubleshoot-mode
-author: paulinbar
-ms.author: painbar
+platformId: a3cdb50e-5d87-c2f0-6f5c-4d62838d0ea2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: This article describes how to enable the troubleshooting mode in Microsoft Defender for Endpoint on macOS.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: troubleshooting-general
-ms.subservice: macos
 search.appverid: met150
-ms.date: 2026-07-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-28T00:00:00Z
 document_id: c5c82f6c-0027-1d55-851a-c0e0a100f3b1
 document_version_independent_id: c5c82f6c-0027-1d55-851a-c0e0a100f3b1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-troubleshoot-mode.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-troubleshoot-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-troubleshoot-mode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a3cdb50e-5d87-c2f0-6f5c-4d62838d0ea2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-troubleshoot-mode.md
 ---
 
-# Troubleshooting mode in Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshooting mode in Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint
 
 This article describes how to enable the troubleshooting mode in Microsoft Defender for Endpoint on macOS so admins can troubleshoot various Microsoft Defender Antivirus features temporarily, even if organizational policies manage the devices.
 

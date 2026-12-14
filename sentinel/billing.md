@@ -1,56 +1,50 @@
 ---
-layout: Conceptual
 title: Plan costs and understand pricing and billing - Microsoft Sentinel | Microsoft Learn
+description: Learn how to plan your Microsoft Sentinel costs, and understand pricing and billing using the pricing calculator and other methods.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/billing
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 8867cd5c-9fca-8523-20e6-9cc30a8e885b
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to plan your Microsoft Sentinel costs, and understand pricing and billing using the pricing calculator and other methods.
 ms.reviewer: daniha
 ms.topic: concept-article
-ms.date: 2026-04-01T00:00:00.0000000Z
+ms.date: 2026-04-01T00:00:00Z
 ms.collection: usx-security
 ms.custom:
 - subject-cost-optimization
 - sfi-image-nochange
-locale: en-us
 document_id: 65112a4d-379a-80c5-d13d-7eb5929c98ca
 document_version_independent_id: ff75da1d-b798-c06b-c17d-1e031a2b18be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/billing.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/billing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/billing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 8867cd5c-9fca-8523-20e6-9cc30a8e885b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/billing.md
 ---
 
-# Plan costs and understand pricing and billing - Microsoft Sentinel | Microsoft Learn
+# Plan costs and understand pricing and billing - Microsoft Sentinel
 
 To estimate your expected Microsoft Sentinel costs, use the [Microsoft Sentinel cost estimator tool,](https://microsoft.com/en-us/security/pricing/microsoft-sentinel/cost-estimator) and [work directly with a Security sales specialist](https://aka.ms/contactsecuritysaleslink) for a custom quote or additional guidance.
 

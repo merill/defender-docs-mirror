@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Edit or delete roles in Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR | Microsoft Learn
+description: Edit or delete roles in Microsoft Defender Security portal experiences using role-based access control (RBAC)
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/edit-delete-rbac-roles
-author: guywi-ms
-ms.author: guywild
+platformId: 1483b10c-4f49-c85e-2e4a-8d466c995665
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Edit or delete roles in Microsoft Defender Security portal experiences using role-based access control (RBAC)
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - tier3
 ms.custom: msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-02T00:00:00Z
+ms.reviewer: ''
 ai-usage: ai-assisted
-locale: en-us
 document_id: 00b109a2-0ec8-c6ec-54ff-3e1e4c549b28
 document_version_independent_id: 00b109a2-0ec8-c6ec-54ff-3e1e4c549b28
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/edit-delete-rbac-roles.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edit-delete-rbac-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/edit-delete-rbac-roles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 1483b10c-4f49-c85e-2e4a-8d466c995665
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/edit-delete-rbac-roles.md
 ---
 
-# Edit or delete roles in Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR | Microsoft Learn
+# Edit or delete roles in Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR
 
 This article walks you through how to edit, delete, and export roles in Microsoft Defender unified role-based access control (RBAC). These tasks apply to custom roles you created in unified RBAC and roles imported from Defender for Endpoint, Defender for Identity, or Defender for Office 365. Each section lists the required permissions before the steps.
 

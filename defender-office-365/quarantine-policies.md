@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Quarantine policies in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to create and assign quarantine policies to control what users can do to quarantined messages and configure quarantine notifications.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/quarantine-policies
-author: chrisda
-ms.author: chrisda
+platformId: cda4ccf1-fbcc-8bf9-e996-f8ee3e34d7d3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: tzeelamelzer
+ms.author: tzeelamelzer
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
+ms.reviewer: ''
 ms.topic: how-to
 ms.localizationpriority: medium
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier1
@@ -20,37 +23,25 @@ ms.custom:
 - sfi-ga-nochange
 - sfi-image-nochange
 - msecd-doc-authoring-1016
-description: Learn how to create and assign quarantine policies to control what users can do to quarantined messages and configure quarantine notifications.
 ms.service: defender-office-365
-ms.date: 2026-08-31T00:00:00.0000000Z
+ms.date: 2026-08-31T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 52bcf75a-6f7f-37ee-2ee5-bb3c021f7d67
 document_version_independent_id: 52bcf75a-6f7f-37ee-2ee5-bb3c021f7d67
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/quarantine-policies.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: quarantine-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/quarantine-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: cda4ccf1-fbcc-8bf9-e996-f8ee3e34d7d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/quarantine-policies.md
 ---
 
-# Quarantine policies in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Quarantine policies in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Tip
 

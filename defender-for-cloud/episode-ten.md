@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Protecting containers in GCP with Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to use Defender for Containers, to protect Containers that are located in Google Cloud Platforms.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-ten
+platformId: 9d438f63-29b3-50d0-f97c-6c36aa2810c1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to use Defender for Containers, to protect Containers that are located in Google Cloud Platforms.
 ms.topic: reference
-ms.date: 2025-10-05T00:00:00.0000000Z
+ms.date: 2025-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e3b8943c-ac8a-b0ac-dfa2-791c2bc6e53e
 document_version_independent_id: b63bb45e-e2bb-e098-d9a8-1d5c87a98193
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-ten.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-ten
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-ten.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 9d438f63-29b3-50d0-f97c-6c36aa2810c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-ten.md
 ---
 
-# Protecting containers in GCP with Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+# Protecting containers in GCP with Defender for Containers - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the field, Nadav Wolfin joins Yuri Diogenes to talk about how to use Defender for Containers to protect containers that are located at Google Cloud (GCP).
 

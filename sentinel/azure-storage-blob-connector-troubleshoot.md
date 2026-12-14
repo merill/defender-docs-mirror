@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Troubleshoot Azure Storage Blob connector issues - Microsoft Sentinel | Microsoft Learn
+description: Troubleshoot Azure Storage Blob connector issues in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/azure-storage-blob-connector-troubleshoot
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: f9488950-bfb1-b82a-f119-2d6239e83018
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Troubleshoot Azure Storage Blob connector issues in Microsoft Sentinel.
 ms.reviewer: krishsa
 ms.topic: troubleshooting
-ms.date: 2026-02-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-02-19T00:00:00Z
 document_id: 091080ba-2645-2d1d-8847-3ed81fe1e7a3
 document_version_independent_id: e71e0495-e89d-6f1b-9217-4171f70b808a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/azure-storage-blob-connector-troubleshoot.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/azure-storage-blob-connector-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/azure-storage-blob-connector-troubleshoot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/467aaae1-e916-4fcd-a463-5b27f9d4745c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fbd4eef5-2258-406b-95d3-2c68fa333b20
-platformId: f9488950-bfb1-b82a-f119-2d6239e83018
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/azure-storage-blob-connector-troubleshoot.md
 ---
 
-# Troubleshoot Azure Storage Blob connector issues - Microsoft Sentinel | Microsoft Learn
+# Troubleshoot Azure Storage Blob connector issues - Microsoft Sentinel
 
 The Azure Storage Blob connector simplifies the process of ingesting data from Azure Storage Blobs to Microsoft Sentinel.
 

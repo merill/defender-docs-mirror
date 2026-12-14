@@ -1,19 +1,22 @@
 ---
-layout: Conceptual
 title: Set up Microsoft Defender for Endpoint during migration - Microsoft Defender for Endpoint | Microsoft Learn
+description: Move to Defender for Endpoint. Review the setup process, which includes installing Microsoft Defender Antivirus.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/switch-to-mde-phase-2
-author: paulinbar
-ms.author: painbar
+platformId: 76b249d7-f914-4c03-3eaf-48aa43b2fa4a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Move to Defender for Endpoint. Review the setup process, which includes installing Microsoft Defender Antivirus.
+ms.reviewer: jesquive, chventou, jonix, chriggs, owtho, yongrhee
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.collection:
 - m365-security
 - m365solution-migratetomdatp
@@ -23,35 +26,23 @@ ms.collection:
 - tier1
 ms.topic: how-to
 ms.custom: migrationguides, msecd-doc-authoring-1016
-ms.reviewer: jesquive, chventou, jonix, chriggs, owtho, yongrhee
 ai-usage: ai-assisted
-locale: en-us
 document_id: 07366a38-b2b8-8d89-1364-19a6ff902f78
 document_version_independent_id: 07366a38-b2b8-8d89-1364-19a6ff902f78
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/switch-to-mde-phase-2.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: switch-to-mde-phase-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/switch-to-mde-phase-2.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 76b249d7-f914-4c03-3eaf-48aa43b2fa4a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/switch-to-mde-phase-2.md
 ---
 
-# Set up Microsoft Defender for Endpoint during migration - Microsoft Defender for Endpoint | Microsoft Learn
+# Set up Microsoft Defender for Endpoint during migration - Microsoft Defender for Endpoint
 
 | [![Diagram of migration phase 1: prepare your environment for migration to Defender for Endpoint.](media/phase-diagrams/prepare.png#lightbox)](switch-to-mde-phase-1)[Phase 1: Prepare your environment](switch-to-mde-phase-1) | ![Diagram of migration phase 2: set up your Defender for Endpoint environment.](media/phase-diagrams/setup.png#lightbox)Phase 2: Set up | [![Diagram of migration phase 3: onboard devices to Microsoft Defender for Endpoint.](media/phase-diagrams/onboard.png#lightbox)](switch-to-mde-phase-3)[Phase 3: Onboard devices to Defender for Endpoint](switch-to-mde-phase-3) |
 | --- | --- | --- |

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for DNS - the benefits and features - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the benefits and features of Microsoft Defender for DNS.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-dns-introduction
+platformId: fa0f5bdb-5000-386e-8f80-c123c199032f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the benefits and features of Microsoft Defender for DNS.
-ms.date: 2025-08-20T00:00:00.0000000Z
+ms.date: 2025-08-20T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2b341237-00b2-c2ba-b4b5-849c3279121d
 document_version_independent_id: dd704c7d-6d65-3e96-8c0b-a30ecfb2cae8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-dns-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-dns-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-dns-introduction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: fa0f5bdb-5000-386e-8f80-c123c199032f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-dns-introduction.md
 ---
 
-# Microsoft Defender for DNS - the benefits and features - Microsoft Defender for Cloud | Microsoft Learn
+# Microsoft Defender for DNS - the benefits and features - Microsoft Defender for Cloud
 
 Important
 

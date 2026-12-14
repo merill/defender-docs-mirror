@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Fetch Microsoft Defender XDR incidents - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to fetch Microsoft Defender XDR incidents from a customer tenant
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/fetch-incidents
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 56a15725-e70d-613e-32fb-b4affb770222
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to fetch Microsoft Defender XDR incidents from a customer tenant
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,23 @@ ms.collection:
 - must-keep
 ms.topic: reference
 ms.custom: api
-ms.date: 2021-10-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-10-25T00:00:00Z
 document_id: 1b627fbd-fd7f-2017-3abe-ee1aa0e1d5f9
 document_version_independent_id: 1b627fbd-fd7f-2017-3abe-ee1aa0e1d5f9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/fetch-incidents.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fetch-incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/fetch-incidents.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 56a15725-e70d-613e-32fb-b4affb770222
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/fetch-incidents.md
 ---
 
-# Fetch Microsoft Defender XDR incidents - Microsoft Defender XDR | Microsoft Learn
+# Fetch Microsoft Defender XDR incidents - Microsoft Defender XDR
 
 **Applies to:**
 

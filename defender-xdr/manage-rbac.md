@@ -1,52 +1,42 @@
 ---
-layout: Conceptual
 title: Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR | Microsoft Learn
+description: Manage permissions and access to the Microsoft Defender portal experiences using unified role-based access control (RBAC).
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-rbac
-author: guywi-ms
-ms.author: guywild
+platformId: 017c3947-c12b-57c7-78e3-e49580098012
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Manage permissions and access to the Microsoft Defender portal experiences using unified role-based access control (RBAC).
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
-ms.custom:
-- sfi-ga-nochange
+ms.custom: sfi-ga-nochange
 ms.topic: overview
-ms.date: 2026-11-26T00:00:00.0000000Z
+ms.date: 2026-11-26T00:00:00Z
 ms.reviewer: Tomas Beerthuis
-locale: en-us
 document_id: 052939e2-4006-5dea-3d5f-1af95fd5b448
 document_version_independent_id: 052939e2-4006-5dea-3d5f-1af95fd5b448
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/manage-rbac.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-rbac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/manage-rbac.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 017c3947-c12b-57c7-78e3-e49580098012
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/manage-rbac.md
 ---
 
-# Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender unified role-based access control (RBAC) - Microsoft Defender XDR
 
 **Applies to:**
 

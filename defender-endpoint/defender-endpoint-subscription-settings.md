@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Manage your Microsoft Defender for Endpoint subscription settings across client devices - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about your options for managing your Defender for Endpoint subscription settings. Choose Plan 1, Plan 2, or mixed mode.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-subscription-settings
-author: limwainstein
-ms.author: lwainstein
+platformId: 5c24b89f-25dd-40d9-5222-444fa7a7b9f1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about your options for managing your Defender for Endpoint subscription settings. Choose Plan 1, Plan 2, or mixed mode.
-ms.topic: overview
-ms.date: 2025-03-05T00:00:00.0000000Z
+ms.reviewer: shlomiakirav, efratka
 ms.service: defender-endpoint
 ms.subservice: onboard
+ms.topic: overview
+ms.date: 2025-03-05T00:00:00Z
 ms.localizationpriority: medium
-ms.reviewer: shlomiakirav, efratka
 ms.collection:
 - M365-security-compliance
 - m365initiative-defender-endpoint
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 15f80267-8d91-3ac8-5a98-ff997805c56f
 document_version_independent_id: 15f80267-8d91-3ac8-5a98-ff997805c56f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-subscription-settings.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-subscription-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-subscription-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f3e14dd4-3b72-445a-a3c6-dc32ea965a1a
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2263a632-bbca-49e8-acf1-589e723ad155
-platformId: 5c24b89f-25dd-40d9-5222-444fa7a7b9f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-subscription-settings.md
 ---
 
-# Manage your Microsoft Defender for Endpoint subscription settings across client devices - Microsoft Defender for Endpoint | Microsoft Learn
+# Manage your Microsoft Defender for Endpoint subscription settings across client devices - Microsoft Defender for Endpoint
 
 In Defender for Endpoint, a mixed-licensing scenario is a situation in which an organization is using a mix of Defender for Endpoint Plan 1 and Plan 2 licenses. The following table describes examples of mixed-licensing scenarios:
 

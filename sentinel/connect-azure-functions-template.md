@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Use Azure Functions to connect Microsoft Sentinel to your data source | Microsoft Learn
+description: Learn how to configure data connectors that use Azure Functions to get data from data sources into Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/connect-azure-functions-template
-author: guywi-ms
-ms.author: guywild
+platformId: 92ecfc5f-f67e-1dd0-dd0d-91c0175788c6
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to configure data connectors that use Azure Functions to get data from data sources into Microsoft Sentinel.
 ms.reviewer: ofshezaf
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 435ed930-9488-d50b-922c-e085b326cd7b
 document_version_independent_id: 4ab66eb2-a8b2-081f-7508-764fbdac2e28
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/connect-azure-functions-template.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/connect-azure-functions-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/connect-azure-functions-template.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 92ecfc5f-f67e-1dd0-dd0d-91c0175788c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/connect-azure-functions-template.md
 ---
 
-# Use Azure Functions to connect Microsoft Sentinel to your data source | Microsoft Learn
+# Use Azure Functions to connect Microsoft Sentinel to your data source
 
 You can use [Azure Functions](/en-us/azure/azure-functions/functions-overview), in conjunction with various coding languages such as [PowerShell](/en-us/azure/azure-functions/functions-reference-powershell) or Python, to create a serverless connector to the REST API endpoints of your compatible data sources. Azure Function Apps then allow you to connect Microsoft Sentinel to your data source's REST API to pull in logs.
 

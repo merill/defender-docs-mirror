@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Configure security settings in Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Describes how to configure Microsoft Defender for Endpoint on Linux in enterprises.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-preferences
-author: paulinbar
-ms.author: painbar
+platformId: e9d7f659-c7c2-9282-3679-78af868ed66a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: gopkr, ardeshmukh
-description: Describes how to configure Microsoft Defender for Endpoint on Linux in enterprises.
 ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: how-to
-ms.subservice: linux
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 8d12dde2-7ddc-a7a4-58ca-13dc013ac50f
 document_version_independent_id: 8d12dde2-7ddc-a7a4-58ca-13dc013ac50f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-preferences.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-preferences
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-preferences.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: e9d7f659-c7c2-9282-3679-78af868ed66a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-preferences.md
 ---
 
-# Configure security settings in Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure security settings in Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint on Linux includes antivirus, anti-malware protection, endpoint detection, and response capabilities. This article summarizes important security settings to configure and includes links to other resources.
 
@@ -822,7 +813,7 @@ Important
 
 Enabling these features might affect device performance. We recommended the default values unless recommended otherwise by Microsoft Support.
 
-### Configure Memory Scan scanning (Preview)
+### Configure Memory Scan scanning
 
 Specifies whether Microsoft Defender for Endpoint scans process memory for known malicious behaviors and memory-resident threats.
 
@@ -842,11 +833,25 @@ The level of protection provided by Memory Scan depends on the Behavior Monitori
 
 Note
 
-Available in Defender for Endpoint version `101.26071.0005` or later in Insiders-slow channel.
+Available in Defender for Endpoint version `101.26071.0005` or later.
+
+**Distro and Kernel version supported for memory scan**
+
+| Distro | Version | Min. Kernel Version | Status |
+| --- | --- | --- | --- |
+| **RHEL / Rocky / Alma / CentOS** | 8.3+ | 4.18.0-240 | Supported via backports. |
+| **Ubuntu** | 20.10+ | 5.15.0 |  |
+| **Debian** | 11+ | 6.1.0 |  |
+| **Amazon Linux** | 2 (2022 update) | 5.10.0 | Must use 5.10+ AMI. |
+| **Amazon Linux** | 2023 | 6.1.0 |  |
+| **Oracle Linux** | 8+ (UEK7) | 5.15.0 |  |
+| **SLES** | 15 SP3+ | 5.3.18-150300 | Supported via backports. |
+| **Fedora** | 33+ | 5.8.0 |  |
+| **Azure Linux (CBL)** | 2.0+ | 5.15.0 |  |
 
 #### Configure scanning of file modify permissions events
 
-Specifies whether Defender for Endpoint scans files when their permissions changed to set the executed bits. nnng
+Specifies whether Defender for Endpoint scans files when their permissions changed to set the executed bits.
 
 Note
 

@@ -1,19 +1,20 @@
 ---
-layout: Conceptual
 title: Alert grading for session cookie theft alert - Microsoft Defender XDR | Microsoft Learn
+description: Review, manage, and grade the session cookie theft alert as True Positive (TP) or False Positive (FP), and if there's TP, take recommended actions to remediate the attack and mitigate the security risks arising because of it.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/session-cookie-theft-alert
-author: guywi-ms
-ms.author: guywild
+platformId: e2feeec2-5f7d-c6da-e8a7-63b848fd1ed1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Review, manage, and grade the session cookie theft alert as True Positive (TP) or False Positive (FP), and if there's TP, take recommended actions to remediate the attack and mitigate the security risks arising because of it.
 search.appverid: met150
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -25,35 +26,24 @@ ms.custom:
 - autoir
 - admindeeplinkDEFENDER
 ms.reviewer: evaldm, isco
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4e148213-9ccf-0e1e-53c3-fb450e0682d0
 document_version_independent_id: 4e148213-9ccf-0e1e-53c3-fb450e0682d0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/session-cookie-theft-alert.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: session-cookie-theft-alert
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/session-cookie-theft-alert.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e2feeec2-5f7d-c6da-e8a7-63b848fd1ed1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/session-cookie-theft-alert.md
 ---
 
-# Alert grading for session cookie theft alert - Microsoft Defender XDR | Microsoft Learn
+# Alert grading for session cookie theft alert - Microsoft Defender XDR
 
 **Applies to:**
 

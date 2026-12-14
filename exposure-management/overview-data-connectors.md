@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview of data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn about connecting data sources in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/overview-data-connectors
+platformId: cc185686-ab30-a597-6b9e-7f12e294dfed
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn about connecting data sources in Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2025-09-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-21T00:00:00Z
 document_id: b8d87e48-fd56-22a2-4c1c-486796c6935c
 document_version_independent_id: b8d87e48-fd56-22a2-4c1c-486796c6935c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/overview-data-connectors.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview-data-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/overview-data-connectors.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: cc185686-ab30-a597-6b9e-7f12e294dfed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/overview-data-connectors.md
 ---
 
-# Overview of data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Overview of data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 [Microsoft Security Exposure Management](microsoft-security-exposure-management) consolidates security posture data from all your digital assets across endpoints, cloud environments, operational technology (OT) environments, and external attack surfaces, enabling you to map your attack surface and focus your security efforts on areas at greatest risk. Data from Microsoft Security products like Microsoft Defender for Endpoint, Microsoft Defender for Identity, Microsoft Defender for Cloud (including Azure, AWS, and GCP), Microsoft Entra ID, and others are automatically ingested and consolidated within Exposure Management in the unified portal. You can further enrich and extend this data by connecting to a range of external data sources through Exposure Management data connectors.
 

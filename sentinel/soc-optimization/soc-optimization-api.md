@@ -1,59 +1,47 @@
 ---
-layout: Conceptual
 title: Use SOC optimizations programmatically | Microsoft Learn
+description: Learn how to use Microsoft Sentinel SOC optimization recommendations programmatically.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-api
-author: mberdugo
-ms.author: monaberdugo
+platformId: 9867753b-efbc-84f0-fd91-252c99eb7953
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: yohasson
-description: Learn how to use Microsoft Sentinel SOC optimization recommendations programmatically.
 ms.pagetype: security
-ms.collection:
-- usx-security
+ms.collection: usx-security
 ms.topic: concept-article
-ms.date: 2026-11-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-12T00:00:00Z
 document_id: e6a043f8-9837-a708-c535-2d5e305fc710
 document_version_independent_id: efb1b7ae-e848-3660-64d2-1145442c2cb8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/soc-optimization/soc-optimization-api.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/soc-optimization/soc-optimization-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/soc-optimization/soc-optimization-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: 9867753b-efbc-84f0-fd91-252c99eb7953
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/soc-optimization/soc-optimization-api.md
 ---
 
-# Use SOC optimizations programmatically | Microsoft Learn
+# Use SOC optimizations programmatically
 
 Use the Microsoft Sentinel *[`recommendations`](/en-us/rest/api/securityinsights/get-recommendations/list)* API to programmatically interact with SOC optimization recommendations, helping you to close coverage gaps against specific threats and tighten ingestion rates. You can get details about all current recommendations in your workspaces or a specific SOC optimization recommendation, or you can reevaluate a recommendation if you've made changes in your environment.
 

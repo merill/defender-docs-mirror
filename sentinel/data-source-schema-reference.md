@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel data source schema reference | Microsoft Learn
+description: This article lists Azure and third-party data source schemas supported by Microsoft Sentinel, with links to their reference documentation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/data-source-schema-reference
-author: guywi-ms
-ms.author: guywild
+platformId: 015fb137-dcea-3b7e-e14e-1a79658c35bc
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article lists Azure and third-party data source schemas supported by Microsoft Sentinel, with links to their reference documentation.
 ms.topic: reference
-ms.date: 2021-11-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-09T00:00:00Z
 document_id: 920ff055-639d-1b48-57e8-5c161cedc800
 document_version_independent_id: 22171b72-41b8-51f1-4f76-a884558b6c5c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/data-source-schema-reference.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/data-source-schema-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/data-source-schema-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 015fb137-dcea-3b7e-e14e-1a79658c35bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/data-source-schema-reference.md
 ---
 
-# Microsoft Sentinel data source schema reference | Microsoft Learn
+# Microsoft Sentinel data source schema reference
 
 This article lists supported Azure and third-party data source schemas, with links to their reference documentation.
 

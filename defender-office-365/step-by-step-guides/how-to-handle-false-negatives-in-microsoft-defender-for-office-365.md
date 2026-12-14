@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Investigate and remediate false negative malicious emails in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to investigate false negative email, remove malicious messages delivered to users, and reduce the chance of similar deliveries in the future.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/how-to-handle-false-negatives-in-microsoft-defender-for-office-365
-author: chrisda
-ms.author: chrisda
+platformId: 19f1cd26-fd46-6abb-a13f-eb9aa218def9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to investigate false negative email, remove malicious messages delivered to users, and reduce the chance of similar deliveries in the future.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,32 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 96fad833-dfb5-6de6-fb00-2886a0d83184
 document_version_independent_id: 96fad833-dfb5-6de6-fb00-2886a0d83184
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/how-to-handle-false-negatives-in-microsoft-defender-for-office-365.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/how-to-handle-false-negatives-in-microsoft-defender-for-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/how-to-handle-false-negatives-in-microsoft-defender-for-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 19f1cd26-fd46-6abb-a13f-eb9aa218def9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/how-to-handle-false-negatives-in-microsoft-defender-for-office-365.md
 ---
 
-# Investigate and remediate false negative malicious emails in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Investigate and remediate false negative malicious emails in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Microsoft Defender for Office 365 helps deal with undetected malicious email delivered to recipients (known as false negatives) that put your organizational productivity at risk.
 

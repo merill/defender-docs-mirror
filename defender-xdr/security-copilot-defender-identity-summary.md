@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Summarize identity information with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Summarize an identity information with Microsoft Copilot in Microsoft Defender to investigate identities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-defender-identity-summary
-author: guywi-ms
-ms.author: guywild
+platformId: f0138946-adb4-93e1-be7c-4e49782b344e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Summarize an identity information with Microsoft Copilot in Microsoft Defender to investigate identities.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,35 +20,24 @@ ms.collection:
 - security-copilot
 - magic-ai-copilot
 ms.topic: concept-article
-ms.date: 2024-10-14T00:00:00.0000000Z
+ms.date: 2024-10-14T00:00:00Z
 ms.update-cycle: 180-days
-locale: en-us
 document_id: dc40cda0-8f38-de9e-84c8-57310fce9ecd
 document_version_independent_id: dc40cda0-8f38-de9e-84c8-57310fce9ecd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-copilot-defender-identity-summary.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot-defender-identity-summary
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-copilot-defender-identity-summary.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: f0138946-adb4-93e1-be7c-4e49782b344e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-copilot-defender-identity-summary.md
 ---
 
-# Summarize identity information with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Summarize identity information with Microsoft Copilot in Microsoft Defender - Microsoft Defender XDR
 
 Security operations teams investigating users can easily understand identity information with the identity summary capability in [Microsoft Security Copilot](/en-us/security-copilot/microsoft-security-copilot) in Microsoft Defender. Through generative AI and harnessing the power of Microsoft Defender for Identity, Copilot creates contextual insights about an identity in an organization, helping analysts quickly understand important data to speed up their investigation.
 

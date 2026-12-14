@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Update the Defender for SQL extension manually - Microsoft Defender for Cloud | Microsoft Learn
+description: Update the Defender for SQL extension on Azure Arc-enabled servers and Azure virtual machines by using the Azure portal, scripts, or REST APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/update-defender-for-sql-extension
+platformId: 29ff9101-48d0-4939-300f-682abb0c5f92
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Update the Defender for SQL extension on Azure Arc-enabled servers and Azure virtual machines by using the Azure portal, scripts, or REST APIs.
 ms.topic: how-to
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-locale: en-us
 document_id: 05bb7234-973b-5b8f-e47b-993d604f3749
 document_version_independent_id: e6ea93ff-1826-c16e-34ad-f95d992f92f4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/update-defender-for-sql-extension.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/update-defender-for-sql-extension
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/update-defender-for-sql-extension.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 29ff9101-48d0-4939-300f-682abb0c5f92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/update-defender-for-sql-extension.md
 ---
 
-# Update the Defender for SQL extension manually - Microsoft Defender for Cloud | Microsoft Learn
+# Update the Defender for SQL extension manually - Microsoft Defender for Cloud
 
 Update the Defender for SQL extension on an Azure Arc-enabled server or Azure virtual machine (VM) to the latest version available in the machine's Azure region. Choose the Azure portal procedure or the scripted procedure for your machine type, then verify the installed version and SQL Server protection status.
 

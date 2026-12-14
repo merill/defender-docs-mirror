@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel incident investigation in the Azure portal | Microsoft Learn
+description: This article describes Microsoft Sentinel's incident investigation and management capabilities in the Azure portal.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation
-author: guywi-ms
-ms.author: guywild
+platformId: 921c3db0-c2d8-d01c-8853-2c872c8edb31
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article describes Microsoft Sentinel's incident investigation and management capabilities in the Azure portal.
 ms.reviewer: idpelleg
 ms.topic: concept-article
-ms.date: 2024-12-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-12-22T00:00:00Z
 document_id: 6ace191a-86b6-7e9a-3ecc-9580942018e5
 document_version_independent_id: 2b7a5018-f476-4159-fe1b-c6f6949ea0f9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/incident-investigation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/incident-investigation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/incident-investigation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-platformId: 921c3db0-c2d8-d01c-8853-2c872c8edb31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/incident-investigation.md
 ---
 
-# Microsoft Sentinel incident investigation in the Azure portal | Microsoft Learn
+# Microsoft Sentinel incident investigation in the Azure portal
 
 Microsoft Sentinel provides an incident management experience for investigating and managing security incidents in the Azure portal. **Incidents** are Microsoft Sentinel records that contain a complete and constantly updated chronology of a security threat, including evidence (alerts), suspects and parties of interest (entities), insights collected and curated by security experts and AI/machine learning models, comments, and logs of actions taken during the investigation.
 

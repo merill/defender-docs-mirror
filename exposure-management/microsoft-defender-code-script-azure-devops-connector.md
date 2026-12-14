@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Code script for Azure DevOps connector - Microsoft Security Exposure Management | Microsoft Learn
+description: Use the Microsoft Defender Code PowerShell script to provision the required service principals and grant admin consent for an Azure DevOps connector.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/microsoft-defender-code-script-azure-devops-connector
+platformId: 62f7d13d-bd4b-f780-e2e3-71e15568df95
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,38 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Use the Microsoft Defender Code PowerShell script to provision the required service principals and grant admin consent for an Azure DevOps connector.
 ms.topic: how-to
-ms.date: 2026-08-05T00:00:00.0000000Z
+ms.date: 2026-08-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7beb66a9-8757-6dff-fc66-8e387cb5ba3c
 document_version_independent_id: 7beb66a9-8757-6dff-fc66-8e387cb5ba3c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/microsoft-defender-code-script-azure-devops-connector.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-code-script-azure-devops-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/microsoft-defender-code-script-azure-devops-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 62f7d13d-bd4b-f780-e2e3-71e15568df95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/microsoft-defender-code-script-azure-devops-connector.md
 ---
 
-# Microsoft Defender Code script for Azure DevOps connector - Microsoft Security Exposure Management | Microsoft Learn
+# Microsoft Defender Code script for Azure DevOps connector - Microsoft Security Exposure Management
 
 Use the `Grant-DefenderConsent.ps1` PowerShell script to provision Microsoft Defender Code and grant tenant-wide admin consent for an Azure DevOps connector.
 

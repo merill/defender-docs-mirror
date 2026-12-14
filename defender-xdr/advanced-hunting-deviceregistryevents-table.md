@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: DeviceRegistryEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about registry events you can query from the DeviceRegistryEvents table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceregistryevents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: ee5bb48c-8bcb-95d0-838c-fa239cae8796
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about registry events you can query from the DeviceRegistryEvents table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-28T00:00:00Z
 document_id: 355b0bcc-e1a6-0aca-4454-8891ce78cf5f
 document_version_independent_id: 355b0bcc-e1a6-0aca-4454-8891ce78cf5f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-deviceregistryevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-deviceregistryevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-deviceregistryevents-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: ee5bb48c-8bcb-95d0-838c-fa239cae8796
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-deviceregistryevents-table.md
 ---
 
-# DeviceRegistryEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# DeviceRegistryEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `DeviceRegistryEvents` table in the [advanced hunting](advanced-hunting-overview) schema contains information about the creation and modification of registry entries. Use this reference to construct queries that return information from this table.
 

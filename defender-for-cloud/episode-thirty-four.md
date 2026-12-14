@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Understanding the DevOps Threat Matrix - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the DevOps Threat Matrix.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-thirty-four
+platformId: 2dd65b56-1266-fd0c-68ab-bd6176720027
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the DevOps Threat Matrix.
 ms.topic: reference
-ms.date: 2025-10-05T00:00:00.0000000Z
+ms.date: 2025-10-05T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 97b62866-e808-c308-617f-515638f57897
 document_version_independent_id: a3d7e150-8a64-e80e-ba4a-f2b9bacbc425
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/episode-thirty-four.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/episode-thirty-four
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/episode-thirty-four.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 2dd65b56-1266-fd0c-68ab-bd6176720027
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/episode-thirty-four.md
 ---
 
-# Understanding the DevOps Threat Matrix - Microsoft Defender for Cloud | Microsoft Learn
+# Understanding the DevOps Threat Matrix - Microsoft Defender for Cloud
 
 **Episode description**: In this episode of Defender for Cloud in the Field, Ariel Brukman joins Yuri Diogenes to talk about the DevOps Threat Matrix. Ariel talks about the process of creating a new threat matrix for a very complex domain such as DevOps, what he found during the research process, and how the research evolved to create this threat matrix. Ariel also talks about how to use the threat matrix to improve your DevOps defenses, and gives examples of some common attacks against DevOps environments.
 

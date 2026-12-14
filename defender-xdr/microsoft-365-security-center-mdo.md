@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Office 365 in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn about how Microsoft Defender for Office 365 operates in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-security-center-mdo
-author: guywi-ms
-ms.author: guywild
+platformId: 3f13abf3-3e33-824d-d351-4457c0a12524
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about how Microsoft Defender for Office 365 operates in the Microsoft Defender portal.
-ms.date: 2024-09-11T00:00:00.0000000Z
+ms.date: 2024-09-11T00:00:00Z
 ms.topic: overview
 ms.localizationpriority: medium
 ms.collection:
@@ -19,33 +21,22 @@ ms.collection:
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1030
 ms.service: defender-xdr
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9901c125-47c8-9245-2c2a-a5419d1b8c50
 document_version_independent_id: 9901c125-47c8-9245-2c2a-a5419d1b8c50
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-365-security-center-mdo.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-365-security-center-mdo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-365-security-center-mdo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 3f13abf3-3e33-824d-d351-4457c0a12524
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-365-security-center-mdo.md
 ---
 
-# Microsoft Defender for Office 365 in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender for Office 365 in the Microsoft Defender portal - Microsoft Defender XDR
 
 **Applies to:**
 

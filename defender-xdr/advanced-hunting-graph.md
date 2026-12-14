@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Hunting graph in Microsoft Defender advanced hunting - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use the hunting graph in Microsoft Defender XDR advanced hunting to visualize threat scenarios as interactive graphs and trace attack paths.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-graph
-author: poliveria
-ms.author: pauloliveria
+platformId: 239213a7-988c-24a6-a399-bb9001eeb623
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the hunting graph in Microsoft Defender XDR advanced hunting to visualize threat scenarios as interactive graphs and trace attack paths.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,30 +24,23 @@ ms.custom:
 - seo-marvel-apr2020
 - msecd-doc-authoring-1012
 ms.topic: overview
-ms.date: 2026-05-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-04T00:00:00Z
 document_id: 5703105c-5a09-0262-20e4-b535df23df71
 document_version_independent_id: 5703105c-5a09-0262-20e4-b535df23df71
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-graph.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-graph.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 239213a7-988c-24a6-a399-bb9001eeb623
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-graph.md
 ---
 
-# Hunting graph in Microsoft Defender advanced hunting - Microsoft Defender XDR | Microsoft Learn
+# Hunting graph in Microsoft Defender advanced hunting - Microsoft Defender XDR
 
 The **hunting graph** provides visualization capabilities in [advanced hunting](advanced-hunting-overview) by rendering threat scenarios as interactive graphs. Security operations center (SOC) analysts, threat hunters, and security researchers can use this feature to conduct threat hunting and incident response more intuitively, improving their efficiency in assessing possible security issues.
 

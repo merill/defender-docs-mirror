@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Check the device health at Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Check the sensor health on devices to identify which ones are misconfigured, inactive, or aren't reporting sensor data.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/check-sensor-status
-author: limwainstein
-ms.author: lwainstein
+platformId: 4261e770-9b38-ce27-c693-380d0ee9c2ac
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Check the sensor health on devices to identify which ones are misconfigured, inactive, or aren't reporting sensor data.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,30 +19,23 @@ ms.collection:
 - m365-security
 - tier2
 ms.topic: concept-article
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: 48f2fdd4-377e-40b3-7ee6-117e51220bfe
 document_version_independent_id: 48f2fdd4-377e-40b3-7ee6-117e51220bfe
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/check-sensor-status.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: check-sensor-status
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/check-sensor-status.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 4261e770-9b38-ce27-c693-380d0ee9c2ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/check-sensor-status.md
 ---
 
-# Check the device health at Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Check the device health at Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 The **Device health** tile provides information on the individual device's ability to provide sensor data and communicate with the Defender for Endpoint service. It reports how many devices require attention and helps you identify problematic devices and take action to correct known issues.
 

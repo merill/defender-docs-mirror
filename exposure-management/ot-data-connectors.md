@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: OT data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how OT data connectors enrich Microsoft Security Exposure Management with third-party operational technology asset and vulnerability data.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/ot-data-connectors
+platformId: 49e49c68-7822-7adf-ee4e-5355a3c33d97
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how OT data connectors enrich Microsoft Security Exposure Management with third-party operational technology asset and vulnerability data.
 ms.topic: overview
-ms.date: 2026-07-07T00:00:00.0000000Z
+ms.date: 2026-07-07T00:00:00Z
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 317034af-009d-5fcd-6ac9-273b4223e17c
 document_version_independent_id: 317034af-009d-5fcd-6ac9-273b4223e17c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/ot-data-connectors.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ot-data-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/ot-data-connectors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 49e49c68-7822-7adf-ee4e-5355a3c33d97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/ot-data-connectors.md
 ---
 
-# OT data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# OT data connectors in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Operational technology (OT) data connectors let you bring OT asset and vulnerability data from supported third-party OT platforms into [Microsoft Security Exposure Management](microsoft-security-exposure-management).
 

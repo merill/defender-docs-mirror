@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Reference table for serverless containers security recommendations - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists Microsoft Defender for Cloud security recommendations for serverless containers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-serverless-containers
+platformId: be5e094c-f34e-0779-956d-2f7d57abf752
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists Microsoft Defender for Cloud security recommendations for serverless containers.
 ms.topic: reference
-ms.date: 2026-06-03T00:00:00.0000000Z
+ms.date: 2026-06-03T00:00:00Z
 ms.custom: generated
 ai-usage: ai-assisted
-locale: en-us
 document_id: cce10987-702d-6235-3674-ea36783b5310
 document_version_independent_id: 6b6ca918-840c-4034-5d4d-73f115b638af
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/recommendations-reference-serverless-containers.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/recommendations-reference-serverless-containers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/recommendations-reference-serverless-containers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/32e8f006-5597-4144-9ccc-778e20833eca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bfbda2e5-bc4e-4e83-8c2a-41b7c4914a07
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: be5e094c-f34e-0779-956d-2f7d57abf752
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/recommendations-reference-serverless-containers.md
 ---
 
-# Reference table for serverless containers security recommendations - Microsoft Defender for Cloud | Microsoft Learn
+# Reference table for serverless containers security recommendations - Microsoft Defender for Cloud
 
 This article lists all serverless containers security recommendations you might see in Microsoft Defender for Cloud.
 

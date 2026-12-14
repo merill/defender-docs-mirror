@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Steps to set up a weekly digest email of message center changes for Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Configure a weekly digest email for Message center updates related to Microsoft Defender for Office 365 so admins can track service changes and announcements directly in their inbox.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/stay-informed-with-message-center
-author: chrisda
-ms.author: chrisda
+platformId: efc368ed-a401-db4e-bb45-e319843d5d4c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure a weekly digest email for Message center updates related to Microsoft Defender for Office 365 so admins can track service changes and announcements directly in their inbox.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,32 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: aeadf168-1b3e-db07-b8fa-efea9975b6c6
 document_version_independent_id: aeadf168-1b3e-db07-b8fa-efea9975b6c6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/stay-informed-with-message-center.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/stay-informed-with-message-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/stay-informed-with-message-center.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: efc368ed-a401-db4e-bb45-e319843d5d4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/stay-informed-with-message-center.md
 ---
 
-# Steps to set up a weekly digest email of message center changes for Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Steps to set up a weekly digest email of message center changes for Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 ## Receive a weekly Message center digest email
 

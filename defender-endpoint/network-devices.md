@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Set up authenticated network scans in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Set up authenticated network scans to discover network devices in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/network-devices
-author: limwainstein
-ms.author: lwainstein
+platformId: b96b1302-cb51-d27a-06ea-8bb3aaad95c5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Set up authenticated network scans to discover network devices in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -18,33 +20,24 @@ ms.collection:
 - tier1
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 81bb402d-9828-f322-e8c6-ffa2b16d572b
 document_version_independent_id: 81bb402d-9828-f322-e8c6-ffa2b16d572b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/network-devices.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: network-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/network-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b96b1302-cb51-d27a-06ea-8bb3aaad95c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/network-devices.md
 ---
 
-# Set up authenticated network scans in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Set up authenticated network scans in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 ## Overview
 

@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Onboard servers to Microsoft Defender - Microsoft Defender for Endpoint | Microsoft Learn
+description: Choose automatic or manual endpoint deployment and verify server onboarding.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/onboard-server
+platformId: 25b1fe44-e7b6-36eb-7a98-ac56ea0bca82
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: kschwabacher
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Choose automatic or manual endpoint deployment and verify server onboarding.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.reviewer: 
+ms.reviewer: ''
 ms.collection:
 - m365-security
 - tier2
 ms.topic: install-set-up-deploy
 ms.subservice: onboard
-ms.date: 2026-09-03T00:00:00.0000000Z
+ms.date: 2026-09-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: de90e20d-7fd0-579e-d0a5-a3203b19310e
 document_version_independent_id: de90e20d-7fd0-579e-d0a5-a3203b19310e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/onboard-server.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: onboard-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/onboard-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 25b1fe44-e7b6-36eb-7a98-ac56ea0bca82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/onboard-server.md
 ---
 
-# Onboard servers to Microsoft Defender - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard servers to Microsoft Defender - Microsoft Defender for Endpoint
 
 Use this guide to prepare and onboard new servers. Defender for Endpoint can help protect your organization's servers with capabilities that include posture management, threat protection, endpoint detection and response, and integration with Defender for Servers.
 

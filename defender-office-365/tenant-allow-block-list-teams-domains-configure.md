@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Block domains and addresses in Microsoft Teams using the Tenant Allow/Block List - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to block domains and addresses in Microsoft Teams using the Tenant Allow/Block List.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/tenant-allow-block-list-teams-domains-configure
-author: chrisda
-ms.author: chrisda
+platformId: 8d74f005-b54f-ec68-2779-95bbbc3b2086
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-description: Admins can learn how to block domains and addresses in Microsoft Teams using the Tenant Allow/Block List.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4112269a-1faa-b089-d2a2-0133a0cc0052
 document_version_independent_id: 4112269a-1faa-b089-d2a2-0133a0cc0052
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/tenant-allow-block-list-teams-domains-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tenant-allow-block-list-teams-domains-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/tenant-allow-block-list-teams-domains-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8d74f005-b54f-ec68-2779-95bbbc3b2086
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/tenant-allow-block-list-teams-domains-configure.md
 ---
 
-# Block domains and addresses in Microsoft Teams using the Tenant Allow/Block List - Microsoft Defender for Office 365 | Microsoft Learn
+# Block domains and addresses in Microsoft Teams using the Tenant Allow/Block List - Microsoft Defender for Office 365
 
 Tip
 

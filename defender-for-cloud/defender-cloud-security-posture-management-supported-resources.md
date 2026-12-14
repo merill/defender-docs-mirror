@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: AWS and GCP resources supported by Defender CSPM - Microsoft Defender for Cloud | Microsoft Learn
+description: Review the AWS and GCP services and resource types supported by Microsoft Defender CSPM.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-cloud-security-posture-management-supported-resources
+platformId: 2592f23f-c8d7-ed3d-cab2-5c46c4255c6c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Review the AWS and GCP services and resource types supported by Microsoft Defender CSPM.
 ms.topic: reference
-ms.date: 2026-09-11T00:00:00.0000000Z
+ms.date: 2026-09-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: f6c82542-d02c-f7d8-4f49-2d458fce65d9
 document_version_independent_id: 3475dca1-372d-1841-ee41-45cac9458832
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-cloud-security-posture-management-supported-resources.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-cloud-security-posture-management-supported-resources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-cloud-security-posture-management-supported-resources.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 2592f23f-c8d7-ed3d-cab2-5c46c4255c6c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-cloud-security-posture-management-supported-resources.md
 ---
 
-# AWS and GCP resources supported by Defender CSPM - Microsoft Defender for Cloud | Microsoft Learn
+# AWS and GCP resources supported by Defender CSPM - Microsoft Defender for Cloud
 
 The following tables list the Amazon Web Services (AWS) and Google Cloud Platform (GCP) services and resource types supported by Microsoft Defender Cloud Security Posture Management (Defender CSPM) after you connect an AWS account or GCP project.
 

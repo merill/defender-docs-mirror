@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Submit Files in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to submit suspicious files and file hashes from Microsoft Defender for Endpoint to Microsoft for analysis using the unified submissions experience.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/admin-submissions-mde
-author: paulinbar
-ms.author: painbar
+platformId: d92d7d7d-76fa-6fc5-5652-e2c6f85d036c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to submit suspicious files and file hashes from Microsoft Defender for Endpoint to Microsoft for analysis using the unified submissions experience.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
@@ -19,31 +21,22 @@ ms.collection:
 - tier3
 ms.custom: FPFN, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: de590c6c-dd28-bede-3d63-6c8bd46dbd73
 document_version_independent_id: de590c6c-dd28-bede-3d63-6c8bd46dbd73
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/admin-submissions-mde.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: admin-submissions-mde
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/admin-submissions-mde.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d92d7d7d-76fa-6fc5-5652-e2c6f85d036c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/admin-submissions-mde.md
 ---
 
-# Submit Files in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Submit Files in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 In Microsoft Defender for Endpoint, administrators can use the unified submissions feature to submit files and file hashes (SHAs) to Microsoft for review. The unified submissions experience is a one-stop shop for submitting emails, URLs, email attachments, and files in one, easy-to-use submission experience. Admins can use the Microsoft Defender portal or the Microsoft Defender for Endpoint Alert page to submit suspicious files.
 

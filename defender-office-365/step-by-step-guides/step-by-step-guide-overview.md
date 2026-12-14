@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Office 365 step-by-step guides and how to use them - Microsoft Defender for Office 365 | Microsoft Learn
+description: What are the step-by-step-guides for Microsoft Defender XDR for Office 365? See *only the steps needed to complete a task* and set up features. Information for use in trial subscriptions and production. Guidance designed to minimize information overload and speed up your configuration and use.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/step-by-step-guide-overview
-author: chrisda
-ms.author: chrisda
+platformId: 49bc60fc-08d2-07e0-9bd7-c15420a65ea4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: What are the step-by-step-guides for Microsoft Defender XDR for Office 365? See *only the steps needed to complete a task* and set up features. Information for use in trial subscriptions and production. Guidance designed to minimize information overload and speed up your configuration and use.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,32 +19,23 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: overview
-ms.date: 2024-04-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-04T00:00:00Z
 document_id: 784b0af1-b631-a1b7-2107-7f6a82d71c5d
 document_version_independent_id: 784b0af1-b631-a1b7-2107-7f6a82d71c5d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/step-by-step-guide-overview.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/step-by-step-guide-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/step-by-step-guide-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 49bc60fc-08d2-07e0-9bd7-c15420a65ea4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/step-by-step-guide-overview.md
 ---
 
-# Microsoft Defender for Office 365 step-by-step guides and how to use them - Microsoft Defender for Office 365 | Microsoft Learn
+# Microsoft Defender for Office 365 step-by-step guides and how to use them - Microsoft Defender for Office 365
 
 Microsoft Defender for Office 365 is a powerful product with many capabilities. Along with that comes much documentation and detail. **But sometimes you have to get a task completed *quickly*. That's when you need a step-by-step guide.**
 

@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Create allowlists - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about the available and preferred options to allow inbound messages to Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/create-safe-sender-lists-in-office-365
-author: chrisda
-ms.author: chrisda
+platformId: 4365e4a6-5713-a21b-0179-6915d4c7a099
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.collection:
 - m365-security
@@ -18,37 +21,25 @@ ms.assetid: 9721b46d-cbea-4121-be51-542395e6fd21
 ms.custom:
 - msecd-doc-authoring-1016
 - seo-marvel-apr2020
-description: Admins can learn about the available and preferred options to allow inbound messages to Microsoft 365.
 ms.service: defender-office-365
-ms.date: 2026-07-24T00:00:00.0000000Z
+ms.date: 2026-07-24T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 813fea63-0d52-0bdb-7336-37a3bf9cee21
 document_version_independent_id: 813fea63-0d52-0bdb-7336-37a3bf9cee21
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/create-safe-sender-lists-in-office-365.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-safe-sender-lists-in-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/create-safe-sender-lists-in-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 4365e4a6-5713-a21b-0179-6915d4c7a099
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/create-safe-sender-lists-in-office-365.md
 ---
 
-# Create allowlists - Microsoft Defender for Office 365 | Microsoft Learn
+# Create allowlists - Microsoft Defender for Office 365
 
 Tip
 

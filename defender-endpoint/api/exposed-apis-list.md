@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Supported Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about the specific supported Microsoft Defender for Endpoint entities where you can create API calls to.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-list
-author: paulinbar
-ms.author: painbar
+platformId: 6f92423e-68a0-c6f9-9792-7e4b3a11b6db
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn about the specific supported Microsoft Defender for Endpoint entities where you can create API calls to.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2025-03-21T00:00:00.0000000Z
+ms.date: 2025-03-21T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
@@ -21,29 +23,22 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-locale: en-us
 document_id: 36b3113a-9c54-61be-90e5-9d73c3c9d0ae
 document_version_independent_id: 36b3113a-9c54-61be-90e5-9d73c3c9d0ae
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/exposed-apis-list.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/exposed-apis-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/exposed-apis-list.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 6f92423e-68a0-c6f9-9792-7e4b3a11b6db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/exposed-apis-list.md
 ---
 
-# Supported Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint | Microsoft Learn
+# Supported Microsoft Defender for Endpoint APIs - Microsoft Defender for Endpoint
 
 Important
 

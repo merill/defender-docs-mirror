@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Understand dashboards in Microsoft Defender EASM | Microsoft Learn
+description: Learn about the Defender EASM dashboards that surface inventory, attack surface, security posture, compliance, and risk insights.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/understanding-dashboards
+platformId: 5a35aef3-c090-6998-fb4f-9b6fe73d1e2c
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,45 +13,33 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Learn about the Defender EASM dashboards that surface inventory, attack surface, security posture, compliance, and risk insights.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8f419dd1-fb56-e9c0-1689-a85aa3d52c35
 document_version_independent_id: 898123f2-7869-7920-f6d1-bfaa0bd2f46c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/understanding-dashboards.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/understanding-dashboards
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/understanding-dashboards.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 5a35aef3-c090-6998-fb4f-9b6fe73d1e2c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/understanding-dashboards.md
 ---
 
-# Understand dashboards in Microsoft Defender EASM | Microsoft Learn
+# Understand dashboards in Microsoft Defender EASM
 
 ## Dashboards in Defender EASM
 

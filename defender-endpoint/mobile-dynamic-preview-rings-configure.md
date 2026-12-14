@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Configure Dynamic Preview Rings for Microsoft Defender on mobile - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use Dynamic Preview Rings to enable preview features on the production Microsoft Defender mobile app for a selected group of users on Android and iOS.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mobile-dynamic-preview-rings-configure
-author: paulinbar
-ms.author: painbar
+platformId: 4362a5ca-e64b-ec3e-095f-b17235c0e946
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Dynamic Preview Rings to enable preview features on the production Microsoft Defender mobile app for a selected group of users on Android and iOS.
 ms.service: defender-endpoint
 ms.reviewer: smwasson
 ms.localizationpriority: medium
@@ -20,36 +22,25 @@ ms.collection:
 - mde-ios
 ms.topic: how-to
 ms.subservice: ngp
-ms.date: 2026-09-09T00:00:00.0000000Z
+ms.date: 2026-09-09T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 3f1d9584-4f03-333c-a3a3-c0b2d36d5ec5
 document_version_independent_id: 3f1d9584-4f03-333c-a3a3-c0b2d36d5ec5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mobile-dynamic-preview-rings-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mobile-dynamic-preview-rings-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mobile-dynamic-preview-rings-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4362a5ca-e64b-ec3e-095f-b17235c0e946
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mobile-dynamic-preview-rings-configure.md
 ---
 
-# Configure Dynamic Preview Rings for Microsoft Defender on mobile - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Dynamic Preview Rings for Microsoft Defender on mobile - Microsoft Defender for Endpoint
 
 Organizations often need to validate new experiences and capabilities before they deploy them broadly. Traditionally, this validation requires distributing separate preview builds of the app and managing more enrollment or distribution processes.
 

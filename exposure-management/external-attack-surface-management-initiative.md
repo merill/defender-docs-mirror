@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: External Attack Surface Management Initiative in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to get MDEASM insights into your corporate attack surface with the initiative in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/external-attack-surface-management-initiative
+platformId: 85526194-9ec4-56ce-cc92-0f1ac029b8d5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,40 +13,29 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to get MDEASM insights into your corporate attack surface with the initiative in Microsoft Security Exposure Management.
 ms.topic: how-to
-ms.date: 2025-05-27T00:00:00.0000000Z
+ms.date: 2025-05-27T00:00:00Z
 ms.custom:
 - msecd-doc-authoring-1014
 - sfi-ga-nochange
 - sfi-image-nochange
 ai-usage: ai-assisted
-locale: en-us
 document_id: b2b18026-d7f6-f852-43dd-dfe82f6a3686
 document_version_independent_id: b2b18026-d7f6-f852-43dd-dfe82f6a3686
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/external-attack-surface-management-initiative.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-attack-surface-management-initiative
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/external-attack-surface-management-initiative.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0ea8e68c-f4ed-434c-9d19-be6d6d11d320
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c12d78a5-9897-4a37-b8c3-a69875f59a02
-platformId: 85526194-9ec4-56ce-cc92-0f1ac029b8d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/external-attack-surface-management-initiative.md
 ---
 
-# External Attack Surface Management Initiative in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# External Attack Surface Management Initiative in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Explore how to integrate Microsoft Defender External Attack Surface Management (MDEASM) with Microsoft Security Exposure Management (MSEM) to enhance visibility and control over your organization's external exposures. By connecting MDEASM insights to MSEM using the External attack surface management initiative in Microsoft Security Exposure Management, you can assess the risk associated with your organization's or vendor's external attack surface and manage your security posture more effectively within the Exposure Management portal.
 

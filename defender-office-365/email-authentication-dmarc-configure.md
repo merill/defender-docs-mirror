@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Set up DMARC to validate email in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to configure Domain-based Message Authentication, Reporting, and Conformance (DMARC) to validate messages sent from your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure
-author: chrisda
-ms.author: chrisda
+platformId: 5adc8748-93ec-d2e0-be90-0f16da76bf58
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: msecd-doc-authoring-1016
 ms.localizationpriority: high
 ms.assetid: 4a05898c-b8e4-4eab-bd70-ee912e349737
 ms.collection:
 - m365-security
 - tier1
-description: Learn how to configure Domain-based Message Authentication, Reporting, and Conformance (DMARC) to validate messages sent from your organization.
 ai-usage: ai-assisted
 ms.service: defender-office-365
-locale: en-us
 document_id: b4bf638d-f0bf-ba88-c032-9ac741fe102b
 document_version_independent_id: b4bf638d-f0bf-ba88-c032-9ac741fe102b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/email-authentication-dmarc-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: email-authentication-dmarc-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/email-authentication-dmarc-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5adc8748-93ec-d2e0-be90-0f16da76bf58
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/email-authentication-dmarc-configure.md
 ---
 
-# Set up DMARC to validate email in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Set up DMARC to validate email in Microsoft 365 - Microsoft Defender for Office 365
 
 Tip
 

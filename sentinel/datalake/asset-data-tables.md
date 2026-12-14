@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Asset data tables in Microsoft Sentinel data lake - Microsoft Security | Microsoft Learn
+description: Asset data tables in security data lake
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/asset-data-tables
-author: mberdugo
-ms.author: monaberdugo
+platformId: caa78608-7c17-ceba-5004-ff1df17b4d20
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Asset data tables in security data lake
 ms.topic: reference
-ms.date: 2025-06-11T00:00:00.0000000Z
+ms.date: 2025-06-11T00:00:00Z
 ms.collection: ms-security
-locale: en-us
 document_id: 682513e7-8216-73ba-fce7-52003860bb48
 document_version_independent_id: c94612f3-1d01-3240-c4f4-a57f4d984169
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/asset-data-tables.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/asset-data-tables
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/asset-data-tables.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: caa78608-7c17-ceba-5004-ff1df17b4d20
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/asset-data-tables.md
 ---
 
-# Asset data tables in Microsoft Sentinel data lake - Microsoft Security | Microsoft Learn
+# Asset data tables in Microsoft Sentinel data lake - Microsoft Security
 
 The following table mappings are available in the Microsoft Sentinel data lake for asset data.
 

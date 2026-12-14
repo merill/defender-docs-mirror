@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Install the Microsoft Defender for IoT micro agent - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to install and authenticate the Defender for IoT micro agent.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/tutorial-standalone-agent-binary-installation
-author: limwainstein
-ms.author: lwainstein
+platformId: b278afa8-8bf8-497d-d96f-ed16b324a2be
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn how to install and authenticate the Defender for IoT micro agent.
-ms.date: 2022-04-26T00:00:00.0000000Z
+ms.date: 2022-04-26T00:00:00Z
 ms.topic: tutorial
 ms.custom:
 - mode-other
 - sfi-ropc-blocked
-locale: en-us
 document_id: 4c92ad57-8656-92bd-c4de-326ac2d6f8dc
 document_version_independent_id: 8ea91e77-0004-3573-adad-1cd528f8585b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/tutorial-standalone-agent-binary-installation.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/tutorial-standalone-agent-binary-installation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/tutorial-standalone-agent-binary-installation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/816835a3-1c5d-4536-835c-4b59dc9c9d97
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a98c4e96-5248-4755-860b-6c76f1933f0c
-platformId: b278afa8-8bf8-497d-d96f-ed16b324a2be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/tutorial-standalone-agent-binary-installation.md
 ---
 
-# Install the Microsoft Defender for IoT micro agent - Microsoft Defender for IoT | Microsoft Learn
+# Install the Microsoft Defender for IoT micro agent - Microsoft Defender for IoT
 
 This tutorial will help you learn how to install and authenticate the Defender for IoT micro agent.
 

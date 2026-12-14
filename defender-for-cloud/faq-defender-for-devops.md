@@ -1,46 +1,38 @@
 ---
-layout: FAQ
 title: Common questions -  DevOps Security - Microsoft Defender for Cloud | Microsoft Learn
+description: Get answers to frequently asked questions about Microsoft DevOps Security.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-defender-for-devops
-summary: >
-  <p>Get answers to common questions about Microsoft DevOps Security.</p>
+platformId: 820af462-7a10-ba8a-f7b3-dcbb3fd616de
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: <p>Get answers to common questions about Microsoft DevOps Security.</p>
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Get answers to frequently asked questions about Microsoft DevOps Security.
 ms.topic: faq
-ms.date: 2025-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-05-18T00:00:00Z
 document_id: 97409b0d-8205-45da-4349-4494a17d5393
 document_version_independent_id: b8cb28f7-12fd-09ee-63ee-653e975180c0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-defender-for-devops.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-defender-for-devops
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-defender-for-devops.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-platformId: 820af462-7a10-ba8a-f7b3-dcbb3fd616de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-defender-for-devops.yml
 ---
 
-# Common questions -  DevOps Security - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions -  DevOps Security - Microsoft Defender for Cloud
 
 Get answers to common questions about Microsoft DevOps Security.
 

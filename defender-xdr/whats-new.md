@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Lists the new features and functionality in Microsoft Defender XDR
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/whats-new
+platformId: 3befe401-2397-781e-59c5-5b6183599c4f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: shragar
 ms.author: shragar
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Lists the new features and functionality in Microsoft Defender XDR
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
 ms.topic: whats-new
 ms.custom: msecd-doc-authoring-1023
 ai-usage: ai-assisted
-locale: en-us
 document_id: 551f70f0-8d02-5eec-751d-e03a7fc533d0
 document_version_independent_id: 551f70f0-8d02-5eec-751d-e03a7fc533d0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/whats-new.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 3befe401-2397-781e-59c5-5b6183599c4f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/whats-new.md
 ---
 
-# What's new in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# What's new in Microsoft Defender XDR - Microsoft Defender XDR
 
 Lists the new features and functionality in Microsoft Defender XDR.
 
@@ -127,7 +118,7 @@ You can also get product updates and important notifications through the [messag
 
 - (Preview) You can now view the current status of automatic attack disruption and predictive shielding actions related to a specific incident. You view this data in the **Activities** tab of the incident page. [Learn more](autoad-results#track-the-action-status-in-the-activities-tab-preview)
 - (Preview) The `AIAgentsInfo` table in advanced hunting now includes additional columns that provide deeper visibility into AI agents operating in your Microsoft 365 environment. These fields expand coverage beyond Copilot Studio to all agent types, including Microsoft Foundry, third-party marketplace, and custom line-of-business agents.
-- (GA) [Built-in alert tuning rules](investigate-alerts#built-in-alert-tuning-rules) are now generally available. Built-in alert tuning rules suppress alerts from common benign activity in Defender for Endpoint and Defender for Office 365 without affecting Automated Investigation and Response (AIR) investigations and email notifications.
+- (GA) [Built-in alert tuning rules](alert-tuning#built-in-alert-tuning-rules) are now generally available. Built-in alert tuning rules suppress alerts from common benign activity in Defender for Endpoint and Defender for Office 365 without affecting Automated Investigation and Response (AIR) investigations and email notifications.
 - Microsoft Defender Experts MDR customers can now see **Defender Experts** as a distinct entry in the Microsoft Defender portal navigation menu. This feature adds to the existing home page status card as in-portal experiences that provide consistent and predictable access to the service. [Learn more](defender-experts/defender-experts-mdr-start-using).
 
 ## March 2026

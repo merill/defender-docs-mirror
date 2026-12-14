@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Data handling and privacy in Microsoft Defender as part of Agent 365 - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft Defender handles customer data and supports your privacy requirements when delivered as part of Microsoft Agent 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/privacy-defender-agent-365
-author: guywi-ms
-ms.author: guywild
+platformId: 4ecfba98-cf6d-e7a7-a393-b4cd7f1993c4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender handles customer data and supports your privacy requirements when delivered as part of Microsoft Agent 365.
 ms.service: microsoft-defender
 ms.update-cycle: 180-days
 ms.topic: concept-article
-ms.date: 2026-05-03T00:00:00.0000000Z
+ms.date: 2026-05-03T00:00:00Z
 audience: Admin
 ms.reviewer: shimie
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: ac1456c0-d3ab-3153-1139-87561cc5eabc
 document_version_independent_id: ac1456c0-d3ab-3153-1139-87561cc5eabc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-for-ai/privacy-defender-agent-365.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/privacy-defender-agent-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-for-ai/privacy-defender-agent-365.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-platformId: 4ecfba98-cf6d-e7a7-a393-b4cd7f1993c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-for-ai/privacy-defender-agent-365.md
 ---
 
-# Data handling and privacy in Microsoft Defender as part of Agent 365 - Microsoft Defender XDR | Microsoft Learn
+# Data handling and privacy in Microsoft Defender as part of Agent 365 - Microsoft Defender XDR
 
 As part of [Microsoft Agent 365](https://www.microsoft.com/microsoft-agent-365), Microsoft Defender provides AI agent security capabilities, including agent discovery, posture assessment, threat detection, and real-time protection. These capabilities, which are part of the **Security for AI** experience in the Microsoft Defender portal, give security teams visibility into AI agents and infrastructure, supporting detection, investigation, and response to risks such as prompt-based attacks, unsafe tool usage, credential exposure, and data exfiltration. For more information, see [Protect AI agents using Microsoft Defender](defender-security-for-ai#protect-ai-agents-using-microsoft-defender).
 

@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Code admin consent script - Microsoft Security Exposure Management | Microsoft Learn
+description: Reference script for granting admin consent for Microsoft Defender Code CLI authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/microsoft-defender-code-admin-consent-script
+platformId: eda9e802-fd44-7592-9f10-ec32ffbef07f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,34 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Reference script for granting admin consent for Microsoft Defender Code CLI authentication.
 ms.topic: reference
-ms.date: 2026-07-08T00:00:00.0000000Z
+ms.date: 2026-07-08T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5b5f3e6a-394c-5e0d-fd69-5025ef5ec04d
 document_version_independent_id: 5b5f3e6a-394c-5e0d-fd69-5025ef5ec04d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/microsoft-defender-code-admin-consent-script.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-code-admin-consent-script
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/microsoft-defender-code-admin-consent-script.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: eda9e802-fd44-7592-9f10-ec32ffbef07f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/microsoft-defender-code-admin-consent-script.md
 ---
 
-# Microsoft Defender Code admin consent script - Microsoft Security Exposure Management | Microsoft Learn
+# Microsoft Defender Code admin consent script - Microsoft Security Exposure Management
 
 Use this script to grant tenant-wide admin consent for the Microsoft Azure CLI client to call the Microsoft Defender Code first-party app with the `Defender.InteractiveLogin` delegated scope.
 

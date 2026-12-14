@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel security alert schema reference | Microsoft Learn
+description: This article displays the schema of security alerts in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/security-alert-schema
-author: guywi-ms
-ms.author: guywild
+platformId: ea96b63f-c294-4906-cea2-cbd448f3889e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article displays the schema of security alerts in Microsoft Sentinel.
 services: sentinel
 cloud: na
 ms.topic: reference
-ms.date: 2022-01-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-01-11T00:00:00Z
 document_id: bc733f5f-a9fd-55a9-aa22-eb249c684ff0
 document_version_independent_id: 18906474-1d26-a954-2094-58d539c4e84b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/security-alert-schema.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/security-alert-schema
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/security-alert-schema.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ea96b63f-c294-4906-cea2-cbd448f3889e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/security-alert-schema.md
 ---
 
-# Microsoft Sentinel security alert schema reference | Microsoft Learn
+# Microsoft Sentinel security alert schema reference
 
 Microsoft Sentinel [analytics rules](detect-threats-built-in) create incidents as the result of **security alerts**. Security alerts can come from different sources, and accordingly use different kinds of analytics rules to create incidents:
 

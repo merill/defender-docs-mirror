@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Provide Feedback on the Microsoft Defender for Endpoint Client Analyzer Tool - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to submit feedback or suggestions for the Microsoft Defender for Endpoint Client Analyzer through the Defender portal or the centralized feedback platform.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/analyzer-feedback
-author: chrisda
-ms.author: chrisda
+platformId: 0792d74f-a9be-7e7f-57ae-b07de94dd67c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to submit feedback or suggestions for the Microsoft Defender for Endpoint Client Analyzer through the Defender portal or the centralized feedback platform.
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
@@ -18,32 +20,25 @@ ms.collection:
 - tier2
 ms.topic: how-to
 ms.subservice: ngp
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: c8abd94b-1113-74c7-a01a-26a19af4b592
 document_version_independent_id: c8abd94b-1113-74c7-a01a-26a19af4b592
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/analyzer-feedback.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: analyzer-feedback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/analyzer-feedback.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 0792d74f-a9be-7e7f-57ae-b07de94dd67c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/analyzer-feedback.md
 ---
 
-# Provide Feedback on the Microsoft Defender for Endpoint Client Analyzer Tool - Microsoft Defender for Endpoint | Microsoft Learn
+# Provide Feedback on the Microsoft Defender for Endpoint Client Analyzer Tool - Microsoft Defender for Endpoint
 
 If you have feedback or suggestions that would help us improve the Microsoft Defender for Endpoint client analyzer, use either of these options to submit feedback:
 

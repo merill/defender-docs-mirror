@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Zero Trust and Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Understand how to implement Zero Trust principles to secure an enterprise infrastructure that includes Microsoft Defender for Cloud
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/zero-trust
+platformId: d42886a1-26e6-0266-4d52-9ca459fbea0f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Understand how to implement Zero Trust principles to secure an enterprise infrastructure that includes Microsoft Defender for Cloud
-ms.date: 2024-07-17T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ms.topic: concept-article
-ms.collection:
-- zerotrust-services
+ms.custom: msecd-doc-authoring-1032
+ms.collection: zerotrust-services
 ai-usage: ai-assisted
-locale: en-us
 document_id: f81b0bbb-c59f-1dd0-d41e-f880f25c1665
 document_version_independent_id: 103e365b-2454-d6b8-4a89-083018d51590
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/zero-trust.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d42886a1-26e6-0266-4d52-9ca459fbea0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/zero-trust.md
 ---
 
-# Zero Trust and Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Zero Trust and Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This article provides strategy and instructions for integrating Zero Trust infrastructure solutions with [Microsoft Defender for Cloud](defender-for-cloud-introduction). The guidance includes integrations with other solutions, including security information and event management (SIEM), security orchestration automated response (SOAR), endpoint detection and response (EDR), and IT service management (ITSM) solutions.
 
@@ -155,7 +148,7 @@ Learn more about [streaming alerts to monitoring solutions](export-to-siem).
 
 #### Microsoft Defender for Endpoint
 
-[Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/) is a holistic, cloud-delivered endpoint security solution. The Defender for Cloud servers workload plan, [Defender for Servers](plan-defender-for-servers), includes an integrated license for [Defender for Endpoint](https://www.microsoft.com/security/business/endpoint-security/microsoft-defender-endpoint). Together, they provide comprehensive EDR capabilities. Learn more about [protecting endpoints](integration-defender-for-endpoint?tabs=linux).
+[Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/) is a cloud-delivered endpoint security solution. [Defender for Servers](plan-defender-for-servers) Plan 1 and Plan 2 include Defender for Endpoint Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). Defender for Servers adds endpoint detection and response (EDR) to the cloud workload protection plan. Learn more about [Defender for Endpoint protection in Defender for Servers](integration-defender-for-endpoint?tabs=linux).
 
 When Defender for Endpoint detects a threat, it triggers an alert. The alert is shown in Defender for Cloud. From Defender for Cloud, you can pivot to the Defender for Endpoint console and perform a detailed investigation to uncover the scope of the attack.
 

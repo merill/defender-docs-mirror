@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: What is Microsoft Defender for IoT in the Defender portal? - Microsoft Defender for IoT | Microsoft Learn
+description: Microsoft Defender for IoT in the Defender portal is a unified security solution built specifically to identify IoT and OT devices, vulnerabilities, and threats.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-iot/microsoft-defender-iot
-author: limwainstein
-ms.author: lwainstein
+platformId: 4a6a50d4-864f-0ca2-fa5a-909d0b76c074
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-for-iot/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender for IoT in the Defender portal is a unified security solution built specifically to identify IoT and OT devices, vulnerabilities, and threats.
 ms.service: defender-for-iot
 ms.localizationpriority: medium
 ms.topic: concept-article
-ms.date: 2024-06-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-06-11T00:00:00Z
 document_id: 833d341f-fc22-ee28-037c-cf6177a6a6be
 document_version_independent_id: 833d341f-fc22-ee28-037c-cf6177a6a6be
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot/microsoft-defender-iot.md
 site_name: Docs
 depot_name: Learn.defender-for-iot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-iot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot/microsoft-defender-iot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4a6a50d4-864f-0ca2-fa5a-909d0b76c074
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot/microsoft-defender-iot.md
 ---
 
-# What is Microsoft Defender for IoT in the Defender portal? - Microsoft Defender for IoT | Microsoft Learn
+# What is Microsoft Defender for IoT in the Defender portal? - Microsoft Defender for IoT
 
 Operational Technology (OT) involves the specialized hardware and software used to monitor and control physical processes in critical sectors such as manufacturing, utilities, pharmaceuticals, and more. Microsoft Defender for IoT, available within the Microsoft Defender portal, is designed to secure OT environments, including networks, devices, vulnerabilities, and threats crucial for maintaining operational reliability and safety.
 

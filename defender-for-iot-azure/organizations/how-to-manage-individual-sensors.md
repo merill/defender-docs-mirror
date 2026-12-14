@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Maintain Defender for IoT OT network sensors from the GUI - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to perform maintenance activities on individual OT network sensors using the OT sensor console.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/how-to-manage-individual-sensors
-author: limwainstein
-ms.author: lwainstein
+platformId: 8057eb7b-2d93-ee08-2018-68e1a13fc6c8
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to perform maintenance activities on individual OT network sensors using the OT sensor console.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 680e7e4a-1914-6012-b38e-7e23472a3f63
 document_version_independent_id: 8ebc2495-ea12-b883-dcdc-8e97302e6103
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/how-to-manage-individual-sensors.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/how-to-manage-individual-sensors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/how-to-manage-individual-sensors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/970f20f1-2f12-4aa9-9c95-c00fe1f5e722
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/432c4950-b799-4ed5-93d5-b9b2934edf7d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 8057eb7b-2d93-ee08-2018-68e1a13fc6c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/how-to-manage-individual-sensors.md
 ---
 
-# Maintain Defender for IoT OT network sensors from the GUI - Microsoft Defender for IoT | Microsoft Learn
+# Maintain Defender for IoT OT network sensors from the GUI - Microsoft Defender for IoT
 
 This article describes extra Operational Technology (OT) sensor maintenance activities that you might perform outside of a larger deployment process.
 

@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Publish SIEM solutions to Microsoft Sentinel | Microsoft Learn
+description: Learn how to create and publish Microsoft Sentinel SIEM solutions in Partner Center—from offer setup to live availability in Azure Marketplace and the content hub.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/publish-sentinel-solutions
-author: mberdugo
-ms.author: monaberdugo
+platformId: 752b24c9-b2be-8613-bcae-d5866df291ea
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to create and publish Microsoft Sentinel SIEM solutions in Partner Center—from offer setup to live availability in Azure Marketplace and the content hub.
 ms.reviewer: rmoriarty
 ms.topic: how-to
-ms.date: 2026-06-14T00:00:00.0000000Z
+ms.date: 2026-06-14T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 70c0a6df-ba55-109c-03ca-8ea627a05133
 document_version_independent_id: ed6a2367-95dd-6e4a-21d3-e46f16c8bb3e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/publish-sentinel-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/publish-sentinel-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/publish-sentinel-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 752b24c9-b2be-8613-bcae-d5866df291ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/publish-sentinel-solutions.md
 ---
 
-# Publish SIEM solutions to Microsoft Sentinel | Microsoft Learn
+# Publish SIEM solutions to Microsoft Sentinel
 
 [Microsoft’s commercial marketplace](https://azuremarketplace.microsoft.com/home) is an online marketplace for applications and services that lets businesses of all sizes offer solutions to customers around the world. As an independent software vendor (ISV) member of the Partner Program, you can create, publish, and manage your Microsoft Sentinel security information and event management (SIEM) solutions in Partner Center. Your solutions are listed together with other Microsoft solutions, connecting you to businesses, organizations, and government agencies around the world. Microsoft Sentinel solutions published in the marketplace are available to customers in Azure Marketplace and Microsoft Sentinel content hub.
 

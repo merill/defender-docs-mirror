@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot Gated Deployment in Kubernetes - Microsoft Defender for Cloud | Microsoft Learn
+description: Troubleshoot Gated Deployment in Kubernetes with this guide. Resolve onboarding, rule configuration, and exclusion issues to secure your container images.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/troubleshooting-runtime-gated
+platformId: 549400f3-8f52-0996-90d1-47d6d52a650f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Troubleshoot Gated Deployment in Kubernetes with this guide. Resolve onboarding, rule configuration, and exclusion issues to secure your container images.
-ms.date: 2025-10-29T00:00:00.0000000Z
+ms.date: 2025-10-29T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: b20a23dd-bb14-084f-101c-e22712244782
 document_version_independent_id: ce41ca9f-e5e9-7948-6860-581fe948d886
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/troubleshooting-runtime-gated.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/troubleshooting-runtime-gated
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/troubleshooting-runtime-gated.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 549400f3-8f52-0996-90d1-47d6d52a650f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/troubleshooting-runtime-gated.md
 ---
 
-# Troubleshoot Gated Deployment in Kubernetes - Microsoft Defender for Cloud | Microsoft Learn
+# Troubleshoot Gated Deployment in Kubernetes - Microsoft Defender for Cloud
 
 This article helps you fix common issues when you set up or use gated deployment in Kubernetes with Microsoft Defender for Containers.
 

@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Use customizable anomalies to detect threats in Microsoft Sentinel | Microsoft Learn
+description: This article explains how to use the new customizable anomaly detection capabilities in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/soc-ml-anomalies
-author: guywi-ms
-ms.author: guywild
+platformId: 82515dba-849e-ad6e-ea12-a0e1d6b60c75
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article explains how to use the new customizable anomaly detection capabilities in Microsoft Sentinel.
 ms.reviewer: noak
 ms.topic: feature-guide
-ms.date: 2024-03-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-17T00:00:00Z
 document_id: b116d095-6a15-0d46-d3f0-ade23c0c430e
 document_version_independent_id: d4979509-1979-e74d-e1db-1204e2fe7d35
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/soc-ml-anomalies.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/soc-ml-anomalies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/soc-ml-anomalies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 82515dba-849e-ad6e-ea12-a0e1d6b60c75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/soc-ml-anomalies.md
 ---
 
-# Use customizable anomalies to detect threats in Microsoft Sentinel | Microsoft Learn
+# Use customizable anomalies to detect threats in Microsoft Sentinel
 
 Important
 

@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender for Endpoint on macOS with another MDM solution - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to deploy Microsoft Defender for Endpoint on macOS with an MDM solution other than Microsoft Intune or Jamf Pro.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-install-with-other-mdm
-author: paulinbar
-ms.author: painbar
+platformId: 16a77687-4acf-80a3-7182-c6faacf2f008
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to deploy Microsoft Defender for Endpoint on macOS with an MDM solution other than Microsoft Intune or Jamf Pro.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: how-to
-ms.subservice: macos
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 39244152-12e1-f3db-d8ca-834889bcd1f3
 document_version_independent_id: 39244152-12e1-f3db-d8ca-834889bcd1f3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-install-with-other-mdm.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-install-with-other-mdm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-install-with-other-mdm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 16a77687-4acf-80a3-7182-c6faacf2f008
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-install-with-other-mdm.md
 ---
 
-# Deploy Microsoft Defender for Endpoint on macOS with another MDM solution - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy Microsoft Defender for Endpoint on macOS with another MDM solution - Microsoft Defender for Endpoint
 
 You can use the guidance in this article to adapt the Microsoft Defender for Endpoint installation package, onboarding information, and Apple configuration profiles for a mobile device management (MDM) solution other than Microsoft Intune or Jamf Pro. Your MDM provider's terminology and procedures might differ.
 

@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Custom security alerts for IoT Hub - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about customizable security alerts and recommended remediation using Defender for IoT Hub's features and service.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/concept-customizable-security-alerts
-author: limwainstein
-ms.author: lwainstein
+platformId: 9929c51f-37e0-15a4-bacb-e81726ed0802
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn about customizable security alerts and recommended remediation using Defender for IoT Hub's features and service.
 ms.topic: reference
-ms.date: 2023-01-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-01-01T00:00:00Z
 document_id: 4e166dd3-75cc-4a59-2cf1-a203bf1b382a
 document_version_independent_id: 0e23c7ff-9c7c-eb1c-403c-f711fb0e4232
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/concept-customizable-security-alerts.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/concept-customizable-security-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/concept-customizable-security-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/816835a3-1c5d-4536-835c-4b59dc9c9d97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a98c4e96-5248-4755-860b-6c76f1933f0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9929c51f-37e0-15a4-bacb-e81726ed0802
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/concept-customizable-security-alerts.md
 ---
 
-# Custom security alerts for IoT Hub - Microsoft Defender for IoT | Microsoft Learn
+# Custom security alerts for IoT Hub - Microsoft Defender for IoT
 
 Defender for IoT continuously analyzes your IoT solution using advanced analytics and threat intelligence to alert you to malicious activity.
 

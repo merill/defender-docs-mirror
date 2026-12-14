@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Investigate malicious email delivered in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to use threat investigation and response capabilities to find and investigate malicious email.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/threat-explorer-investigate-delivered-malicious-email
-author: chrisda
-ms.author: chrisda
+platformId: e13aaeb5-5ac2-ce86-efe4-c5f380f9fe09
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 keywords: TIMailData-Inline, Security Incident, incident, Microsoft Defender for Endpoint PowerShell, email malware, compromised users, email phish, email malware, read email headers, read headers, open email headers,special actions
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.assetid: 8f54cd33-4af7-4d1b-b800-68f8818e5b2a
 ms.collection:
 - m365-security
 - tier1
-description: Learn how to use threat investigation and response capabilities to find and investigate malicious email.
 ms.custom:
 - msecd-doc-authoring-1016
 - seo-marvel-apr2020
 - sfi-image-nochange
 ms.service: defender-office-365
 ai-usage: ai-assisted
-locale: en-us
 document_id: ea99d515-61ae-5ca3-c0d8-3ab2e0909be5
 document_version_independent_id: ea99d515-61ae-5ca3-c0d8-3ab2e0909be5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/threat-explorer-investigate-delivered-malicious-email.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: threat-explorer-investigate-delivered-malicious-email
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/threat-explorer-investigate-delivered-malicious-email.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: e13aaeb5-5ac2-ce86-efe4-c5f380f9fe09
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/threat-explorer-investigate-delivered-malicious-email.md
 ---
 
-# Investigate malicious email delivered in Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Investigate malicious email delivered in Microsoft 365 - Microsoft Defender for Office 365
 
 Tip
 

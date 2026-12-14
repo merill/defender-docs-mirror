@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Integrate CyberArk with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: In this tutorial, you learn how to integrate Microsoft Defender for IoT with CyberArk.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/tutorial-cyberark
-author: limwainstein
-ms.author: lwainstein
+platformId: 2c574eab-1216-3164-fa21-a3d6ff3d2b66
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: In this tutorial, you learn how to integrate Microsoft Defender for IoT with CyberArk.
 ms.topic: tutorial
-ms.date: 2024-10-14T00:00:00.0000000Z
+ms.date: 2024-10-14T00:00:00Z
 ms.custom:
 - how-to
 - sfi-image-nochange
-locale: en-us
 document_id: 80d75a36-fc1d-bdc5-1f30-e79499260078
 document_version_independent_id: 335990c6-fa4c-32b8-598a-8552a502aadd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/tutorial-cyberark.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/tutorial-cyberark
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/tutorial-cyberark.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 2c574eab-1216-3164-fa21-a3d6ff3d2b66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/tutorial-cyberark.md
 ---
 
-# Integrate CyberArk with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Integrate CyberArk with Microsoft Defender for IoT - Microsoft Defender for IoT
 
 This article helps you learn how to integrate and use CyberArk with Microsoft Defender for IoT.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Configure alert notifications that are sent to MSSPs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure alert notifications that are sent to MSSPs
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-mssp-notifications
-author: chrisda
-ms.author: chrisda
+platformId: aa128cf0-0512-8e92-e2df-bffe946aed22
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure alert notifications that are sent to MSSPs
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,32 +19,23 @@ ms.collection:
 - m365-security
 - tier1
 ms.topic: article
-ms.date: 2025-03-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: bd9c7c0f-91a2-ddad-8613-d3dfe278da6c
 document_version_independent_id: bd9c7c0f-91a2-ddad-8613-d3dfe278da6c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-mssp-notifications.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-mssp-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-mssp-notifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: aa128cf0-0512-8e92-e2df-bffe946aed22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-mssp-notifications.md
 ---
 
-# Configure alert notifications that are sent to MSSPs - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure alert notifications that are sent to MSSPs - Microsoft Defender for Endpoint
 
 Note
 

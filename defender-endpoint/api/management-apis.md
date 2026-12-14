@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Overview of management and APIs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about the management tools and API categories in Microsoft Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/management-apis
-author: paulinbar
-ms.author: painbar
+platformId: 427b78ca-5b52-535b-1d00-5ccecadf3afa
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn about the management tools and API categories in Microsoft Defender for Endpoint
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -20,30 +22,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-03-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-01T00:00:00Z
 document_id: d4c5f859-ae02-6e6c-aa33-ab1810ca0179
 document_version_independent_id: d4c5f859-ae02-6e6c-aa33-ab1810ca0179
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/management-apis.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/management-apis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/management-apis.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 427b78ca-5b52-535b-1d00-5ccecadf3afa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/management-apis.md
 ---
 
-# Overview of management and APIs - Microsoft Defender for Endpoint | Microsoft Learn
+# Overview of management and APIs - Microsoft Defender for Endpoint
 
 Defender for Endpoint supports a wide variety of deployment, configuration, and reporting options to ensure that customers can easily adopt the platform. Acknowledging that customer environments and structures can vary, Defender for Endpoint was created with flexibility and granular control to fit varying customer requirements. Defender for Business provides similar capabilities, designed especially for small and medium-sized businesses.
 

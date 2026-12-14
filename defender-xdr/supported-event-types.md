@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Microsoft Defender XDR streaming event types supported in Event Streaming API - Microsoft Defender XDR | Microsoft Learn
+description: Learn which streaming event types (tables) are supported by the streaming API
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/supported-event-types
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: fe1a33de-1ce4-4177-7a18-51dddb0d5242
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn which streaming event types (tables) are supported by the streaming API
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 ms.topic: concept-article
-ms.date: 2021-09-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-09-09T00:00:00Z
 document_id: c5817d35-6c60-9731-d092-6c3bfc721a6f
 document_version_independent_id: c5817d35-6c60-9731-d092-6c3bfc721a6f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/supported-event-types.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: supported-event-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/supported-event-types.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: fe1a33de-1ce4-4177-7a18-51dddb0d5242
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/supported-event-types.md
 ---
 
-# Microsoft Defender XDR streaming event types supported in Event Streaming API - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender XDR streaming event types supported in Event Streaming API - Microsoft Defender XDR
 
 **Applies to:**
 

@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Sentinel solution quality guidelines | Microsoft Learn
+description: This article guides you through the process of publishing high quality solutions for Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-solution-quality-guidance
-author: mberdugo
-ms.author: monaberdugo
+platformId: f2f3bb23-4fc0-71ae-99af-431b424e137a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article guides you through the process of publishing high quality solutions for Microsoft Sentinel.
 ms.reviewer: tbeerthuis
 ms.topic: best-practice
-ms.date: 2025-09-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-18T00:00:00Z
 document_id: ecf36b3e-a6b9-87d3-ce9b-239802f67488
 document_version_independent_id: 127d3ee6-ab00-82ac-2a6b-cde45ad8edc2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-solution-quality-guidance.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-solution-quality-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-solution-quality-guidance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: f2f3bb23-4fc0-71ae-99af-431b424e137a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-solution-quality-guidance.md
 ---
 
-# Sentinel solution quality guidelines | Microsoft Learn
+# Sentinel solution quality guidelines
 
 This document describes the quality guidelines and recommendations for Microsoft Sentinel solutions.
 

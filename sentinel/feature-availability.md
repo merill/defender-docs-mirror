@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel feature support for Azure commercial/other clouds | Microsoft Learn
+description: This article describes feature availability in Microsoft Sentinel across different Azure environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/feature-availability
-author: batamig
-ms.author: bagol
+platformId: f411eb92-137c-c7a4-367e-6c21f6991a90
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article describes feature availability in Microsoft Sentinel across different Azure environments.
 ms.reviewer: noak
 ms.topic: feature-availability
 ms.custom: references_regions
-ms.date: 2026-09-29T00:00:00.0000000Z
+ms.date: 2026-09-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4c31fbee-c47b-13bf-008c-625983560b8f
 document_version_independent_id: a5817daf-fabf-95ae-3628-d4e4b6e02a9d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/feature-availability.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/feature-availability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/feature-availability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/15545907-caea-48c1-a546-e84930c5b845
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fd70c557-2c67-40b8-b517-cf047ce6d0c3
-platformId: f411eb92-137c-c7a4-367e-6c21f6991a90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/feature-availability.md
 ---
 
-# Microsoft Sentinel feature support for Azure commercial/other clouds | Microsoft Learn
+# Microsoft Sentinel feature support for Azure commercial/other clouds
 
 This article describes the features available in Microsoft Sentinel across different Azure environments. Features are listed as GA (generally available), public preview, or shown as not available.
 

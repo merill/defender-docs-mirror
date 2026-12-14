@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Deploy Microsoft Defender for Endpoint on iOS with Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+description: Deploy Microsoft Defender for Endpoint on enrolled iOS devices by using Microsoft Intune app and device configuration policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ios-install
-author: paulinbar
-ms.author: painbar
+platformId: 84ceff73-1f8c-98dc-6e4d-2582e936b29b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Deploy Microsoft Defender for Endpoint on enrolled iOS devices by using Microsoft Intune app and device configuration policies.
 ms.service: defender-endpoint
+ms.subservice: ios
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-ios
 ms.topic: how-to
-ms.subservice: ios
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5fd94955-a1b6-5dae-2537-84a9cfb54b1c
 document_version_independent_id: 5fd94955-a1b6-5dae-2537-84a9cfb54b1c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/ios-install.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ios-install
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/ios-install.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 84ceff73-1f8c-98dc-6e4d-2582e936b29b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/ios-install.md
 ---
 
-# Deploy Microsoft Defender for Endpoint on iOS with Microsoft Intune - Microsoft Defender for Endpoint | Microsoft Learn
+# Deploy Microsoft Defender for Endpoint on iOS with Microsoft Intune - Microsoft Defender for Endpoint
 
 Deploy Microsoft Defender for Endpoint on enrolled iOS devices by using the Microsoft Defender app and Microsoft Intune. The deployment options support supervised devices, unsupervised devices, and devices that use Intune User Enrollment.
 

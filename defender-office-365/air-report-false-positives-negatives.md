@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Report false positives or false negatives following automated investigation and response - Microsoft Defender for Office 365 | Microsoft Learn
+description: Was something missed or wrongly detected by AIR in Microsoft Defender for Office 365 Plan 2? Learn how to submit false positives or false negatives to Microsoft for analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/air-report-false-positives-negatives
-author: chrisda
-ms.author: chrisda
+platformId: 36c8b422-10be-ac3d-1d35-a7d2216c10e1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Was something missed or wrongly detected by AIR in Microsoft Defender for Office 365 Plan 2? Learn how to submit false positives or false negatives to Microsoft for analysis.
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -21,31 +23,22 @@ ms.custom:
 - msecd-doc-authoring-1016
 - autoir
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0faaa3b3-36ec-a886-f4fe-6f28164a8b28
 document_version_independent_id: 0faaa3b3-36ec-a886-f4fe-6f28164a8b28
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/air-report-false-positives-negatives.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: air-report-false-positives-negatives
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/air-report-false-positives-negatives.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 36c8b422-10be-ac3d-1d35-a7d2216c10e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/air-report-false-positives-negatives.md
 ---
 
-# Report false positives or false negatives following automated investigation and response - Microsoft Defender for Office 365 | Microsoft Learn
+# Report false positives or false negatives following automated investigation and response - Microsoft Defender for Office 365
 
 Tip
 
@@ -63,7 +56,7 @@ You can submit or resubmit false positive and false negative items to Microsoft.
 
 The instructions depend on the available subscriptions in your organization:
 
-- **Microsoft Defender XDR**: [Tune an alert](/en-us/defender-xdr/investigate-alerts#tune-an-alert)
+- **Microsoft Defender XDR**: [Tune an alert](/en-us/defender-xdr/alert-tuning)
 - **Defender for Endpoint**: Create **Allow** actions for files, IP addresses URLs or domains that are misidentified as malware on devices. For instructions, see [Create indicators](/en-us/defender-endpoint/manage-indicators).
 
 ## Prerequisites

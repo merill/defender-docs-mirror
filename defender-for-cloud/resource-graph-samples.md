@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Azure Resource Graph sample queries - Microsoft Defender for Cloud | Microsoft Learn
+description: Sample Azure Resource Graph queries for Microsoft Defender for Cloud showing use of resource types and tables to access Microsoft Defender for Cloud related resources and properties.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/resource-graph-samples
+platformId: 79a7001e-87cb-0620-14fe-4f73ebc282e5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Sample Azure Resource Graph queries for Microsoft Defender for Cloud showing use of resource types and tables to access Microsoft Defender for Cloud related resources and properties.
-ms.date: 2025-05-18T00:00:00.0000000Z
+ms.date: 2025-05-18T00:00:00Z
 ms.topic: sample
 ms.custom: subject-resourcegraph-sample, devx-track-azurepowershell, devx-track-azurecli
 ai-usage: ai-assisted
-locale: en-us
 document_id: affbfec0-de36-f4de-da89-f5f25f040505
 document_version_independent_id: 4804d865-cca4-5325-8c09-d812a399f9e2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/resource-graph-samples.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 interactive_type: azurecli,azurepowershell
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/resource-graph-samples
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/resource-graph-samples.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/089c8ba6-d135-43ff-bfaf-b8197fb72fb9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f7db5823-dfbf-4e94-9016-c24311b90d7e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32516e21-6665-416f-be21-413febe47d91
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a5ab72d9-1367-4994-84a6-d9964cd9936d
-platformId: 79a7001e-87cb-0620-14fe-4f73ebc282e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/resource-graph-samples.md
 ---
 
-# Azure Resource Graph sample queries - Microsoft Defender for Cloud | Microsoft Learn
+# Azure Resource Graph sample queries - Microsoft Defender for Cloud
 
 This page is a collection of [Azure Resource Graph](/en-us/azure/governance/resource-graph/overview) sample queries for Microsoft Defender for Cloud.
 

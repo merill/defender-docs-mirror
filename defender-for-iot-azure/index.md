@@ -1,46 +1,40 @@
 ---
-layout: Hub
 title: Microsoft Defender for IoT documentation | Microsoft Learn
+description: Learn how Microsoft Defender for IoT, an Azure-based, cloud security service provides comprehensive IoT device threat protection.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/
+platformId: c6ee357e-6c75-e6ba-b757-6e8eb640efa1
+locale: en-us
+uhfHeaderId: azure
+page_type: hub
 summary: Microsoft Defender for IoT provides comprehensive threat detection for IoT/OT environments, with multiple deployment options that include cloud, on-premises, or hybrid networks.
-author: limwainstein
-ms.author: lwainstein
+schema: Hub
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how Microsoft Defender for IoT, an Azure-based, cloud security service provides comprehensive IoT device threat protection.
 ms.topic: landing-page
-ms.date: 2024-04-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-10T00:00:00Z
 document_id: 9b886726-f8f2-3912-8678-f68bb07bc3e4
 document_version_independent_id: e3f06fa1-93d0-b1e8-8b06-b49917885c41
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/index.yml
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: hub
 asset_id: defender-for-iot/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: c6ee357e-6c75-e6ba-b757-6e8eb640efa1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/index.yml
 ---
 
 # Microsoft Defender for IoT

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Identify your architecture and select a deployment method for Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Select the best Microsoft Defender for Endpoint deployment strategy for your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/deployment-strategy
-author: paulinbar
-ms.author: painbar
+platformId: 0da442bf-293f-85b6-6b9a-b2278eda1858
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Select the best Microsoft Defender for Endpoint deployment strategy for your environment.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 ms.topic: install-set-up-deploy
-ms.subservice: onboard
-ms.date: 2026-05-26T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-26T00:00:00Z
 document_id: 8aded6cb-b59c-c826-f6d4-0eff0876eec2
 document_version_independent_id: 8aded6cb-b59c-c826-f6d4-0eff0876eec2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/deployment-strategy.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deployment-strategy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/deployment-strategy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 0da442bf-293f-85b6-6b9a-b2278eda1858
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/deployment-strategy.md
 ---
 
-# Identify your architecture and select a deployment method for Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Identify your architecture and select a deployment method for Defender for Endpoint - Microsoft Defender for Endpoint
 
 If you're already completed the steps to [prepare your environment for Defender for Endpoint](production-deployment), and you have [assigned roles and permissions for Defender for Endpoint](prepare-deployment), your next step is to create a plan for onboarding. This plan should begin with identifying your architecture and choosing your deployment method.
 

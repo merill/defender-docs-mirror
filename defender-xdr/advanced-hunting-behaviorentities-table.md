@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: BehaviorEntities table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about behaviors in the BehaviorEntities table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-behaviorentities-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 4d257f36-e64d-252c-a18d-cb68623b55a8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about behaviors in the BehaviorEntities table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2026-01-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-12T00:00:00Z
 document_id: a084797a-6862-196f-a539-21324e5b0cf9
 document_version_independent_id: a084797a-6862-196f-a539-21324e5b0cf9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-behaviorentities-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-behaviorentities-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-behaviorentities-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 4d257f36-e64d-252c-a18d-cb68623b55a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-behaviorentities-table.md
 ---
 
-# BehaviorEntities table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# BehaviorEntities table in the advanced hunting schema - Microsoft Defender XDR
 
 The `BehaviorEntities` table in the [advanced hunting](advanced-hunting-overview) schema contains information about entities (file, process, device, user, and others) that are involved in a behavior in [Microsoft Defender for Cloud Apps](/en-us/defender-cloud-apps/what-is-defender-for-cloud-apps?toc=%2Fdefender-xdr%2Ftoc.json&amp;bc=%2Fdefender-xdr%2Fbreadcrumb%2Ftoc.json) and [User and Entity Behavior Analytics (UEBA)](/en-us/azure/sentinel/identify-threats-with-entity-behavior-analytics). Use this reference to construct queries that return information from this table.
 
@@ -92,10 +83,10 @@ For information on other tables in the advanced hunting schema, [see the advance
 | `AccountDomain` | `string` | Domain of the account |
 | `AccountSid` | `string` | Security Identifier (SID) of the account |
 | `AccountObjectId` | `string` | Unique identifier for the account in Microsoft Entra ID |
-| `CloudPlatform ` | `string` | The cloud platform that the resource belongs to, can be Azure, Amazon Web Services, or Google Cloud Platform |
-| `CloudResourceType ` | `string` | Type of cloud resource |
+| `CloudPlatform ` | `string` | The cloud platform that the resource belongs to, can be Azure, Amazon Web Services, or Google Cloud Platform |
+| `CloudResourceType ` | `string` | Type of cloud resource |
 | `CloudResourceId` | `string` | Unique identifier of the cloud resource accessed |
-| `CloudSubscriptionId ` | `string` | Unique identifier of the cloud service subscription |
+| `CloudSubscriptionId ` | `string` | Unique identifier of the cloud service subscription |
 | `AccountUpn` | `string` | User principal name (UPN) of the account |
 | `DeviceId` | `string` | Unique identifier for the device in the service |
 | `DeviceName` | `string` | Fully qualified domain name (FQDN) of the device |

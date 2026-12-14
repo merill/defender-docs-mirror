@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Secure OAuth apps accessing non-Graph APIs using app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how to secure apps accessing other APIs using app governance in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-secure-apps-access-non-graph-api
+platformId: 68392880-d57d-95de-95ff-7e545cc5dc7d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-description: Learn how to secure apps accessing other APIs using app governance in the Microsoft Defender portal.
 ms.reviewer: shragar
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: bb9908e2-6cbf-f547-8cb5-2383db22ec44
 document_version_independent_id: bb9908e2-6cbf-f547-8cb5-2383db22ec44
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-secure-apps-access-non-graph-api.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-secure-apps-access-non-graph-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-secure-apps-access-non-graph-api.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 68392880-d57d-95de-95ff-7e545cc5dc7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-secure-apps-access-non-graph-api.md
 ---
 
-# Secure OAuth apps accessing non-Graph APIs using app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Secure OAuth apps accessing non-Graph APIs using app governance - Microsoft Defender for Cloud Apps
 
 ## Overview
 

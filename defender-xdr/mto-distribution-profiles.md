@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Content distribution using distribution profiles in multitenant management - Microsoft Defender XDR | Microsoft Learn
+description: Learn about content distribution across tenants in the Microsoft Defender multitenant portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-distribution-profiles
-author: mberdugo
-ms.author: monaberdugo
+platformId: c0a93189-fe8b-e93c-2dab-9aad006e9ab8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: SimOulSab
+ms.author: soulisabag
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about content distribution across tenants in the Microsoft Defender multitenant portal.
 ms.service: defender-xdr
 ms.reviewer: tbeerthuis
 ms.collection:
 - m365-security
 - tier1
 ms.topic: concept-article
-ms.date: 2026-01-14T00:00:00.0000000Z
+ms.date: 2026-01-14T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: e6fbdafb-f115-fe6c-941e-2f9c73c28bdd
 document_version_independent_id: e6fbdafb-f115-fe6c-941e-2f9c73c28bdd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-distribution-profiles.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-distribution-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-distribution-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: c0a93189-fe8b-e93c-2dab-9aad006e9ab8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-distribution-profiles.md
 ---
 
-# Content distribution using distribution profiles in multitenant management - Microsoft Defender XDR | Microsoft Learn
+# Content distribution using distribution profiles in multitenant management - Microsoft Defender XDR
 
 Content distribution in the Microsoft Defender multitenant portal helps you organize and manage content at scale across your tenants, based on categories like business groups or locations. Create distribution profiles to copy existing content, like custom detection rules, from the source tenant to the target tenants. The distributed content then runs in the target tenant in the selected scope.
 

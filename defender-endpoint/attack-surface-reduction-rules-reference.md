@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: ASR rules reference - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn about each attack surface reduction (ASR) rule in Microsoft Defender for Endpoint, including OS support, deployment methods, alert behavior, and per-rule configuration details.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference
-author: chrisda
-ms.author: chrisda
+platformId: 7453c068-8bed-0e9b-ebd7-8984f96a4144
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about each attack surface reduction (ASR) rule in Microsoft Defender for Endpoint, including OS support, deployment methods, alert behavior, and per-rule configuration details.
+ms.reviewer: sugamar
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
 audience: ITPro
-ms.reviewer: sugamar, ericlaw
 ms.custom: asr, msecd-doc-authoring-1015
 ms.topic: reference
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
-ms.date: 2026-09-09T00:00:00.0000000Z
+ms.date: 2026-09-09T00:00:00Z
 search.appverid: met150
 ai-usage: ai-assisted
-locale: en-us
 document_id: 340a0f8c-90ef-f5e9-a860-48c1651c86bf
 document_version_independent_id: 340a0f8c-90ef-f5e9-a860-48c1651c86bf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/attack-surface-reduction-rules-reference.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-surface-reduction-rules-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/attack-surface-reduction-rules-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-platformId: 7453c068-8bed-0e9b-ebd7-8984f96a4144
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/attack-surface-reduction-rules-reference.md
 ---
 
-# ASR rules reference - Microsoft Defender for Endpoint | Microsoft Learn
+# ASR rules reference - Microsoft Defender for Endpoint
 
 Attack surface reduction (ASR) rules target risky software behavior on Windows devices that attackers commonly exploit through malware (for example, launching scripts that download files, running obfuscated scripts, and injecting code into other processes). For more information about ASR rules, see [Attack surface reduction (ASR) rules overview](attack-surface-reduction-rules-overview).
 

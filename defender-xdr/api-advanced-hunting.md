@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender XDR advanced hunting API - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to run advanced hunting queries using Microsoft Defender XDR's advanced hunting API
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/api-advanced-hunting
+platformId: 519b3427-8570-e1e7-212e-a90ad9d2ee0a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: Karinschwabacher13
 ms.author: kschwabacher
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to run advanced hunting queries using Microsoft Defender XDR's advanced hunting API
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,33 +20,24 @@ ms.collection:
 - must-keep
 ms.topic: reference
 ms.custom: api, msecd-doc-authoring-1030
-ms.date: 2026-10-15T00:00:00.0000000Z
+ms.date: 2026-10-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 58e88b5b-18be-39d6-ad39-625a80651631
 document_version_independent_id: 58e88b5b-18be-39d6-ad39-625a80651631
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/api-advanced-hunting.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api-advanced-hunting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/api-advanced-hunting.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 519b3427-8570-e1e7-212e-a90ad9d2ee0a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/api-advanced-hunting.md
 ---
 
-# Microsoft Defender XDR advanced hunting API - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender XDR advanced hunting API - Microsoft Defender XDR
 
 Warning
 

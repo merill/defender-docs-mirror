@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Assess and Tune your Filtering for Bulk Mail in Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Tune bulk filtering settings within Exchange Online and Microsoft Defender for Office 365
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/tune-bulk-mail-filtering-walkthrough
+platformId: af9a92c9-4329-2350-4154-13e468249979
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: MSFTBen
-ms.author: chrisda
+ms.author: benharri
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Tune bulk filtering settings within Exchange Online and Microsoft Defender for Office 365
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: f67763db-a1e9-c872-70bc-9d8ee1af87fb
 document_version_independent_id: f67763db-a1e9-c872-70bc-9d8ee1af87fb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/tune-bulk-mail-filtering-walkthrough.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/tune-bulk-mail-filtering-walkthrough
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/tune-bulk-mail-filtering-walkthrough.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: af9a92c9-4329-2350-4154-13e468249979
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/tune-bulk-mail-filtering-walkthrough.md
 ---
 
-# Assess and Tune your Filtering for Bulk Mail in Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Assess and Tune your Filtering for Bulk Mail in Defender for Office 365 - Microsoft Defender for Office 365
 
 This guide describes how to tune your bulk email filtering settings in Exchange Online or Microsoft Defender for Office 365. This process includes configuring the delivery location of detected bulk mail and, if necessary, optional transport rules you can use to achieve a more aggressive filtering stance should this suit your organization's needs.
 

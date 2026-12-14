@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Device health Microsoft Defender Antivirus health report - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the Microsoft Defender Antivirus report to track antivirus status and Microsoft Defender Antivirus engine, intelligence, and platform versions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-health-microsoft-defender-antivirus-health
-author: chrisda
-ms.author: chrisda
+platformId: 8ae0ce8a-5e4f-846b-64aa-67f3b5bef47e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the Microsoft Defender Antivirus report to track antivirus status and Microsoft Defender Antivirus engine, intelligence, and platform versions.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2025-04-08T00:00:00.0000000Z
+ms.date: 2025-04-08T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
@@ -23,29 +25,22 @@ ms.reviewer: mkaminska, yongrhee
 ms.custom:
 - sfi-ga-nochange
 - sfi-image-nochange
-locale: en-us
 document_id: b1fca5b5-1e0d-4c21-e2b7-41910bb48d60
 document_version_independent_id: b1fca5b5-1e0d-4c21-e2b7-41910bb48d60
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-health-microsoft-defender-antivirus-health.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-health-microsoft-defender-antivirus-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-health-microsoft-defender-antivirus-health.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 8ae0ce8a-5e4f-846b-64aa-67f3b5bef47e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-health-microsoft-defender-antivirus-health.md
 ---
 
-# Device health Microsoft Defender Antivirus health report - Microsoft Defender for Endpoint | Microsoft Learn
+# Device health Microsoft Defender Antivirus health report - Microsoft Defender for Endpoint
 
 - [Microsoft Defender for Business](/en-us/defender-business/mdb-overview)
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Troubleshoot common deployment and post-deployment issues in Microsoft Defender for Containers across supported Kubernetes environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-troubleshoot
+platformId: 6cf2543f-075f-2fe7-e688-67041cddff41
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Troubleshoot common deployment and post-deployment issues in Microsoft Defender for Containers across supported Kubernetes environments.
 ms.topic: troubleshooting
-ms.date: 2026-01-13T00:00:00.0000000Z
+ms.date: 2026-01-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7b038f76-941e-1749-1094-37926ad1cf3e
 document_version_independent_id: 47daadc3-3a9e-38e7-8d9b-2607653d6d12
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-containers-troubleshoot.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-containers-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-containers-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-platformId: 6cf2543f-075f-2fe7-e688-67041cddff41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-containers-troubleshoot.md
 ---
 
-# Troubleshoot Microsoft Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+# Troubleshoot Microsoft Defender for Containers - Microsoft Defender for Cloud
 
 This article provides troubleshooting guidance for common deployment and operational issues in Microsoft Defender for Containers across all supported environments.
 

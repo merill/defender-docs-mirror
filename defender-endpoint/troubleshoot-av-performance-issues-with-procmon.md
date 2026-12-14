@@ -1,53 +1,42 @@
 ---
-layout: Conceptual
 title: Troubleshoot Microsoft Defender Antivirus performance issues with Process Monitor - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot Microsoft Defender Antivirus performance issues with Process Monitor
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-av-performance-issues-with-procmon
-author: chrisda
-ms.author: chrisda
+platformId: 8054c07f-5b42-c25e-3899-75ecf4f60d29
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot Microsoft Defender Antivirus performance issues with Process Monitor
 ms.reviewer: yonghree
 ms.service: defender-endpoint
 ms.topic: troubleshooting-general
-ms.date: 2025-03-20T00:00:00.0000000Z
+ms.date: 2025-03-20T00:00:00Z
 ms.subservice: ngp
 ms.localizationpriority: medium
-ms.collection:
-- m365-security
-ms.custom:
-- partner-contribution
+ms.collection: m365-security
+ms.custom: partner-contribution
 ai-usage: human-only
-locale: en-us
 document_id: fb744bf5-936f-4440-b80f-f7aa5a5fb4d3
 document_version_independent_id: fb744bf5-936f-4440-b80f-f7aa5a5fb4d3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-av-performance-issues-with-procmon.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-av-performance-issues-with-procmon
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-av-performance-issues-with-procmon.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8054c07f-5b42-c25e-3899-75ecf4f60d29
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-av-performance-issues-with-procmon.md
 ---
 
-# Troubleshoot Microsoft Defender Antivirus performance issues with Process Monitor - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot Microsoft Defender Antivirus performance issues with Process Monitor - Microsoft Defender for Endpoint
 
 Tip
 
@@ -99,10 +88,10 @@ You can capture a Process Monitor (ProcMon) trace by using the MDE Client Analyz
             ![Screenshot that shows the Process Monitor License Agreement.](media/troubleshoot-av-performance-issues-with-procmon/process-monitor-license-agreement1.jpg)
         2. Since logging starts automatically, stop the capture by selecting the **Capture** button or pressing **Ctrl+E**.
 
-            ![Screenshot that shows the button to stop the ProcMon capture.](media/troubleshoot-av-performance-issues-with-procmon/capture-button-(stop).jpg)
+            ![Screenshot that shows the button to stop the ProcMon capture.](media/troubleshoot-av-performance-issues-with-procmon/capture-button-%28stop%29.jpg)
         3. To confirm the capture has stopped, look for a pause icon on the **Capture** button, then delete the logged entries by selecting the **Clear** button or pressing **Ctrl+X**.
 
-            ![Screenshot that shows the button to start the ProcMon capture.](media/troubleshoot-av-performance-issues-with-procmon/capture-button-(start).jpg)
+            ![Screenshot that shows the button to start the ProcMon capture.](media/troubleshoot-av-performance-issues-with-procmon/capture-button-%28start%29.jpg)
 
             ![Screenshot that shows the button to clear the ProcMon entries.](media/troubleshoot-av-performance-issues-with-procmon/clear-button1.jpg)
     - To use command line, open Command Prompt as an administrator. Then, run the following command:

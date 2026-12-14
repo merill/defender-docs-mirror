@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: Enhance your OT security with Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about Microsoft Defender for IoT's features for OT/IoT security for OT and Enterprise IoT networks.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/overview
-author: limwainstein
-ms.author: lwainstein
+platformId: 11acd6de-021a-0d8a-bea4-d857e631e850
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about Microsoft Defender for IoT's features for OT/IoT security for OT and Enterprise IoT networks.
 ms.topic: overview
-ms.date: 2025-01-30T00:00:00.0000000Z
+ms.date: 2025-01-30T00:00:00Z
 ms.custom: enterprise-iot
-locale: en-us
 document_id: a2e27234-df4e-a16f-f06e-c0d6c0a5b47a
 document_version_independent_id: b3c8dc07-a7f0-98a8-a147-ab87d34d432a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/overview.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 11acd6de-021a-0d8a-bea4-d857e631e850
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/overview.md
 ---
 
-# Enhance your OT security with Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Enhance your OT security with Defender for IoT - Microsoft Defender for IoT
 
 Note
 

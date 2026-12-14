@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Manage tenants with Microsoft Defender multitenant management - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the tenant list in Microsoft Defender multitenant management
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-tenants
-author: guywi-ms
-ms.author: guywild
+platformId: 97cdaa02-d825-4ca3-82ec-566aade77995
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: SimOulSab
+ms.author: soulisabag
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the tenant list in Microsoft Defender multitenant management
 ms.service: defender-xdr
 ms.collection:
 - m365-security
@@ -17,32 +19,23 @@ ms.collection:
 - tier1
 - usx-security
 ms.topic: concept-article
-ms.date: 2024-08-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-08-19T00:00:00Z
 document_id: 438278f2-b8a2-6d18-d673-686d387ef82e
 document_version_independent_id: 438278f2-b8a2-6d18-d673-686d387ef82e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-tenants.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-tenants.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 97cdaa02-d825-4ca3-82ec-566aade77995
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-tenants.md
 ---
 
-# Manage tenants with Microsoft Defender multitenant management - Microsoft Defender XDR | Microsoft Learn
+# Manage tenants with Microsoft Defender multitenant management - Microsoft Defender XDR
 
 Add or remove tenants from the settings page in Microsoft Defender multitenant management.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Cloud IAM permissions for Defender for Containers on AWS and GCP - Microsoft Defender for Cloud | Microsoft Learn
+description: Reference of cloud IAM roles and permissions required to onboard and operate Microsoft Defender for Containers in AWS (EKS) and Google Cloud (GKE) environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/containers-permissions
+platformId: 69a76ed3-2e5e-3204-8faf-647647b15844
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Reference of cloud IAM roles and permissions required to onboard and operate Microsoft Defender for Containers in AWS (EKS) and Google Cloud (GKE) environments.
 ms.topic: reference
-ms.date: 2025-03-06T00:00:00.0000000Z
+ms.date: 2025-03-06T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 81ef5fb5-93f7-9113-ecaf-c6cc73734a3d
 document_version_independent_id: 3817f1e3-c797-db28-01ad-76a6637be35e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/containers-permissions.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/containers-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/containers-permissions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/beac614b-f66d-40ed-a947-3996de709333
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9da05372-4706-43ec-a899-f436adab380d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 69a76ed3-2e5e-3204-8faf-647647b15844
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/containers-permissions.md
 ---
 
-# Cloud IAM permissions for Defender for Containers on AWS and GCP - Microsoft Defender for Cloud | Microsoft Learn
+# Cloud IAM permissions for Defender for Containers on AWS and GCP - Microsoft Defender for Cloud
 
 This article describes the cloud IAM roles and permissions required to onboard and operate Microsoft Defender for Containers in Amazon Elastic Kubernetes Service (EKS) and Google Kubernetes Engine (GKE) environments.
 

@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Upgrade the Microsoft Defender for IoT Micro Agent - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to upgrade your Defender for IoT micro agent for device builders.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/upgrade-micro-agent
-author: limwainstein
-ms.author: lwainstein
+platformId: e35442f9-5e81-3681-772d-802a23547414
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn how to upgrade your Defender for IoT micro agent for device builders.
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: a6de8f08-916f-7a95-9ebb-a4a8a4c6bd8c
 document_version_independent_id: cad6b388-cd25-01b4-940e-ace781c62b6d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/upgrade-micro-agent.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/upgrade-micro-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/upgrade-micro-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: e35442f9-5e81-3681-772d-802a23547414
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/upgrade-micro-agent.md
 ---
 
-# Upgrade the Microsoft Defender for IoT Micro Agent - Microsoft Defender for IoT | Microsoft Learn
+# Upgrade the Microsoft Defender for IoT Micro Agent - Microsoft Defender for IoT
 
 This article describes how to upgrade a Microsoft Defender for IoT micro agent to the latest software version on Debian or Ubuntu-based Linux distributions. It covers upgrade procedures for both the standalone micro agent and the micro agent for Edge, including version-specific steps for upgrading from version 4.2.\* to 4.6.2 and from legacy versions (3.13.1 or lower). Device builders can use these procedures to keep their IoT devices protected with the latest security capabilities.
 

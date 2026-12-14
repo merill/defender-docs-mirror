@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: View and release quarantined messages from shared mailboxes - Microsoft Defender for Office 365 | Microsoft Learn
+description: Learn how to view and manage quarantined messages sent to shared mailboxes in Microsoft Defender for Office 365, including permissions and access methods.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/quarantine-shared-mailbox-messages
-author: chrisda
-ms.author: chrisda
+platformId: 055c688a-fb76-6e1a-5d8e-f776750a547f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: tzeelamelzer
+ms.author: tzeelamelzer
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
+ms.reviewer: ''
 ms.topic: how-to
 ms.localizationpriority: medium
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier1
-description: Learn how to view and manage quarantined messages sent to shared mailboxes in Microsoft Defender for Office 365, including permissions and access methods.
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
 ms.service: defender-office-365
-ms.date: 2026-07-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-03T00:00:00Z
 document_id: 43aba874-257b-3a59-1f71-2889ff12223d
 document_version_independent_id: 43aba874-257b-3a59-1f71-2889ff12223d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/quarantine-shared-mailbox-messages.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: quarantine-shared-mailbox-messages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/quarantine-shared-mailbox-messages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 055c688a-fb76-6e1a-5d8e-f776750a547f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/quarantine-shared-mailbox-messages.md
 ---
 
-# View and release quarantined messages from shared mailboxes - Microsoft Defender for Office 365 | Microsoft Learn
+# View and release quarantined messages from shared mailboxes - Microsoft Defender for Office 365
 
 Tip
 

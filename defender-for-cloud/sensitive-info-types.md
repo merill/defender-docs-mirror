@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Sensitive information types supported by Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: List table of sensitive information types supported by Microsoft Defender for Cloud
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/sensitive-info-types
+platformId: a03ec3e9-3c03-7bfb-df79-d8e2ba48a5e9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: List table of sensitive information types supported by Microsoft Defender for Cloud
 ms.topic: reference
-ms.date: 2023-11-01T00:00:00.0000000Z
+ms.date: 2023-11-01T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3b232304-a89f-0b25-35e0-8ce463ff3935
 document_version_independent_id: 744a71c1-e27b-33f6-001d-da29249959c8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/sensitive-info-types.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/sensitive-info-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/sensitive-info-types.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: a03ec3e9-3c03-7bfb-df79-d8e2ba48a5e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/sensitive-info-types.md
 ---
 
-# Sensitive information types supported by Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Sensitive information types supported by Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 This article lists all sensitive information types supported by Microsoft Defender for Cloud (a subset of what's supported in Microsoft Purview). The following table links to each sensitive information type's description and whether the sensitive information type is scanned by default. The [sensitivity settings page](data-sensitivity-settings) allows you to modify the default settings.
 

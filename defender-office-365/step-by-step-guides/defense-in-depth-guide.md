@@ -1,18 +1,19 @@
 ---
-layout: Conceptual
 title: Get Started with Defense In-Depth Configuration for Email Security - Microsoft Defender for Office 365 | Microsoft Learn
+description: Step-by-step configuration guidance on how to get security value from Microsoft Defender for Office 365 when you have non-Microsoft email filtering.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/defense-in-depth-guide
-author: MSFTBen
-ms.author: benharri
+platformId: 4ddfca39-0dbe-2567-f8f7-ad6456b20c52
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Step-by-step configuration guidance on how to get security value from Microsoft Defender for Office 365 when you have non-Microsoft email filtering.
 ms.service: defender-office-365
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -21,34 +22,25 @@ ms.collection:
 - tier3
 ms.topic: how-to
 search.appverid: met150
-ms.date: 2026-07-24T00:00:00.0000000Z
+ms.date: 2026-07-24T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 28ef75aa-7a84-eecd-bf3d-8d5a5241d257
 document_version_independent_id: 28ef75aa-7a84-eecd-bf3d-8d5a5241d257
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/defense-in-depth-guide.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/defense-in-depth-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/defense-in-depth-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 4ddfca39-0dbe-2567-f8f7-ad6456b20c52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/defense-in-depth-guide.md
 ---
 
-# Get Started with Defense In-Depth Configuration for Email Security - Microsoft Defender for Office 365 | Microsoft Learn
+# Get Started with Defense In-Depth Configuration for Email Security - Microsoft Defender for Office 365
 
 This guide is for you if:
 

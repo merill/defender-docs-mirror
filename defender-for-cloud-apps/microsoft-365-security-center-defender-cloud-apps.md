@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Cloud Apps in the Microsoft Defender portal - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn about using Microsoft Defender for Cloud Apps in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/microsoft-365-security-center-defender-cloud-apps
+platformId: 3f06a304-2d0d-db07-c233-82484389539a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: anandd512
+ms.author: andeshpande
 ms.collection:
 - m365-security
 - tier2
 ms.service: defender-xdr
 ms.suite: ems
-description: Learn about using Microsoft Defender for Cloud Apps in the Microsoft Defender portal.
 ms.localizationpriority: medium
-ms.date: 2026-02-01T00:00:00.0000000Z
+ms.date: 2026-02-01T00:00:00Z
 ms.topic: article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c7fcf9af-b8dc-2995-a9ea-1916f904bb7a
 document_version_independent_id: c7fcf9af-b8dc-2995-a9ea-1916f904bb7a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/microsoft-365-security-center-defender-cloud-apps.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-365-security-center-defender-cloud-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/microsoft-365-security-center-defender-cloud-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: 3f06a304-2d0d-db07-c233-82484389539a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/microsoft-365-security-center-defender-cloud-apps.md
 ---
 
-# Microsoft Defender for Cloud Apps in the Microsoft Defender portal - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Microsoft Defender for Cloud Apps in the Microsoft Defender portal - Microsoft Defender for Cloud Apps
 
 Microsoft Defender for Cloud Apps is available inside the Microsoft Defender portal. The Defender portal is the home for monitoring and managing security across your Microsoft identities, data, devices, apps, and infrastructure, allowing security admins to perform their security tasks in one location, across multiple Microsoft Defender services.
 

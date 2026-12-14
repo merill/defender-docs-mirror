@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Review device configuration in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use Device configuration management in Microsoft Defender for Endpoint to review management, onboarding, attack surface, and web protection coverage.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-machines
-author: limwainstein
-ms.author: lwainstein
+platformId: 2fbb2d3f-864a-6fb3-7388-03f66502fcbb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use Device configuration management in Microsoft Defender for Endpoint to review management, onboarding, attack surface, and web protection coverage.
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -20,34 +23,24 @@ ms.custom:
 - sfi-ga-nochange
 - msecd-doc-authoring-1015
 ms.topic: overview
-ms.subservice: onboard
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7356fc06-9022-28ea-989b-fa8c343e4b82
 document_version_independent_id: 7356fc06-9022-28ea-989b-fa8c343e4b82
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-machines.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-machines.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 2fbb2d3f-864a-6fb3-7388-03f66502fcbb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-machines.md
 ---
 
-# Review device configuration in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Review device configuration in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Device configuration management in Microsoft Defender for Endpoint (MDE) summarizes how endpoint security settings are managed and highlights gaps in onboarding and protection coverage. Use the dashboard to review your organization's devices and open the appropriate management experiences.
 

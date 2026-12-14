@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel CCF push connectors (preview) - Getting started guide | Microsoft Learn
+description: Learn how to create and deploy push-based codeless connectors for Microsoft Sentinel that sends data in real-time.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/create-push-codeless-connector
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 53efa65d-2704-fedb-c1a7-7da0d902181a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to create and deploy push-based codeless connectors for Microsoft Sentinel that sends data in real-time.
 ms.reviewer: krishsa
 ms.topic: how-to
-ms.date: 2026-01-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-28T00:00:00Z
 document_id: 0f1a59cd-6f98-b6aa-f315-53281006621a
 document_version_independent_id: 4a40b238-869c-c055-b0d9-f225c49c5532
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/create-push-codeless-connector.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/create-push-codeless-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/create-push-codeless-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 53efa65d-2704-fedb-c1a7-7da0d902181a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/create-push-codeless-connector.md
 ---
 
-# Microsoft Sentinel CCF push connectors (preview) - Getting started guide | Microsoft Learn
+# Microsoft Sentinel CCF push connectors (preview) - Getting started guide
 
 This guide helps you understand, build, and deploy push-based codeless connectors for Microsoft Sentinel using the Codeless Connector Framework (CCF) Push (preview).
 

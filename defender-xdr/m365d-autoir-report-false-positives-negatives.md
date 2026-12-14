@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Address false positives or false negatives in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Was something missed or wrongly detected by AIR in Microsoft Defender XDR? Learn how to submit false positives or false negatives to Microsoft for analysis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-autoir-report-false-positives-negatives
-author: guywi-ms
-ms.author: guywild
+platformId: ff934ebf-efee-a434-be79-6a79a54a7a10
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Was something missed or wrongly detected by AIR in Microsoft Defender XDR? Learn how to submit false positives or false negatives to Microsoft for analysis.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -21,33 +23,24 @@ ms.custom:
 - autoir
 - admindeeplinkDEFENDER
 ms.reviewer: evaldm, isco
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8f201301-88e6-61e1-cf83-381755ff6544
 document_version_independent_id: 8f201301-88e6-61e1-cf83-381755ff6544
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-autoir-report-false-positives-negatives.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-autoir-report-false-positives-negatives
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-autoir-report-false-positives-negatives.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: ff934ebf-efee-a434-be79-6a79a54a7a10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-autoir-report-false-positives-negatives.md
 ---
 
-# Address false positives or false negatives in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Address false positives or false negatives in Microsoft Defender XDR - Microsoft Defender XDR
 
 Important
 

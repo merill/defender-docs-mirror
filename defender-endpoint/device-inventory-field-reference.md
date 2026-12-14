@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Device inventory field reference - Microsoft Defender for Endpoint | Microsoft Learn
+description: Explore all columns, filters, and field values in the Microsoft Defender for Endpoint device inventory to understand your device data and take action.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-inventory-field-reference
-author: limwainstein
-ms.author: lwainstein
+platformId: 0dd9f02e-8fd5-0d6e-9954-5bf1a308b3de
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Explore all columns, filters, and field values in the Microsoft Defender for Endpoint device inventory to understand your device data and take action.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 audience: ITPro
@@ -18,33 +20,24 @@ ms.collection:
 - tier2
 ms.topic: reference
 search.appverid: met150
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b0d692df-2da1-37d9-c39c-e00417f195c6
 document_version_independent_id: b0d692df-2da1-37d9-c39c-e00417f195c6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-inventory-field-reference.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-inventory-field-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-inventory-field-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 0dd9f02e-8fd5-0d6e-9954-5bf1a308b3de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-inventory-field-reference.md
 ---
 
-# Device inventory field reference - Microsoft Defender for Endpoint | Microsoft Learn
+# Device inventory field reference - Microsoft Defender for Endpoint
 
 This article provides detailed descriptions of every column, filter, and field value available in the [device inventory](machines-view-overview). Use this reference to quickly look up what each field means, what values to expect, and what actions to take based on your device data.
 

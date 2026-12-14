@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Configuration protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how configuration protection enforces cloud-managed Microsoft Defender Antivirus settings and prevents configuration drift and policy conflicts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/secure-controlled-configuration
+platformId: 02ac8a65-0519-a445-a2dc-8ef8f2717d3c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: SecureITBlanket
 ms.author: jcedola
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how configuration protection enforces cloud-managed Microsoft Defender Antivirus settings and prevents configuration drift and policy conflicts.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-09-29T00:00:00.0000000Z
+ms.date: 2026-09-29T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: jcedola
 ms.subservice: ngp
@@ -22,33 +24,22 @@ ms.collection:
 - mde-ngp
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-106
-locale: en-us
 document_id: 1805aa13-88c7-8bb9-ccd4-95e8c6ae99e4
 document_version_independent_id: 1805aa13-88c7-8bb9-ccd4-95e8c6ae99e4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/secure-controlled-configuration.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: secure-controlled-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/secure-controlled-configuration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 02ac8a65-0519-a445-a2dc-8ef8f2717d3c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/secure-controlled-configuration.md
 ---
 
-# Configuration protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Configuration protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Important
 

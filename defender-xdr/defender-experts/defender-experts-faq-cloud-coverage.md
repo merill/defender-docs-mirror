@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: FAQs related to Microsoft Defender Experts coverage for servers and cloud workloads - Microsoft Defender XDR | Microsoft Learn
+description: Frequently asked questions related to server and cloud workload coverage in Microsoft Defender Experts
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-faq-cloud-coverage
-author: poliveria
-ms.author: pauloliveria
+platformId: 4ec3db85-2a76-93e3-a14c-3acce456983b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Frequently asked questions related to server and cloud workload coverage in Microsoft Defender Experts
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -21,31 +23,24 @@ ms.custom:
 - cx-ti
 - cx-dex
 - msecd-doc-authoring-1018
-ms.date: 2026-07-27T00:00:00.0000000Z
+ms.date: 2026-07-27T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 81363b05-abff-ea00-f1f8-317ff08e9583
 document_version_independent_id: 81363b05-abff-ea00-f1f8-317ff08e9583
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-faq-cloud-coverage.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-faq-cloud-coverage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-faq-cloud-coverage.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4ec3db85-2a76-93e3-a14c-3acce456983b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-faq-cloud-coverage.md
 ---
 
-# FAQs related to Microsoft Defender Experts coverage for servers and cloud workloads - Microsoft Defender XDR | Microsoft Learn
+# FAQs related to Microsoft Defender Experts coverage for servers and cloud workloads - Microsoft Defender XDR
 
 **Applies to:**
 

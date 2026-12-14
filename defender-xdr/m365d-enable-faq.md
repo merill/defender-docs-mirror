@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender XDR frequently asked questions - Microsoft Defender XDR | Microsoft Learn
+description: Get answers to the most commonly asked questions about topics and issues related to Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-enable-faq
-author: guywi-ms
-ms.author: guywild
+platformId: b6d57cf3-c9e0-a8ec-db69-8df74c5e3ce4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get answers to the most commonly asked questions about topics and issues related to Microsoft Defender XDR.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.custom:
 - admindeeplinkDEFENDER
 - sfi-ga-nochange
 ms.topic: concept-article
-ms.date: 2025-01-17T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-17T00:00:00Z
 document_id: 0ecbe0b4-350f-84bf-e3d8-b346e49cdc08
 document_version_independent_id: 0ecbe0b4-350f-84bf-e3d8-b346e49cdc08
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-enable-faq.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-enable-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-enable-faq.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: b6d57cf3-c9e0-a8ec-db69-8df74c5e3ce4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-enable-faq.md
 ---
 
-# Microsoft Defender XDR frequently asked questions - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender XDR frequently asked questions - Microsoft Defender XDR
 
 Read responses to the most commonly asked questions about [Microsoft Defender XDR](microsoft-365-defender), including required licenses and permissions, deploying support services, initial settings, and feedback.
 

@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: Best Practices and Troubleshooting for Microsoft Sentinel MCP Tool Collection - Microsoft Security | Microsoft Learn
+description: Learn about the best practices for using Microsoft Sentinel's collection of MCP tools and how to troubleshoot them
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/troubleshoot-sentinel-mcp
-author: poliveria
-ms.author: pauloliveria
+platformId: 104718e1-abba-bcee-ae6c-4d88ceebea31
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn about the best practices for using Microsoft Sentinel's collection of MCP tools and how to troubleshoot them
 ms.reviewer: macasgra
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 14eafb86-d90f-f505-d089-ecc851fdb1a9
 document_version_independent_id: 58b0328b-6024-a391-3863-95e66022a0f0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/troubleshoot-sentinel-mcp.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/troubleshoot-sentinel-mcp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/troubleshoot-sentinel-mcp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 104718e1-abba-bcee-ae6c-4d88ceebea31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/troubleshoot-sentinel-mcp.md
 ---
 
-# Best Practices and Troubleshooting for Microsoft Sentinel MCP Tool Collection - Microsoft Security | Microsoft Learn
+# Best Practices and Troubleshooting for Microsoft Sentinel MCP Tool Collection - Microsoft Security
 
 This article outlines best practices to using Microsoft Sentinel's collection of Model Context Protocol (MCP) tools. It also provides steps you can take to troubleshoot common issues you might experience while using them.
 

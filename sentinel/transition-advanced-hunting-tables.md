@@ -1,28 +1,29 @@
 ---
-layout: Conceptual
 title: Update Microsoft Sentinel content to use Advanced Hunting tables | Microsoft Learn
+description: Learn how to update Microsoft Sentinel queries and dependent content to use Microsoft Defender XDR Advanced Hunting tables when transitioning an existing Microsoft Sentinel deployment to ISOC.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/transition-advanced-hunting-tables
-author: mberdugo
-ms.author: monaberdugo
+platformId: 98c9781d-cf1c-7618-3360-5f3f85200bb9
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to update Microsoft Sentinel queries and dependent content to use Microsoft Defender XDR Advanced Hunting tables when transitioning an existing Microsoft Sentinel deployment to ISOC.
 ms.localizationpriority: high
 ms.collection:
 - m365-security
@@ -30,33 +31,22 @@ ms.collection:
 - usx-security
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: a6b1c2de-7bed-2f65-c84c-97b8836ba90d
 document_version_independent_id: 98eb7ef5-b61b-b623-521d-538a6e87bc16
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-advanced-hunting-tables.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/transition-advanced-hunting-tables
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/transition-advanced-hunting-tables.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 98c9781d-cf1c-7618-3360-5f3f85200bb9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/transition-advanced-hunting-tables.md
 ---
 
-# Update Microsoft Sentinel content to use Advanced Hunting tables | Microsoft Learn
+# Update Microsoft Sentinel content to use Advanced Hunting tables
 
 When you transition Microsoft Sentinel content from workspace-based Microsoft Defender data to Microsoft Defender XDR Advanced Hunting data, review the queries and dependent content that use the affected tables.
 

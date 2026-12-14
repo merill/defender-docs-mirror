@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Services for external organizations sending mail to Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: To help maintain user trust in the use of email, Microsoft has put in place various policies and technologies to help protect our users.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/external-senders-microsoft-365-services
-author: chrisda
-ms.author: chrisda
+platformId: 5809f96b-9914-7333-e22f-08c4615df5e7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: overview
 ms.localizationpriority: medium
 ms.assetid: 19fd3e0f-8dbf-4049-a810-2c8ee6cefd48
 ms.collection:
 - m365-security
 - tier2
-description: To help maintain user trust in the use of email, Microsoft has put in place various policies and technologies to help protect our users.
 ms.service: defender-office-365
-ms.date: 2023-10-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-10-09T00:00:00Z
 document_id: 23bf9d8d-0aca-3dbb-2cf0-828b8a3b2f1c
 document_version_independent_id: 23bf9d8d-0aca-3dbb-2cf0-828b8a3b2f1c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/external-senders-microsoft-365-services.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-senders-microsoft-365-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/external-senders-microsoft-365-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 5809f96b-9914-7333-e22f-08c4615df5e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/external-senders-microsoft-365-services.md
 ---
 
-# Services for external organizations sending mail to Microsoft 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Services for external organizations sending mail to Microsoft 365 - Microsoft Defender for Office 365
 
 Email abuse, junk email, and fraudulent email (phishing) continue to burden internet email. To help maintain trust in the use of email, Microsoft uses several features to help protect our users. However, we understand the importance of not affecting legitimate email. Therefore, we have a suite of services to help external senders proactively manage their sender reputation and improve their ability to deliver email to Microsoft 365 users.
 

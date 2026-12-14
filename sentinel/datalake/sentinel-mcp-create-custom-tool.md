@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Create and use custom Microsoft Sentinel MCP tools - Microsoft Security | Microsoft Learn
+description: Learn how to set up and use custom Microsoft Sentinel Model Context Protocol (MCP) tools using saved KQL queries in advanced hunting
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-create-custom-tool
-author: poliveria
-ms.author: pauloliveria
+platformId: ac699f7a-e561-1651-b8ba-cb0e2d00c1b5
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn how to set up and use custom Microsoft Sentinel Model Context Protocol (MCP) tools using saved KQL queries in advanced hunting
 ms.reviewer: macasgra
 ms.topic: get-started
-ms.date: 2025-11-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-24T00:00:00Z
 document_id: 9858abbd-fbf8-605f-6ee9-0964ee6db82f
 document_version_independent_id: 7dc13917-b170-2d15-6496-c1fa3f728e91
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-mcp-create-custom-tool.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-mcp-create-custom-tool
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-mcp-create-custom-tool.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: ac699f7a-e561-1651-b8ba-cb0e2d00c1b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-mcp-create-custom-tool.md
 ---
 
-# Create and use custom Microsoft Sentinel MCP tools - Microsoft Security | Microsoft Learn
+# Create and use custom Microsoft Sentinel MCP tools - Microsoft Security
 
 Important
 

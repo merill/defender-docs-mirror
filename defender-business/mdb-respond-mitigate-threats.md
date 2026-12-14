@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Respond to and Mitigate Threats in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn how to investigate, respond to, and mitigate detected threats in Microsoft Defender for Business through an example workflow in the Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-respond-mitigate-threats
-author: chrisda
-ms.author: chrisda
+platformId: 889ce437-a165-cbce-2df0-3f0096fb9266
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to investigate, respond to, and mitigate detected threats in Microsoft Defender for Business through an example workflow in the Defender portal.
 ms.topic: how-to
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
@@ -22,31 +24,22 @@ ms.collection:
 - tier1
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: b1a6ce9c-7cdf-f5fb-df13-674aea178fa8
 document_version_independent_id: b1a6ce9c-7cdf-f5fb-df13-674aea178fa8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-respond-mitigate-threats.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-respond-mitigate-threats
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-respond-mitigate-threats.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-platformId: 889ce437-a165-cbce-2df0-3f0096fb9266
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-respond-mitigate-threats.md
 ---
 
-# Respond to and Mitigate Threats in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Respond to and Mitigate Threats in Microsoft Defender for Business - Microsoft Defender for Business
 
 The Microsoft Defender portal enables your security team to respond to and mitigate detected threats. This article walks you through an example of how you can use Defender for Business to review threat indicators on the Home page, investigate at-risk devices in the device inventory, and take response actions such as running an antivirus scan or initiating an automated investigation.
 

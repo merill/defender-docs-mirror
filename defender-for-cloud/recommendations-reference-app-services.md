@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Reference table for Azure App Service security recommendations - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists the Microsoft Defender for Cloud security recommendations for Azure App Service.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-app-services
+platformId: 2c33bf2a-aedd-1fb8-032e-8483fe810a99
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists the Microsoft Defender for Cloud security recommendations for Azure App Service.
 ms.topic: reference
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.custom: generated
 ai-usage: ai-assisted
-locale: en-us
 document_id: 86e209b4-a680-9c66-ced2-8689522d2319
 document_version_independent_id: d6ea34a9-b4ef-00ac-10bb-c3a5b145048b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/recommendations-reference-app-services.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/recommendations-reference-app-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/recommendations-reference-app-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 2c33bf2a-aedd-1fb8-032e-8483fe810a99
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/recommendations-reference-app-services.md
 ---
 
-# Reference table for Azure App Service security recommendations - Microsoft Defender for Cloud | Microsoft Learn
+# Reference table for Azure App Service security recommendations - Microsoft Defender for Cloud
 
 This article lists all the security recommendations you might see issued by the Microsoft Defender for Cloud plan - Microsoft Defender for Cloud for Azure App Service.
 

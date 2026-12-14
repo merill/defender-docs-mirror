@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Network name resolution for identity security in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how network name resolution supports identity security in Microsoft Defender, including sensor-version behavior and configuration recommendations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/nnr-policy
+platformId: 121db30e-04e9-bf8a-6b7b-adc52c040f30
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Learn how network name resolution supports identity security in Microsoft Defender, including sensor-version behavior and configuration recommendations.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: article
 ms.reviewer: rlitinsky
 ai-usage: ai-assisted
-locale: en-us
 document_id: 221a20a8-6ec9-238f-e1b8-deb8a3551c76
 document_version_independent_id: 221a20a8-6ec9-238f-e1b8-deb8a3551c76
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/nnr-policy.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: nnr-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/nnr-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 121db30e-04e9-bf8a-6b7b-adc52c040f30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/nnr-policy.md
 ---
 
-# Network name resolution for identity security in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+# Network name resolution for identity security in Microsoft Defender - Microsoft Defender for Identity
 
 Network Name Resolution (NNR) is a key component of identity security in Microsoft Defender. Microsoft Defender captures activities based on network traffic, Windows events, and ETW. These activities normally contain IP data.
 

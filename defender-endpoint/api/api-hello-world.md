@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Hello World for Microsoft Defender for Endpoint API - Microsoft Defender for Endpoint | Microsoft Learn
+description: Create a practice 'Hello world'-style API call to the Microsoft Defender for Endpoint API.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/api-hello-world
-author: paulinbar
-ms.author: painbar
+platformId: caa34783-75c2-32b0-cdd9-a5c029139d3b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Create a practice 'Hello world'-style API call to the Microsoft Defender for Endpoint API.
+ms.reviewer: ''
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -22,34 +24,23 @@ ms.subservice: reference
 ms.custom:
 - api
 - sfi-image-nochange
-ms.date: 2026-01-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-08T00:00:00Z
 document_id: 49248f86-86ec-d5a5-492f-796bd2373de6
 document_version_independent_id: 49248f86-86ec-d5a5-492f-796bd2373de6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/api-hello-world.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/api-hello-world
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/api-hello-world.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5717abce-88c6-42bd-821b-0d6370225d52
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b472b5d5-52dd-4477-99f9-23fa324788f7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: caa34783-75c2-32b0-cdd9-a5c029139d3b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/api-hello-world.md
 ---
 
-# Hello World for Microsoft Defender for Endpoint API - Microsoft Defender for Endpoint | Microsoft Learn
+# Hello World for Microsoft Defender for Endpoint API - Microsoft Defender for Endpoint
 
 Note
 

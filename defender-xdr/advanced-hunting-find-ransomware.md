@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Find Ransomware with Advanced Hunting - Microsoft Defender XDR | Microsoft Learn
+description: Use advanced hunting queries in Microsoft Defender XDR to locate devices potentially affected by ransomware and identify signs of compromise.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-find-ransomware
-author: poliveria
-ms.author: pauloliveria
+platformId: 4956ebc9-8b4c-95f4-9d33-695cf2e00196
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use advanced hunting queries in Microsoft Defender XDR to locate devices potentially affected by ransomware and identify signs of compromise.
-search.appverid: met150
 ms.service: defender-xdr
 ms.subservice: adv-hunting
+search.appverid: met150
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -24,33 +26,24 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: ee1cc4da-8c33-7ef7-c0da-6f000542ca10
 document_version_independent_id: ee1cc4da-8c33-7ef7-c0da-6f000542ca10
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-find-ransomware.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-find-ransomware
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-find-ransomware.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 4956ebc9-8b4c-95f4-9d33-695cf2e00196
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-find-ransomware.md
 ---
 
-# Find Ransomware with Advanced Hunting - Microsoft Defender XDR | Microsoft Learn
+# Find Ransomware with Advanced Hunting - Microsoft Defender XDR
 
 This article shows you how to use advanced hunting queries in Microsoft Defender XDR to proactively detect signs of ransomware activity on devices. The queries target common pre-encryption behaviors—such as stopping processes, disabling services, deleting backups, and clearing event logs—and include a consolidated query that weighs multiple indicators to help you prioritize the devices that need immediate attention.
 

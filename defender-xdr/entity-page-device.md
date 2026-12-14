@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Device entity page in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: The device entity page in the Microsoft Defender portal helps you in your investigation of device entities. The page has all the important information about each entity. If an alert or incident indicates that a device might be compromised or is behaving suspiciously, check and investigate the device entity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/entity-page-device
-author: guywi-ms
-ms.author: guywild
+platformId: ce6ba132-61eb-88cd-bc2c-d0a47a7b78bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: The device entity page in the Microsoft Defender portal helps you in your investigation of device entities. The page has all the important information about each entity. If an alert or incident indicates that a device might be compromised or is behaving suspiciously, check and investigate the device entity.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,33 +19,24 @@ ms.collection:
 - tier3
 - usx-security
 ms.topic: article
-ms.date: 2024-03-27T00:00:00.0000000Z
+ms.date: 2024-03-27T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f0c1c9a3-5525-c684-7524-1723d8904712
 document_version_independent_id: f0c1c9a3-5525-c684-7524-1723d8904712
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/entity-page-device.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: entity-page-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/entity-page-device.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ce6ba132-61eb-88cd-bc2c-d0a47a7b78bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/entity-page-device.md
 ---
 
-# Device entity page in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Device entity page in Microsoft Defender - Microsoft Defender XDR
 
 The device entity page in the Microsoft Defender portal helps you in your investigation of device entities. The page contains all the important information about a given device entity. If an alert or incident indicates that a device is behaving suspiciously or might be compromised, investigate the details of the device to identify other behaviors or events that might be related to the alert or incident, and discover the potential scope of the breach. You can also use the device entity page to perform some common security tasks, as well as some response actions to mitigate or remediate security threats.
 

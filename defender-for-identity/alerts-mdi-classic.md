@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Identity classic security alerts - Microsoft Defender for Identity | Microsoft Learn
+description: This article provides a list of the classic security alerts issued by Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/alerts-mdi-classic
+platformId: 7b0ed51c-d402-68a3-c9cb-5ecb772a5c11
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: rlitinsky
+ms.author: rlitinsky
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: This article provides a list of the classic security alerts issued by Microsoft Defender for Identity.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: reference
 ms.reviewer: rlitinsky
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8af2dc03-eb44-e7b1-032b-a48ef1eedee9
 document_version_independent_id: 8af2dc03-eb44-e7b1-032b-a48ef1eedee9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/alerts-mdi-classic.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alerts-mdi-classic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/alerts-mdi-classic.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 7b0ed51c-d402-68a3-c9cb-5ecb772a5c11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/alerts-mdi-classic.md
 ---
 
-# Microsoft Defender for Identity classic security alerts - Microsoft Defender for Identity | Microsoft Learn
+# Microsoft Defender for Identity classic security alerts - Microsoft Defender for Identity
 
 Identity security alerts in the Microsoft Defender portal can appear in two different formats: classic and Defender. All alerts are based on detections from Defender for Identity sensors. The differences in layout and information are part of an ongoing transition to a unified alerting experience in Defender.
 
 To learn more about how to understand the structure, and common components of identity security alerts, see [View and manage alerts](understanding-security-alerts).
 
-Some vulnerability-related alerts can still trigger after you install the relevant security update because the activity matches a suspicious pattern. If every affected system has the update, applicable alerts have Low severity. Patch status appears in the evidence when the alert supports it. Review the alert, and use [Microsoft Defender alert tuning rules](/en-us/microsoft-365/security/defender/investigate-alerts#tune-an-alert) only if you confirm that repeated activity is expected or benign.
+Some vulnerability-related alerts can still trigger after you install the relevant security update because the activity matches a suspicious pattern. If every affected system has the update, applicable alerts have Low severity. Patch status appears in the evidence when the alert supports it. Review the alert, and use [Microsoft Defender alert tuning rules](/en-us/defender-xdr/alert-tuning) only if you confirm that repeated activity is expected or benign.
 
 ## Microsoft Defender for Identity classic alert categories
 

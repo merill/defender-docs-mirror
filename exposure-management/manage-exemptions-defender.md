@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Manage exemptions (preview) - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to create and manage recommendation exemptions in the Microsoft Defender portal, including scope, permissions, lifecycle management, transition guidance, and limitations.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/manage-exemptions-defender
+platformId: 6c6acca0-4487-4dfc-74b9-c22fb67d2fe4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,26 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to create and manage recommendation exemptions in the Microsoft Defender portal, including scope, permissions, lifecycle management, transition guidance, and limitations.
 ms.topic: how-to
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: 246364c6-4046-4ca7-fdfc-4c25f534aa79
 document_version_independent_id: 246364c6-4046-4ca7-fdfc-4c25f534aa79
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/manage-exemptions-defender.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-exemptions-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/manage-exemptions-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 6c6acca0-4487-4dfc-74b9-c22fb67d2fe4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/manage-exemptions-defender.md
 ---
 
-# Manage exemptions (preview) - Microsoft Security Exposure Management | Microsoft Learn
+# Manage exemptions (preview) - Microsoft Security Exposure Management
 
 Exemptions help security teams focus on the risks that require action while maintaining a governed record of findings that don't require remediation. Use an exemption when a finding has been reviewed and determined to be a false positive, covered by another control, temporarily deferred, or accepted as risk. Each exemption records its scope, matching conditions, justification, and review period, helping your organization reduce operational noise without losing visibility or accountability.
 

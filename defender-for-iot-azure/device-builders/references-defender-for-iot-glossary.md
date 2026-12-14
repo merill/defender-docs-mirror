@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Defender for IoT glossary for device builder - Microsoft Defender for IoT | Microsoft Learn
+description: The glossary provides a brief description of important Defender for IoT platform terms and concepts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/references-defender-for-iot-glossary
-author: limwainstein
-ms.author: lwainstein
+platformId: 0a7184e5-fe0e-dbb9-304e-ebf80aa8601c
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: The glossary provides a brief description of important Defender for IoT platform terms and concepts.
-ms.date: 2023-01-01T00:00:00.0000000Z
+ms.date: 2023-01-01T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: bc34bbea-188a-621a-3509-b0368eb3f3e0
 document_version_independent_id: ab9d684c-ba51-a171-9ebd-38675233eb1e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/references-defender-for-iot-glossary.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/references-defender-for-iot-glossary
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/references-defender-for-iot-glossary.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 0a7184e5-fe0e-dbb9-304e-ebf80aa8601c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/references-defender-for-iot-glossary.md
 ---
 
-# Defender for IoT glossary for device builder - Microsoft Defender for IoT | Microsoft Learn
+# Defender for IoT glossary for device builder - Microsoft Defender for IoT
 
 This glossary provides a brief description of important terms and concepts for the Microsoft Defender for IoT platform. Select the **Learn more** links to go to related terms in the glossary. This will help you to learn and use the product tools quickly and effectively.
 

@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Bulk senders insight - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn about the Bulk senders insight page in the Microsoft Defender portal to simulate the effect of the bulk complaint level (BCL) on allowed or blocked messages.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/anti-spam-bulk-senders-insight
-author: chrisda
-ms.author: chrisda
+platformId: f9f2d5c0-cb60-c41f-825b-8607dd8f769e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: article
 ms.localizationpriority: medium
-ms.assetid: 
+ms.assetid: ''
 ms.collection:
 - m365-security
 - tier2
-description: Admins can learn about the Bulk senders insight page in the Microsoft Defender portal to simulate the effect of the bulk complaint level (BCL) on allowed or blocked messages.
 ms.service: defender-office-365
-ms.date: 2025-07-03T00:00:00.0000000Z
+ms.date: 2025-07-03T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 6167011a-0192-642d-dce5-1a6b7ee184ff
 document_version_independent_id: 6167011a-0192-642d-dce5-1a6b7ee184ff
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/anti-spam-bulk-senders-insight.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anti-spam-bulk-senders-insight
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/anti-spam-bulk-senders-insight.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f9f2d5c0-cb60-c41f-825b-8607dd8f769e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/anti-spam-bulk-senders-insight.md
 ---
 
-# Bulk senders insight - Microsoft Defender for Office 365 | Microsoft Learn
+# Bulk senders insight - Microsoft Defender for Office 365
 
 In all organizations with cloud mailboxes, the bulk senders insight in the Microsoft Defender portal allows you to view information about bulk email (also known as gray mail) detections in your organization.
 

@@ -1,45 +1,36 @@
 ---
-layout: Landing
 title: Microsoft Defender for Cloud Apps documentation - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Microsoft Defender for Cloud Apps delivers full protection for SaaS applications, helping you monitor and protect your cloud app data, using fundamental cloud access security broker (CASB) functionality, SaaS Security Posture Management (SSPM) features, advanced threat protection, and app-to-app protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/
+platformId: 93dfb5aa-c0e6-fa01-8b6c-aa63ed818d15
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: landing
 summary: Microsoft Defender for Cloud Apps delivers full protection for SaaS applications, helping you monitor and protect your cloud app data, using fundamental cloud access security broker (CASB) functionality, SaaS Security Posture Management (SSPM) features, advanced threat protection, and app-to-app protection.
+schema: Landing
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.collection: na
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Microsoft Defender for Cloud Apps delivers full protection for SaaS applications, helping you monitor and protect your cloud app data, using fundamental cloud access security broker (CASB) functionality, SaaS Security Posture Management (SSPM) features, advanced threat protection, and app-to-app protection.
 services: na
 ms.topic: landing-page
-ms.date: 2021-11-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-11-09T00:00:00Z
 document_id: bd18f417-0f6b-f149-ceec-d6f08f9613a3
 document_version_independent_id: bd18f417-0f6b-f149-ceec-d6f08f9613a3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/index.yml
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 93dfb5aa-c0e6-fa01-8b6c-aa63ed818d15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/index.yml
 ---
 
 # Microsoft Defender for Cloud Apps documentation

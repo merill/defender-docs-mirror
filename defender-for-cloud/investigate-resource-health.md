@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Tutorial - Investigate the health of your resources - Microsoft Defender for Cloud | Microsoft Learn
+description: 'Tutorial: Learn how to investigate the health of your resources using Microsoft Defender for Cloud.'
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/investigate-resource-health
+platformId: abf8fa4e-b2da-dc86-a935-c3c4c84edff9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: 'Tutorial: Learn how to investigate the health of your resources using Microsoft Defender for Cloud.'
 ms.topic: tutorial
-ms.date: 2025-05-20T00:00:00.0000000Z
+ms.date: 2025-05-20T00:00:00Z
 ms.custom: sfi-image-blocked
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5103241f-3677-4ccb-c3ad-173e99caf345
 document_version_independent_id: c0659832-f5ff-9ab5-1927-af887a56b735
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/investigate-resource-health.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/investigate-resource-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/investigate-resource-health.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: abf8fa4e-b2da-dc86-a935-c3c4c84edff9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/investigate-resource-health.md
 ---
 
-# Tutorial - Investigate the health of your resources - Microsoft Defender for Cloud | Microsoft Learn
+# Tutorial - Investigate the health of your resources - Microsoft Defender for Cloud
 
 The resource health page provides a snapshot view of the overall health of a single resource. You can review detailed information about the resource and all recommendations that apply to that resource. Also, if you're using any of the [advanced protection plans of Microsoft Defender for Cloud](defender-for-cloud-introduction), you can see outstanding security alerts for that specific resource too.
 

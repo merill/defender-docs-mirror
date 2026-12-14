@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Hardware acceleration and Microsoft Defender Antivirus. - Microsoft Defender for Endpoint | Microsoft Learn
+description: How Microsoft Defender Antivirus incorporates hardware acceleration and Microsoft Defender Antivirus.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/hardware-acceleration-and-mdav
-author: chrisda
-ms.author: chrisda
+platformId: d5412d95-0458-c6a5-a1e7-3867ada3a968
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: How Microsoft Defender Antivirus incorporates hardware acceleration and Microsoft Defender Antivirus.
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.topic: overview
-ms.date: 2024-12-05T00:00:00.0000000Z
+ms.date: 2024-12-05T00:00:00Z
 ms.subservice: ngp
 ms.collection:
 - m365-security
@@ -21,29 +23,22 @@ ms.collection:
 ms.localizationpriority: medium
 ms.custom: partner-contribution
 ROBOTS: NOINDEX, NOFOLLOW
-locale: en-us
 document_id: ba18acce-0fde-bcb4-6c02-d0e398f7cc36
 document_version_independent_id: ba18acce-0fde-bcb4-6c02-d0e398f7cc36
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/hardware-acceleration-and-mdav.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hardware-acceleration-and-mdav
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/hardware-acceleration-and-mdav.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d5412d95-0458-c6a5-a1e7-3867ada3a968
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/hardware-acceleration-and-mdav.md
 ---
 
-# Hardware acceleration and Microsoft Defender Antivirus. - Microsoft Defender for Endpoint | Microsoft Learn
+# Hardware acceleration and Microsoft Defender Antivirus. - Microsoft Defender for Endpoint
 
 Note
 

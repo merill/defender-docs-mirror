@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: US Government offerings - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article describes the features differences between Microsoft Defender for Cloud Apps for US Government offerings and the commercial offering.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/editions-cloud-app-security-gcc
+platformId: 9708020d-38e3-3eb3-c853-58d0e59423a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article describes the features differences between Microsoft Defender for Cloud Apps for US Government offerings and the commercial offering.
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: f8baf435-ec14-58db-a30c-c227d4d229d3
 document_version_independent_id: f8baf435-ec14-58db-a30c-c227d4d229d3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/editions-cloud-app-security-gcc.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: editions-cloud-app-security-gcc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/editions-cloud-app-security-gcc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: 9708020d-38e3-3eb3-c853-58d0e59423a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/editions-cloud-app-security-gcc.md
 ---
 
-# US Government offerings - Microsoft Defender for Cloud Apps | Microsoft Learn
+# US Government offerings - Microsoft Defender for Cloud Apps
 
 The Microsoft Defender for Cloud Apps GCC High and Department of Defense (DoD) offerings is built on the Microsoft Azure Government Cloud and is designed to inter-operate with Microsoft 365 GCC High and DoD. The GCC High and DoD offerings utilizes the same underlying technologies and capabilities as the commercial instance of Microsoft Defender for Cloud Apps. Therefore, the commercial offering's public documentation should be used as a starting point for deploying and operating the service.
 

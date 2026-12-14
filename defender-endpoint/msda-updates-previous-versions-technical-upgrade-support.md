@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Antivirus updates - Previous versions for technical upgrade support - Microsoft Defender for Endpoint | Microsoft Learn
+description: Understand the type of technical support offered for previous versions of Microsoft Defender Antivirus
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/msda-updates-previous-versions-technical-upgrade-support
+platformId: 8d9a21f0-49c5-34a9-16df-77a75e82d5e3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Understand the type of technical support offered for previous versions of Microsoft Defender Antivirus
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.reviewer: 
-ms.date: 2026-05-20T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-05-20T00:00:00Z
 ms.collection:
 - m365-security
 - tier1
 - mde-ngp
 ms.topic: reference
 ms.subservice: ngp
-locale: en-us
 document_id: bd203316-a1e6-7043-d16d-1a399b400b65
 document_version_independent_id: bd203316-a1e6-7043-d16d-1a399b400b65
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/msda-updates-previous-versions-technical-upgrade-support.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: msda-updates-previous-versions-technical-upgrade-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/msda-updates-previous-versions-technical-upgrade-support.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 8d9a21f0-49c5-34a9-16df-77a75e82d5e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/msda-updates-previous-versions-technical-upgrade-support.md
 ---
 
-# Microsoft Defender Antivirus updates - Previous versions for technical upgrade support - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus updates - Previous versions for technical upgrade support - Microsoft Defender for Endpoint
 
 Microsoft regularly releases [security intelligence updates and product updates for Microsoft Defender Antivirus](microsoft-defender-antivirus-updates). It's important to keep Microsoft Defender Antivirus up to date. When a new package version is released, support for the previous two versions reduces to technical support only. Versions that are older than the previous two versions are listed in this article and are provided for technical upgrade support only.
 

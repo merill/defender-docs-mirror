@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: DeviceImageLoadEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about DLL loading events in the DeviceImageLoadEvents table of the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceimageloadevents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: d00f9698-35e6-c344-61f2-e35a03c35e62
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about DLL loading events in the DeviceImageLoadEvents table of the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-03-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-28T00:00:00Z
 document_id: 14f4895a-3448-28a6-c6c4-e22c8c690bf3
 document_version_independent_id: 14f4895a-3448-28a6-c6c4-e22c8c690bf3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-deviceimageloadevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-deviceimageloadevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-deviceimageloadevents-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: d00f9698-35e6-c344-61f2-e35a03c35e62
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-deviceimageloadevents-table.md
 ---
 
-# DeviceImageLoadEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# DeviceImageLoadEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `DeviceImageLoadEvents` table in the [advanced hunting](advanced-hunting-overview) schema contains information about DLL loading events. Use this reference to construct queries that return information from this table.
 

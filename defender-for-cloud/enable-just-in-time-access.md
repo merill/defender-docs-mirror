@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Enable Just-in-Time Access - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how just-in-time VM access (JIT) in Microsoft Defender for Cloud helps you control access to your Azure virtual machines.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-just-in-time-access
+platformId: f4576550-5b9d-2ac5-0820-b1c106b4aaad
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how just-in-time VM access (JIT) in Microsoft Defender for Cloud helps you control access to your Azure virtual machines.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - msecd-doc-authoring-1013
 - ge-structured-content-pilot
 ai-usage: ai-assisted
-locale: en-us
 document_id: 950f8d43-1e42-ff2a-1f47-bb0f563dcacf
 document_version_independent_id: 30486397-72d5-fb08-da8f-5776e12f36c2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/enable-just-in-time-access.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/enable-just-in-time-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/enable-just-in-time-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: f4576550-5b9d-2ac5-0820-b1c106b4aaad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/enable-just-in-time-access.md
 ---
 
-# Enable Just-in-Time Access - Microsoft Defender for Cloud | Microsoft Learn
+# Enable Just-in-Time Access - Microsoft Defender for Cloud
 
 [Defender for Servers](defender-for-servers-overview) in Microsoft Defender for Cloud provides a just-in-time (JIT) machine access feature.
 

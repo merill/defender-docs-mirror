@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: SAP LogServ integration with Microsoft Sentinel Solution for SAP overview | Microsoft Learn
+description: This article introduces the Microsoft Sentinel Solution for SAP integration with SAP LogServ, an SAP-provided add-on that extends monitoring beyond the SAP application layer to infrastructure, database, and OS logs for SAP RISE customers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-logserv-overview
+platformId: 4bc72c9f-9762-4a03-9eae-f7dbece07935
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: MartinPankraz
 ms.author: mapankra
 breadcrumb_path: ../breadcrumb/toc.json
@@ -9,48 +13,35 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-s
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-ms.reviewer: mapankra
-description: This article introduces the Microsoft Sentinel Solution for SAP integration with SAP LogServ, an SAP-provided add-on that extends monitoring beyond the SAP application layer to infrastructure, database, and OS logs for SAP RISE customers.
 ms.topic: concept-article
-ms.date: 2026-12-02T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00Z
 ai-usage: ai-assisted
 ms.collection: usx-security
-locale: en-us
 document_id: a1ebabd5-b377-26f7-f861-ed36c48a148b
 document_version_independent_id: da702402-0a83-d272-2cba-2f12d52fc402
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sap/sap-logserv-overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/sap/sap-logserv-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sap/sap-logserv-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 4bc72c9f-9762-4a03-9eae-f7dbece07935
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sap/sap-logserv-overview.md
 ---
 
-# SAP LogServ integration with Microsoft Sentinel Solution for SAP overview | Microsoft Learn
+# SAP LogServ integration with Microsoft Sentinel Solution for SAP overview
 
 The [Microsoft Sentinel Solution for SAP applications](solution-overview) provides powerful application-layer monitoring for SAP systems, tracking user activity, business transactions, and critical events. However, in SAP RISE/ECS environments, infrastructure and operating system logs are owned and managed by SAP, and aren't accessible through the standard SAP application connector.
 

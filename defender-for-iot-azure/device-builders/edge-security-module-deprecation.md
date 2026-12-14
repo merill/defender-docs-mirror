@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for IoT Feature Support and Retirement - Microsoft Defender for IoT | Microsoft Learn
+description: Review Microsoft Defender for IoT feature support status and retirement timelines for different capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation
-author: limwainstein
-ms.author: lwainstein
+platformId: 304c0c88-0cb3-2ad3-ac9b-5742bb44a581
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Review Microsoft Defender for IoT feature support status and retirement timelines for different capabilities.
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: e0e54b90-7ecd-62e6-ac65-0237aba9b927
 document_version_independent_id: 9f88bc47-5653-77ee-d9c1-cc0d57bfea6f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/edge-security-module-deprecation.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/edge-security-module-deprecation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/edge-security-module-deprecation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 304c0c88-0cb3-2ad3-ac9b-5742bb44a581
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/edge-security-module-deprecation.md
 ---
 
-# Microsoft Defender for IoT Feature Support and Retirement - Microsoft Defender for IoT | Microsoft Learn
+# Microsoft Defender for IoT Feature Support and Retirement - Microsoft Defender for IoT
 
 This article lists support status and retirement dates for Microsoft Defender for IoT micro agent features. Learn about the legacy Defender-IoT-micro-agent and its replacement. Find details on the end of support for C, C#, and Edge micro agent types.
 

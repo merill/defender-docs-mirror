@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Getting Started with Codename MDASH - Microsoft Security Exposure Management | Microsoft Learn
+description: Onboard agentic code security in the Microsoft Defender portal by accepting terms, connecting your Microsoft Foundry resource, and completing agentic code scanning setup.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/ai-code-security-onboarding
-author: noa-cafri-microsoft
-ms.author: noacafri
+platformId: 0a7a754f-2d1a-2e18-f9d1-43bfd0069a17
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
+author: jbrotsos
+ms.author: jamesbrotsos
 ms.service: exposure-management
 breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Onboard agentic code security in the Microsoft Defender portal by accepting terms, connecting your Microsoft Foundry resource, and completing agentic code scanning setup.
 ms.topic: how-to
-ms.date: 2026-08-31T00:00:00.0000000Z
+ms.date: 2026-08-31T00:00:00Z
 ms.custom: msecd-doc-authoring-1026
 ai-usage: ai-assisted
-locale: en-us
 document_id: a2de5317-7813-ae17-4889-9e9500a6f20f
 document_version_independent_id: a2de5317-7813-ae17-4889-9e9500a6f20f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/ai-code-security-onboarding.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai-code-security-onboarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/ai-code-security-onboarding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/de19c5b8-e208-412e-9238-db3f631dea5b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ea7bf5d6-7154-4ba9-8ebc-59117ccacd49
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 0a7a754f-2d1a-2e18-f9d1-43bfd0069a17
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/ai-code-security-onboarding.md
 ---
 
-# Getting Started with Codename MDASH - Microsoft Security Exposure Management | Microsoft Learn
+# Getting Started with Codename MDASH - Microsoft Security Exposure Management
 
 Confirm you have everything in place before you begin, then follow the steps to connect your organization to agentic code security, codename MDASH, and start running scans on your code.
 

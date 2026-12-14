@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Application Guard for Office for admins - Microsoft Defender for Office 365 | Microsoft Learn
+description: Get the latest in hardware-based isolation. Prevent current and emerging attacks like exploits or malicious links from disrupting employee productivity and enterprise security.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/app-guard-for-office-install
-author: schmurky
-ms.author: deniseb
+platformId: c7201920-7c11-e580-8e75-2f22fc1181f0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: ITPro
 ms.topic: install-set-up-deploy
 ms.localizationpriority: medium
@@ -20,36 +22,24 @@ search.appverid:
 ms.collection:
 - m365-security
 - tier3
-description: Get the latest in hardware-based isolation. Prevent current and emerging attacks like exploits or malicious links from disrupting employee productivity and enterprise security.
 ms.service: defender-office-365
-ms.date: 2024-04-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-04-29T00:00:00Z
 document_id: 6adc5015-fef3-20aa-3693-bab8a491630a
 document_version_independent_id: 6adc5015-fef3-20aa-3693-bab8a491630a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/app-guard-for-office-install.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-guard-for-office-install
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/app-guard-for-office-install.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c7201920-7c11-e580-8e75-2f22fc1181f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/app-guard-for-office-install.md
 ---
 
-# Application Guard for Office for admins - Microsoft Defender for Office 365 | Microsoft Learn
+# Application Guard for Office for admins - Microsoft Defender for Office 365
 
 **Applies to:** Word, Excel, and PowerPoint for Microsoft 365 Apps, Windows 10 Enterprise, Windows 11 Enterprise
 

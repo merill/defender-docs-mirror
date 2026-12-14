@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use Microsoft Defender for Office 365 in SharePoint and OneDrive - Microsoft Defender for Office 365 | Microsoft Learn
+description: The steps to ensure that you can use, and get the value from, Microsoft Defender for Office 365 in SharePoint and OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/utilize-microsoft-defender-for-office-365-in-sharepoint-online
+platformId: 46fccbd7-0937-bb96-b2d3-093b17e8bd0b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: MSFTBen
-ms.author: chrisda
+ms.author: benharri
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: The steps to ensure that you can use, and get the value from, Microsoft Defender for Office 365 in SharePoint and OneDrive.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-06-12T00:00:00.0000000Z
+ms.date: 2026-06-12T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: f94a097b-529f-0831-f832-034f2b5e802c
 document_version_independent_id: f94a097b-529f-0831-f832-034f2b5e802c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/utilize-microsoft-defender-for-office-365-in-sharepoint-online.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/utilize-microsoft-defender-for-office-365-in-sharepoint-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/utilize-microsoft-defender-for-office-365-in-sharepoint-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 46fccbd7-0937-bb96-b2d3-093b17e8bd0b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/utilize-microsoft-defender-for-office-365-in-sharepoint-online.md
 ---
 
-# Use Microsoft Defender for Office 365 in SharePoint and OneDrive - Microsoft Defender for Office 365 | Microsoft Learn
+# Use Microsoft Defender for Office 365 in SharePoint and OneDrive - Microsoft Defender for Office 365
 
 SharePoint in Microsoft 365 is a widely used user collaboration and file storage tool. The following steps help reduce the attack surface area in SharePoint and that help keep this collaboration tool in your organization secure. However, it's important to note there's a balance to strike between security and productivity, and not all these steps might be relevant for your organizational risk profile. Take a look, test, and maintain that balance.
 

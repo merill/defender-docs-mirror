@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Experts for Servers overview - Microsoft Defender XDR | Microsoft Learn
+description: Learn about Microsoft Defender Experts for Servers, a managed detection and response service for on-premises and multicloud server workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-servers-overview
-author: poliveria
-ms.author: pauloliveria
+platformId: c364e282-8f5b-d3f9-47c1-807a53909960
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about Microsoft Defender Experts for Servers, a managed detection and response service for on-premises and multicloud server workloads.
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 audience: ITPro
@@ -23,30 +25,23 @@ ms.custom:
 - cx-dex
 - msecd-doc-authoring-1012
 search.appverid: met150
-ms.date: 2026-05-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-18T00:00:00Z
 document_id: f0a8ac5d-8de7-4d1b-6d5e-108c39ffa447
 document_version_independent_id: f0a8ac5d-8de7-4d1b-6d5e-108c39ffa447
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-servers-overview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-servers-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-servers-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c364e282-8f5b-d3f9-47c1-807a53909960
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-servers-overview.md
 ---
 
-# Microsoft Defender Experts for Servers overview - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender Experts for Servers overview - Microsoft Defender XDR
 
 **Applies to:**
 

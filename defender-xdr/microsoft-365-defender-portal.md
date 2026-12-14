@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender XDR in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn about Microsoft Defender XDR and how other services complement in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender-portal
-author: guywi-ms
-ms.author: guywild
+platformId: 1b22076d-8446-99e0-2810-86e51bc4e443
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: robicz
+ms.author: robicz
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about Microsoft Defender XDR and how other services complement in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -21,30 +23,23 @@ ms.custom:
 - admindeeplinkDEFENDER
 - intro-overview
 ms.topic: article
-ms.date: 2025-10-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-31T00:00:00Z
 document_id: f6421ed5-4817-6795-43f6-04ad4c6f8ab2
 document_version_independent_id: f6421ed5-4817-6795-43f6-04ad4c6f8ab2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/microsoft-365-defender-portal.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-365-defender-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/microsoft-365-defender-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 1b22076d-8446-99e0-2810-86e51bc4e443
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/microsoft-365-defender-portal.md
 ---
 
-# Microsoft Defender XDR in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender XDR in the Microsoft Defender portal - Microsoft Defender XDR
 
 The Microsoft Defender portal at https://security.microsoft.com combines protection, detection, investigation, and response to threats across your entire organization and all its components, in a central place. The Defender portal emphasizes quick access to information, simpler layouts, and bringing related information together for easier use. It includes Microsoft Defender XDR and features and capabilities of other Microsoft security solutions that you have provisioned access to.
 
@@ -138,7 +133,7 @@ You can manage settings for Microsoft Defender in the **Settings &gt; Microsoft 
 - [Permissions and roles](m365d-permissions)
 - [Streaming API](streaming-api)
 - [Asset rule management](configure-asset-rules)
-- [Alert tuning](investigate-alerts#tune-an-alert)
+- [Alert tuning](alert-tuning)
 - Critical asset management
 
 ## Unified search and notifications

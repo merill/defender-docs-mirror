@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Create Incident Tasks in Microsoft Sentinel using Automation Rules | Microsoft Learn
+description: Use automation rules to automatically add incident task lists in Microsoft Sentinel and standardize analyst response workflows across incidents.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/create-tasks-automation-rule
-author: mberdugo
-ms.author: monaberdugo
+platformId: 8f732194-a7e2-5885-3920-1e411d43e7c4
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Use automation rules to automatically add incident task lists in Microsoft Sentinel and standardize analyst response workflows across incidents.
 ms.topic: how-to
 ms.reviewer: sshuster
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.collection: usx-security
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: a29055a4-686f-e269-a3fe-fed7f59bc99a
 document_version_independent_id: 0f455a16-a2fc-9625-a26d-95a3853e3dc8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/create-tasks-automation-rule.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/create-tasks-automation-rule
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/create-tasks-automation-rule.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 8f732194-a7e2-5885-3920-1e411d43e7c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/create-tasks-automation-rule.md
 ---
 
-# Create Incident Tasks in Microsoft Sentinel using Automation Rules | Microsoft Learn
+# Create Incident Tasks in Microsoft Sentinel using Automation Rules
 
 This article explains how to use automation rules to create lists of incident tasks, in order to standardize analyst workflow processes in Microsoft Sentinel.
 

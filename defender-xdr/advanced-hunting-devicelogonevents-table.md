@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: DeviceLogonEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use the DeviceLogonEvents table in advanced hunting to investigate authentication events and access-token privilege context.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicelogonevents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 4443f1c7-ba57-d5fb-a1bf-1cf2e5b00b3e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use the DeviceLogonEvents table in advanced hunting to investigate authentication events and access-token privilege context.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -21,35 +23,24 @@ ms.custom:
 - cx-ah
 - msecd-doc-authoring-1015
 ms.topic: reference
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a2dc7c40-4c47-4c30-f5a2-d3f6b2bf6d5a
 document_version_independent_id: a2dc7c40-4c47-4c30-f5a2-d3f6b2bf6d5a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-devicelogonevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-devicelogonevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-devicelogonevents-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e10a756b-c002-4cbb-8cf6-f0fab0633697
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a741da3-90b9-472d-8fd6-830aafecaac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 4443f1c7-ba57-d5fb-a1bf-1cf2e5b00b3e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-devicelogonevents-table.md
 ---
 
-# DeviceLogonEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# DeviceLogonEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `DeviceLogonEvents` table in the [advanced hunting](advanced-hunting-overview) schema contains information about user logons and other authentication events on devices. Use this reference to construct queries that return information from this table.
 

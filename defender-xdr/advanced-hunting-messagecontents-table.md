@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: MessageContents Table in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn how the MessageContents table in Microsoft Defender XDR gives security operations analysts Microsoft Teams message context for threat investigations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-messagecontents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 87c4c9ad-9d30-7d23-a14b-303bc8b0d8f9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how the MessageContents table in Microsoft Defender XDR gives security operations analysts Microsoft Teams message context for threat investigations.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.topic: reference
 ms.custom: msecd-doc-authoring-1028
-ms.date: 2026-09-25T00:00:00.0000000Z
+ms.date: 2026-09-25T00:00:00Z
 ai-usage: ai-generated
-locale: en-us
 document_id: cf1c9198-47de-e137-0fb5-6815c9b52509
 document_version_independent_id: cf1c9198-47de-e137-0fb5-6815c9b52509
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-messagecontents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-messagecontents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-messagecontents-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 87c4c9ad-9d30-7d23-a14b-303bc8b0d8f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-messagecontents-table.md
 ---
 
-# MessageContents Table in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# MessageContents Table in Microsoft Defender XDR - Microsoft Defender XDR
 
 The `MessageContents` table is an advanced hunting table in Microsoft Defender XDR. The table gives authorized security operations center (SOC) analysts access to Microsoft Teams message snippets and associated message metadata. Analysts can use the table to add message context to Teams threat investigations and correlate message information with security signals in other advanced hunting tables. Access requires advanced hunting and the Preview role.
 

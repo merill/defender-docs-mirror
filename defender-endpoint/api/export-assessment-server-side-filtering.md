@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Use server-side filtering with export assessment APIs (preview) - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the $filter query parameter to narrow Microsoft Defender Vulnerability Management JSON export assessments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/export-assessment-server-side-filtering
-author: paulinbar
-ms.author: painbar
+platformId: 81619cd5-2fa2-241c-75fd-c4ceb97b48ed
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the $filter query parameter to narrow Microsoft Defender Vulnerability Management JSON export assessments.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -18,35 +20,24 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8cffae53-3cae-f3c0-b6bc-8ac272fdbf82
 document_version_independent_id: 8cffae53-3cae-f3c0-b6bc-8ac272fdbf82
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/export-assessment-server-side-filtering.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/export-assessment-server-side-filtering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/export-assessment-server-side-filtering.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-platformId: 81619cd5-2fa2-241c-75fd-c4ceb97b48ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/export-assessment-server-side-filtering.md
 ---
 
-# Use server-side filtering with export assessment APIs (preview) - Microsoft Defender for Endpoint | Microsoft Learn
+# Use server-side filtering with export assessment APIs (preview) - Microsoft Defender for Endpoint
 
 Important
 

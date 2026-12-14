@@ -1,7 +1,13 @@
 ---
-layout: HowTo
 title: Stream Microsoft Defender for IoT cloud alerts to a partner SIEM - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to send Microsoft Defender for IoT data on the cloud to a partner SIEM via Microsoft Sentinel and Azure Event Hubs, using Splunk as an example.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/integrations/send-cloud-data-to-partners
+platformId: 76278787-1f39-190f-8ea2-530b616e7910
+locale: en-us
+uhfHeaderId: azure
+page_type: HowTo
+prerequisites: "[object Object]"
+schema: HowTo
 author: noa-cafri-microsoft
 ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
@@ -9,39 +15,31 @@ feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defende
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to send Microsoft Defender for IoT data on the cloud to a partner SIEM via Microsoft Sentinel and Azure Event Hubs, using Splunk as an example.
-ms.date: 2022-12-26T00:00:00.0000000Z
+ms.date: 2022-12-26T00:00:00Z
 ms.topic: integration
-ms.custom:
-- ge-structured-content-pilot
-locale: en-us
+ms.custom: ge-structured-content-pilot
 document_id: f7546645-1742-ecb8-8937-bfe22784e9b7
 document_version_independent_id: 1c3aaf75-bc73-3174-4305-b7ae2d0c61d1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/integrations/send-cloud-data-to-partners.yml
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: HowTo
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/integrations/send-cloud-data-to-partners
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/integrations/send-cloud-data-to-partners.yml
-platformId: 76278787-1f39-190f-8ea2-530b616e7910
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/integrations/send-cloud-data-to-partners.yml
 ---
 
-# Stream Microsoft Defender for IoT cloud alerts to a partner SIEM - Microsoft Defender for IoT | Microsoft Learn
+# Stream Microsoft Defender for IoT cloud alerts to a partner SIEM - Microsoft Defender for IoT
 
 As more businesses convert OT systems to digital IT infrastructures, security operations center (SOC) teams and chief information security officers (CISOs) are increasingly responsible for handling threats from OT networks.
 

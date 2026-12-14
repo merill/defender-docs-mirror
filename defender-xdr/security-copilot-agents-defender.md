@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Deploy AI agents in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn about AI agents in Microsoft Defender that can help you perform your security tasks easily.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-copilot-agents-defender
-author: guywi-ms
-ms.author: guywild
+platformId: 2a9ee6d2-8ce0-bd51-d109-f29d4dd3bea2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about AI agents in Microsoft Defender that can help you perform your security tasks easily.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 - magic-ai-copilot
 ms.topic: concept-article
 ms.update-cycle: 180-days
-ms.date: 2026-11-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-12T00:00:00Z
 document_id: 6a636899-1720-f29f-e2d0-c354aa713540
 document_version_independent_id: 6a636899-1720-f29f-e2d0-c354aa713540
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-copilot-agents-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot-agents-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-copilot-agents-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 2a9ee6d2-8ce0-bd51-d109-f29d4dd3bea2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-copilot-agents-defender.md
 ---
 
-# Deploy AI agents in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Deploy AI agents in Microsoft Defender - Microsoft Defender XDR
 
 [Security Store](/en-us/security/store/what-is-security-store) in the Microsoft Defender portal offers various agents that help you perform your security tasks efficiently. These agents include [Microsoft Security Copilot agents](/en-us/copilot/security/agents-overview) published by Microsoft and partners. These agents integrate with Microsoft Defender and carry out various security operations (SOC) tasks, such as incident triage, investigation, threat hunting, and threat intelligence.
 

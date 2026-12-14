@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Review and Remove Unnecessary Allowlist Entries with Advanced Hunting in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Steps and sample queries for advanced hunting to start reviewing your security configuration and removing unnecessary allowlist entries.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/review-allow-entries
+platformId: f60ab7d0-b9fc-bba3-b59c-46baea1927b8
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: MSFTBen
-ms.author: chrisda
+ms.author: benharri
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Steps and sample queries for advanced hunting to start reviewing your security configuration and removing unnecessary allowlist entries.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 3fbbe8c9-1944-d9ef-e622-79a26130cccc
 document_version_independent_id: 3fbbe8c9-1944-d9ef-e622-79a26130cccc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/review-allow-entries.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/review-allow-entries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/review-allow-entries.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: f60ab7d0-b9fc-bba3-b59c-46baea1927b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/review-allow-entries.md
 ---
 
-# Review and Remove Unnecessary Allowlist Entries with Advanced Hunting in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Review and Remove Unnecessary Allowlist Entries with Advanced Hunting in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Allowlists let Microsoft 365 organizations with cloud mailboxes ignore signals that an email is malicious. Vendors often ask for IPs, domains, and sender addresses to be overridden when it isn't needed. Attackers exploit these gaps, so unused allowlist entries are a serious security risk. This guide shows you how to use advanced hunting to find these overrides and remove them.
 

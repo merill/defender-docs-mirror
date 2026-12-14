@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Troubleshoot sensor health using Microsoft Defender for Endpoint Client Analyzer - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot sensor health on devices to identify potential configuration, environment, connectivity, or telemetry issue affecting sensor data or capability.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/overview-client-analyzer
-author: chrisda
-ms.author: chrisda
+platformId: 3d4aa843-ee8a-31e1-db48-05bdfedfec79
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot sensor health on devices to identify potential configuration, environment, connectivity, or telemetry issue affecting sensor data or capability.
 ms.service: defender-endpoint
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
@@ -19,32 +21,23 @@ ms.collection:
 - mde-ngp
 ms.topic: troubleshooting-general
 ms.subservice: ngp
-ms.date: 2025-06-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-10T00:00:00Z
 document_id: 575125c6-116e-f2bf-e9e5-70000081238d
 document_version_independent_id: 575125c6-116e-f2bf-e9e5-70000081238d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/overview-client-analyzer.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview-client-analyzer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/overview-client-analyzer.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3d4aa843-ee8a-31e1-db48-05bdfedfec79
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/overview-client-analyzer.md
 ---
 
-# Troubleshoot sensor health using Microsoft Defender for Endpoint Client Analyzer - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot sensor health using Microsoft Defender for Endpoint Client Analyzer - Microsoft Defender for Endpoint
 
 The [Microsoft Defender for Endpoint Client Analyzer](https://aka.ms/MDEClientAnalyzer) (MDECA) can be useful when diagnosing sensor health or reliability issues on [onboarded devices](onboard-configure) running either Windows, Linux, or macOS. For example, you might want to run the analyzer on a machine that appears to be unhealthy according to the displayed [sensor health status](fix-unhealthy-sensors) (Inactive, No Sensor Data or Impaired Communications) in the security portal.
 

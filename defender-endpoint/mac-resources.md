@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Resources for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use Microsoft Defender for Endpoint commands on macOS, collect diagnostics, manage quarantine, enable autocompletion, and uninstall the app.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-resources
-author: limwainstein
-ms.author: limwainstein
+platformId: 92019f28-c375-874e-69ef-f905395ce088
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use Microsoft Defender for Endpoint commands on macOS, collect diagnostics, manage quarantine, enable autocompletion, and uninstall the app.
 ms.service: defender-endpoint
-ms.reviewer: joshbregman
+ms.subservice: macos
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
 ms.topic: troubleshooting-general
-ms.subservice: macos
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 914adc50-1385-c3a7-0d6e-255c27f83661
 document_version_independent_id: 914adc50-1385-c3a7-0d6e-255c27f83661
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-resources.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-resources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-resources.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 92019f28-c375-874e-69ef-f905395ce088
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-resources.md
 ---
 
-# Resources for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Resources for Microsoft Defender for Endpoint on macOS - Microsoft Defender for Endpoint
 
 Use the `mdatp` command-line tool to configure Microsoft Defender for Endpoint, run scans, manage detected threats, and check product health on macOS devices. You can also collect diagnostic information, enable command autocompletion, manage quarantined files, and uninstall Defender for Endpoint.
 

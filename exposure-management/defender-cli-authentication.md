@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Defender CLI setup for agentic code security - Microsoft Security Exposure Management | Microsoft Learn
+description: Set up Defender CLI authentication to run agentic code scans locally or in CI/CD pipelines.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/defender-cli-authentication
+platformId: 6f41e8ec-90cd-5279-aaed-818c06e8136b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,34 +13,25 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Set up Defender CLI authentication to run agentic code scans locally or in CI/CD pipelines.
 ms.topic: how-to
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-08-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: c05948b4-3e80-9652-475e-2778229c159b
 document_version_independent_id: c05948b4-3e80-9652-475e-2778229c159b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/defender-cli-authentication.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-cli-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/defender-cli-authentication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 6f41e8ec-90cd-5279-aaed-818c06e8136b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/defender-cli-authentication.md
 ---
 
-# Defender CLI setup for agentic code security - Microsoft Security Exposure Management | Microsoft Learn
+# Defender CLI setup for agentic code security - Microsoft Security Exposure Management
 
 Use Defender CLI authentication to run agentic code scans locally or in CI/CD pipelines.
 

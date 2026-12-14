@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Conditional Access app control known limitations - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn about known limitations for working with Conditional Access app control in Microsoft Defender for Cloud Apps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/caac-known-issues
+platformId: 9e0fda27-87df-f894-c0ad-cd7f65820b61
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Learn about known limitations for working with Conditional Access app control in Microsoft Defender for Cloud Apps.
-ms.date: 2026-10-14T00:00:00.0000000Z
+ms.reviewer: amitmishaeli
+ms.date: 2026-10-14T00:00:00Z
 ms.topic: how-to
-ms.reviewer: AmitMishaeli
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 81db79b3-9a9b-e0eb-bdb1-bc97c64a0de1
 document_version_independent_id: 81db79b3-9a9b-e0eb-bdb1-bc97c64a0de1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/caac-known-issues.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: caac-known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/caac-known-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9e0fda27-87df-f894-c0ad-cd7f65820b61
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/caac-known-issues.md
 ---
 
-# Conditional Access app control known limitations - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Conditional Access app control known limitations - Microsoft Defender for Cloud Apps
 
 ## Overview
 

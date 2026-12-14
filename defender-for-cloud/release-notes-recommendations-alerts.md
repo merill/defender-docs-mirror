@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: New and upcoming changes in recommendations, alerts, and incidents - Microsoft Defender for Cloud | Microsoft Learn
+description: Get release notes for new and upcoming changes in recommendations, alerts, and incidents in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes-recommendations-alerts
+platformId: 6b705c56-afc4-460f-9f2d-04e229ef7020
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Get release notes for new and upcoming changes in recommendations, alerts, and incidents in Microsoft Defender for Cloud.
 ms.topic: overview
-ms.date: 2026-11-24T00:00:00.0000000Z
+ms.date: 2026-11-24T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3c64078d-de42-bf91-05e8-c4c1108efdec
 document_version_independent_id: 40ef2a5b-9246-d94a-4510-076ef5fdb6a4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/release-notes-recommendations-alerts.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/release-notes-recommendations-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/release-notes-recommendations-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab7faaf-d791-4a26-96a2-3b11738538e7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/302e28b0-1f09-4811-9a9b-2a72e0770581
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6b705c56-afc4-460f-9f2d-04e229ef7020
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/release-notes-recommendations-alerts.md
 ---
 
-# New and upcoming changes in recommendations, alerts, and incidents - Microsoft Defender for Cloud | Microsoft Learn
+# New and upcoming changes in recommendations, alerts, and incidents - Microsoft Defender for Cloud
 
 This article summarizes what's new in security recommendations, alerts, and incidents in Microsoft Defender for Cloud. It includes information about new, modified, and deprecated recommendations and alerts.
 

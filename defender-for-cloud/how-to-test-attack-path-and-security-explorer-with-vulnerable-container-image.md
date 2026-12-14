@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Attack path analysis and enhanced risk-hunting for containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to test attack path analysis and explore container risks with Cloud Security Explorer by deploying a mock vulnerable container image in Microsoft Defender for Cloud
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/how-to-test-attack-path-and-security-explorer-with-vulnerable-container-image
+platformId: f339dffd-4d13-b688-7f3e-233a99b9a174
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to test attack path analysis and explore container risks with Cloud Security Explorer by deploying a mock vulnerable container image in Microsoft Defender for Cloud
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 435bce66-dbd7-bce0-3cef-0207e12c1a90
 document_version_independent_id: 3ab76f01-e030-3088-1d54-8e58624e6e22
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/how-to-test-attack-path-and-security-explorer-with-vulnerable-container-image.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/how-to-test-attack-path-and-security-explorer-with-vulnerable-container-image
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/how-to-test-attack-path-and-security-explorer-with-vulnerable-container-image.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d44a5346-5de4-439c-b804-7b2a536cbb55
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cb49e66a-8528-497d-adaa-eade2d009d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/da41a22b-b7a0-42d3-9c35-50da1c2b7b87
-- https://authoring-docs-microsoft.poolparty.biz/devrel/472c9d15-157b-443c-afa2-e209c8fecf58
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f339dffd-4d13-b688-7f3e-233a99b9a174
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/how-to-test-attack-path-and-security-explorer-with-vulnerable-container-image.md
 ---
 
-# Attack path analysis and enhanced risk-hunting for containers - Microsoft Defender for Cloud | Microsoft Learn
+# Attack path analysis and enhanced risk-hunting for containers - Microsoft Defender for Cloud
 
 Attack path analysis identifies potential paths that attackers could use to reach high-impact resources in your environment. It analyzes relationships between resources and highlights issues that can be remediated to reduce risk.
 

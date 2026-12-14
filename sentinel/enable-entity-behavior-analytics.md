@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Enable entity behavior analytics to detect advanced threats | Microsoft Learn
+description: Enable User and Entity Behavior Analytics in Microsoft Sentinel, and configure data sources
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/enable-entity-behavior-analytics
-author: guywi-ms
-ms.author: guywild
+platformId: 47e10f79-0aca-09bc-87e7-aaabbce4fe04
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Enable User and Entity Behavior Analytics in Microsoft Sentinel, and configure data sources
 ms.reviewer: mshechter
 ms.topic: how-to
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ms.collection: usx-security
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5857d241-7924-3cc9-a97b-6cb87529ed69
 document_version_independent_id: 70fd12a8-7672-8aff-73f6-0edb455ffeb2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/enable-entity-behavior-analytics.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/enable-entity-behavior-analytics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/enable-entity-behavior-analytics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 47e10f79-0aca-09bc-87e7-aaabbce4fe04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/enable-entity-behavior-analytics.md
 ---
 
-# Enable entity behavior analytics to detect advanced threats | Microsoft Learn
+# Enable entity behavior analytics to detect advanced threats
 
 User and Entity Behavior Analytics (UEBA) in Microsoft Sentinel analyzes logs and alerts from connected data sources to build baseline behavioral profiles of your organization's entities—such as users, hosts, IP addresses, and applications. Using machine learning, UEBA identifies anomalous activity that might indicate a compromised asset.
 

@@ -1,51 +1,43 @@
 ---
-layout: Conceptual
 title: Configure a monitoring interface using an ESXi vSwitch - Sample - Microsoft Defender for IoT | Microsoft Learn
+description: This article describes traffic mirroring methods with an ESXi vSwitch for OT monitoring with Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/traffic-mirroring/configure-mirror-esxi
-author: limwainstein
-ms.author: lwainstein
+platformId: 46b238e7-e0bf-eb03-e4a8-576146b1ae1e
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: This article describes traffic mirroring methods with an ESXi vSwitch for OT monitoring with Microsoft Defender for IoT.
-ms.date: 2024-04-08T00:00:00.0000000Z
+ms.date: 2024-04-08T00:00:00Z
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: a354a358-7107-5116-bc25-63a3ef3b338c
 document_version_independent_id: 0a7383b7-6fa5-7b23-8af3-281f942a516c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/traffic-mirroring/configure-mirror-esxi.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/traffic-mirroring/configure-mirror-esxi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/traffic-mirroring/configure-mirror-esxi.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 46b238e7-e0bf-eb03-e4a8-576146b1ae1e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/traffic-mirroring/configure-mirror-esxi.md
 ---
 
-# Configure a monitoring interface using an ESXi vSwitch - Sample - Microsoft Defender for IoT | Microsoft Learn
+# Configure a monitoring interface using an ESXi vSwitch - Sample - Microsoft Defender for IoT
 
 This article is one in a series of articles describing the [deployment path](../ot-deploy/ot-deploy-path) for OT monitoring with Microsoft Defender for IoT.
 

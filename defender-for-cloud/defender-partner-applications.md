@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Overview of API security testing integrations (preview) - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about security testing scan results from partner applications within Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-partner-applications
+platformId: 257c4087-c57f-b61e-8480-7a3b29cbc50b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about security testing scan results from partner applications within Microsoft Defender for Cloud.
 ms.topic: concept-article
-ms.date: 2024-11-26T00:00:00.0000000Z
+ms.date: 2024-11-26T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 703d538d-19a2-0ee8-e2b3-4f51adff58c2
 document_version_independent_id: 2bd4a435-53a0-d46f-a62a-e9dcbe013eac
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-partner-applications.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-partner-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-partner-applications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 257c4087-c57f-b61e-8480-7a3b29cbc50b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-partner-applications.md
 ---
 
-# Overview of API security testing integrations (preview) - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of API security testing integrations (preview) - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud supports partner tools to help enhance the existing runtime security capabilities that are provided by Defender for APIs. Defender for Cloud supports proactive API security testing capabilities in early stages of the development lifecycle (including source code repositories & CI/CD pipelines).
 

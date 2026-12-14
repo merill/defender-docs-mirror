@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Plan Defender for Servers data residency - Microsoft Defender for Cloud | Microsoft Learn
+description: Review data residency and workspace design for Microsoft Defender for Servers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-data-workspace
+platformId: d89f029b-3917-7a8b-38f5-dc18ba0529ec
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Review data residency and workspace design for Microsoft Defender for Servers.
 ms.topic: concept-article
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.date: 2025-02-19T00:00:00Z
 ms.custom: references_regions
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5cfcd31e-c154-c8b9-adfc-e94be9abe83d
 document_version_independent_id: 214128a6-30e7-3276-97ef-a5f6fd1018b5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/plan-defender-for-servers-data-workspace.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/plan-defender-for-servers-data-workspace
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/plan-defender-for-servers-data-workspace.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: d89f029b-3917-7a8b-38f5-dc18ba0529ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/plan-defender-for-servers-data-workspace.md
 ---
 
-# Plan Defender for Servers data residency - Microsoft Defender for Cloud | Microsoft Learn
+# Plan Defender for Servers data residency - Microsoft Defender for Cloud
 
 This article helps you understand how data is stored in Microsoft Defender for Cloud, and when you need a Log Analytics workspace.
 

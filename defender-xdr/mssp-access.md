@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Provide managed security service provider (MSSP) access - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to grant managed security service providers (MSSPs) delegated access to Microsoft Defender using role-based access control and Microsoft Entra ID Governance.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mssp-access
-author: guywi-ms
-ms.author: guywild
+platformId: 96e8c31f-627c-4bef-3688-f44e438c06fd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to grant managed security service providers (MSSPs) delegated access to Microsoft Defender using role-based access control and Microsoft Entra ID Governance.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.topic: how-to
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: c9c43fb9-e24e-0aac-2923-c7b28d4f887b
 document_version_independent_id: c9c43fb9-e24e-0aac-2923-c7b28d4f887b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mssp-access.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mssp-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mssp-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 96e8c31f-627c-4bef-3688-f44e438c06fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mssp-access.md
 ---
 
-# Provide managed security service provider (MSSP) access - Microsoft Defender XDR | Microsoft Learn
+# Provide managed security service provider (MSSP) access - Microsoft Defender XDR
 
 Important
 

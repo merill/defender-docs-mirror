@@ -1,54 +1,44 @@
 ---
-layout: Conceptual
 title: Web protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Overview of web threat protection, web content filtering, and custom indicators in Microsoft Defender for Endpoint, including browser support, precedence rules, and advanced hunting queries.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/web-protection-overview
-author: limwainstein
-ms.author: lwainstein
+platformId: e79f3066-13ea-a5a5-def5-cc0869eb096d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Overview of web threat protection, web content filtering, and custom indicators in Microsoft Defender for Endpoint, including browser support, precedence rules, and advanced hunting queries.
 ms.service: defender-endpoint
-ms.reviewer: ericlaw
+ms.subservice: asr
 ms.localizationpriority: medium
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
 ms.custom: partner-contribution, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.subservice: asr
 ai-usage: ai-assisted
-locale: en-us
 document_id: 450697f7-5887-d5c9-f632-715ef6fc634e
 document_version_independent_id: 450697f7-5887-d5c9-f632-715ef6fc634e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/web-protection-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: web-protection-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/web-protection-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e79f3066-13ea-a5a5-def5-cc0869eb096d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/web-protection-overview.md
 ---
 
-# Web protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Web protection in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 This article explains how web protection in Microsoft Defender for Endpoint helps secure your devices against web threats and regulate unwanted content. It covers the core capabilities—web threat protection, web content filtering, and custom indicators—along with browser support, policy precedence rules, troubleshooting, and advanced hunting queries. This information is intended for security administrators and IT professionals who manage Defender for Endpoint.
 

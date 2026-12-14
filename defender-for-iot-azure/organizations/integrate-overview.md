@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Integrate with partner services - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about supported integrations across your organization's security stack with Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/integrate-overview
-author: limwainstein
-ms.author: lwainstein
+platformId: 5a3693ef-f738-9a49-a2a6-695656e7043f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn about supported integrations across your organization's security stack with Microsoft Defender for IoT.
-ms.date: 2023-09-06T00:00:00.0000000Z
+ms.date: 2023-09-06T00:00:00Z
 ms.topic: overview
 ms.custom: enterprise-iot
-locale: en-us
 document_id: fe08fdd6-84a2-84f4-1ed9-0debe7d0e8e2
 document_version_independent_id: a635c611-cea8-7c98-0cc7-2b23ec5281cf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/integrate-overview.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/integrate-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/integrate-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 5a3693ef-f738-9a49-a2a6-695656e7043f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/integrate-overview.md
 ---
 
-# Integrate with partner services - Microsoft Defender for IoT | Microsoft Learn
+# Integrate with partner services - Microsoft Defender for IoT
 
 Integrate Microsoft Defender for IoT with partner services to view data from across your security stack data in Defender for IoT, or to view Defender for IoT data in one of your security ecosystem integrations.
 

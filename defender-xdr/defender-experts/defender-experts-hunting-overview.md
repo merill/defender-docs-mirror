@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: What is Microsoft Defender Experts Hunting offering - Microsoft Defender XDR | Microsoft Learn
+description: Microsoft  Defender Experts Hunting is a proactive threat hunting service that goes beyond the endpoint to hunt across endpoints
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-hunting-overview
-author: poliveria
-ms.author: pauloliveria
+platformId: 26081dc2-8d63-dd06-f1a2-3d9f0f3cc1a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Microsoft  Defender Experts Hunting is a proactive threat hunting service that goes beyond the endpoint to hunt across endpoints
+ms.reviewer: ''
 ms.service: defender-experts-for-hunting
 ms.localizationpriority: medium
 ms.collection:
@@ -21,30 +23,23 @@ ms.topic: overview
 ms.custom:
 - cx-ti
 - cx-ean
-ms.date: 2025-08-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-01T00:00:00Z
 document_id: 9b534f35-e1a0-07ec-36b7-bc0bb98d3a7c
 document_version_independent_id: 9b534f35-e1a0-07ec-36b7-bc0bb98d3a7c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-hunting-overview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-hunting-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-hunting-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 26081dc2-8d63-dd06-f1a2-3d9f0f3cc1a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-hunting-overview.md
 ---
 
-# What is Microsoft Defender Experts Hunting offering - Microsoft Defender XDR | Microsoft Learn
+# What is Microsoft Defender Experts Hunting offering - Microsoft Defender XDR
 
 **Applies to:**
 

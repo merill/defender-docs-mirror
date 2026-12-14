@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Stream Microsoft Defender for Endpoint events to Azure Event Hubs - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure Microsoft Defender for Endpoint to stream Advanced Hunting events to your Event Hubs.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/raw-data-export-event-hub
-author: paulinbar
-ms.author: painbar
+platformId: 21e1111c-c04a-c495-1541-233bd9748361
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure Microsoft Defender for Endpoint to stream Advanced Hunting events to your Event Hubs.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -22,34 +24,23 @@ ms.custom:
 - api
 - sfi-ga-nochange
 - sfi-image-nochange
-ms.date: 2024-06-28T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-06-28T00:00:00Z
 document_id: 3a67f173-1335-3719-ac10-9ac2c0b112e8
 document_version_independent_id: 3a67f173-1335-3719-ac10-9ac2c0b112e8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/raw-data-export-event-hub.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/raw-data-export-event-hub
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/raw-data-export-event-hub.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 21e1111c-c04a-c495-1541-233bd9748361
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/raw-data-export-event-hub.md
 ---
 
-# Stream Microsoft Defender for Endpoint events to Azure Event Hubs - Microsoft Defender for Endpoint | Microsoft Learn
+# Stream Microsoft Defender for Endpoint events to Azure Event Hubs - Microsoft Defender for Endpoint
 
 Note
 

@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Configure the Microsoft Security DevOps GitHub Action - Microsoft Defender for Cloud | Microsoft Learn
+description: Configure the Microsoft Security DevOps GitHub action to run static analysis and security tools in your GitHub workflow.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/github-action
+platformId: 12b09b48-360d-27a6-e65d-beb21fa31bd7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Configure the Microsoft Security DevOps GitHub action to run static analysis and security tools in your GitHub workflow.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 64852c0f-326f-70b3-26cf-58c898742d0c
 document_version_independent_id: 0cd3375e-d594-7109-0c9c-4e848eed1605
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/github-action.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/github-action
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/github-action.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 12b09b48-360d-27a6-e65d-beb21fa31bd7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/github-action.md
 ---
 
-# Configure the Microsoft Security DevOps GitHub Action - Microsoft Defender for Cloud | Microsoft Learn
+# Configure the Microsoft Security DevOps GitHub Action - Microsoft Defender for Cloud
 
 Microsoft Security DevOps is a command-line application that integrates static analysis tools into the development lifecycle. Security DevOps installs, configures, and runs the latest versions of static analysis tools such as SDL, security, and compliance tools. Security DevOps is data-driven with portable configurations that enable deterministic execution across multiple environments.
 

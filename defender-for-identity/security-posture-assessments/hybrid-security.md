@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Remediate hybrid security posture assessments - Microsoft Defender for Identity | Microsoft Learn
+description: View all hybrid security posture assessments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/hybrid-security
+platformId: 305914a7-7de5-2a78-c465-eeb985889b6b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: View all hybrid security posture assessments.
 ms.topic: how-to
-ms.date: 2026-08-18T00:00:00.0000000Z
+ms.date: 2026-08-18T00:00:00Z
 ms.reviewer: LiorShapiraa
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1020
-locale: en-us
 document_id: bc5ae5a2-e7c0-0816-6b69-30bf2c737b43
 document_version_independent_id: bc5ae5a2-e7c0-0816-6b69-30bf2c737b43
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/security-posture-assessments/hybrid-security.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-posture-assessments/hybrid-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/security-posture-assessments/hybrid-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 305914a7-7de5-2a78-c465-eeb985889b6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-posture-assessments/hybrid-security.md
 ---
 
-# Remediate hybrid security posture assessments - Microsoft Defender for Identity | Microsoft Learn
+# Remediate hybrid security posture assessments - Microsoft Defender for Identity
 
 This article lists all hybrid security posture assessments.
 

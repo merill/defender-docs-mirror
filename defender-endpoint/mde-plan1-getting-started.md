@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Get started with Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint | Microsoft Learn
+description: Get started using Defender for Endpoint Plan 1. Learn how to use the Microsoft Defender portal, manage alerts and devices, and view reports.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-plan1-getting-started
-author: limwainstein
-ms.author: lwainstein
+platformId: 6c395217-c9bf-97e9-3c85-b734f2ba116b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get started using Defender for Endpoint Plan 1. Learn how to use the Microsoft Defender portal, manage alerts and devices, and view reports.
-ms.topic: overview
-ms.date: 2025-03-21T00:00:00.0000000Z
+ms.reviewer: shlomiakirav
 ms.service: defender-endpoint
 ms.subservice: onboard
+ms.topic: overview
+ms.date: 2025-03-21T00:00:00Z
 ms.localizationpriority: medium
-ms.reviewer: shlomiakirav
 ms.collection:
 - m365-security
 - tier1
 ms.custom: intro-get-started
-locale: en-us
 document_id: 69bf204e-77a0-a763-7fb1-b172991ab0cf
 document_version_independent_id: 69bf204e-77a0-a763-7fb1-b172991ab0cf
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mde-plan1-getting-started.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mde-plan1-getting-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mde-plan1-getting-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 6c395217-c9bf-97e9-3c85-b734f2ba116b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mde-plan1-getting-started.md
 ---
 
-# Get started with Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint | Microsoft Learn
+# Get started with Microsoft Defender for Endpoint Plan 1 - Microsoft Defender for Endpoint
 
 The Microsoft Defender portal (https://security.microsoft.com) enables you to view information about detected threats, manage your alerts and incidents, take any needed action on detected threats, and manage devices. The Microsoft Defender portal is where you can get started interacting with the threat protection capabilities you get with Defender for Endpoint Plan 1. The following sections describe how to get started:
 

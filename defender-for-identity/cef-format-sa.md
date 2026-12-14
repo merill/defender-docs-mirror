@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: SIEM log reference - Microsoft Defender for Identity | Microsoft Learn
+description: Provides samples of logs sent from Microsoft Defender for Identity to your SIEM.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/cef-format-sa
+platformId: 6349b7aa-8639-3755-505b-4f5bd15b1c58
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-description: Provides samples of logs sent from Microsoft Defender for Identity to your SIEM.
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.topic: article
 ms.reviewer: rlitinsky
-locale: en-us
 document_id: 412770b0-79ce-3496-1fa6-482154e771bb
 document_version_independent_id: 412770b0-79ce-3496-1fa6-482154e771bb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/cef-format-sa.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cef-format-sa
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/cef-format-sa.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-platformId: 6349b7aa-8639-3755-505b-4f5bd15b1c58
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/cef-format-sa.md
 ---
 
-# SIEM log reference - Microsoft Defender for Identity | Microsoft Learn
+# SIEM log reference - Microsoft Defender for Identity
 
 Defender for Identity can forward security alert and health alert events to your SIEM. Alerts and events are in the CEF format. This reference article provides samples of the logs sent to your SIEM.
 

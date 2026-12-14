@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Review and classify critical assets in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to manage critical assets in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/classify-critical-assets
+platformId: 47fe1f9c-dc1d-10eb-e0d6-6c5fcc858a03
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to manage critical assets in Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2025-09-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-08T00:00:00Z
 document_id: 3dfbd3e5-3684-3e3b-dfae-aa4579a26716
 document_version_independent_id: 3dfbd3e5-3684-3e3b-dfae-aa4579a26716
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/classify-critical-assets.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: classify-critical-assets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/classify-critical-assets.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 47fe1f9c-dc1d-10eb-e0d6-6c5fcc858a03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/classify-critical-assets.md
 ---
 
-# Review and classify critical assets in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Review and classify critical assets in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 [Microsoft Security Exposure Management](microsoft-security-exposure-management) keeps your business-critical assets secure and available. Critical assets help the SOC team prioritize efforts to improve the organization's security posture. Focusing on critical assets ensures that the most important assets are protected against the risk of data breaches and operational disruptions. This article describes how to work with critical assets.
 

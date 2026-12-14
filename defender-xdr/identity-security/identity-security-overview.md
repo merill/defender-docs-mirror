@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Identity Security Overview - Microsoft Defender XDR | Microsoft Learn
+description: Protect your organization from identity-based threats with Microsoft Defender's integrated identity security solution. Detect, investigate, and respond to attacks across your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/identity-security/identity-security-overview
-author: AbbyMSFT
-ms.author: abbyweisberg
+platformId: cc612a53-d3a9-c944-616b-a3e04e434953
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: martin77s
+ms.author: maschvar
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Protect your organization from identity-based threats with Microsoft Defender's integrated identity security solution. Detect, investigate, and respond to attacks across your environment.
 ms.reviewer: maelgami
-ms.date: 2026-02-18T00:00:00.0000000Z
+ms.date: 2026-02-18T00:00:00Z
 ms.topic: article
 ms.service: defender-xdr
-locale: en-us
 document_id: 12ffc0af-0963-c86f-ad5a-fc030a8d0939
 document_version_independent_id: 12ffc0af-0963-c86f-ad5a-fc030a8d0939
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/identity-security/identity-security-overview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identity-security/identity-security-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/identity-security/identity-security-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: cc612a53-d3a9-c944-616b-a3e04e434953
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/identity-security/identity-security-overview.md
 ---
 
-# Microsoft Defender Identity Security Overview - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender Identity Security Overview - Microsoft Defender XDR
 
 Microsoft Defender identity security detects, investigates, and responds to threats that target digital identities. Because identities are a primary attack vector in enterprise breaches, identity security is a core part of modern security architecture. Defender monitors identity activity, analyzes behavior, and detects anomalies that indicate malicious activity. When threats are identified, it supports rapid response actions such as isolating accounts, enforcing authentication controls, and triggering automated remediation.
 

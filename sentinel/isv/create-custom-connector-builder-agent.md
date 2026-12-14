@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Build custom connectors with AI in Microsoft Sentinel | Microsoft Learn
+description: Build custom Microsoft Sentinel data connectors with the generally available connector builder agent in Visual Studio Code. Reduce initial creation time from weeks to minutes.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/create-custom-connector-builder-agent
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 4e08d847-7e93-0957-76a8-d6dc1e62ec94
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Build custom Microsoft Sentinel data connectors with the generally available connector builder agent in Visual Studio Code. Reduce initial creation time from weeks to minutes.
 ms.reviewer: krishsa
 ms.topic: how-to
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1012
-locale: en-us
 document_id: 8b92c3bd-b6dd-313e-29bc-244083dc8b8e
 document_version_independent_id: c3349ea9-dad2-2a52-f4fe-c171c0cd3aa1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/create-custom-connector-builder-agent.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/create-custom-connector-builder-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/create-custom-connector-builder-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/911a44a7-2f6c-477c-810f-dc8b7d425cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/14f2b9d5-6f06-45a8-ac5f-313eaa351153
-platformId: 4e08d847-7e93-0957-76a8-d6dc1e62ec94
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/create-custom-connector-builder-agent.md
 ---
 
-# Build custom connectors with AI in Microsoft Sentinel | Microsoft Learn
+# Build custom connectors with AI in Microsoft Sentinel
 
 The Microsoft Sentinel connector builder agent is generally available and builds data connectors in minutes using the AI‑assisted workflow in the Microsoft Sentinel extension for Visual Studio Code (VS Code) with GitHub Copilot. This low‑code experience guides developers and Independent Software Vendors (ISVs) end‑to‑end by autonomously generating schemas, deployment assets, connector UI, secure secret handling, and polling logic. Built‑in validation surfaces any polling issues early, so you can validate event logs before deploying and ingesting data.
 

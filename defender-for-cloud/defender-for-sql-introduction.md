@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Benefits and Features of Defender for Azure SQL Databases - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Microsoft Defender for Azure SQL Databases helps you discover, track, and mitigate vulnerabilities, and alerts you to potential threats.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-introduction
+platformId: e5c45b61-f5f7-957a-8d64-ffd252e21bad
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
-description: Learn how Microsoft Defender for Azure SQL Databases helps you discover, track, and mitigate vulnerabilities, and alerts you to potential threats.
-ms.date: 2025-05-13T00:00:00.0000000Z
+ms.date: 2025-05-13T00:00:00Z
 ms.topic: overview
 ms.custom: references_regions
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1d386127-b5e2-34cf-112f-638299ac088a
 document_version_independent_id: acc7d46e-058f-ebb3-f36e-2d7413257362
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-sql-introduction.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-sql-introduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-sql-introduction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab7faaf-d791-4a26-96a2-3b11738538e7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/302e28b0-1f09-4811-9a9b-2a72e0770581
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: e5c45b61-f5f7-957a-8d64-ffd252e21bad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-sql-introduction.md
 ---
 
-# Benefits and Features of Defender for Azure SQL Databases - Microsoft Defender for Cloud | Microsoft Learn
+# Benefits and Features of Defender for Azure SQL Databases - Microsoft Defender for Cloud
 
 In Microsoft Defender for Cloud, the *Defender for Azure SQL Databases* plan within Defender for Databases helps you discover and mitigate potential [database vulnerabilities](sql-azure-vulnerability-assessment-overview). It alerts you to anomalous activities that might indicate a threat to your databases.
 

@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Best practices for Microsoft Sentinel | Microsoft Learn
+description: Learn about best practices to employ when managing your Log Analytics workspace for Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/best-practices
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 46b5e0af-571c-4c8c-4918-89633387bb4d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn about best practices to employ when managing your Log Analytics workspace for Microsoft Sentinel.
 ms.reviewer: abhiag
 ms.topic: best-practice
-ms.date: 2025-07-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-16T00:00:00Z
 document_id: e4c560cc-6996-366b-3dc3-3a5e860fe821
 document_version_independent_id: 8004ed5f-86cc-50fc-58c0-cc44562cfcb0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/best-practices.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 46b5e0af-571c-4c8c-4918-89633387bb4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/best-practices.md
 ---
 
-# Best practices for Microsoft Sentinel | Microsoft Learn
+# Best practices for Microsoft Sentinel
 
 Best practice guidance is provided throughout the technical documentation for Microsoft Sentinel. This article highlights some key guidance to use when deploying, managing, and using Microsoft Sentinel.
 

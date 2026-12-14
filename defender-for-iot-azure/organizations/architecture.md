@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: Defender for IoT - OT architecture and components - Microsoft Defender for IoT | Microsoft Learn
+description: Discover the OT architecture and data flow of Microsoft Defender for IoT, providing comprehensive coverage and visibility from diverse data sources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/architecture
-author: limwainstein
-ms.author: lwainstein
+platformId: dc876b54-c5e0-6751-c5b5-ae65d1e51849
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Discover the OT architecture and data flow of Microsoft Defender for IoT, providing comprehensive coverage and visibility from diverse data sources.
 ms.topic: concept-article
-ms.date: 2025-01-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-30T00:00:00Z
 document_id: 718f08cc-5984-8422-9e9e-fda47abf9094
 document_version_independent_id: d3bf84c5-5246-b9da-a946-cc0d1a9fe358
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/architecture.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/architecture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/architecture.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: dc876b54-c5e0-6751-c5b5-ae65d1e51849
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/architecture.md
 ---
 
-# Defender for IoT - OT architecture and components - Microsoft Defender for IoT | Microsoft Learn
+# Defender for IoT - OT architecture and components - Microsoft Defender for IoT
 
 The Microsoft Defender for IoT system is built to provide broad coverage and visibility from diverse data sources. Review this architecture to understand how to plan your OT architecture accordingly.
 

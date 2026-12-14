@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Host firewall reporting in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Host and view firewall reporting in Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/host-firewall-reporting
-author: paulinbar
-ms.author: painbar
+platformId: bb75ffcc-7314-3177-69f4-3dcd31f76403
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Host and view firewall reporting in Microsoft Defender portal.
 ms.service: defender-endpoint
-ms.localizationpriority: medium
-ms.date: 2025-12-18T00:00:00.0000000Z
-ms.topic: concept-article
 ms.subservice: asr
+ms.localizationpriority: medium
+ms.date: 2025-12-18T00:00:00Z
+ms.topic: concept-article
 ms.collection:
 - m365-security
 - tier2
@@ -22,33 +24,22 @@ ms.collection:
 ms.custom:
 - admindeeplinkDEFENDER
 - sfi-image-nochange
-locale: en-us
 document_id: 57ed5ab0-a156-0e66-6f40-c559184b86ad
 document_version_independent_id: 57ed5ab0-a156-0e66-6f40-c559184b86ad
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/host-firewall-reporting.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: host-firewall-reporting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/host-firewall-reporting.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: bb75ffcc-7314-3177-69f4-3dcd31f76403
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/host-firewall-reporting.md
 ---
 
-# Host firewall reporting in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Host firewall reporting in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Firewall reporting in the [Microsoft Defender portal](https://security.microsoft.com) enables you to view Windows firewall reporting from a centralized location.
 

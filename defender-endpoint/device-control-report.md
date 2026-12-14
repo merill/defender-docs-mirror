@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: View device control events and information in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Monitor your organization's data security through device control reports.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-report
-author: limwainstein
-ms.author: lwainstein
+platformId: 8e5104c9-ca23-56c8-7603-5b988422a820
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Monitor your organization's data security through device control reports.
 ms.service: defender-endpoint
-ms.localizationpriority: medium
-ms.date: 2024-06-25T00:00:00.0000000Z
-ms.topic: article
 ms.subservice: asr
+ms.localizationpriority: medium
+ms.date: 2024-06-25T00:00:00Z
+ms.topic: article
 ms.collection:
 - m365-security
 - tier2
 - mde-asr
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: ee79560c-d3af-b74e-47e8-f930bb13f010
 document_version_independent_id: ee79560c-d3af-b74e-47e8-f930bb13f010
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-control-report.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-control-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-control-report.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 8e5104c9-ca23-56c8-7603-5b988422a820
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-control-report.md
 ---
 
-# View device control events and information in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# View device control events and information in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint device control helps protect your organization from potential data loss, malware, or other cyberthreats by allowing or preventing certain devices to be connected to users' computers. Your security team can view information about device control events with advanced hunting or by using the device control report.
 

@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Troubleshoot agent health issues with Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Investigate macOS Defender agent health issues
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mac-health-status
-author: paulinbar
-ms.author: painbar
+platformId: 8fde2cc4-d1bc-680a-b6bd-8c493aed9fac
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: j0shbregman
+ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate macOS Defender agent health issues
-ms.reviewer: lianx; joshbregman
-ms.localizationpriority: medium
+ms.reviewer: lianx
 ms.service: defender-endpoint
 ms.subservice: macos
+ms.localizationpriority: medium
 ms.topic: troubleshooting-general
-ms.date: 2025-06-06T00:00:00.0000000Z
+ms.date: 2025-06-06T00:00:00Z
 ms.collection:
 - m365-security
 - tier3
 - mde-macos
-locale: en-us
 document_id: 430644da-0660-7034-6ce1-846ec7a51dec
 document_version_independent_id: 430644da-0660-7034-6ce1-846ec7a51dec
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mac-health-status.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mac-health-status
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mac-health-status.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 8fde2cc4-d1bc-680a-b6bd-8c493aed9fac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mac-health-status.md
 ---
 
-# Troubleshoot agent health issues with Defender for Endpoint on macOS - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot agent health issues with Defender for Endpoint on macOS - Microsoft Defender for Endpoint
 
 ## Defender for Endpoint health status
 

@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: Evaluate Microsoft Defender Antivirus with security policies - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to evaluate Microsoft Defender Antivirus protection settings on Windows devices by using endpoint security policies in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/evaluate-mda-using-mde-security-settings-management
-author: chrisda
-ms.author: chrisda
+platformId: a55ecc62-92e9-3008-ee7a-82740381927a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: yongrhee
-description: Learn how to evaluate Microsoft Defender Antivirus protection settings on Windows devices by using endpoint security policies in the Microsoft Defender portal.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.subservice: edr
-ms.date: 2026-09-02T00:00:00.0000000Z
+ms.date: 2026-09-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 62f641a9-3e7c-0f2b-f0dc-3dcec9c3c601
 document_version_independent_id: 62f641a9-3e7c-0f2b-f0dc-3dcec9c3c601
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/evaluate-mda-using-mde-security-settings-management.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: evaluate-mda-using-mde-security-settings-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/evaluate-mda-using-mde-security-settings-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a55ecc62-92e9-3008-ee7a-82740381927a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/evaluate-mda-using-mde-security-settings-management.md
 ---
 
-# Evaluate Microsoft Defender Antivirus with security policies - Microsoft Defender for Endpoint | Microsoft Learn
+# Evaluate Microsoft Defender Antivirus with security policies - Microsoft Defender for Endpoint
 
 Use endpoint security policies in the Microsoft Defender portal to configure and test Microsoft Defender Antivirus and Windows protection features. The evaluation includes real-time protection, cloud-delivered protection, network protection, attack surface reduction (ASR) rules, and tamper protection.
 

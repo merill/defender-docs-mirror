@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: View threat intelligence in entity pages in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to view threat intelligence from Microsoft Threat Intelligence on IP, domain, URL, and file entity pages in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/entity-page-threat-intelligence
-author: poliveria
-ms.author: pauloliveria
+platformId: b566abc2-a3c1-e6c8-c828-84e2b833925a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to view threat intelligence from Microsoft Threat Intelligence on IP, domain, URL, and file entity pages in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,38 +19,26 @@ ms.collection:
 - highpri
 - tier1
 - usx-security
-ms.custom:
-- cx-ti
+ms.custom: cx-ti
 ms.topic: concept-article
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: ac63d89a-c19d-a90a-fae3-da62a782a67c
 document_version_independent_id: ac63d89a-c19d-a90a-fae3-da62a782a67c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/entity-page-threat-intelligence.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: entity-page-threat-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/entity-page-threat-intelligence.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b566abc2-a3c1-e6c8-c828-84e2b833925a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/entity-page-threat-intelligence.md
 ---
 
-# View threat intelligence in entity pages in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# View threat intelligence in entity pages in Microsoft Defender - Microsoft Defender XDR
 
 Important
 

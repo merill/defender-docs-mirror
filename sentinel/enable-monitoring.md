@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Turn on auditing and health monitoring in Microsoft Sentinel | Microsoft Learn
+description: Turn on auditing and health monitoring in Microsoft Sentinel to collect resource health and audit data in the SentinelHealth and SentinelAudit tables for monitoring, alerting, and investigation.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/enable-monitoring
-author: guywi-ms
-ms.author: guywild
+platformId: f6449cec-9cb3-cc0c-7b5d-5b550aa07f09
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Turn on auditing and health monitoring in Microsoft Sentinel to collect resource health and audit data in the SentinelHealth and SentinelAudit tables for monitoring, alerting, and investigation.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: ae3854ed-616a-3cf4-f140-afb3328dbdd6
 document_version_independent_id: a3eb6699-ea17-91b0-c9a5-54e2037b53f9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/enable-monitoring.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/enable-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/enable-monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: f6449cec-9cb3-cc0c-7b5d-5b550aa07f09
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/enable-monitoring.md
 ---
 
-# Turn on auditing and health monitoring in Microsoft Sentinel | Microsoft Learn
+# Turn on auditing and health monitoring in Microsoft Sentinel
 
 Monitor the health of supported Microsoft Sentinel resources and audit their integrity. Turn on auditing and health monitoring in Microsoft Sentinel's **Settings** page. Get insights on health drifts, such as the latest failure events or changes from success to failure states. Track unauthorized actions, and use audit and health data to create notifications and other automated actions.
 

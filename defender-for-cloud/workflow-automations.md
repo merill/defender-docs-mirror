@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Workflow Automation in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Automate security response in Microsoft Defender for Cloud using Azure Logic Apps. Explore triggers, manual runs, and DeployIfNotExist policies.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/workflow-automations
+platformId: da5d9b4f-46c9-a468-c41e-76d453fbb111
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Automate security response in Microsoft Defender for Cloud using Azure Logic Apps. Explore triggers, manual runs, and DeployIfNotExist policies.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: 8ad0685e-db59-8555-2f20-795750244d13
 document_version_independent_id: ff8d8137-d562-429b-2327-ac5478438ded
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/workflow-automations.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/workflow-automations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/workflow-automations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e60d1924-c4ad-4104-bd1b-973758bbac7a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91d5f984-ee3d-43c4-9daf-bb09a6bc4e1a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: da5d9b4f-46c9-a468-c41e-76d453fbb111
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/workflow-automations.md
 ---
 
-# Workflow Automation in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Workflow Automation in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 Every security program includes multiple workflows for incident response. These processes might include notifying relevant stakeholders, starting a change management process, and applying specific remediation steps.
 

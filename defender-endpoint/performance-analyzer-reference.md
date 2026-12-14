@@ -1,53 +1,45 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Antivirus Performance Analyzer reference - Microsoft Defender for Endpoint | Microsoft Learn
+description: Microsoft Defender Antivirus Performance Analyzer reference
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/performance-analyzer-reference
-author: chrisda
-ms.author: chrisda
+platformId: 37822f3f-33fe-3fd6-c5dc-8ca08fdb7c81
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender Antivirus Performance Analyzer reference
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.topic: troubleshooting
-ms.date: 2024-11-22T00:00:00.0000000Z
+ms.date: 2024-11-22T00:00:00Z
 ms.subservice: ngp
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-ngp
-ms.custom:
-- partner-contribution
+ms.custom: partner-contribution
 ai-usage: human-only
-locale: en-us
 document_id: 685f5122-8575-808e-be4b-6aa73105241b
 document_version_independent_id: 685f5122-8575-808e-be4b-6aa73105241b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/performance-analyzer-reference.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: performance-analyzer-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/performance-analyzer-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 37822f3f-33fe-3fd6-c5dc-8ca08fdb7c81
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/performance-analyzer-reference.md
 ---
 
-# Microsoft Defender Antivirus Performance Analyzer reference - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus Performance Analyzer reference - Microsoft Defender for Endpoint
 
 ## PowerShell reference
 

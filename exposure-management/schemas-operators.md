@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Schemas and operators in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: This article describes the enterprise exposure graph schemas and operators in Microsoft Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/schemas-operators
+platformId: c7ee30fd-75e8-65ab-b17b-085ed657747d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,37 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: This article describes the enterprise exposure graph schemas and operators in Microsoft Exposure Management.
 ms.topic: overview
-ms.date: 2024-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-04T00:00:00Z
 document_id: 01605021-6e49-c3f2-c877-5b77ae0451b1
 document_version_independent_id: 01605021-6e49-c3f2-c877-5b77ae0451b1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/schemas-operators.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: schemas-operators
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/schemas-operators.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: c7ee30fd-75e8-65ab-b17b-085ed657747d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/schemas-operators.md
 ---
 
-# Schemas and operators in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Schemas and operators in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 [Enterprise exposure graph schemas](cross-workload-attack-surfaces#enterprise-exposure-graph-schemas) in Microsoft Security Exposure Management provide attack surface information, to help you understand how potential threats might reach, and compromise, valuable assets. This article summarizes the exposure graph schema tables and operators.
 

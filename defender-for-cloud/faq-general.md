@@ -1,50 +1,40 @@
 ---
-layout: FAQ
 title: Common questions - General questions - Microsoft Defender for Cloud | Microsoft Learn
+description: Frequently asked general questions about Microsoft Defender for Cloud, a product that helps you prevent, detect, and respond to threats
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-general
-summary: >
-  <p>This article answers common general questions about Microsoft Defender for Cloud.
-
-  Use this FAQ to quickly find guidance about access, pricing, recommendations, alerts, and multicloud scenarios.</p>
+platformId: 044f405f-7793-675d-3d19-34e380bd1ca4
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+summary: "<p>This article answers common general questions about Microsoft Defender for Cloud.\nUse this FAQ to quickly find guidance about access, pricing, recommendations, alerts, and multicloud scenarios.</p>"
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Frequently asked general questions about Microsoft Defender for Cloud, a product that helps you prevent, detect, and respond to threats
 services: defender-for-cloud
 ms.topic: faq
-ms.date: 2026-06-18T00:00:00.0000000Z
+ms.date: 2026-06-18T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f6602bae-a1ab-c103-7a1a-5c87dd4487ce
 document_version_independent_id: 81da0f08-3d63-b4a5-785d-2133258a9b75
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-general.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-general
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-general.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 044f405f-7793-675d-3d19-34e380bd1ca4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-general.yml
 ---
 
-# Common questions - General questions - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions - General questions - Microsoft Defender for Cloud
 
 This article answers common general questions about Microsoft Defender for Cloud. Use this FAQ to quickly find guidance about access, pricing, recommendations, alerts, and multicloud scenarios.
 

@@ -1,53 +1,44 @@
 ---
-layout: Conceptual
 title: User Experiences in Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
+description: Microsoft Defender for Endpoint on Android gets a refreshed interface with new dashboards, feature tiles, and alert cards. Learn how these updates help your users.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/android-new-ux
-author: paulinbar
-ms.author: painbar
+platformId: 0eb65400-0bb4-6c16-ea52-d70c3773feb7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: Smwasson
+ms.author: smwasson
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender for Endpoint on Android gets a refreshed interface with new dashboards, feature tiles, and alert cards. Learn how these updates help your users.
-ms.service: defender-endpoint
-ms.localizationpriority: medium
 ms.reviewer: denishdonga
+ms.service: defender-endpoint
+ms.subservice: android
+ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-android
 ms.topic: reference
-ms.subservice: android
-ms.date: 2025-11-06T00:00:00.0000000Z
+ms.date: 2025-11-06T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 06b92a20-8137-9cf8-cbe4-eeb61f456ec2
 document_version_independent_id: 06b92a20-8137-9cf8-cbe4-eeb61f456ec2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/android-new-ux.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: android-new-ux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/android-new-ux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0eb65400-0bb4-6c16-ea52-d70c3773feb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/android-new-ux.md
 ---
 
-# User Experiences in Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint | Microsoft Learn
+# User Experiences in Microsoft Defender for Endpoint on Android - Microsoft Defender for Endpoint
 
 As part of our ongoing commitment to deliver exceptional user experiences, we're excited to announce a series of upcoming changes to the user interface and overall experience of our **Microsoft Defender for Endpoint** mobile app.
 

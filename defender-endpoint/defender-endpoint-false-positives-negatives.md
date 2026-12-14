@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Address false positives/negatives in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to identify, investigate, and resolve false positives and false negatives in Microsoft Defender for Endpoint, including submissions and exclusions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-false-positives-negatives
-author: chrisda
-ms.author: chrisda
+platformId: 3edfc92c-8d6f-1718-8e1c-4f15668f5130
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to identify, investigate, and resolve false positives and false negatives in Microsoft Defender for Endpoint, including submissions and exclusions.
 ms.service: defender-endpoint
 ms.subservice: ngp
 ms.localizationpriority: medium
-ms.date: 2026-09-01T00:00:00.0000000Z
+ms.date: 2026-09-01T00:00:00Z
 ms.collection:
 - m365-security
 - m365initiative-defender-endpoint
@@ -29,31 +31,22 @@ ms.custom:
 - sfi-image-nochange
 - msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: d5e24c59-e598-f359-885b-111a9e405cbd
 document_version_independent_id: d5e24c59-e598-f359-885b-111a9e405cbd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/defender-endpoint-false-positives-negatives.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-endpoint-false-positives-negatives
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/defender-endpoint-false-positives-negatives.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 3edfc92c-8d6f-1718-8e1c-4f15668f5130
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/defender-endpoint-false-positives-negatives.md
 ---
 
-# Address false positives/negatives in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Address false positives/negatives in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 In endpoint protection solutions, a *false positive* is a file, process, or other entity incorrectly identified as malicious. A *false negative* is a malicious entity that the solution doesn't detect. False positives and false negatives can occur with any threat protection solution, including [Microsoft Defender for Endpoint](microsoft-defender-endpoint).
 

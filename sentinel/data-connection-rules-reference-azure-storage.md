@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Azure Storage Blob data connector reference for the Codeless Connector Framework - Microsoft Sentinel | Microsoft Learn
+description: This article provides reference JSON fields and properties for creating the Azure Storage Blob data connector type and its data connection rules as part of the Codeless Connector Framework.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/data-connection-rules-reference-azure-storage
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: b491c529-572d-6036-cb3d-fbaab7428e6f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article provides reference JSON fields and properties for creating the Azure Storage Blob data connector type and its data connection rules as part of the Codeless Connector Framework.
 ms.reviewer: krishsa
 ms.topic: reference
-ms.date: 2026-08-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-07T00:00:00Z
 document_id: 0d0ea407-0760-9210-4631-c17e726c8040
 document_version_independent_id: 7fd8f790-5513-8a1b-b1a1-7f431890219e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/data-connection-rules-reference-azure-storage.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/data-connection-rules-reference-azure-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/data-connection-rules-reference-azure-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-- https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: b491c529-572d-6036-cb3d-fbaab7428e6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/data-connection-rules-reference-azure-storage.md
 ---
 
-# Azure Storage Blob data connector reference for the Codeless Connector Framework - Microsoft Sentinel | Microsoft Learn
+# Azure Storage Blob data connector reference for the Codeless Connector Framework - Microsoft Sentinel
 
 To create an Azure Storage Blob data connector with the Codeless Connector Framework (CCF), use this reference in addition to the [Microsoft Sentinel REST API for Data Connectors](/en-us/rest/api/securityinsights/data-connectors/create-or-update) article.
 

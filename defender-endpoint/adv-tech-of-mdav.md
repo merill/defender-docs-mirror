@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Advanced Technologies at the Core of Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+description: Microsoft Defender Antivirus uses client and cloud engines, machine learning, and behavior monitoring to stop threats in real time. Learn about these technologies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/adv-tech-of-mdav
-author: chrisda
-ms.author: chrisda
+platformId: 34e83cd2-d71d-b8cb-de57-b7fe35c27546
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender Antivirus uses client and cloud engines, machine learning, and behavior monitoring to stop threats in real time. Learn about these technologies.
 ms.reviewer: yongrhee
 ms.service: defender-endpoint
 ms.topic: overview
-ms.date: 2025-01-24T00:00:00.0000000Z
+ms.date: 2025-01-24T00:00:00Z
 ms.subservice: ngp
 ms.localizationpriority: medium
 ms.custom: partner-contribution
-locale: en-us
 document_id: 26355eec-77f2-0c26-2b09-755bfd37aac9
 document_version_independent_id: 26355eec-77f2-0c26-2b09-755bfd37aac9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/adv-tech-of-mdav.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: adv-tech-of-mdav
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/adv-tech-of-mdav.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: 34e83cd2-d71d-b8cb-de57-b7fe35c27546
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/adv-tech-of-mdav.md
 ---
 
-# Advanced Technologies at the Core of Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn
+# Advanced Technologies at the Core of Microsoft Defender Antivirus - Microsoft Defender for Endpoint
 
 Microsoft Defender Antivirus and the multiple engines that lead to the advanced detection and prevention technologies under the hood to detect and stop a wide range of threats and attacker techniques at multiple points, as depicted in the following diagram:
 

@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Create SSL/TLS certificates for OT appliances - Microsoft Defender for IoT | Microsoft Learn
+description: Learn how to create SSL/TLS certificates for use with Microsoft Defender for IOT OT sensors.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/ot-deploy/create-ssl-certificates
-author: limwainstein
-ms.author: lwainstein
+platformId: 4a325fa7-1f6f-0935-5da8-b6fa1555d8e7
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: Learn how to create SSL/TLS certificates for use with Microsoft Defender for IOT OT sensors.
-ms.date: 2023-01-17T00:00:00.0000000Z
+ms.date: 2023-01-17T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 62c012ae-802c-bac0-fd61-9dd09f0d0b36
 document_version_independent_id: 436566da-ef36-09f7-82f7-17b0c685c095
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/ot-deploy/create-ssl-certificates.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: defender-for-iot/organizations/ot-deploy/create-ssl-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/ot-deploy/create-ssl-certificates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: 4a325fa7-1f6f-0935-5da8-b6fa1555d8e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/ot-deploy/create-ssl-certificates.md
 ---
 
-# Create SSL/TLS certificates for OT appliances - Microsoft Defender for IoT | Microsoft Learn
+# Create SSL/TLS certificates for OT appliances - Microsoft Defender for IoT
 
 This article is one in a series of articles describing the [deployment path](ot-deploy-path) for OT monitoring with Microsoft Defender for IoT, and describes how to create CA-signed certificates to use with Defender for IoT on-premises OT sensor appliances.
 

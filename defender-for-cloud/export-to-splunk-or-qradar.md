@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Set up Azure Resources to Export Security Alerts to IBM QRadar and Splunk - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to configure the required Azure resources in the Azure portal to stream security alerts to IBM QRadar and Splunk.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/export-to-splunk-or-qradar
+platformId: 65de6c9e-cf05-67fd-4368-fa7f5407b468
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to configure the required Azure resources in the Azure portal to stream security alerts to IBM QRadar and Splunk.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1013
-locale: en-us
 document_id: f3507cc9-407f-b66d-3283-a0c25cee7ce3
 document_version_independent_id: 0dc171eb-4d01-d14a-93f5-c043fbbe4397
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/export-to-splunk-or-qradar.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/export-to-splunk-or-qradar
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/export-to-splunk-or-qradar.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 65de6c9e-cf05-67fd-4368-fa7f5407b468
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/export-to-splunk-or-qradar.md
 ---
 
-# Set up Azure Resources to Export Security Alerts to IBM QRadar and Splunk - Microsoft Defender for Cloud | Microsoft Learn
+# Set up Azure Resources to Export Security Alerts to IBM QRadar and Splunk - Microsoft Defender for Cloud
 
 To stream Microsoft Defender for Cloud security alerts to IBM QRadar and Splunk, set up resources in Azure, such as Azure Event Hubs and Microsoft Entra ID. Use these instructions to configure these resources in the Azure portal. You can also configure them by using a PowerShell script. Before you configure the Azure resources for exporting alerts to QRadar and Splunk, review [Stream alerts to QRadar and Splunk](export-to-siem#stream-alerts-to-qradar-and-splunk).
 

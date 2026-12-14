@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Set up your Microsoft Defender XDR trial lab or pilot environment - Microsoft Defender XDR | Microsoft Learn
+description: Set up a dedicated Microsoft Defender XDR trial lab or pilot environment in the Microsoft Defender portal, including tenant provisioning and subscription activation for a non-production evaluation.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/setup-m365deval
-author: guywi-ms
-ms.author: guywild
+platformId: b77a3a1b-4537-77a2-4fcf-bd2a40ecd7bb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Set up a dedicated Microsoft Defender XDR trial lab or pilot environment in the Microsoft Defender portal, including tenant provisioning and subscription activation for a non-production evaluation.
 search.appverid: met150
 ms.service: defender-xdr
 ms.localizationpriority: medium
@@ -21,36 +23,25 @@ ms.collection:
 - highpri
 - tier1
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0608bbe2-9138-64a6-75f7-862f23734391
 document_version_independent_id: 0608bbe2-9138-64a6-75f7-862f23734391
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/setup-m365deval.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: setup-m365deval
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/setup-m365deval.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: b77a3a1b-4537-77a2-4fcf-bd2a40ecd7bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/setup-m365deval.md
 ---
 
-# Set up your Microsoft Defender XDR trial lab or pilot environment - Microsoft Defender XDR | Microsoft Learn
+# Set up your Microsoft Defender XDR trial lab or pilot environment - Microsoft Defender XDR
 
 **Applies to:**
 

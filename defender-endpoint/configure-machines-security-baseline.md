@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Increase compliance with the Microsoft Defender for Endpoint security baseline - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to deploy the Microsoft Defender for Endpoint security baseline in Intune and track device compliance against recommended security controls.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-machines-security-baseline
-author: limwainstein
-ms.author: lwainstein
+platformId: 0a62165f-0085-14b9-72a1-a0aee3d8daff
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to deploy the Microsoft Defender for Endpoint security baseline in Intune and track device compliance against recommended security controls.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,34 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: bd7672f3-284d-cacc-021f-f5bbba306b1f
 document_version_independent_id: bd7672f3-284d-cacc-021f-f5bbba306b1f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-machines-security-baseline.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-machines-security-baseline
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-machines-security-baseline.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0a62165f-0085-14b9-72a1-a0aee3d8daff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-machines-security-baseline.md
 ---
 
-# Increase compliance with the Microsoft Defender for Endpoint security baseline - Microsoft Defender for Endpoint | Microsoft Learn
+# Increase compliance with the Microsoft Defender for Endpoint security baseline - Microsoft Defender for Endpoint
 
 Microsoft Intune security baselines are groups of preconfigured Windows settings recommended by the relevant Microsoft security teams. The Microsoft Defender for Endpoint security baseline helps you configure and enforce Defender security settings on managed Windows devices.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Alert classification for suspicious email forwarding activity - Microsoft Defender XDR | Microsoft Learn
+description: Investigate suspicious email forwarding activity alerts, determine whether they are true or false positives, and take recommended remediation steps.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/alert-grading-playbook-email-forwarding
-author: guywi-ms
-ms.author: guywild
+platformId: 9f83c831-0e84-92a5-7b9e-07e39217cd0c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate suspicious email forwarding activity alerts, determine whether they are true or false positives, and take recommended remediation steps.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -17,35 +19,24 @@ ms.collection:
 - tier2
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1016
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: aa338f41-76ef-3362-4c08-f6d87d1a9012
 document_version_independent_id: aa338f41-76ef-3362-4c08-f6d87d1a9012
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/alert-grading-playbook-email-forwarding.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alert-grading-playbook-email-forwarding
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/alert-grading-playbook-email-forwarding.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 9f83c831-0e84-92a5-7b9e-07e39217cd0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/alert-grading-playbook-email-forwarding.md
 ---
 
-# Alert classification for suspicious email forwarding activity - Microsoft Defender XDR | Microsoft Learn
+# Alert classification for suspicious email forwarding activity - Microsoft Defender XDR
 
 Threat actors can use compromised user accounts for several malicious purposes, including reading emails in a user's inbox, forwarding emails to external recipients, and sending phishing mails, among others. The targeted user might be unaware that their emails are being forwarded. Undetected email forwarding is a common tactic that attackers use when user accounts are compromised.
 

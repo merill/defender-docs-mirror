@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Summarize Email Threats with Microsoft Security Copilot in Email Entity - Microsoft Defender for Office 365 | Microsoft Learn
+description: With the Security Copilot integration available in the Email Entity page, analysts can quickly understand why an email was delivered, blocked, quarantined, or remediated without manually reviewing large volumes of security signals and events.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/security-copilot-in-email-entity
+platformId: 35a7e53d-8e6d-6173-1962-de0decf443dd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: ajaj-shaikh
 ms.author: ajajshaikh
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-09-15T00:00:00.0000000Z
+ms.date: 2026-09-15T00:00:00Z
 ms.topic: article
 ms.service: defender-office-365
 ms.localizationpriority: medium
@@ -17,32 +20,23 @@ ms.collection:
 - m365-security
 - tier1
 - highpri
-ms.custom:
-- sfi-image-nochange
-description: With the Security Copilot integration available in the Email Entity page, analysts can quickly understand why an email was delivered, blocked, quarantined, or remediated without manually reviewing large volumes of security signals and events.
-locale: en-us
+ms.custom: sfi-image-nochange
 document_id: 1766535b-b6b5-375b-f68b-ab5564f86d48
 document_version_independent_id: 1766535b-b6b5-375b-f68b-ab5564f86d48
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/security-copilot-in-email-entity.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-copilot-in-email-entity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/security-copilot-in-email-entity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 35a7e53d-8e6d-6173-1962-de0decf443dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/security-copilot-in-email-entity.md
 ---
 
-# Summarize Email Threats with Microsoft Security Copilot in Email Entity - Microsoft Defender for Office 365 | Microsoft Learn
+# Summarize Email Threats with Microsoft Security Copilot in Email Entity - Microsoft Defender for Office 365
 
 Microsoft Defender for Office 365 applies the capabilities of [Security Copilot](/en-us/security-copilot/microsoft-security-copilot) to help security operations centre (SOC) analysts investigate email-based threats more efficiently. With the Security Copilot integration available in the Email Entity page, analysts can quickly understand why an email was delivered, blocked, quarantined, or remediated without manually reviewing large volumes of security signals and events. Email investigations often require analysts to correlate threat detections, email delivery actions, user interactions, policy decisions, and post-delivery remediation activities. Security Copilot streamlines this process by generating contextual summaries that explain the email's journey, threat posture, and the reasoning behind security decisions. This article describes the Security Copilot capabilities available within the Email Entity page, including Email Summary and Detonation Summary experiences.
 

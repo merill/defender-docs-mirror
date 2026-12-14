@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Protect AI agents from trusted-identity attacks (preview) - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft Defender detects and disrupts device code phishing attacks that weaponize trusted agent workflows to turn identity compromise into downstream resource abuse.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/protect-ai-agents-from-trusted-identity-attacks
+platformId: d3c7870f-d112-5aae-26e5-7636becbbf8a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: shragar
 ms.author: shragar
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender detects and disrupts device code phishing attacks that weaponize trusted agent workflows to turn identity compromise into downstream resource abuse.
 ms.service: microsoft-defender
 ms.topic: concept-article
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.reviewer: itaicohen
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 6d6e526e-9290-6e53-f3d7-c3f6568c1e37
 document_version_independent_id: 6d6e526e-9290-6e53-f3d7-c3f6568c1e37
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-for-ai/protect-ai-agents-from-trusted-identity-attacks.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/protect-ai-agents-from-trusted-identity-attacks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-for-ai/protect-ai-agents-from-trusted-identity-attacks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/341fdab2-4964-4759-8241-f5820b012a47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cc1f92bb-c0d6-4d40-99ce-dabea3161a84
-platformId: d3c7870f-d112-5aae-26e5-7636becbbf8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-for-ai/protect-ai-agents-from-trusted-identity-attacks.md
 ---
 
-# Protect AI agents from trusted-identity attacks (preview) - Microsoft Defender XDR | Microsoft Learn
+# Protect AI agents from trusted-identity attacks (preview) - Microsoft Defender XDR
 
 Important
 

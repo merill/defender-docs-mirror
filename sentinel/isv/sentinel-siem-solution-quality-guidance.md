@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel SIEM solution quality guidelines | Microsoft Learn
+description: Learn quality requirements and best practices to build, publish, and maintain Microsoft Sentinel SIEM solutions that deliver immediate customer value.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-siem-solution-quality-guidance
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: e654b808-6edc-8886-31f5-755342352c52
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn quality requirements and best practices to build, publish, and maintain Microsoft Sentinel SIEM solutions that deliver immediate customer value.
-ms.reviewer: 
+ms.reviewer: ''
 ms.topic: concept-article
-ms.date: 2026-06-02T00:00:00.0000000Z
+ms.date: 2026-06-02T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ai-usage: ai-assisted
-locale: en-us
 document_id: eb10339e-2551-19f2-2ffb-7e2a49762003
 document_version_independent_id: d9e4b285-0626-aa91-844c-1ea33ed0b6ee
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-siem-solution-quality-guidance.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-siem-solution-quality-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-siem-solution-quality-guidance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3439c05e-99ce-45d1-b266-9322ea647316
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/23472108-2f8d-47d2-b07a-c0b1e9d492b6
-platformId: e654b808-6edc-8886-31f5-755342352c52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-siem-solution-quality-guidance.md
 ---
 
-# Microsoft Sentinel SIEM solution quality guidelines | Microsoft Learn
+# Microsoft Sentinel SIEM solution quality guidelines
 
 Use these guidelines to build Microsoft Sentinel SIEM solutions that deliver value as soon as customers install them.
 

@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Threat analytics in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn about emerging threats and attack techniques and how to stop them. Assess their impact to your organization and evaluate your organizational resilience.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/threat-analytics
-author: poliveria
-ms.author: pauloliveria
+platformId: 81956832-28fb-999b-5112-09f4c2106b5e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Learn about emerging threats and attack techniques and how to stop them. Assess their impact to your organization and evaluate your organizational resilience.
+ms.reviewer: ''
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -23,35 +25,25 @@ ms.custom:
 - cx-ti
 - cx-ta
 - seo-marvel-apr2020
-ms.date: 2026-11-08T00:00:00.0000000Z
+- msecd-doc-authoring-1032
+ms.date: 2026-12-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 404ef180-7085-e1f1-a987-625979517952
 document_version_independent_id: 404ef180-7085-e1f1-a987-625979517952
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/threat-analytics.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: threat-analytics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/threat-analytics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 81956832-28fb-999b-5112-09f4c2106b5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/threat-analytics.md
 ---
 
-# Threat analytics in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Threat analytics in Microsoft Defender - Microsoft Defender XDR
 
 **Applies to:**
 
@@ -108,46 +100,6 @@ Important
 
 You have visibility to all threat analytics reports even if you have just one of the supported products. However, you need each product and role to see that product's specific incidents, assets, exposure, and recommended actions associated with the threat.
 
-## View the threat analytics dashboard
-
-The threat analytics dashboard (https://security.microsoft.com/threatanalytics3) highlights the reports that are most relevant to your organization. It summarizes the threats in the following sections:
-
-- **Latest threats**—lists the most recently published or updated threat reports, along with the number of active and resolved alerts.
-- **High-impact threats**—lists the threats that have the highest impact to your organization. This section lists threats with the highest number of active and resolved alerts first.
-- **Highest exposure threats**—lists threats to which your organization has the highest exposure. Your exposure level to a threat is calculated using two pieces of information: how severe the vulnerabilities associated with the threat are, and how many devices in your organization could be exploited by those vulnerabilities.
-
-[![Screenshot of the threat analytics dashboard,](media/threat-analytics/ta_dashboard_mtp.png)](media/threat-analytics/ta_dashboard_mtp.png#lightbox)
-
-Select a threat from the dashboard to view the report for that threat. You can also select the **Search** field to key in a keyword that's related to the threat analytics report that you'd like to read.
-
-### View reports by category
-
-You can filter the threat report list and view the most relevant reports according to the following options:
-
-- **Threat tags**—assist you in viewing the most relevant reports according to a specific threat category. For example, the **Ransomware** tag includes all reports related to ransomware.
-
-    The Microsoft Threat Intelligence team adds threat tags to each threat report. The following threat tags are currently available:
-
-    - Ransomware
-    - Phishing
-    - Activity group
-    - Vulnerability
-- **Category**—assists you in viewing the most relevant reports according to a specific report type. For example, the **Actor** category includes all threat actor profiles, and the **OSINT** category surfaces open-source intelligence articles from external sources. [Learn more about the different analyst report types](threat-analytics-analyst-reports#know-the-different-analyst-report-types)
-
-These filters assist you in efficiently reviewing the threat report list. For example, you can view all threat reports related to the ransomware category, or threat reports that involve vulnerabilities.
-
-Categories are presented at the top of the threat analytics page. Counters show the number of available reports under each category.
-
-[![Screenshot of the threat analytics report types.](media/threat-analytics/ta-dashboard-tags.png)](media/threat-analytics/ta-dashboard-tags.png#lightbox)
-
-To add report filter types in your dashboard, select **Filters**, choose from the list, and select **Add**.
-
-[![Screenshot of the threat analytics Add filters option.](media/threat-analytics/ta-taglist-mtp.png)](media/threat-analytics/ta-taglist-mtp.png#lightbox)
-
-To set the types of reports you want in the list based on the available filters, select a filter type (for example, **Threat tags**), choose from the list, and select **Apply**.
-
-[![Screenshot of the Filters list in Threat tags.](media/threat-analytics/ta-threattag-filters-mtp.png)](media/threat-analytics/ta-threattag-filters-mtp.png#lightbox)
-
 ## View a threat analytics report
 
 Each threat analytics report provides information in several sections:
@@ -164,7 +116,7 @@ Each threat analytics report provides information in several sections:
 
 The **Overview** section provides a preview of the detailed analyst report. It also provides charts that highlight the impact of the threat to your organization, and your exposure through misconfigured and unpatched devices.
 
-[![Screenshot of the overview section of a threat analytics report.](media/threat-analytics/ta_overview_mtp.png)](media/threat-analytics/ta_overview_mtp.png#lightbox)
+[![Screenshot of a threat analytics report overview showing the analyst report, Perception sessions, related incidents, alerts, recommended actions, and impacted assets.](media/threat-analytics/threat-report-overview.png)](media/threat-analytics/threat-report-overview.png#lightbox)
 
 #### Understand the threat and its tactics, techniques, and procedures
 

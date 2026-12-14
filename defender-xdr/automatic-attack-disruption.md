@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Automatic attack disruption in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Automatically contain assets controlled by attackers by using automatic attack disruption in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption
-author: guywi-ms
-ms.author: guywild
+platformId: ed0ab031-e0da-681b-9fd3-758b87eba8ec
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Automatically contain assets controlled by attackers by using automatic attack disruption in Microsoft Defender.
 ms.service: defender-xdr
 ms.reviewer: Ofer Shreiber
 ms.localizationpriority: medium
@@ -19,34 +21,23 @@ ms.collection:
 - usx-security
 ms.topic: concept-article
 ai-usage: ai-assisted
-ms.date: 2026-06-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-06-11T00:00:00Z
 document_id: e2a2fcc5-295f-80e4-4192-13023e5f5e67
 document_version_independent_id: e2a2fcc5-295f-80e4-4192-13023e5f5e67
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/automatic-attack-disruption.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: automatic-attack-disruption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/automatic-attack-disruption.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: ed0ab031-e0da-681b-9fd3-758b87eba8ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/automatic-attack-disruption.md
 ---
 
-# Automatic attack disruption in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Automatic attack disruption in Microsoft Defender - Microsoft Defender XDR
 
 Microsoft Defender correlates millions of individual signals to identify active ransomware campaigns or other sophisticated attacks in the environment with high confidence. While an attack is in progress, Defender disrupts the attack by automatically containing compromised assets that the attacker is using through automatic attack disruption.
 

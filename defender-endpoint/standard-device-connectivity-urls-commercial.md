@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Endpoint standard connectivity URLs - commercial - Microsoft Defender for Endpoint | Microsoft Learn
+description: Get a list of the standard connectivity URLs required to onboard and maintain devices in Microsoft Defender for Endpoint in US commercial cloud environments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/standard-device-connectivity-urls-commercial
+platformId: 40d3f024-a5ec-0bc4-4603-042772f19fd9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get a list of the standard connectivity URLs required to onboard and maintain devices in Microsoft Defender for Endpoint in US commercial cloud environments.
 ms.topic: how-to
 ms.service: defender-endpoint
 ms.subservice: onboard
@@ -17,33 +19,26 @@ ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-ms.reviewer: 
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-07-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: fbf1ba55-e25d-3845-f203-e798e68c1872
 document_version_independent_id: fbf1ba55-e25d-3845-f203-e798e68c1872
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/standard-device-connectivity-urls-commercial.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standard-device-connectivity-urls-commercial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/standard-device-connectivity-urls-commercial.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 40d3f024-a5ec-0bc4-4603-042772f19fd9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/standard-device-connectivity-urls-commercial.md
 ---
 
-# Microsoft Defender for Endpoint standard connectivity URLs - commercial - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender for Endpoint standard connectivity URLs - commercial - Microsoft Defender for Endpoint
 
 This article lists the URLs needed to onboard and maintain devices in Microsoft Defender for Endpoint in commercial cloud environments. Use this list to set up firewall or proxy allow rules so devices can reach the required services.
 

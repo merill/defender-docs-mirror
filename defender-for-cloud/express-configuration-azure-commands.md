@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Express configuration Azure Command Line Interface (CLI) commands reference - Microsoft Defender for Cloud | Microsoft Learn
+description: In this article, you can review the Express configuration Azure Command Line Interface (CLI) commands reference and copy example scripts to use in your environments.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/express-configuration-azure-commands
+platformId: c4f5da55-def0-fb78-9977-3b4093d4f858
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: In this article, you can review the Express configuration Azure Command Line Interface (CLI) commands reference and copy example scripts to use in your environments.
 ms.topic: sample
 ms.custom: devx-track-azurecli
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: bd00424c-7757-f889-5910-40c3dfc70def
 document_version_independent_id: 3c1577ac-619a-ac42-e1c6-83df5c19228d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/express-configuration-azure-commands.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/express-configuration-azure-commands
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/express-configuration-azure-commands.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: c4f5da55-def0-fb78-9977-3b4093d4f858
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/express-configuration-azure-commands.md
 ---
 
-# Express configuration Azure Command Line Interface (CLI) commands reference - Microsoft Defender for Cloud | Microsoft Learn
+# Express configuration Azure Command Line Interface (CLI) commands reference - Microsoft Defender for Cloud
 
 Important
 

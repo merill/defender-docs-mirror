@@ -1,19 +1,22 @@
 ---
-layout: Conceptual
 title: Configure device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure Microsoft Defender for Endpoint device control by using Microsoft Intune, the Microsoft Defender portal, custom OMA-URI profiles, or Group Policy.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-configure
-author: limwainstein
-ms.author: lwainstein
+platformId: 9d161fb4-6b94-f242-1cfb-78bd54ebe94c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure Microsoft Defender for Endpoint device control by using Microsoft Intune, the Microsoft Defender portal, custom OMA-URI profiles, or Group Policy.
-ms.date: 2026-09-10T00:00:00.0000000Z
-ms.topic: how-to
+ms.reviewer: joshbregman, tdoucette
 ms.service: defender-endpoint
 ms.subservice: asr
+ms.date: 2026-09-10T00:00:00Z
+ms.topic: how-to
 ms.collection:
 - m365-security
 - tier2
@@ -21,35 +24,23 @@ ms.collection:
 ms.custom:
 - partner-contribution
 - msecd-doc-authoring-1015
-ms.reviewer: joshbregman, tdoucette
 ai-usage: ai-assisted
-locale: en-us
 document_id: 06e044f1-bca7-8409-b1d2-637d1227bbda
 document_version_independent_id: 06e044f1-bca7-8409-b1d2-637d1227bbda
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-control-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-control-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-control-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 9d161fb4-6b94-f242-1cfb-78bd54ebe94c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-control-configure.md
 ---
 
-# Configure device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 [Device control](device-control-overview) in Microsoft Defender for Endpoint helps security teams manage access to removable storage, printers, and other peripheral devices on Windows devices. This article describes how to enable and configure device control.
 

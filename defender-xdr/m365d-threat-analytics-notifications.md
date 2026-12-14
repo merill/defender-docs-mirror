@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Get email notifications for Threat analytics updates - Microsoft Defender XDR | Microsoft Learn
+description: Set up email notifications to get notified of new Threat analytics reports in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/m365d-threat-analytics-notifications
-author: poliveria
-ms.author: pauloliveria
+platformId: 2ba7e37f-3c66-d924-f1e2-d6495cd9a960
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: Set up email notifications to get notified of new Threat analytics reports in Microsoft Defender XDR.
+ms.reviewer: ''
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -19,31 +21,24 @@ ms.collection:
 - tier1
 ms.topic: how-to
 ms.custom: seo-marvel-apr2020, msecd-doc-authoring-1014
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d6d6736b-4732-2f21-a6f9-edbb7da80167
 document_version_independent_id: d6d6736b-4732-2f21-a6f9-edbb7da80167
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/m365d-threat-analytics-notifications.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365d-threat-analytics-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/m365d-threat-analytics-notifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 2ba7e37f-3c66-d924-f1e2-d6495cd9a960
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/m365d-threat-analytics-notifications.md
 ---
 
-# Get email notifications for Threat analytics updates - Microsoft Defender XDR | Microsoft Learn
+# Get email notifications for Threat analytics updates - Microsoft Defender XDR
 
 You can set up email notifications that send you updates on [threat analytics](threat-analytics) reports. These notifications alert security administrators and analysts when new threat analytics reports are published or existing reports are updated in Microsoft Defender XDR. This article walks you through creating a notification rule, choosing which report types or tags to track, and adding recipients.
 

@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Syslog via AMA connector - configure appliances and devices | Microsoft Learn
+description: Learn how to configure specific appliances and devices that use the Syslog via AMA data connector for Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/unified-connector-syslog-device
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 407ce5fc-1f27-9fe6-2ac5-1bf105af4547
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to configure specific appliances and devices that use the Syslog via AMA data connector for Microsoft Sentinel.
 ms.topic: reference
 ms.custom: linux-related-content
-ms.date: 2024-06-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-06-27T00:00:00Z
 document_id: 075ab9ca-73dc-3cdc-1767-e47e23b57ad8
 document_version_independent_id: 32436592-fdab-7af3-6fee-0648c09c541f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/unified-connector-syslog-device.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/unified-connector-syslog-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/unified-connector-syslog-device.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 407ce5fc-1f27-9fe6-2ac5-1bf105af4547
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/unified-connector-syslog-device.md
 ---
 
-# Syslog via AMA connector - configure appliances and devices | Microsoft Learn
+# Syslog via AMA connector - configure appliances and devices
 
 The **Syslog via AMA** data connector in Microsoft Sentinel collects logs from many security appliances and devices. This article lists provider-supplied installation instructions for specific security appliances and devices that use this data connector. Contact the provider for updates, more information, or where information is unavailable for your security appliance or device.
 

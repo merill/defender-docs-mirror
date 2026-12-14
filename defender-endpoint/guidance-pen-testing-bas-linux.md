@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Guidance for configuring Defender for Endpoint on Linux for pen testing and BAS - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure Microsoft Defender for Endpoint on Linux for penetration testing and breach and attack simulation (BAS), review evaluation results, and submit possible false negatives.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/guidance-pen-testing-bas-linux
-author: paulinbar
-ms.author: painbar
+platformId: 0c06a794-bc9e-38f3-9fb3-cf3179f86d41
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to configure Microsoft Defender for Endpoint on Linux for penetration testing and breach and attack simulation (BAS), review evaluation results, and submit possible false negatives.
 ms.reviewer: rutujadange
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7dd9844c-4a53-54ef-2c62-1525893afc91
 document_version_independent_id: 7dd9844c-4a53-54ef-2c62-1525893afc91
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/guidance-pen-testing-bas-linux.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: guidance-pen-testing-bas-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/guidance-pen-testing-bas-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 0c06a794-bc9e-38f3-9fb3-cf3179f86d41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/guidance-pen-testing-bas-linux.md
 ---
 
-# Guidance for configuring Defender for Endpoint on Linux for pen testing and BAS - Microsoft Defender for Endpoint | Microsoft Learn
+# Guidance for configuring Defender for Endpoint on Linux for pen testing and BAS - Microsoft Defender for Endpoint
 
 Common challenges and potential misconfigurations can arise during penetration testing or when using breach and attack simulation (BAS) tools on Linux, which often lead to poor evaluation outcomes.
 

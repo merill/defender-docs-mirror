@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Protect your servers with Defender for Servers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to enable the Defender for Servers plan in Microsoft Defender for Cloud to protect your virtual machines and reduce security risks.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-servers-plan
+platformId: fa4d8100-8f51-ca2b-df40-0cb1bdaf26ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Learn how to enable the Defender for Servers plan in Microsoft Defender for Cloud to protect your virtual machines and reduce security risks.
 ms.topic: install-set-up-deploy
-ms.date: 2025-09-28T00:00:00.0000000Z
+ms.custom: msecd-doc-authoring-1032
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 75b6fc97-ec44-e336-d321-13068c735fe6
 document_version_independent_id: 70172c2f-5e5d-22e9-5624-72a2afb7f192
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/tutorial-enable-servers-plan.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/tutorial-enable-servers-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/tutorial-enable-servers-plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: fa4d8100-8f51-ca2b-df40-0cb1bdaf26ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/tutorial-enable-servers-plan.md
 ---
 
-# Protect your servers with Defender for Servers - Microsoft Defender for Cloud | Microsoft Learn
+# Protect your servers with Defender for Servers - Microsoft Defender for Cloud
 
-The Defender for Servers plan in Microsoft Defender for Cloud protects Windows and Linux virtual machines (VMs) that run in Azure, Amazon Web Service (AWS), Google Cloud Platform (GCP), and in on-premises environments. Defender for Servers provides recommendations to improve the security posture of machines and protects machines against security threats.
+Connect your servers to Defender. Enable Defender for Servers at the subscription, Amazon Web Services (AWS) account, or Google Cloud Platform (GCP) project scope. Defender for Servers protects supported Windows Server and Linux server operating systems in Azure, connected AWS and GCP environments, and on-premises environments connected through Azure Arc.
 
-This article helps you deploy a Defender for Servers plan.
+With automatic provisioning enabled, Defender for Servers provisions the Microsoft Defender for Endpoint (MDE) sensor as needed on [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning) in scope, when prerequisites are met. This reduces per-server onboarding and covers eligible servers added later in the scope.
+
+On Linux, Defender for Servers keeps the MDE client updated when it provisions the agent ([learn about Linux updates](/en-us/defender-endpoint/linux-updates)). For existing MDE installations, [extension behavior differs by OS](integration-defender-for-endpoint#extension-behavior-on-machines-already-onboarded-to-defender-for-endpoint): Windows installations remain unchanged; Linux installations can be upgraded when automatic updates are enabled (the default).
 
 Note
 
@@ -64,8 +58,20 @@ After you enable a plan, a 30-day trial period begins. You can't stop, pause, or
 | **Onboard on-premises machines** | [Onboard on-premises machines as Azure Arc VMs](quickstart-onboard-machines) for full functionality in Defender for Servers. If you onboard on-premises machines by [directly installing the Defender for Endpoint agent](onboard-machines-with-defender-for-endpoint) instead of onboarding Azure Arc, only Plan 1 functionality is available. In Defender for Servers Plan 2, you get only the premium Defender Vulnerability Management features in addition to Plan 1 functionality. |
 | **Review support requirements** | Check [Defender for Servers requirements and support](support-matrix-defender-for-servers) information. |
 | **Take advantage of 500 MB free data ingestion** | When Defender for Servers Plan 2 is enabled, a benefit of free 500-MB data ingestion is available for specific data types. [Learn about requirements and set up free data ingestion](data-ingestion-benefit) |
-| **Defender integration** | Defender for Endpoint and Defender for Vulnerability Management are integrated by default in Defender for Cloud. When you enable Defender for Servers, you give consent for the Defender for Servers plan to access Defender for Endpoint data related to vulnerabilities, installed software, and endpoint alerts. |
+| **Defender for Endpoint protection** | Defender for Servers P1 and P2 include Defender for Endpoint protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). When you enable the plan, you give Defender consent to access MDE data about vulnerabilities, installed software, and endpoint alerts. |
 | **Enable at resource level** | Although we recommend enabling Defender for Servers for a subscription, you can enable Defender for Servers at resource level if needed, for Azure VMs, Azure Arc-enabled servers, and Azure Virtual Machine Scale Sets. You can enable Plan 1 at the resource level. You can disable Plan 1 and Plan 2 at the resource level. |
+
+## Workstation operating systems
+
+Important
+
+Following the November 2026 billing policy update, Defender for Servers no longer automatically onboards Windows workstation operating systems, including Azure Virtual Desktop (AVD) workstation scenarios. The change applies to Plan 1 and Plan 2. See [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning) and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
+
+> 
+> Machines already onboarded to Microsoft Defender for Endpoint remain onboarded; verify that they have the appropriate workstation license. For new Windows workstations, use [Windows client onboarding](/en-us/defender-endpoint/onboard-client) and appropriate licensing. For non-persistent virtual desktops, follow the [VDI onboarding guidance](/en-us/defender-endpoint/configure-endpoints-vdi).
+
+> 
+> Review workflows that create or recreate Windows workstation machines, including AVD maintenance, scaling operations, and automated deployments. Validate onboarding and device compliance after provisioning, and monitor status before expanding deployments.
 
 ## Enable on Azure, AWS, or GCP
 

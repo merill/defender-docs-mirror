@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Quickly configure Microsoft Teams protection in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins who aren't using Microsoft Defender for Office 365 can learn how to quickly set up protection in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-support-teams-quick-configure
-author: chrisda
-ms.author: chrisda
+platformId: 86d834c1-00a6-a8d8-77b2-46d58a18ad94
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: overview
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
-description: Admins who aren't using Microsoft Defender for Office 365 can learn how to quickly set up protection in Microsoft Teams.
 ms.service: defender-office-365
-ms.date: 2026-10-05T00:00:00.0000000Z
+ms.date: 2026-10-05T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 0bb7413c-fe3f-8584-049e-2d240f7c6862
 document_version_independent_id: 0bb7413c-fe3f-8584-049e-2d240f7c6862
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-support-teams-quick-configure.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-support-teams-quick-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-support-teams-quick-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 86d834c1-00a6-a8d8-77b2-46d58a18ad94
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-support-teams-quick-configure.md
 ---
 
-# Quickly configure Microsoft Teams protection in Microsoft Defender for Office 365 - Microsoft Defender for Office 365 | Microsoft Learn
+# Quickly configure Microsoft Teams protection in Microsoft Defender for Office 365 - Microsoft Defender for Office 365
 
 Even if you aren't using Microsoft Defender for Office 365 for email protection, you can still use it for Microsoft Teams protection.
 

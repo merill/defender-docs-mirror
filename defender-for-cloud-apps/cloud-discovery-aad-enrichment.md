@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Enrich cloud discovery data with Microsoft Entra usernames - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: This article provides information about how to enrich Defender for Cloud Apps Discovery data with Microsoft Entra usernames.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/cloud-discovery-aad-enrichment
+platformId: d6c5469f-8d36-e0e5-544c-bd89c5290cfe
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: This article provides information about how to enrich Defender for Cloud Apps Discovery data with Microsoft Entra usernames.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Mravela
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: aa0e8f65-b8e4-1349-3f67-339a38e09110
 document_version_independent_id: aa0e8f65-b8e4-1349-3f67-339a38e09110
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/cloud-discovery-aad-enrichment.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-discovery-aad-enrichment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/cloud-discovery-aad-enrichment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: d6c5469f-8d36-e0e5-544c-bd89c5290cfe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/cloud-discovery-aad-enrichment.md
 ---
 
-# Enrich cloud discovery data with Microsoft Entra usernames - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Enrich cloud discovery data with Microsoft Entra usernames - Microsoft Defender for Cloud Apps
 
 Cloud discovery data can now be enriched with Microsoft Entra username data. When you enable cloud discovery user enrichment, the username received in discovery traffic logs is matched and replaced by the Microsoft Entra username. Cloud discovery enrichment enables the following features:
 

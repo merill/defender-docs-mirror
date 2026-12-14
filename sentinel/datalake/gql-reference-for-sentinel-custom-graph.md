@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
 title: Graph Query Language (GQL) reference for Microsoft Sentinel graph (Preview) | Microsoft Learn
+description: Learn the fundamental concepts, functions, and operators of Graph Query Language (GQL) for querying graph data in Microsoft Sentinel graph.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/gql-reference-for-sentinel-custom-graph
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: 3cb7e1bd-9e67-7fb8-4918-1042e7e71293
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn the fundamental concepts, functions, and operators of Graph Query Language (GQL) for querying graph data in Microsoft Sentinel graph.
 ms.reviewer: manojraheja
-ms.date: 2026-03-23T00:00:00.0000000Z
+ms.date: 2026-03-23T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 44ba869c-ec7e-aaf3-38e8-3d5998c8b6b2
 document_version_independent_id: d9b6aa60-211f-0770-5d99-3cb393ddf2b6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/gql-reference-for-sentinel-custom-graph.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/gql-reference-for-sentinel-custom-graph
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/gql-reference-for-sentinel-custom-graph.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 3cb7e1bd-9e67-7fb8-4918-1042e7e71293
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/gql-reference-for-sentinel-custom-graph.md
 ---
 
-# Graph Query Language (GQL) reference for Microsoft Sentinel graph (Preview) | Microsoft Learn
+# Graph Query Language (GQL) reference for Microsoft Sentinel graph (Preview)
 
 Applies to: Microsoft Sentinel Graph
 

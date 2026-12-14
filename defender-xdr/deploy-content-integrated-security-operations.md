@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Deploy content as code with ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to use repository connections to deploy security content to workspaces or Microsoft Defender XDR at tenant scope by using CI/CD.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/deploy-content-integrated-security-operations
-author: mberdugo
-ms.author: monaberdugo
+platformId: 10132765-3845-3159-f177-45eabfa4d0cb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use repository connections to deploy security content to workspaces or Microsoft Defender XDR at tenant scope by using CI/CD.
 ms.localizationpriority: high
 ms.topic: how-to
 ms.service: microsoft-sentinel
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ms.collection:
 - m365-security
 - tier1
@@ -21,33 +23,22 @@ ms.collection:
 - msftsolution-secops
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 96b39cb0-55c2-44c8-aeda-c7cc4072cdce
 document_version_independent_id: 96b39cb0-55c2-44c8-aeda-c7cc4072cdce
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/deploy-content-integrated-security-operations.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-content-integrated-security-operations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/deploy-content-integrated-security-operations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 10132765-3845-3159-f177-45eabfa4d0cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/deploy-content-integrated-security-operations.md
 ---
 
-# Deploy content as code with ISOC in Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Deploy content as code with ISOC in Microsoft Defender - Microsoft Defender XDR
 
 Use repositories with Integrated Security Operations Center (ISOC) in Microsoft Defender to manage and deploy security content by using continuous integration and continuous delivery (CI/CD).
 

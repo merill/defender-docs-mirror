@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Overview of the extensions that collect data from your workloads - Microsoft Defender for Cloud | Microsoft Learn
+description: Protect your workloads with Microsoft Defender for Cloud by learning about the extensions that collect data from your workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/monitoring-components
+platformId: c5d6595b-1a87-ce7a-550f-2e2a2490e5c9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Protect your workloads with Microsoft Defender for Cloud by learning about the extensions that collect data from your workloads.
 ms.topic: concept-article
-ms.date: 2025-09-11T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
+ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: bdff3e7f-fd94-3a71-c734-7144ac3a4f75
 document_version_independent_id: 128e001e-a9b3-2d9b-2a3e-d26b8165f2d8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/monitoring-components.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/monitoring-components
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/monitoring-components.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c5d6595b-1a87-ce7a-550f-2e2a2490e5c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/monitoring-components.md
 ---
 
-# Overview of the extensions that collect data from your workloads - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of the extensions that collect data from your workloads - Microsoft Defender for Cloud
 
 Important
 
@@ -65,7 +57,7 @@ Data is collected using:
 
 Visibility into the security of your workloads depends on the data that the monitoring components collect. The components ensure security coverage for all supported resources.
 
-To save you the process of manually installing the extensions, Defender for Cloud reduces management overhead by installing all required extensions on existing and new machines. Defender for Cloud assigns the appropriate **Deploy if not exists** policy to the workloads in the subscription. This policy type ensures the extension is provisioned on all existing and future resources of that type.
+To save you the process of manually installing extensions, Defender can install required extensions on existing and new machines where automatic provisioning is supported. Defender assigns the appropriate **Deploy if not exists** policy to eligible workloads in the subscription. This policy type ensures the extension is provisioned on existing and future eligible resources of that type.
 
 Tip
 
@@ -106,12 +98,19 @@ Learn more about [using the Azure Monitor Agent with Defender for Cloud](auto-de
 
 ### Microsoft Defender for Endpoint
 
+Important
+
+Following the November 2026 billing policy update, Defender for Servers no longer automatically onboards Windows workstation operating systems, including AVD workstation scenarios. Use the appropriate Defender for Endpoint onboarding method and workstation licensing. Existing onboarded machines remain onboarded; verify that they have the appropriate license. The change applies to Plan 1 and Plan 2. See [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems), and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
+
+Defender for Servers Plan 1 and Plan 2 include MDE Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). The table describes Defender provisioning and data access.
+
 | Aspect | Linux | Windows |
 | --- | --- | --- |
 | Release state: | Generally available (GA) | Generally available (GA) |
 | Relevant Defender plan: | [Microsoft Defender for Servers](defender-for-servers-introduction) | [Microsoft Defender for Servers](defender-for-servers-introduction) |
-| Required roles and permissions (subscription-level): | - To enable/disable the integration: [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin) or [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner)- To view Defender for Endpoint alerts in Defender for Cloud: [Security reader](/en-us/azure/role-based-access-control/built-in-roles), [Reader](/en-us/azure/role-based-access-control/built-in-roles), **Resource Group Contributor**, **Resource Group Owner**, [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin), **Subscription owner**, or **Subscription Contributor** | - To enable/disable the integration: [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin) or [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner)- To view Defender for Endpoint alerts in Defender for Cloud: [Security reader](/en-us/azure/role-based-access-control/built-in-roles), [Reader](/en-us/azure/role-based-access-control/built-in-roles), **Resource Group Contributor**, **Resource Group Owner**, [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin), **Subscription owner**, or **Subscription Contributor** |
-| Supported destinations: | ![](media/icons/yes-icon.png) Azure Arc-enabled machines![](media/icons/yes-icon.png) Azure virtual machines | ![](media/icons/yes-icon.png) Azure Arc-enabled machines![](media/icons/yes-icon.png) Azure VMs running Windows Server 2022, 2019, 2016, 2012 R2, 2008 R2 SP1, [Azure Virtual Desktop](/en-us/azure/virtual-desktop/overview), [Windows 10 Enterprise multi-session](/en-us/azure/virtual-desktop/windows-10-multisession-faq)![](media/icons/no-icon.png) Azure VMs running Windows 10 |
+| Required roles and permissions (subscription-level): | - To configure Defender for Endpoint provisioning: [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin) or [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner)- To view Defender for Endpoint alerts in Defender: [Security reader](/en-us/azure/role-based-access-control/built-in-roles), [Reader](/en-us/azure/role-based-access-control/built-in-roles), **Resource Group Contributor**, **Resource Group Owner**, [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin), **Subscription owner**, or **Subscription Contributor** | - To configure Defender for Endpoint provisioning: [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin) or [Owner](/en-us/azure/role-based-access-control/built-in-roles#owner)- To view Defender for Endpoint alerts in Defender: [Security reader](/en-us/azure/role-based-access-control/built-in-roles), [Reader](/en-us/azure/role-based-access-control/built-in-roles), **Resource Group Contributor**, **Resource Group Owner**, [Security Admin](/en-us/azure/role-based-access-control/built-in-roles#security-admin), **Subscription owner**, or **Subscription Contributor** |
+| Supported destinations: | ![](media/icons/yes-icon.png) Azure Arc-enabled machines![](media/icons/yes-icon.png) Azure virtual machines | ![](media/icons/yes-icon.png) Azure Arc-enabled servers![](media/icons/yes-icon.png) Azure VMs running supported Windows Server operating systems |
+| Defender for Servers automatic provisioning: | Supported Linux server operating systems are listed in the [support matrix](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). | [Supported Windows Server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). For Windows workstations, including AVD, use the [workstation onboarding guidance](tutorial-enable-servers-plan#workstation-operating-systems). |
 | Policy-based: | ![](media/icons/no-icon.png) No | ![](media/icons/no-icon.png) No |
 | Clouds: | ![](media/icons/yes-icon.png) Commercial clouds![](media/icons/no-icon.png) Azure Government, Microsoft Azure operated by 21Vianet | ![](media/icons/yes-icon.png) Commercial clouds![](media/icons/yes-icon.png) Azure Government, Microsoft Azure operated by 21Vianet |
 

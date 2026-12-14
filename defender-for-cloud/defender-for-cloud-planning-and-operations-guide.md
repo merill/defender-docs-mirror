@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Defender for Cloud Planning and Operations Guide - Microsoft Defender for Cloud | Microsoft Learn
+description: This document helps you to plan before adopting Defender for Cloud and considerations regarding daily operations.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-planning-and-operations-guide
+platformId: ae590b5f-2145-78c3-57f2-e1e0905c3757
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This document helps you to plan before adopting Defender for Cloud and considerations regarding daily operations.
 ms.topic: concept-article
-ms.date: 2025-07-15T00:00:00.0000000Z
+ms.date: 2025-07-15T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 58f77db4-68a8-8724-823c-4e8b2cfcbe49
 document_version_independent_id: 31d7d9cf-2f0c-0fa0-174c-4a5914e12768
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-cloud-planning-and-operations-guide.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-cloud-planning-and-operations-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-cloud-planning-and-operations-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: ae590b5f-2145-78c3-57f2-e1e0905c3757
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-cloud-planning-and-operations-guide.md
 ---
 
-# Defender for Cloud Planning and Operations Guide - Microsoft Defender for Cloud | Microsoft Learn
+# Defender for Cloud Planning and Operations Guide - Microsoft Defender for Cloud
 
 This guide is for information technology (IT) professionals, IT architects, information security analysts, and cloud administrators planning to use Defender for Cloud.
 

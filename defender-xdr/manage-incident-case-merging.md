@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Merge and split incident cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Learn when to merge incident cases or move alerts between incident cases in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/manage-incident-case-merging
-author: guywi-ms
-ms.author: guywild
+platformId: 0a626894-1610-f5be-1532-02a25cd1c259
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yluxenburg
+ms.author: yluxenburg
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn when to merge incident cases or move alerts between incident cases in the Microsoft Defender portal.
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -20,31 +22,22 @@ ms.collection:
 ms.topic: concept-article
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1030
 ai-usage: ai-assisted
-locale: en-us
 document_id: a0406791-b922-086c-1717-4bbda5e1dbd2
 document_version_independent_id: a0406791-b922-086c-1717-4bbda5e1dbd2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/manage-incident-case-merging.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-incident-case-merging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/manage-incident-case-merging.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 0a626894-1610-f5be-1532-02a25cd1c259
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/manage-incident-case-merging.md
 ---
 
-# Merge and split incident cases in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Merge and split incident cases in the Microsoft Defender portal - Microsoft Defender XDR
 
 Incident cases in the Microsoft Defender portal help security operations teams investigate and respond to related alerts in a single case management workflow. As an investigation develops, you might need to merge related incident cases or move alerts between incident cases to keep the investigation scope accurate.
 

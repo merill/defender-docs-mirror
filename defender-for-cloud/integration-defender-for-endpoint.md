@@ -1,61 +1,51 @@
 ---
-layout: Conceptual
-title: Defender for Endpoint integration in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+title: Defender for Endpoint protection in Defender for Servers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn which Defender for Endpoint capabilities are included in Defender for Servers and how Defender provisions the sensor and uses endpoint data.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/integration-defender-for-endpoint
+platformId: 54c67a4e-8865-00cb-1f50-d5b56eb9c3bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about how Microsoft Defender for Endpoint and Microsoft Defender Vulnerability Management integrate with Defender for Cloud to enhance security.
 ms.topic: concept-article
-ms.date: 2026-11-18T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 83b60015-fb32-da34-8ea2-399cfd8f05e8
 document_version_independent_id: 00ce9dbd-f73d-f6a2-6ec2-600f4a286391
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/integration-defender-for-endpoint.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/integration-defender-for-endpoint
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/integration-defender-for-endpoint.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 54c67a4e-8865-00cb-1f50-d5b56eb9c3bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/integration-defender-for-endpoint.md
 ---
 
-# Defender for Endpoint integration in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Defender for Endpoint protection in Defender for Servers - Microsoft Defender for Cloud
 
-Microsoft Defender for Endpoint and Microsoft Defender Vulnerability Management integrate natively with Defender for Cloud to provide:
+Defender for Servers P1 and P2 include Microsoft Defender for Endpoint Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). If a covered server already has Defender for Endpoint Plan 1, it receives Plan 2 capabilities through the included Plan 2 entitlement. The **Defender for Endpoint integration** setting controls sensor provisioning and access to MDE data.
 
-- **Integrated security capabilities**: Security capabilities provided by Defender for Endpoint, Defender Vulnerability Management, and Defender for Cloud come together to provide end-to-end protection for machines protected by the Defender for Servers plan.
-- **Licensing**: Defender for Servers licensing entitles customers with the same benefits on their servers as Defender for Endpoint Plan 2 provides on client endpoints. Licensing is charged per hour instead of per user, reducing costs by protecting VMs only when they're in use.
+- **Licensing**: Defender for Servers is billed per server-hour.
 
     - If you already have licenses for Microsoft Defender for Endpoint for Servers and also use Defender for Servers, request the billing discount to avoid double billing. For steps, see [Can I get a discount if I already have a Microsoft Defender for Endpoint license?](faq-defender-for-servers#can-i-get-a-discount-if-i-already-have-a-microsoft-defender-for-endpoint-license-).
-- **Agent provisioning**: Defender for Cloud can automatically provision the Defender for Endpoint sensor on supported machines connected to Defender for Cloud.
-- **Unified alerts**: Alerts and vulnerability data from Defender for Endpoint appear in Defender for Cloud in the Azure portal. You can move to the Defender portal to drill down for detailed alert information and context.
+- **Sensor provisioning**: When automatic provisioning is enabled, Defender can provision the MDE sensor on [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). Following the November 2026 billing policy update, Windows workstation operating systems require a separate MDE onboarding method and appropriate licensing. See [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems) and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
+- **Endpoint data**: MDE alerts and vulnerability data are available in Defender. You can open the Defender portal for detailed alert information and context.
 
 ## Security capabilities
 
-Defender for Cloud integrates security capabilities provided by Defender for Endpoint and Defender Vulnerability Management.
+Defender uses Defender for Endpoint and Defender Vulnerability Management capabilities for servers covered by the plan.
 
 - **Vulnerability management**: Provided by [Defender Vulnerability Management](/en-us/defender-vulnerability-management/defender-vulnerability-management).
 
@@ -66,7 +56,7 @@ Defender for Cloud integrates security capabilities provided by Defender for End
 - **Endpoint detection and response (EDR)**: EDR [detects, investigates, and responds to advanced threats](/en-us/defender-endpoint/overview-endpoint-detection-response), including [advanced threat hunting](/en-us/defender-xdr/advanced-hunting-overview), and [automatic investigation and remediation capabilities](/en-us/defender-xdr/m365d-autoir).
 - **Threat analytics**. [Get threat intelligence data](/en-us/defender-xdr/threat-analytics) provided by Microsoft threat hunters and security teams, augmented by intelligence provided by partners. Security alerts are generated when Defender for Endpoint identifies attacker tools, techniques, and procedures.
 
-## Integration architecture
+## MDE tenant and data storage
 
 Defender for Endpoint automatically creates a tenant when you use Defender for Cloud to monitor your machines.
 

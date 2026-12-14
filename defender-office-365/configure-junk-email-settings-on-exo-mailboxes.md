@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Configure Junk Email Settings on Exchange Online Mailboxes - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how to configure the junk email settings in Exchange Online mailboxes. Many of these settings are available to users in Outlook or Outlook on the web.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/configure-junk-email-settings-on-exo-mailboxes
-author: chrisda
-ms.author: chrisda
+platformId: 51ab43d6-e34e-2f15-9fd8-9f6f8aa34c3d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.topic: how-to
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
-description: Admins can learn how to configure the junk email settings in Exchange Online mailboxes. Many of these settings are available to users in Outlook or Outlook on the web.
 ms.service: defender-office-365
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 8b4c46b5-fc6d-46c1-a06c-a149b1c8944c
 document_version_independent_id: 8b4c46b5-fc6d-46c1-a06c-a149b1c8944c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/configure-junk-email-settings-on-exo-mailboxes.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-junk-email-settings-on-exo-mailboxes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/configure-junk-email-settings-on-exo-mailboxes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 51ab43d6-e34e-2f15-9fd8-9f6f8aa34c3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/configure-junk-email-settings-on-exo-mailboxes.md
 ---
 
-# Configure Junk Email Settings on Exchange Online Mailboxes - Microsoft Defender for Office 365 | Microsoft Learn
+# Configure Junk Email Settings on Exchange Online Mailboxes - Microsoft Defender for Office 365
 
 Tip
 

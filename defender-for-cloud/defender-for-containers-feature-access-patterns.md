@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Access patterns and private cluster support for Defender for Containers features - Microsoft Defender for Cloud | Microsoft Learn
+description: Reference which Microsoft Defender for Containers features require registry access, Kubernetes API access, cloud-provider access, or sensor outbound connectivity, and whether they support private clusters.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-feature-access-patterns
+platformId: 85a80079-ca7b-c591-9795-234056d8247e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Reference which Microsoft Defender for Containers features require registry access, Kubernetes API access, cloud-provider access, or sensor outbound connectivity, and whether they support private clusters.
 ms.topic: reference
-ms.date: 2026-05-31T00:00:00.0000000Z
+ms.date: 2026-05-31T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 656d7bc1-0c90-af1f-6e10-8dbeff17c824
 document_version_independent_id: 25d68460-3eb6-6bdb-ff61-9f97f4b76153
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/defender-for-containers-feature-access-patterns.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/defender-for-containers-feature-access-patterns
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/defender-for-containers-feature-access-patterns.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 85a80079-ca7b-c591-9795-234056d8247e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/defender-for-containers-feature-access-patterns.md
 ---
 
-# Access patterns and private cluster support for Defender for Containers features - Microsoft Defender for Cloud | Microsoft Learn
+# Access patterns and private cluster support for Defender for Containers features - Microsoft Defender for Cloud
 
 This page summarizes the access patterns used by Microsoft Defender for Containers features, the required enablement method, the applicable plan, and private cluster support.
 

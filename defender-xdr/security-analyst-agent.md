@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot Security Analyst Agent - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft Security Copilot Security Analyst Agent can identify, assess, and prioritize risks in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-analyst-agent
-author: poliveria
-ms.author: pauloliveria
+platformId: 44d5d628-09f2-8a75-36b6-9f947d70aa20
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Security Copilot Security Analyst Agent can identify, assess, and prioritize risks in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -18,36 +20,25 @@ ms.collection:
 - tier1
 - security-copilot
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: ca50ad80-eb02-99c2-93ac-dae9e3d471e5
 document_version_independent_id: ca50ad80-eb02-99c2-93ac-dae9e3d471e5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-analyst-agent.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-analyst-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-analyst-agent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 44d5d628-09f2-8a75-36b6-9f947d70aa20
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-analyst-agent.md
 ---
 
-# Microsoft Security Copilot Security Analyst Agent - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Security Copilot Security Analyst Agent - Microsoft Defender XDR
 
 Important
 

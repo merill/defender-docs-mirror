@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Setup guides for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to deploy and configure Microsoft Defender XDR by using online setup guides
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/deploy-configure-m365-defender
-author: guywi-ms
-ms.author: guywild
+platformId: 21fee9cf-4d4d-ed70-c6fe-2246cc2756ed
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to deploy and configure Microsoft Defender XDR by using online setup guides
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 ms.topic: install-set-up-deploy
-ms.date: 2025-04-25T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-25T00:00:00Z
 document_id: 60b1027d-2a04-2870-10f1-a02d20d0f668
 document_version_independent_id: 60b1027d-2a04-2870-10f1-a02d20d0f668
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/deploy-configure-m365-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-configure-m365-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/deploy-configure-m365-defender.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 21fee9cf-4d4d-ed70-c6fe-2246cc2756ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/deploy-configure-m365-defender.md
 ---
 
-# Setup guides for Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Setup guides for Microsoft Defender XDR - Microsoft Defender XDR
 
 Setup guides for Microsoft Defender XDR deployment give you tailored guidance and resources for planning and deploying security controls for your tenant, apps, and services.
 

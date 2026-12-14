@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Alert policies in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+description: Create alert policies in the Microsoft Defender portal to monitor potential threats.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/alert-policies
-author: guywi-ms
-ms.author: guywild
+platformId: f5d33ef5-2aa3-352f-b43b-ce325ec0c8da
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ms.topic: article
 ms.service: defender-xdr
 ms.localizationpriority: medium
@@ -23,34 +26,22 @@ ms.custom:
 - sfi-image-nochange
 - msecd-doc-authoring-1015
 ai-usage: ai-assisted
-description: Create alert policies in the Microsoft Defender portal to monitor potential threats.
-locale: en-us
 document_id: 9ea8b54d-8cdc-7ae5-d07b-ac22fbb1a672
 document_version_independent_id: 9ea8b54d-8cdc-7ae5-d07b-ac22fbb1a672
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/alert-policies.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alert-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/alert-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: f5d33ef5-2aa3-352f-b43b-ce325ec0c8da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/alert-policies.md
 ---
 
-# Alert policies in the Microsoft Defender portal - Microsoft Defender XDR | Microsoft Learn
+# Alert policies in the Microsoft Defender portal - Microsoft Defender XDR
 
 You can use alert policies and the alerts dashboard in the Microsoft Defender portal to create alert policies and then view the alerts that are generated when users perform activities that match the conditions of an alert policy. There are several default alert policies that help you monitor activities, such as assigning admin privileges in Exchange Online, malware attacks, phishing campaigns, and unusual levels of file deletions or external sharing.
 
@@ -367,7 +358,7 @@ Here are some tasks you can perform to manage alerts.
     - A link to an activity list that includes an item for each activity that was performed that triggered the alert. Each entry in this list identifies when the activity occurred, the name of the actual operation (such as "FileDeleted"), the user who performed the activity, the object (such as a file, an eDiscovery case, or a mailbox) that the activity was performed on, and the IP address of the user's computer. For malware-related alerts, this links to a message list.
     - The name (and link) of the corresponding alert policy.
     - The incident where the alert is aggregated.
-- **[Tune an alert](investigate-alerts#tune-an-alert)**: You can set properties, conditions, and actions to hide or resolve an alert.
+- **[Tune an alert](alert-tuning)**: You can set properties, conditions, and actions to hide or resolve an alert.
 - **Change the severity level for an alert policy**
 
     1. Sign in to the [Microsoft Defender portal](https://security.microsoft.com/) using credentials for an administrator account in your Microsoft 365 organization.

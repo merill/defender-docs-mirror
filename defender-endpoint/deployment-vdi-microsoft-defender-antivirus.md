@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender Antivirus on a remote desktop or virtual desktop infrastructure environment - Microsoft Defender for Endpoint | Microsoft Learn
+description: Get an overview of how to configure Microsoft Defender Antivirus in a remote desktop or non-persistent virtual desktop environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/deployment-vdi-microsoft-defender-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: 3e188eb0-1418-7e34-6758-95f5cbaec065
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of how to configure Microsoft Defender Antivirus in a remote desktop or non-persistent virtual desktop environment.
 ms.localizationpriority: medium
-ms.date: 2026-08-20T00:00:00.0000000Z
+ms.date: 2026-08-20T00:00:00Z
 ms.topic: how-to
 ms.custom: nextgen, msecd-doc-authoring-1015
 ms.reviewer: jesquive
@@ -23,31 +25,22 @@ ms.collection:
 - ContentEngagementFY23
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 24fb3d6c-92e4-d52a-3b7e-0f97f5a9f9c5
 document_version_independent_id: 24fb3d6c-92e4-d52a-3b7e-0f97f5a9f9c5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/deployment-vdi-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deployment-vdi-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/deployment-vdi-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3e188eb0-1418-7e34-6758-95f5cbaec065
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/deployment-vdi-microsoft-defender-antivirus.md
 ---
 
-# Configure Microsoft Defender Antivirus on a remote desktop or virtual desktop infrastructure environment - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender Antivirus on a remote desktop or virtual desktop infrastructure environment - Microsoft Defender for Endpoint
 
 This article is designed for customers who are using Microsoft Defender Antivirus capabilities only. If you have Microsoft Defender for Endpoint (which includes Microsoft Defender Antivirus alongside other device protection capabilities), see [Onboard non-persistent virtual desktop infrastructure (VDI) devices in Microsoft Defender](configure-endpoints-vdi).
 

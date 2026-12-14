@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Qualys data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+description: Learn how to the Qualys data connector in Microsoft Security Exposure Management.
 canonicalUrl: https://learn.microsoft.com/en-us/security-exposure-management/qualys-data-connector
+platformId: 593c23a7-74f4-50de-3b04-adfdcd5af42f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: exposure-management
@@ -9,33 +13,24 @@ breadcrumb_path: /security-exposure-management/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-Security
-description: Learn how to the Qualys data connector in Microsoft Security Exposure Management.
 ms.topic: overview
-ms.date: 2026-07-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-07-16T00:00:00Z
 document_id: b4e04133-3998-f06f-c706-5963f2438d0d
 document_version_independent_id: b4e04133-3998-f06f-c706-5963f2438d0d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/exposure-management/Qualys-data-connector.md
 site_name: Docs
 depot_name: office.exposure-management
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: qualys-data-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: exposure-management/Qualys-data-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 593c23a7-74f4-50de-3b04-adfdcd5af42f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/exposure-management/Qualys-data-connector.md
 ---
 
-# Qualys data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management | Microsoft Learn
+# Qualys data connector in Microsoft Security Exposure Management - Microsoft Security Exposure Management
 
 Data connectors in Microsoft Security Exposure Management are currently in preview. For details, including pricing at general availability, see [Overview of data connectors](overview-data-connectors).
 

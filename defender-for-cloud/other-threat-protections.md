@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Other threat protections - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the threat protections available from Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/other-threat-protections
+platformId: e46f3a91-7ae7-7d6c-86eb-296484299c54
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the threat protections available from Microsoft Defender for Cloud.
 ms.topic: overview
-ms.date: 2025-11-13T00:00:00.0000000Z
+ms.date: 2025-11-13T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d063664a-59d5-3391-4580-de13a717e00a
 document_version_independent_id: d11442fd-d456-6e5b-2067-7847b4b6711e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/other-threat-protections.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/other-threat-protections
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/other-threat-protections.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e8fdebed-2921-4997-a75a-fa863723a535
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf1e63a8-325f-42be-b60c-d84a95a42b1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: e46f3a91-7ae7-7d6c-86eb-296484299c54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/other-threat-protections.md
 ---
 
-# Other threat protections - Microsoft Defender for Cloud | Microsoft Learn
+# Other threat protections - Microsoft Defender for Cloud
 
 In addition to its built-in [advanced protection plans](defender-for-cloud-introduction), Microsoft Defender for Cloud also offers the following threat protection capabilities.
 

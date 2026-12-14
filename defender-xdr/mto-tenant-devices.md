@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Devices in multitenant management - Microsoft Defender XDR | Microsoft Learn
+description: Learn about multitenant device view in multitenant management of the Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-tenant-devices
-author: guywi-ms
-ms.author: guywild
+platformId: 8bbb6363-6e3d-44ff-baa3-a027ba5c7f3d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: SimOulSab
+ms.author: soulisabag
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about multitenant device view in multitenant management of the Microsoft Defender XDR.
 ms.service: defender-xdr
 ms.collection:
 - m365-security
 - highpri
 - tier1
 ms.topic: article
-ms.date: 2024-03-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-15T00:00:00Z
 document_id: 06258edf-2b1c-bdd6-96d0-1f77e4e42046
 document_version_independent_id: 06258edf-2b1c-bdd6-96d0-1f77e4e42046
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-tenant-devices.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-tenant-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-tenant-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 8bbb6363-6e3d-44ff-baa3-a027ba5c7f3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-tenant-devices.md
 ---
 
-# Devices in multitenant management - Microsoft Defender XDR | Microsoft Learn
+# Devices in multitenant management - Microsoft Defender XDR
 
 **Applies to:**
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Create and manage tenant groups in Microsoft Defender multitenant management - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to create tenant groups and switch the multitenant view between groups in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/mto-tenant-groups
-author: mberdugo
-ms.author: monaberdugo
+platformId: e45afa21-f2dc-0dd5-ffbf-c125257fc43e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: SimOulSab
+ms.author: soulisabag
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to create tenant groups and switch the multitenant view between groups in the Microsoft Defender portal.
 ms.service: defender-xdr
 ms.reviewer: soulisabag
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - tier1
 - usx-security
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: eb457a05-61bc-c90c-948b-1bde69c191fc
 document_version_independent_id: eb457a05-61bc-c90c-948b-1bde69c191fc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/mto-tenant-groups.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mto-tenant-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/mto-tenant-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: e45afa21-f2dc-0dd5-ffbf-c125257fc43e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/mto-tenant-groups.md
 ---
 
-# Create and manage tenant groups in Microsoft Defender multitenant management - Microsoft Defender XDR | Microsoft Learn
+# Create and manage tenant groups in Microsoft Defender multitenant management - Microsoft Defender XDR
 
 Tenant groups in Microsoft Defender multitenant management let you organize the tenants you manage into named collections and switch the multitenant view between them. Use tenant groups to focus on a specific set of tenants, such as those that belong to a single customer, business unit, or geographic region, instead of viewing every tenant you have access to at once.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Manual onboarding of apps using Microsoft Entra ID - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how to onboard and deploy custom line-of-business apps, non-featured SaaS apps, and on-premises apps hosted via the Microsoft Entra ID Application Proxy with session controls.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/apps-manual-onboarding-with-microsoft-entra-id
+platformId: 2a16c6ac-b495-b14f-c8f3-7451b3bf89ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: damalkaw
-ms.author: damalkaw
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Learn how to onboard and deploy custom line-of-business apps, non-featured SaaS apps, and on-premises apps hosted via the Microsoft Entra ID Application Proxy with session controls.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: d06d511e-bb80-3000-8fc4-bec5945b9d1f
 document_version_independent_id: d06d511e-bb80-3000-8fc4-bec5945b9d1f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/apps-manual-onboarding-with-microsoft-entra-id.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: apps-manual-onboarding-with-microsoft-entra-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/apps-manual-onboarding-with-microsoft-entra-id.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2a16c6ac-b495-b14f-c8f3-7451b3bf89ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/apps-manual-onboarding-with-microsoft-entra-id.md
 ---
 
-# Manual onboarding of apps using Microsoft Entra ID - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Manual onboarding of apps using Microsoft Entra ID - Microsoft Defender for Cloud Apps
 
 Note
 

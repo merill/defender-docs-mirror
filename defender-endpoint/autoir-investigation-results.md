@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: View the details and results of an automated investigation - Microsoft Defender for Endpoint | Microsoft Learn
+description: During and after an automated investigation, you can view the results and key findings
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/autoir-investigation-results
-author: chrisda
-ms.author: chrisda
+platformId: 97be1788-8cb9-d9cb-adaf-0ee52ad0bde0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: During and after an automated investigation, you can view the results and key findings
+ms.reviewer: evaldm, isco
 ms.service: defender-endpoint
 ms.subservice: edr
 ms.localizationpriority: medium
@@ -22,36 +25,24 @@ ms.custom:
 - msecd-doc-authoring-1016
 - autoir
 - admindeeplinkDEFENDER
-ms.reviewer: evaldm, isco
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: b878bacd-e29c-559c-7828-0ad7b66101db
 document_version_independent_id: b878bacd-e29c-559c-7828-0ad7b66101db
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/autoir-investigation-results.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: autoir-investigation-results
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/autoir-investigation-results.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 97be1788-8cb9-d9cb-adaf-0ee52ad0bde0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/autoir-investigation-results.md
 ---
 
-# View the details and results of an automated investigation - Microsoft Defender for Endpoint | Microsoft Learn
+# View the details and results of an automated investigation - Microsoft Defender for Endpoint
 
 This article explains how to open and use the investigation details view in Microsoft Defender for Endpoint to monitor [automated investigation](automated-investigations) status, review evidence, and approve pending remediation actions. You can access investigation details both during and after the investigation process if you have the required permissions.
 

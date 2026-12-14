@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Develop a notebook solution for Microsoft Sentinel | Microsoft Learn
+description: Learn how to build, test, and package a Jupyter notebook solution for Microsoft Sentinel as a SaaS offer in Microsoft Sentinel
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/develop-notebook-platform-solutions
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: fd7e9694-e0cc-948f-2312-7041d04e7331
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to build, test, and package a Jupyter notebook solution for Microsoft Sentinel as a SaaS offer in Microsoft Sentinel
 ms.reviewer: smarapareddy
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1012
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7b42a149-537a-80a4-9614-92b6ec7fea75
 document_version_independent_id: 3332c2c9-0fae-5b48-4e57-384457368231
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/develop-notebook-platform-solutions.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/develop-notebook-platform-solutions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/develop-notebook-platform-solutions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8f37329d-5c2f-4d50-b9b8-aa5cf54dbffe
-- https://authoring-docs-microsoft.poolparty.biz/devrel/911a44a7-2f6c-477c-810f-dc8b7d425cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e13db295-3de6-46d5-bcdf-8785a76e3843
-- https://authoring-docs-microsoft.poolparty.biz/devrel/14f2b9d5-6f06-45a8-ac5f-313eaa351153
-platformId: fd7e9694-e0cc-948f-2312-7041d04e7331
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/develop-notebook-platform-solutions.md
 ---
 
-# Develop a notebook solution for Microsoft Sentinel | Microsoft Learn
+# Develop a notebook solution for Microsoft Sentinel
 
 As an ISV partner, you can build, test, package, and publish Jupyter notebook analytics solutions to the Microsoft Security Store as SaaS offers. The Microsoft Sentinel data lake supports Jupyter notebooks that run on managed Spark pools against large security datasets. These notebooks are ideal for low-and-slow attack detection, behavioral baselining, AI/ML-based analytics, sensitive-data-path mapping, data visualizations, and enrichments that traditional KQL detections can't express.
 

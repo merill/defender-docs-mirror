@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Investigation resource type - Microsoft Defender for Endpoint | Microsoft Learn
+description: Microsoft Defender for Endpoint Investigation entity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/investigation
-author: paulinbar
-ms.author: painbar
+platformId: f4220b52-cba0-5623-1611-d12aa02834bd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Microsoft Defender for Endpoint Investigation entity.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,30 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-11T00:00:00Z
 document_id: ad4a6e93-8c12-d096-adf1-cb40bdeb7e2b
 document_version_independent_id: ad4a6e93-8c12-d096-adf1-cb40bdeb7e2b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/investigation.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/investigation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/investigation.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: f4220b52-cba0-5623-1611-d12aa02834bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/investigation.md
 ---
 
-# Investigation resource type - Microsoft Defender for Endpoint | Microsoft Learn
+# Investigation resource type - Microsoft Defender for Endpoint
 
 Represent an Automated Investigation entity in Defender for Endpoint.
 

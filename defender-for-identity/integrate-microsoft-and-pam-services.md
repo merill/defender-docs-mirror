@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Integrate Defender for Identity with PAM services - Microsoft Defender for Identity | Microsoft Learn
+description: Learn how to integrate Microsoft Defender for Identity with your Privileged Access Management (PAM) services.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/integrate-microsoft-and-pam-services
+platformId: 682637a8-7946-c17d-95e9-714d000778c9
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
 breadcrumb_path: /azure-advanced-threat-protection/bread/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: martin77s
+ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.suite: ems
-ms.date: 2025-03-30T00:00:00.0000000Z
+ms.date: 2025-03-30T00:00:00Z
 ms.topic: concept-article
-description: Learn how to integrate Microsoft Defender for Identity with your Privileged Access Management (PAM) services.
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: e42bc69d-43d0-b103-4b95-35cb5669041a
 document_version_independent_id: e42bc69d-43d0-b103-4b95-35cb5669041a
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/integrate-microsoft-and-pam-services.md
 site_name: Docs
 depot_name: Learn.ATP-Docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: integrate-microsoft-and-pam-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-identity/integrate-microsoft-and-pam-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5711eaa5-435f-4c40-8d89-924ef7945eec
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ee4d551-d6c4-4e91-986e-0f1afd52559f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 682637a8-7946-c17d-95e9-714d000778c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/integrate-microsoft-and-pam-services.md
 ---
 
-# Integrate Defender for Identity with PAM services - Microsoft Defender for Identity | Microsoft Learn
+# Integrate Defender for Identity with PAM services - Microsoft Defender for Identity
 
 ## What are PAM services?
 

@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Investigate Microsoft Defender for Endpoint alerts - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use the investigation options to get details on alerts are affecting your network, what they mean, and how to resolve them.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/investigate-alerts
-author: chrisda
-ms.author: chrisda
+platformId: a727e780-d741-2185-c7d3-214d8983ec29
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use the investigation options to get details on alerts are affecting your network, what they mean, and how to resolve them.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: concept-article
-ms.date: 2025-03-26T00:00:00.0000000Z
-ms.subservice: edr
-locale: en-us
+ms.date: 2025-03-26T00:00:00Z
 document_id: a7b4024e-36ae-1768-dfe1-88c782b67ff5
 document_version_independent_id: a7b4024e-36ae-1768-dfe1-88c782b67ff5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/investigate-alerts.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: investigate-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/investigate-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a727e780-d741-2185-c7d3-214d8983ec29
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/investigate-alerts.md
 ---
 
-# Investigate Microsoft Defender for Endpoint alerts - Microsoft Defender for Endpoint | Microsoft Learn
+# Investigate Microsoft Defender for Endpoint alerts - Microsoft Defender for Endpoint
 
 Investigate alerts that are affecting your network, understand what they mean, and how to resolve them.
 

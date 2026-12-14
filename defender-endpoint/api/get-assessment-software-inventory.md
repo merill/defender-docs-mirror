@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Export software inventory assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+description: Returns a table with an entry for every unique combination of DeviceId, SoftwareVendor, SoftwareName, SoftwareVersion.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-software-inventory
-author: paulinbar
-ms.author: painbar
+platformId: a1de4c1b-db0f-6b05-5a35-3a3d845f7b6e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Returns a table with an entry for every unique combination of DeviceId, SoftwareVendor, SoftwareName, SoftwareVersion.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-04T00:00:00Z
 document_id: a5c04d6d-5f07-cef2-dfc8-d78b8f256701
 document_version_independent_id: a5c04d6d-5f07-cef2-dfc8-d78b8f256701
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-assessment-software-inventory.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-assessment-software-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-assessment-software-inventory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: a1de4c1b-db0f-6b05-5a35-3a3d845f7b6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-assessment-software-inventory.md
 ---
 
-# Export software inventory assessment per device - Microsoft Defender for Endpoint | Microsoft Learn
+# Export software inventory assessment per device - Microsoft Defender for Endpoint
 
 This API returns all the data for installed software that has a [Common Platform Enumeration(CPE)](https://nvd.nist.gov/products/cpe), on a per-device basis. Unless indicated otherwise, all export assessment methods listed are ***full export*** and ***by device*** (also referred to as ***per device***).
 
@@ -101,7 +94,7 @@ GET /api/machines/SoftwareInventoryByMachine
 | --- | --- | --- | --- |
 | DeviceId | string | Unique identifier for the device in the service. | 9eaf3a8b5962e0e6b1af9ec756664a9b823df2d1 |
 | DeviceName | string | Fully qualified domain name (FQDN) of the device. | johnlaptop.europe.contoso.com |
-| DiskPaths | Array[string] | Disk evidence that the product is installed on the device. | ["C:\Program Files (x86)\Microsoft\Silverlight\Application\silverlight.exe"] |
+| DiskPaths | Array[string] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. | `["C:\\Program Files (x86)\\Microsoft\\Silverlight\\Application\\silverlight.exe"]`or`["rpm -qa --qf '%{NAME}:%{Sourcerpm}:\\n' \| grep -e .*:libexpat-devel-[0-9]*.* -e ^libexpat-devel: \| cut -f 1 -d ':' \| xargs rpm -qid"]` |
 | EndOfSupportDate | string | The date in which support for this software has or when support ends. | 2020-12-30 |
 | EndOfSupportStatus | string | End of support status. Can contain these possible values: None, EOS Version, Upcoming EOS Version, EOS Software, Upcoming EOS Software. | Upcoming EOS |
 | NumberOfWeaknesses | int | Number of weaknesses on this software on this device | 3 |

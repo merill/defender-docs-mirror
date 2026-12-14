@@ -1,44 +1,37 @@
 ---
-layout: FAQ
 title: Common questions - Defender for APIs - Microsoft Defender for Cloud | Microsoft Learn
+description: Frequently asked questions about Defender for APIs
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-defender-for-apis
+platformId: e220c481-d8a1-01e6-da5b-40c103c04fe0
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
+schema: FAQ
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Frequently asked questions about Defender for APIs
 ms.topic: faq
-ms.date: 2025-08-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-08-10T00:00:00Z
 document_id: cb61ec51-af06-8586-ae54-d10c23ab927b
 document_version_independent_id: a6f1504e-fba0-f8e6-ce27-993983074a58
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/faq-defender-for-apis.yml
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: faq
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/faq-defender-for-apis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/faq-defender-for-apis.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bf4dbf7f-261c-4ae9-9fee-5989668a780a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1c4b5d48-3f26-4bd8-9592-816d9c1a3420
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: e220c481-d8a1-01e6-da5b-40c103c04fe0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/faq-defender-for-apis.yml
 ---
 
-# Common questions - Defender for APIs - Microsoft Defender for Cloud | Microsoft Learn
+# Common questions - Defender for APIs - Microsoft Defender for Cloud
 
 ## Availability and onboarding
 

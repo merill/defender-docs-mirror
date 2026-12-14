@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Configure admin notifications - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Configure admin notification settings in Defender for Cloud Apps to control whether administrators receive email alerts for policy violations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/admin-settings
+platformId: f4e6f39d-978e-82db-d7f8-40c6d7b66d14
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Configure admin notification settings in Defender for Cloud Apps to control whether administrators receive email alerts for policy violations.
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.reviewer: ngoldbart
+ms.date: 2026-06-16T00:00:00Z
 ms.topic: how-to
-ms.reviewer: Naama-Goldbart
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1014
-locale: en-us
 document_id: f99e2fc0-f675-999e-118d-ea9f9141cc5c
 document_version_independent_id: f99e2fc0-f675-999e-118d-ea9f9141cc5c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/admin-settings.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: admin-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/admin-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: f4e6f39d-978e-82db-d7f8-40c6d7b66d14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/admin-settings.md
 ---
 
-# Configure admin notifications - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Configure admin notifications - Microsoft Defender for Cloud Apps
 
 Microsoft Defender for Cloud Apps allows you to customize admin email notification settings. As an administrator, you can configure which policy violation alerts trigger email notifications and set the minimum severity level for those notifications. Email notifications are sent to the email alias associated with your administrator account. Notifications aren't sent for Microsoft Entra IPC events.
 

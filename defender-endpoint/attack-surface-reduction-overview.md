@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Attack surface reduction in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Reduce your attack surface with Microsoft Defender for Endpoint capabilities like ASR rules, exploit protection, network protection, and controlled folder access.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-overview
-author: chrisda
-ms.author: chrisda
+platformId: f2fe79ba-f046-a9d0-1e4d-f4c8e1cae417
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Reduce your attack surface with Microsoft Defender for Endpoint capabilities like ASR rules, exploit protection, network protection, and controlled folder access.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.topic: concept-article
@@ -18,35 +20,24 @@ ms.collection:
 - tier2
 - mde-asr
 ms.custom: msecd-doc-authoring-1012
-ms.date: 2026-05-04T00:00:00.0000000Z
+ms.date: 2026-05-04T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: a3dc1a9e-0fab-eec8-3064-559408ed44a2
 document_version_independent_id: a3dc1a9e-0fab-eec8-3064-559408ed44a2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/attack-surface-reduction-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-surface-reduction-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/attack-surface-reduction-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f2fe79ba-f046-a9d0-1e4d-f4c8e1cae417
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/attack-surface-reduction-overview.md
 ---
 
-# Attack surface reduction in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Attack surface reduction in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Attack surface reduction is a set of capabilities in Microsoft Defender for Endpoint that eliminate risky or unnecessary behaviors on devices and networks, reducing the opportunities that attackers have to compromise your organization. Attack surfaces are all the places where your organization is vulnerable to cyberthreats. By hardening these surfaces, you can prevent attacks from happening in the first place.
 

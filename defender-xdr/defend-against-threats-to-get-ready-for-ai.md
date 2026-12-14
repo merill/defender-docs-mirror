@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Defend Against Threats - Microsoft Defender XDR | Microsoft Learn
+description: Prepare for AI with Microsoft Defender. Learn five steps to deploy protection, disrupt attacks, respond to incidents, and strengthen your defenses.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defend-against-threats-to-get-ready-for-ai
+platformId: d6680523-98d0-291d-be22-d4563fe5d28f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: cjwoodling6
 ms.author: cjwoodling6
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Prepare for AI with Microsoft Defender. Learn five steps to deploy protection, disrupt attacks, respond to incidents, and strengthen your defenses.
 ms.topic: how-to
 ms.service: defender-xdr
-ms.date: 2026-10-26T00:00:00.0000000Z
+ms.date: 2026-10-26T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1028
-locale: en-us
 document_id: 4e07b2de-2fb4-a0d7-44b3-bcf37396b4aa
 document_version_independent_id: 4e07b2de-2fb4-a0d7-44b3-bcf37396b4aa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defend-against-threats-to-get-ready-for-ai.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defend-against-threats-to-get-ready-for-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defend-against-threats-to-get-ready-for-ai.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: d6680523-98d0-291d-be22-d4563fe5d28f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defend-against-threats-to-get-ready-for-ai.md
 ---
 
-# Defend Against Threats - Microsoft Defender XDR | Microsoft Learn
+# Defend Against Threats - Microsoft Defender XDR
 
 **Security imperative: Get ready for AI** **Job to be done: Defend against threats**
 

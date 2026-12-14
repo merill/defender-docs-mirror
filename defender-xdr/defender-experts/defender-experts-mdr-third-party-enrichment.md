@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: What is third-party network signal enrichment in Microsoft Defender Experts MDR? - Microsoft Defender XDR | Microsoft Learn
+description: This document describes how incorporating third-party network signals can enrich the Microsoft Defender Experts MDR service.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/defender-experts/defender-experts-mdr-third-party-enrichment
-author: poliveria
-ms.author: pauloliveria
+platformId: 36f8f482-e95c-b252-e880-5fb6d9cd6117
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-ms.reviewer: 
-description: This document describes how incorporating third-party network signals can enrich the Microsoft Defender Experts MDR service.
+ms.reviewer: ''
 ms.service: defender-experts-for-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -22,31 +24,24 @@ ms.custom:
 - cx-ti
 - cx-dex
 - msecd-doc-authoring-1018
-ms.date: 2026-07-29T00:00:00.0000000Z
+ms.date: 2026-07-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 37046fc9-647f-d5f0-e5e1-a3f53a2fd80c
 document_version_independent_id: 37046fc9-647f-d5f0-e5e1-a3f53a2fd80c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/defender-experts/defender-experts-mdr-third-party-enrichment.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: defender-experts/defender-experts-mdr-third-party-enrichment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/defender-experts/defender-experts-mdr-third-party-enrichment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 36f8f482-e95c-b252-e880-5fb6d9cd6117
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/defender-experts/defender-experts-mdr-third-party-enrichment.md
 ---
 
-# What is third-party network signal enrichment in Microsoft Defender Experts MDR? - Microsoft Defender XDR | Microsoft Learn
+# What is third-party network signal enrichment in Microsoft Defender Experts MDR? - Microsoft Defender XDR
 
 **Applies to:**
 

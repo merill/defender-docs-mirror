@@ -1,54 +1,45 @@
 ---
-layout: Conceptual
 title: Investigate data loss alerts with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Investigate Microsoft Purview Data Loss Prevention (DLP) alerts and incidents in Microsoft Defender XDR. Learn how to view correlated incidents, hunt across compliance and security data, and take remediation actions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/dlp-investigate-alerts-defender
-author: mberdugo
-ms.author: monaberdugo
+platformId: 80e069d9-bde8-cfd5-c801-8833ee9ac3ff
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate Microsoft Purview Data Loss Prevention (DLP) alerts and incidents in Microsoft Defender XDR. Learn how to view correlated incidents, hunt across compliance and security data, and take remediation actions.
 ms.service: defender-xdr
 ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 2b9c3701-f583-b439-fb75-5d9530c56964
 document_version_independent_id: 2b9c3701-f583-b439-fb75-5d9530c56964
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/dlp-investigate-alerts-defender.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dlp-investigate-alerts-defender
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/dlp-investigate-alerts-defender.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 80e069d9-bde8-cfd5-c801-8833ee9ac3ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/dlp-investigate-alerts-defender.md
 ---
 
-# Investigate data loss alerts with Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Investigate data loss alerts with Microsoft Defender XDR - Microsoft Defender XDR
 
 Note
 
-A built-in alert tuning rule for DLP signals took effect in early October 2026. In Microsoft Defender XDR, the rule sets these signals as behaviors instead of alerts, so they don't generate alerts or appear in the incident queue. The signals remain available for advanced hunting in the [`BehaviorInfo`](advanced-hunting-behaviorinfo-table) and [`BehaviorEntities`](advanced-hunting-behaviorentities-table) tables. To continue seeing DLP signals as alerts in Microsoft Defender XDR, disable the rule in **Settings** &gt; **Microsoft Defender XDR** &gt; **Alert tuning**. For more information, see [Built-in alert tuning rules](investigate-alerts#built-in-alert-tuning-rules).
+A built-in alert tuning rule for DLP signals took effect in early October 2026. In Microsoft Defender XDR, the rule sets these signals as behaviors instead of alerts, so they don't generate alerts or appear in the incident queue. The signals remain available for advanced hunting in the [`BehaviorInfo`](advanced-hunting-behaviorinfo-table) and [`BehaviorEntities`](advanced-hunting-behaviorentities-table) tables. To continue seeing DLP signals as alerts in Microsoft Defender XDR, disable the rule in **Settings** &gt; **Microsoft Defender XDR** &gt; **Alert tuning**. For more information, see [Built-in alert tuning rules](alert-tuning#built-in-alert-tuning-rules).
 
 When the built-in DLP alert tuning rule is disabled, you can manage and respond to Microsoft Purview Data Loss Prevention (DLP) alerts and incidents in the Microsoft Defender portal. Open **Incidents & alerts** &gt; **Incidents** on the quick launch of the [Microsoft Defender portal](https://go.microsoft.com/fwlink/p/?linkid=2077139). From this page, you can:
 

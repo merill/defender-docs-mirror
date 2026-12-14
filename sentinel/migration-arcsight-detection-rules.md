@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Migrate ArcSight Detection Rules to Microsoft Sentinel | Microsoft Learn
+description: Identify, compare, and migrate your ArcSight detection rules to Microsoft Sentinel analytics rules.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/migration-arcsight-detection-rules
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: b42978ee-f47e-2e66-a5a2-8365ea790e81
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Identify, compare, and migrate your ArcSight detection rules to Microsoft Sentinel analytics rules.
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: 619f0d63-5380-95d7-5c0b-66ecac7670a8
 document_version_independent_id: 53819ff3-5bf7-3b0c-b4b4-90e6da0d9955
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/migration-arcsight-detection-rules.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/migration-arcsight-detection-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/migration-arcsight-detection-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: b42978ee-f47e-2e66-a5a2-8365ea790e81
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/migration-arcsight-detection-rules.md
 ---
 
-# Migrate ArcSight Detection Rules to Microsoft Sentinel | Microsoft Learn
+# Migrate ArcSight Detection Rules to Microsoft Sentinel
 
 This article describes how to identify, compare, and migrate your ArcSight detection rules to Microsoft Sentinel analytics rules.
 

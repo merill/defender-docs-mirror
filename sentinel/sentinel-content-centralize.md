@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Out-of-the-box (OOTB) content centralization changes - Microsoft Sentinel | Microsoft Learn
+description: This article describes upcoming centralization changes for out-of-the-box content in Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/sentinel-content-centralize
-author: guywi-ms
-ms.author: guywild
+platformId: 050a9dc8-b3cb-29cd-2545-4edc4ed4e257
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article describes upcoming centralization changes for out-of-the-box content in Microsoft Sentinel.
 ms.reviewer: noak
 ms.topic: whats-new
-ms.date: 2023-06-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-06-22T00:00:00Z
 document_id: 795b80f9-4b0c-e9ad-154a-cd4b5da58592
 document_version_independent_id: 72cc428f-62ce-a7c3-fa59-67808ff328a7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/sentinel-content-centralize.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/sentinel-content-centralize
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/sentinel-content-centralize.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-platformId: 050a9dc8-b3cb-29cd-2545-4edc4ed4e257
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/sentinel-content-centralize.md
 ---
 
-# Out-of-the-box (OOTB) content centralization changes - Microsoft Sentinel | Microsoft Learn
+# Out-of-the-box (OOTB) content centralization changes - Microsoft Sentinel
 
 The Microsoft Sentinel content hub enables discovery and on-demand installation of out-of-the-box (OOTB) content and solutions in a single step. Previously, some of this OOTB content existed only in various gallery sections of Microsoft Sentinel. Now, *all* of the following gallery content templates are available in the content hub as standalone items or as part of packaged solutions:
 

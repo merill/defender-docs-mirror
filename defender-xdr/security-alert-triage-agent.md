@@ -1,18 +1,19 @@
 ---
-layout: Conceptual
 title: Microsoft Security Copilot Security Alert Triage Agent in Microsoft Defender (Preview) - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the Security Alert Triage Agent, an autonomous agent in the Microsoft Defender ecosystem that helps security teams triage alerts at scale using AI-driven reasoning, prioritization, and enrichment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-alert-triage-agent
-author: guywi-ms
-ms.author: guywild
+platformId: a400e458-a72d-92cf-2eb4-1eed0d71ff4c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the Security Alert Triage Agent, an autonomous agent in the Microsoft Defender ecosystem that helps security teams triage alerts at scale using AI-driven reasoning, prioritization, and enrichment.
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -24,36 +25,25 @@ ms.topic: how-to
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2026-11-18T00:00:00.0000000Z
+ms.date: 2026-11-18T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
-locale: en-us
 document_id: 15b2fcbe-fb0c-2014-f952-b915f6de2704
 document_version_independent_id: 15b2fcbe-fb0c-2014-f952-b915f6de2704
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-alert-triage-agent.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-alert-triage-agent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-alert-triage-agent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a400e458-a72d-92cf-2eb4-1eed0d71ff4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-alert-triage-agent.md
 ---
 
-# Microsoft Security Copilot Security Alert Triage Agent in Microsoft Defender (Preview) - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Security Copilot Security Alert Triage Agent in Microsoft Defender (Preview) - Microsoft Defender XDR
 
 Note
 
@@ -91,7 +81,7 @@ These prerequisites apply regardless of the alert types you want the agent to tr
 | --- | --- |
 | **Security Copilot** | Provisioned capacity in **Security Compute Units (SCU)**. See [Get started with Security Copilot](/en-us/copilot/security/get-started-security-copilot) or check whether you're entitled to SCUs as part of the [Microsoft Security Copilot inclusion model](/en-us/copilot/security/security-copilot-inclusion). |
 | **Security Copilot plugins** | The Security Alert Triage Agent automatically activates these plugins: Microsoft Defender XDR, Microsoft Threat Intelligence, and Security Alert Triage Agent. For more information, see [Plugins overview - Microsoft Security Copilot](/en-us/copilot/security/plugin-overview). |
-| **Alert-tuning rules** | Disable tuning rules that resolve the alerts you want the agent to triage. The agent doesn't triage resolved alerts. For more information, see [Tune an alert](investigate-alerts#tune-an-alert). |
+| **Alert-tuning rules** | Disable tuning rules that resolve the alerts you want the agent to triage. The agent doesn't triage resolved alerts. For more information, see [Tune an alert](alert-tuning). |
 | **Unified RBAC** | Enable unified role-based access control and activate the relevant workloads for the alert types you want to triage. For more information, see Workload-specific prerequisites. |
 | **Products and licenses** | You need specific products and licenses based on the alert types you want the agent to triage. For more information, see Workload-specific prerequisites. |
 
@@ -132,7 +122,7 @@ Ensure that you have the corresponding alert policy enabled. For more informatio
 
 Important
 
-The Security Alert Triage Agent doesn't triage alerts resolved by [alert tuning](investigate-alerts#tune-an-alert). Make sure to disable the **Auto-Resolve – Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
+The Security Alert Triage Agent doesn't triage alerts resolved by [alert tuning](alert-tuning). Make sure to disable the **Auto-Resolve – Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
 
 # [Cloud alerts](#tab/cloud-alerts)
 The following prerequisites apply when you enable cloud alert triage.

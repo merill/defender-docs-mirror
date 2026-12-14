@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Review the Software Inventory in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Software inventory in Microsoft Defender for Cloud shows software on your connected resources. Learn how to browse, query, and export it.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/software-inventory
+platformId: fdf74a60-8f62-db04-eb15-147b6ffefe13
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Software inventory in Microsoft Defender for Cloud shows software on your connected resources. Learn how to browse, query, and export it.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1013
-locale: en-us
+ms.custom: msecd-doc-authoring-1032
 document_id: 01cc79a4-6e5a-5603-8236-d9d696b2d0a0
 document_version_independent_id: 22080990-dc47-42ed-319b-9904b80cf37b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/software-inventory.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/software-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/software-inventory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: fdf74a60-8f62-db04-eb15-147b6ffefe13
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/software-inventory.md
 ---
 
-# Review the Software Inventory in Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Review the Software Inventory in Defender for Cloud - Microsoft Defender for Cloud
 
-The Defender for Servers plan in Microsoft Defender for Cloud provides vulnerability scanning using Microsoft Defender Vulnerability Management. Microsoft Defender for Endpoint and Defender Vulnerability Management are integrated natively into Defender for Cloud.
+Defender for Servers P1 and P2 include Microsoft Defender for Endpoint protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). Defender Vulnerability Management provides the software inventory feature in Defender.
 
 The software inventory feature, provided by Defender Vulnerability Management, shows known software in your organization, with security information about discovered applications.
 
@@ -56,7 +49,7 @@ This article explains how to review the software inventory. Before you begin, re
 To see the software inventory, enable one of these paid plans.
 
 - [Defender CSPM plan](concept-cloud-security-posture-management) with [agentless machine scanning](concept-agentless-data-collection) enabled.
-- [Defender for Servers Plan 1 or Plan 2](defender-for-servers-introduction) with [Defender for Endpoint integration](integration-defender-for-endpoint) enabled, or Defender for Servers Plan 2 with agentless machine scanning enabled.
+- [Defender for Servers Plan 1 or Plan 2](defender-for-servers-overview) with the endpoint-protection setting enabled and the MDE sensor provisioned, or Defender for Servers Plan 2 with agentless machine scanning enabled.
 
 Note
 

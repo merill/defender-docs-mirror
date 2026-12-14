@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Use the Data Ingestion Benefit in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Defender for Servers Plan 2 includes 500 MB of free daily data ingestion per node to Log Analytics. Learn how the benefit is calculated and applied.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-ingestion-benefit
+platformId: a0e137e4-1c92-dfe9-79e8-cd14deb1e507
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Defender for Servers Plan 2 includes 500 MB of free daily data ingestion per node to Log Analytics. Learn how the benefit is calculated and applied.
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
-ms.date: 2026-07-12T00:00:00.0000000Z
+ms.date: 2026-07-12T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 27e0d128-1678-2064-a0d4-d5d7cec002d2
 document_version_independent_id: 574161cc-b2ca-16f7-8573-860f840d81cb
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/data-ingestion-benefit.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/data-ingestion-benefit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/data-ingestion-benefit.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: a0e137e4-1c92-dfe9-79e8-cd14deb1e507
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/data-ingestion-benefit.md
 ---
 
-# Use the Data Ingestion Benefit in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Use the Data Ingestion Benefit in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 When you enable Microsoft Defender for Servers Plan 2 in Defender for Cloud, you get 500 MB of free data ingestion per node each day.
 

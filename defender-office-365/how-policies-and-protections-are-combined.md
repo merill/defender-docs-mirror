@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Order and precedence of email protection - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how the order of protection settings and the priority order of threat policies affect the application of protection in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/how-policies-and-protections-are-combined
-author: chrisda
-ms.author: chrisda
+platformId: fb73d04c-d7ce-ecc1-8197-fc8c35475925
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 keywords: security, malware, Microsoft 365, M365, security center, Microsoft Defender portal, Microsoft Defender for Endpoint, Microsoft Defender for Office 365, Microsoft Defender for Identity
 ms.topic: reference
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
-ms.custom:
-- seo-marvel-apr2020
-description: Admins can learn how the order of protection settings and the priority order of threat policies affect the application of protection in Microsoft 365.
+ms.custom: seo-marvel-apr2020
 ms.service: defender-office-365
-ms.date: 2025-09-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-12T00:00:00Z
 document_id: eaec4805-8c58-1556-d2aa-29307d7bebce
 document_version_independent_id: eaec4805-8c58-1556-d2aa-29307d7bebce
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/how-policies-and-protections-are-combined.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: how-policies-and-protections-are-combined
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/how-policies-and-protections-are-combined.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: fb73d04c-d7ce-ecc1-8197-fc8c35475925
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/how-policies-and-protections-are-combined.md
 ---
 
-# Order and precedence of email protection - Microsoft Defender for Office 365 | Microsoft Learn
+# Order and precedence of email protection - Microsoft Defender for Office 365
 
 Tip
 

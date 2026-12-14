@@ -1,49 +1,43 @@
 ---
-layout: Conceptual
 title: Integrate Qradar with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+description: In this tutorial, learn how to integrate Qradar with Microsoft Defender for IoT.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/tutorial-qradar
-author: limwainstein
-ms.author: lwainstein
+platformId: e13c3452-e9e0-81f4-d672-d841ae9ff716
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
-description: In this tutorial, learn how to integrate Qradar with Microsoft Defender for IoT.
 ms.topic: tutorial
-ms.date: 2022-06-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-06-20T00:00:00Z
 document_id: b71a0e23-cf1a-da25-29c2-1dfed7f53a5f
 document_version_independent_id: 169bf4ea-7f98-dbad-2160-1ef7b4f6ea62
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/organizations/tutorial-qradar.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/organizations/tutorial-qradar
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/organizations/tutorial-qradar.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: e13c3452-e9e0-81f4-d672-d841ae9ff716
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/organizations/tutorial-qradar.md
 ---
 
-# Integrate Qradar with Microsoft Defender for IoT - Microsoft Defender for IoT | Microsoft Learn
+# Integrate Qradar with Microsoft Defender for IoT - Microsoft Defender for IoT
 
 This article describes how to integrate Microsoft Defender for IoT with QRadar.
 

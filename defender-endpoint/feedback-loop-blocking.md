@@ -1,51 +1,46 @@
 ---
-layout: Conceptual
 title: Feedback-loop blocking - Microsoft Defender for Endpoint | Microsoft Learn
+description: Feedback-loop blocking, also called rapid protection, is part of behavioral blocking and containment capabilities in Microsoft Defender for Endpoint
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/feedback-loop-blocking
-author: chrisda
-ms.author: chrisda
+platformId: abd5f508-d339-76f2-c22f-d7b64f75f643
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Feedback-loop blocking, also called rapid protection, is part of behavioral blocking and containment capabilities in Microsoft Defender for Endpoint
-keywords: behavioral blocking, rapid protection, feedback blocking, Microsoft Defender for Endpoint
 ms.reviewer: shwetaj
-ms.topic: concept-article
 ms.service: defender-endpoint
+ms.subservice: edr
+keywords: behavioral blocking, rapid protection, feedback blocking, Microsoft Defender for Endpoint
+ms.topic: concept-article
 ms.localizationpriority: medium
 ms.custom:
 - next-gen
 - mde-edr
-ms.subservice: edr
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2025-10-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-20T00:00:00Z
 document_id: dbecdc49-5fa0-1125-853b-8e47ff805ef5
 document_version_independent_id: dbecdc49-5fa0-1125-853b-8e47ff805ef5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/feedback-loop-blocking.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: feedback-loop-blocking
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/feedback-loop-blocking.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: abd5f508-d339-76f2-c22f-d7b64f75f643
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/feedback-loop-blocking.md
 ---
 
-# Feedback-loop blocking - Microsoft Defender for Endpoint | Microsoft Learn
+# Feedback-loop blocking - Microsoft Defender for Endpoint
 
 ## Overview
 

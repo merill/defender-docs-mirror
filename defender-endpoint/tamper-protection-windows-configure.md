@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Configure tamper protection for Microsoft Defender Antivirus on Windows - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to configure tamper protection on Windows devices by using the Defender portal, Intune, Configuration Manager, or Windows Security.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-windows-configure
+platformId: 1c43ac25-a1d8-fa66-c038-9842205a44e6
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: joshbregman, mattcall,  hayhov, oogunrinde
-description: Learn how to configure tamper protection on Windows devices by using the Defender portal, Intune, Configuration Manager, or Windows Security.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-09-08T00:00:00Z
 ms.topic: how-to
 ms.custom:
 - msecd-doc-authoring-1016
@@ -25,33 +27,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1f1a93a0-3368-a00f-73d1-8609cf35152d
 document_version_independent_id: 1f1a93a0-3368-a00f-73d1-8609cf35152d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/tamper-protection-windows-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tamper-protection-windows-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/tamper-protection-windows-configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 1c43ac25-a1d8-fa66-c038-9842205a44e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/tamper-protection-windows-configure.md
 ---
 
-# Configure tamper protection for Microsoft Defender Antivirus on Windows - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure tamper protection for Microsoft Defender Antivirus on Windows - Microsoft Defender for Endpoint
 
 [Tamper protection](tamper-protection-overview) helps prevent certain security settings, such as virus and threat protection, from being disabled or changed. Use the methods described in this article to configure tamper protection for Microsoft Defender Antivirus on Windows devices.
 

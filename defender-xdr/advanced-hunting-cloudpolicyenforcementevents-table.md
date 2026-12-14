@@ -1,20 +1,21 @@
 ---
-layout: Conceptual
 title: CloudPolicyEnforcementEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the CloudPolicyEnforcementEvents table in the advanced hunting schema, which contains policy enforcement evaluation decisions and metadata of security gating events.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-cloudpolicyenforcementevents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: 1004059b-8c8c-369d-85b8-65586b753e0b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the CloudPolicyEnforcementEvents table in the advanced hunting schema, which contains policy enforcement evaluation decisions and metadata of security gating events.
-search.appverid: met150
 ms.service: defender-xdr
 ms.subservice: adv-hunting
-f1.keywords:
-- NOCSH
+search.appverid: met150
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -24,32 +25,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2026-03-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-30T00:00:00Z
 document_id: ea521e62-f0fa-eda8-881a-273ab5158f11
 document_version_independent_id: ea521e62-f0fa-eda8-881a-273ab5158f11
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-cloudpolicyenforcementevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-cloudpolicyenforcementevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-cloudpolicyenforcementevents-table.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 1004059b-8c8c-369d-85b8-65586b753e0b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-cloudpolicyenforcementevents-table.md
 ---
 
-# CloudPolicyEnforcementEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# CloudPolicyEnforcementEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `CloudPolicyEnforcementEvents` table in the [advanced hunting](advanced-hunting-overview) schema contains policy enforcement evaluation decisions and metadata of security gating events for various cloud platforms protected by the organization's [Microsoft Defender for Cloud](/en-us/azure/defender-for-cloud/concept-integration-365#advanced-hunting-in-xdr). Use this reference to construct queries that return information from this table.
 

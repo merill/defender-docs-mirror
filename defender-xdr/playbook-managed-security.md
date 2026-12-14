@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Defender portal implementation guide for Managed Security Service Providers (MSSPs) - Microsoft Defender XDR | Microsoft Learn
+description: Implementation guide for partners and SOC architects implementing Microsoft Defender portal with multitenant management capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/playbook-managed-security
-author: guywi-ms
-ms.author: guywild
+platformId: fcf56f18-e7bb-9a9d-37bc-ebca77a4d0fe
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Implementation guide for partners and SOC architects implementing Microsoft Defender portal with multitenant management capabilities.
 ms.service: defender-xdr
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 82def590-daa7-ee71-86e5-b3bdd277ead6
 document_version_independent_id: 82def590-daa7-ee71-86e5-b3bdd277ead6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/playbook-managed-security.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: playbook-managed-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/playbook-managed-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: fcf56f18-e7bb-9a9d-37bc-ebca77a4d0fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/playbook-managed-security.md
 ---
 
-# Microsoft Defender portal implementation guide for Managed Security Service Providers (MSSPs) - Microsoft Defender XDR | Microsoft Learn
+# Microsoft Defender portal implementation guide for Managed Security Service Providers (MSSPs) - Microsoft Defender XDR
 
 The Microsoft Defender portal is a unified security operations platform that brings together incident management, threat hunting, and workload management across multiple customer tenants. For a comprehensive overview of these capabilities and their benefits, see [Microsoft Defender multitenant management](mto-overview).
 

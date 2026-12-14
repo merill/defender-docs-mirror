@@ -1,16 +1,19 @@
 ---
-layout: FAQ
 title: Attack surface reduction frequently asked questions (FAQ) - Microsoft Defender for Endpoint | Microsoft Learn
+description: Find answers to frequently asked questions about attack surface reduction rules, exclusions, licensing, and recommendations in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-faq
+platformId: 85327e3d-fa06-3765-1ba9-503ac7401ae7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: faq
 summary: ''
-author: chrisda
-ms.author: chrisda
+schema: FAQ
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Find answers to frequently asked questions about attack surface reduction rules, exclusions, licensing, and recommendations in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: asr
 ms.localizationpriority: medium
@@ -21,34 +24,22 @@ ms.topic: faq
 ms.collection:
 - m365-security
 - mde-asr
-ms.date: 2026-05-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-04T00:00:00Z
 document_id: d72205c1-3e70-f151-1f73-4112c31c5089
 document_version_independent_id: d72205c1-3e70-f151-1f73-4112c31c5089
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/attack-surface-reduction-faq.yml
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attack-surface-reduction-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/attack-surface-reduction-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bba62c59-6b53-4be4-8b9d-6624f9184c22
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f3a81ffb-ee36-4ec7-b54a-01b6681aff65
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 85327e3d-fa06-3765-1ba9-503ac7401ae7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/attack-surface-reduction-faq.yml
 ---
 
-# Attack surface reduction frequently asked questions (FAQ) - Microsoft Defender for Endpoint | Microsoft Learn
+# Attack surface reduction frequently asked questions (FAQ) - Microsoft Defender for Endpoint
 
 ## Ignored
 

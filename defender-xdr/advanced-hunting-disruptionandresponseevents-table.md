@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: DisruptionAndResponseEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+description: Learn about the DisruptionAndResponseEvents table in the advanced hunting schema
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-disruptionandresponseevents-table
-author: poliveria
-ms.author: pauloliveria
+platformId: aee28000-4eac-722e-4a01-73fcd9f4ed50
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about the DisruptionAndResponseEvents table in the advanced hunting schema
 ms.service: defender-xdr
 ms.subservice: adv-hunting
 ms.localizationpriority: medium
@@ -20,34 +22,23 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-06-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-11T00:00:00Z
 document_id: 0f63ce17-414b-20da-8290-86e87b52c092
 document_version_independent_id: 0f63ce17-414b-20da-8290-86e87b52c092
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-disruptionandresponseevents-table.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-hunting-disruptionandresponseevents-table
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/advanced-hunting-disruptionandresponseevents-table.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: aee28000-4eac-722e-4a01-73fcd9f4ed50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/advanced-hunting-disruptionandresponseevents-table.md
 ---
 
-# DisruptionAndResponseEvents table in the advanced hunting schema - Microsoft Defender XDR | Microsoft Learn
+# DisruptionAndResponseEvents table in the advanced hunting schema - Microsoft Defender XDR
 
 The `DisruptionAndResponseEvents` table in the [advanced hunting](advanced-hunting-overview) contains information about [automatic attack disruption](automatic-attack-disruption) and [predictive shielding](shield-predict-threats) events in Microsoft Defender. These events include both block and policy application events related to triggered attack disruption policies, and automatic actions that were taken across related workloads.
 

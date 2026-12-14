@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Review Changes in File Integrity Monitoring - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to review changes in file integrity monitoring in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/file-integrity-monitoring-review-changes
+platformId: 8cb2a162-744a-ab11-6734-c6ee624db3c3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: RoySingero
+ms.author: t-roysinger
 ms.service: defender-for-cloud
-description: Learn how to review changes in file integrity monitoring in Microsoft Defender for Cloud.
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1013
-locale: en-us
+ms.custom: msecd-doc-authoring-1032
 document_id: 1e65bfe8-d60f-636b-fcf9-a5c36436baba
 document_version_independent_id: 25b75e56-6cd0-74bd-2a18-61dbbba18cf1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/file-integrity-monitoring-review-changes.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/file-integrity-monitoring-review-changes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/file-integrity-monitoring-review-changes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 8cb2a162-744a-ab11-6734-c6ee624db3c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/file-integrity-monitoring-review-changes.md
 ---
 
-# Review Changes in File Integrity Monitoring - Microsoft Defender for Cloud | Microsoft Learn
+# Review Changes in File Integrity Monitoring - Microsoft Defender for Cloud
 
 In Defender for Servers Plan 2 in Microsoft Defender for Cloud, the [file integrity monitoring feature](file-integrity-monitoring-overview) helps keep enterprise assets and resources secure by scanning and analyzing files, and comparing their current state with previous scans.
 
-File integrity monitoring uses the Microsoft Defender for Endpoint agent to collect data from machines, in accordance with collection rules. [Defender for Endpoint is integrated by default](integration-defender-for-endpoint) with Defender for Cloud.
+File integrity monitoring uses the Microsoft Defender for Endpoint (MDE) sensor to collect data according to collection rules. Defender for Servers Plan 2 includes MDE protection for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). The [endpoint-protection setting](enable-defender-for-endpoint) controls sensor provisioning and access to MDE data.
 
 Note
 

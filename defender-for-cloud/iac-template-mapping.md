@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Map Infrastructure as Code templates from code to cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to map your Infrastructure as Code (IaC) templates to your cloud resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/iac-template-mapping
+platformId: 6bb0f185-8d86-6530-57be-a7a9590152e5
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to map your Infrastructure as Code (IaC) templates to your cloud resources.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: ignite-2023, msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 08644d51-e53e-2df6-fa3d-bb4167ff119d
 document_version_independent_id: fca141fd-527a-9531-6c25-df9db6ebdcce
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/iac-template-mapping.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/iac-template-mapping
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/iac-template-mapping.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-platformId: 6bb0f185-8d86-6530-57be-a7a9590152e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/iac-template-mapping.md
 ---
 
-# Map Infrastructure as Code templates from code to cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Map Infrastructure as Code templates from code to cloud - Microsoft Defender for Cloud
 
 Mapping Infrastructure as Code (IaC) templates to cloud resources helps you ensure consistent, secure, and auditable infrastructure provisioning. It supports rapid response to security threats and a security-by-design approach. You can use mapping to discover misconfigurations in runtime resources. Then, remediate at the template level to help prevent drift between the IaC templates and deployed cloud resources and to support CI/CD deployments.
 

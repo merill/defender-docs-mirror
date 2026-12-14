@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Policy Engine Automation | Microsoft Learn
+description: Automate inventory curation by leveraging the policy engine to proactively implement certain actions based on predetermined parameters.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/external-attack-surface-management/policy-engine
+platformId: 91396aa0-f70c-4c97-8909-6dc58c9d6940
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
 author: danielledennis
 ms.author: dandennis
 breadcrumb_path: breadcrumb/toc.json
@@ -9,47 +13,33 @@ feedback_help_link_url: https://learn.microsoft.com/answers/tags/133/azure
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-easm
-description: Automate inventory curation by leveraging the policy engine to proactively implement certain actions based on predetermined parameters.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 9fafc87c-cb15-fd74-bddd-b7d4aa20e7c9
 document_version_independent_id: 4ceb5a50-fbc0-4ff3-7cfc-d4c16593b513
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/easm/policy-engine.md
 site_name: Docs
 depot_name: Azure.easm-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: external-attack-surface-management/policy-engine
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: easm/policy-engine.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 91396aa0-f70c-4c97-8909-6dc58c9d6940
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/easm/policy-engine.md
 ---
 
-# Policy Engine Automation | Microsoft Learn
+# Policy Engine Automation
 
 The policy engine enables Defender External Attack Surface Management (Defender EASM) users to automate certain actions based on predetermined parameters. You can elect to label assets or change their states based on highly flexible query parameters to automate the curation of your attack surface. Once defined, policies run automatically to ensure that your inventory is categorized according to your specific needs on a recurrent basis. With the policy engine, you can apply business context to your inventory in bulk with minimal manual effort with the following actions:
 

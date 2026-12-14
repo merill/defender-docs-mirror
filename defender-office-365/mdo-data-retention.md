@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Microsoft Defender for Office 365 data retention - Microsoft Defender for Office 365 | Microsoft Learn
+description: Admins can learn how long Defender for Office 365 features retain data.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/mdo-data-retention
-author: Dansimp
-ms.author: dansimp
+platformId: 1ef91bb4-615f-3575-8dd3-791750cd684a
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-f1.keywords:
-- NOCSH
-ms.date: 2025-05-08T00:00:00.0000000Z
+f1.keywords: NOCSH
+ms.date: 2025-05-08T00:00:00Z
 audience: ITPro
 ms.topic: article
-ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - essentials-compliance
 - essentials-security
-ms.custom: 
-description: Admins can learn how long Defender for Office 365 features retain data.
+ms.custom: ''
+ms.service: defender-office-365
 search.appverid: met150
-locale: en-us
 document_id: 68233506-74c7-f016-dbc1-ab1c36c33950
 document_version_independent_id: 68233506-74c7-f016-dbc1-ab1c36c33950
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/mdo-data-retention.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdo-data-retention
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/mdo-data-retention.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/609dad7f-61d2-4958-9386-e6e4bb38d61e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1af30562-083a-42e2-aad4-17ae29f4ad72
-platformId: 1ef91bb4-615f-3575-8dd3-791750cd684a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/mdo-data-retention.md
 ---
 
-# Microsoft Defender for Office 365 data retention - Microsoft Defender for Office 365 | Microsoft Learn
+# Microsoft Defender for Office 365 data retention - Microsoft Defender for Office 365
 
 By default, data across different features is retained for a maximum of 30 days. However, for some of the features, you can specify the retention period based on policy. See the following table for the different retention periods for each feature.
 

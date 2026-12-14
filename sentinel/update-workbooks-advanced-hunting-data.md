@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Update workbooks to use Advanced Hunting data - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to update workbooks to query Microsoft Defender XDR data directly by using Advanced Hunting.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/update-workbooks-advanced-hunting-data
-author: mberdugo
-ms.author: monaberdugo
+platformId: 25ad1d4c-6d47-7a92-9915-b852bb1351c1
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to update workbooks to query Microsoft Defender XDR data directly by using Advanced Hunting.
 ms.topic: how-to
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-09-08T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 5d9ee20c-ec3b-2aa4-b408-02371851ce0b
 document_version_independent_id: f61b7f62-54c7-1fe9-1c72-5a5646a5de1f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/update-workbooks-advanced-hunting-data.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/update-workbooks-advanced-hunting-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/update-workbooks-advanced-hunting-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 25ad1d4c-6d47-7a92-9915-b852bb1351c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/update-workbooks-advanced-hunting-data.md
 ---
 
-# Update workbooks to use Advanced Hunting data - Microsoft Defender XDR | Microsoft Learn
+# Update workbooks to use Advanced Hunting data - Microsoft Defender XDR
 
 Workbooks can query Microsoft Defender XDR data directly by using Advanced Hunting, without requiring the same data to be ingested into a workspace.
 

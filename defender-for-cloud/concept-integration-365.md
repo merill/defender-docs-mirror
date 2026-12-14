@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Alerts and incidents in Microsoft Defender XDR for Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about the benefits of receiving Microsoft Defender for Cloud's alerts in Microsoft Defender XDR
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-integration-365
+platformId: ef16404a-c43c-fecc-40d0-48a46f8cddae
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn about the benefits of receiving Microsoft Defender for Cloud's alerts in Microsoft Defender XDR
 ms.topic: concept-article
-ms.date: 2026-01-28T00:00:00.0000000Z
+ms.date: 2026-01-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: e39e6737-13ae-7cc3-34c8-5e988619ffe4
 document_version_independent_id: 409443a1-3abd-a65c-7565-ae6a95e2c0d6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/concept-integration-365.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/concept-integration-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/concept-integration-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: ef16404a-c43c-fecc-40d0-48a46f8cddae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/concept-integration-365.md
 ---
 
-# Alerts and incidents in Microsoft Defender XDR for Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Alerts and incidents in Microsoft Defender XDR for Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 **Applies to:**
 
@@ -121,7 +114,7 @@ Microsoft Sentinel customers who are [integrating Microsoft Defender XDR inciden
 2. Disconnect the **Subscription-based Microsoft Defender for Cloud (Legacy)** data connector to prevent duplicate alerts.
 3. Turn off any analytics rules used to create incidents from Defender for Cloud alerts, either *[Scheduled](/en-us/azure/sentinel/detect-threats-built-in)*[(regular query-type) or](/en-us/azure/sentinel/detect-threats-built-in)*[Microsoft security](/en-us/azure/sentinel/detect-threats-built-in)*[(incident creation)](/en-us/azure/sentinel/detect-threats-built-in) rules.
 
-    If necessary, [use automation rules](/en-us/azure/sentinel/create-manage-use-automation-rules) to close noisy incidents, or use the [built-in tuning capabilities in the Defender portal](/en-us/defender-xdr/investigate-alerts#tune-an-alert) to suppress certain alerts.
+    If necessary, [use automation rules](/en-us/azure/sentinel/create-manage-use-automation-rules) to close noisy incidents, or use the [built-in tuning capabilities in the Defender portal](/en-us/defender-xdr/alert-tuning) to suppress certain alerts.
 
 For more information, see:
 

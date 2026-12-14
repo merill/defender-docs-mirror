@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Onboard Windows devices to Microsoft Defender for Endpoint with a local script - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to use a local script to onboard, verify, and offboard a limited number of Windows devices in Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/configure-endpoints-script
+platformId: 95a73f90-d80c-9392-2b7c-aef51a9315b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to use a local script to onboard, verify, and offboard a limited number of Windows devices in Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
-ms.reviewer: 
+ms.reviewer: ''
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -19,35 +21,24 @@ ms.collection:
 ms.custom: admindeeplinkDEFENDER, msecd-doc-authoring-1015
 ms.topic: install-set-up-deploy
 ms.subservice: onboard
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9ec0ea04-d85d-6d35-5057-d38a07400f09
 document_version_independent_id: 9ec0ea04-d85d-6d35-5057-d38a07400f09
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/configure-endpoints-script.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-endpoints-script
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/configure-endpoints-script.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 95a73f90-d80c-9392-2b7c-aef51a9315b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/configure-endpoints-script.md
 ---
 
-# Onboard Windows devices to Microsoft Defender for Endpoint with a local script - Microsoft Defender for Endpoint | Microsoft Learn
+# Onboard Windows devices to Microsoft Defender for Endpoint with a local script - Microsoft Defender for Endpoint
 
 You can use a local script to onboard up to 10 supported Windows client or Windows Server devices to Microsoft Defender for Endpoint. This method is useful for evaluating the service before you select a deployment method for a larger environment. Before you begin, review the prerequisites, and then download and run the script, configure sample collection, verify onboarding, or offboard devices.
 

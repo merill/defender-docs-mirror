@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Exclude assets from automated response in attack disruption - Microsoft Defender XDR | Microsoft Learn
+description: Exclude identities and devices from automatic attack disruption responses in Microsoft Defender XDR to prevent automated containment of selected assets.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption-exclusions
-author: guywi-ms
-ms.author: guywild
+platformId: ca9fc181-07e2-5872-d1d7-6b63d5b4e7db
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Exclude identities and devices from automatic attack disruption responses in Microsoft Defender XDR to prevent automated containment of selected assets.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,25 @@ ms.collection:
 - usx-security
 - usx-security
 ms.topic: how-to
-ms.date: 2026-10-04T00:00:00.0000000Z
+ms.date: 2026-10-04T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1028
-locale: en-us
 document_id: f3006777-871c-e28b-7788-ece7737856a9
 document_version_independent_id: f3006777-871c-e28b-7788-ece7737856a9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/automatic-attack-disruption-exclusions.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: automatic-attack-disruption-exclusions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/automatic-attack-disruption-exclusions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: ca9fc181-07e2-5872-d1d7-6b63d5b4e7db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/automatic-attack-disruption-exclusions.md
 ---
 
-# Exclude assets from automated response in attack disruption - Microsoft Defender XDR | Microsoft Learn
+# Exclude assets from automated response in attack disruption - Microsoft Defender XDR
 
 Use exclusion policies to prevent [automatic attack disruption](automatic-attack-disruption) in Microsoft Defender XDR from applying selected responses to specific assets.
 

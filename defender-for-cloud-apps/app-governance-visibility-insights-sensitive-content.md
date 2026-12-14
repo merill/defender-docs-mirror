@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: View and regulate OAuth app access to sensitive content with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Identify which Microsoft 365 services apps access and determine whether they have accessed content protected with sensitivity labels.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-visibility-insights-sensitive-content
+platformId: a3a4590e-abd6-af70-cccf-7bde19013c3d
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
-description: Identify which Microsoft 365 services apps access and determine whether they have accessed content protected with sensitivity labels.
-ms.reviewer: anandd512
+ms.reviewer: andeshpande
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
-locale: en-us
 document_id: c0e7840a-ebcf-921a-32d1-9f9cfb998099
 document_version_independent_id: c0e7840a-ebcf-921a-32d1-9f9cfb998099
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-visibility-insights-sensitive-content.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-governance-visibility-insights-sensitive-content
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/app-governance-visibility-insights-sensitive-content.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a3a4590e-abd6-af70-cccf-7bde19013c3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/app-governance-visibility-insights-sensitive-content.md
 ---
 
-# View and regulate OAuth app access to sensitive content with app governance - Microsoft Defender for Cloud Apps | Microsoft Learn
+# View and regulate OAuth app access to sensitive content with app governance - Microsoft Defender for Cloud Apps
 
 App governance lets you quickly identify the Microsoft 365 services apps have accessed and if these apps have accessed content with sensitivity labels. This article explains how to view app access details, review sensitivity label exposure across services like SharePoint, OneDrive, and Exchange Online, and set up policies to regulate access to sensitive content.
 

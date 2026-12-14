@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Kubernetes alerts in Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about Kubernetes alert detection in Microsoft Defender for Containers and how to simulate Kubernetes alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-containers
+platformId: 7f949440-3310-1b74-6f59-abdcf69001a3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: EyalGur74
+ms.author: eyalgur
 ms.service: defender-for-cloud
-description: Learn about Kubernetes alert detection in Microsoft Defender for Containers and how to simulate Kubernetes alerts.
 ms.topic: reference
 ms.custom: linux-related-content
-ms.date: 2026-05-18T00:00:00.0000000Z
+ms.date: 2026-05-18T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4d770dde-674a-6490-d19b-06946f927e4e
 document_version_independent_id: c5d83bce-95f4-e86c-61f8-55b9ea088560
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/alerts-containers.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/alerts-containers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/alerts-containers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 7f949440-3310-1b74-6f59-abdcf69001a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/alerts-containers.md
 ---
 
-# Kubernetes alerts in Defender for Containers - Microsoft Defender for Cloud | Microsoft Learn
+# Kubernetes alerts in Defender for Containers - Microsoft Defender for Cloud
 
 Microsoft Defender for Containers generates security alerts for Kubernetes clusters and workloads by monitoring both the control plane and the runtime environment. To validate alert generation, you can use the Kubernetes alerts simulation tool to trigger representative alerts.
 

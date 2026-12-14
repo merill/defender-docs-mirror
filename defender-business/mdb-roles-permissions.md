@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Assign Security Roles and Permissions in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Assign roles to your cybersecurity team. Learn about these roles and permissions in Defender for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-roles-permissions
-author: chrisda
-ms.author: chrisda
+platformId: 03e51be4-f26d-d07b-827c-9336457340a3
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Assign roles to your cybersecurity team. Learn about these roles and permissions in Defender for Business.
 ms.topic: how-to
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.reviewer: efratka, nehabha
 ms.collection:
 - SMB
@@ -23,33 +25,22 @@ ms.collection:
 - tier1
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 74150dbc-7ba3-c522-a048-fa19f14d089b
 document_version_independent_id: 74150dbc-7ba3-c522-a048-fa19f14d089b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-roles-permissions.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-roles-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-roles-permissions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 03e51be4-f26d-d07b-827c-9336457340a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-roles-permissions.md
 ---
 
-# Assign Security Roles and Permissions in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Assign Security Roles and Permissions in Microsoft Defender for Business - Microsoft Defender for Business
 
 This article describes how to assign security roles and permissions in Defender for Business.
 

@@ -1,16 +1,20 @@
 ---
-layout: Conceptual
 title: Migrate to Microsoft Defender for Endpoint from non-Microsoft endpoint protection - Microsoft Defender for Endpoint | Microsoft Learn
+description: Move to Microsoft Defender for Endpoint, which includes Microsoft Defender Antivirus for your endpoint protection solution.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/switch-to-mde-overview
-author: paulinbar
-ms.author: painbar
+platformId: 9172448a-be6e-828e-87bb-50e98fc86ec2
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Move to Microsoft Defender for Endpoint, which includes Microsoft Defender Antivirus for your endpoint protection solution.
+ms.reviewer: jesquive, chventou, jonix, chriggs, owtho, yongrhee
 ms.service: defender-endpoint
+ms.subservice: onboard
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
@@ -21,32 +25,23 @@ ms.collection:
 - tier1
 ms.topic: solution-overview
 ms.custom: migrationguides
-ms.date: 2024-09-21T00:00:00.0000000Z
-ms.reviewer: jesquive, chventou, jonix, chriggs, owtho, yongrhee
-ms.subservice: onboard
-locale: en-us
+ms.date: 2024-09-21T00:00:00Z
 document_id: 290fa19d-0f14-5cea-180b-45d2c3699968
 document_version_independent_id: 290fa19d-0f14-5cea-180b-45d2c3699968
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/switch-to-mde-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: switch-to-mde-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/switch-to-mde-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 9172448a-be6e-828e-87bb-50e98fc86ec2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/switch-to-mde-overview.md
 ---
 
-# Migrate to Microsoft Defender for Endpoint from non-Microsoft endpoint protection - Microsoft Defender for Endpoint | Microsoft Learn
+# Migrate to Microsoft Defender for Endpoint from non-Microsoft endpoint protection - Microsoft Defender for Endpoint
 
 If you're ready to move from a non-Microsoft endpoint protection solution to [Microsoft Defender for Endpoint](microsoft-defender-endpoint), or you're interested in what all is involved in the process, use this article as a guide. This article describes the overall process of moving to [Defender for Endpoint Plan 1 or Plan 2](microsoft-defender-endpoint). The following image depicts the migration process at a high level:
 

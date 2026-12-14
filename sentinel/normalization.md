@@ -1,56 +1,51 @@
 ---
-layout: Conceptual
 title: Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn
+description: This article explains how Microsoft Sentinel normalizes data from many different sources using the Advanced Security Information Model (ASIM)
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/normalization
-author: EdB-MSFT
-ms.author: edbaynash
+platformId: e4a257be-5365-6d2b-4919-56ec234b6025
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article explains how Microsoft Sentinel normalizes data from many different sources using the Advanced Security Information Model (ASIM)
 ms.reviewer: vakohl
 ms.topic: concept-article
-ms.date: 2026-09-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-10T00:00:00Z
+ai-usage: ai-assisted
 document_id: 54d58780-a978-3776-469c-10c15f1d322b
 document_version_independent_id: fe3df63b-d4cc-be79-b7f0-608d65337c6f
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/normalization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/normalization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: e4a257be-5365-6d2b-4919-56ec234b6025
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/normalization.md
 ---
 
-# Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn
+# Normalization and the Advanced Security Information Model (ASIM)
 
-Microsoft Sentinel ingests data from many sources. Working with various data types and tables together requires you to understand each of them, and write and use unique sets of data for analytics rules, workbooks, and hunting queries for each type or schema.
+Microsoft Sentinel uses the Advanced Security Information Model (ASIM) to represent security data from different sources in a common format. ASIM schemas define consistent fields and values for events such as authentication and DNS activity. Parsers map source events to those schemas so that analytics rules, hunting queries, and workbooks can work across sources.
 
-Sometimes, you'll need separate rules, workbooks, and queries, even when data types share common elements, such as firewall devices. Correlating between different types of data during an investigation and hunting can also be challenging.
+Normalize data at query time, at ingest time, or use both approaches across your sources. Query-time parsers normalize stored data when you run a query. Ingest-time parsers normalize incoming events before storage, so queries spend less time parsing. For supported sources, use a Microsoft-owned ingest-time parser. If you need a different mapping, configure a custom ingestion transformation or develop a query-time ASIM parser.
 
 The Advanced Security Information Model (ASIM) is a layer that is located between these diverse sources and the user. ASIM follows the [robustness principle](https://en.wikipedia.org/wiki/Robustness_principle): **"Be strict in what you send, be flexible in what you accept"**. Using the robustness principle as design pattern, ASIM transforms the proprietary source telemetry collected by Microsoft Sentinel to user friendly data to facilitate exchange and integration.
 
@@ -81,7 +76,7 @@ For more information, see the [OSSEM reference documentation](https://ossemproje
 
 The following image shows how non-normalized data can be translated into normalized content and used in Microsoft Sentinel. For example, you can start with a custom, product-specific, non-normalized table, and use a parser and a normalization schema to convert that table to normalized data. Use your normalized data in both Microsoft and custom analytics, rules, workbooks, queries, and more.
 
-![Diagram showing non-normalized to normalized data conversion flow and usage in Microsoft Sentinel.](media/normalization/asim-architecture.png)
+[![Diagram showing connectors feeding query time and ingestion time normalization paths into ASIM queries for Sentinel and customer content.](media/normalization/asim-normalization-flow.png)](media/normalization/asim-normalization-flow.png#lightbox)
 
 ASIM includes the following components:
 
@@ -109,9 +104,9 @@ ASIM also defines the [Asset Entity](normalization-schema-asset) schema for norm
 
 For more information, see [ASIM schemas](normalization-about-schemas).
 
-### Query time parsers
+### Parsers
 
-ASIM uses query time parsers to map existing data to the normalized schemas using [KQL functions](/en-us/kusto/query/functions/user-defined-functions?view=microsoft-sentinel&amp;preserve-view=true). Many ASIM parsers are available out of the box with Microsoft Sentinel. More parsers, and versions of the built-in parsers that can be modified can be deployed from the [Microsoft Sentinel GitHub repository](https://aka.ms/AzSentinelASim).
+ASIM leverages both ingest time and query time parsers to map existing data to the normalized schemas using [KQL functions](/en-us/kusto/query/functions/user-defined-functions?view=microsoft-sentinel&amp;preserve-view=true). Many ASIM parsers are available out of the box with Microsoft Sentinel. More parsers, and versions of the built-in parsers that can be modified can be deployed from the [Microsoft Sentinel GitHub repository](https://aka.ms/AzSentinelASim).
 
 For more information, see [ASIM parsers](normalization-parsers-overview).
 
@@ -122,16 +117,18 @@ Query time parsers have many advantages:
 - They do not require the data to be modified, thus preserving the source format.
 - Since they do not modify the data, but rather presents a view of the data, they are easy to develop. Developing, testing and fixing a parser can all be done on existing data. Moreover, parsers can be fixed when an issue is discovered and the fix will apply to existing data.
 
-On the other hand, while ASIM parsers are optimized, query time parsing can slow down queries, especially on large data sets. To resolve this, Microsoft Sentinel complements query time parsing with ingest time parsing. Using ingest transformation the events are normalized to normalized table, accelerating queries that use normalized data.
+On the other hand, while ASIM parsers are optimized, query time parsing can slow down queries, especially on large data sets. To resolve this, Microsoft Sentinel complements query time parsing with ingest time parsing. Using ingest time normalization transforms the data to normalized tables, accelerating queries that use normalized data.
 
 Currently, ASIM supports the following native normalized tables as a destination for ingest time normalization:
 
-- [**ASimAuditEventLogs**](/en-us/azure/azure-monitor/reference/tables/asimauditeventlogs) for the [Audit Event](normalization-schema-audit) schema.
+- **[ASimAlertEventLogs](/en-us/azure/azure-monitor/reference/tables/asimalerteventlogs)** for the [Alert Event](/en-us/azure/sentinel/normalization-schema-alert) schema.
+- **[ASimAuditEventLogs](/en-us/azure/azure-monitor/reference/tables/asimauditeventlogs)** for the [Audit Event](normalization-schema-audit) schema.
 - [**ASimAuthenticationEventLogs**](/en-us/azure/azure-monitor/reference/tables/asimauthenticationeventlogs) for the [Authentication](normalization-schema-authentication) schema.
 - [**ASimDhcpEventLogs**](/en-us/azure/azure-monitor/reference/tables/asimdhcpeventlogs) for the [DHCP Event](normalization-schema-dhcp) schema.
 - [**ASimDnsActivityLogs**](/en-us/azure/azure-monitor/reference/tables/asimdnsactivitylogs) for the [DNS](normalization-schema-dns) schema.
-- [**ASimFileEventLogs**](/en-us/azure/azure-monitor/reference/tables/asimfileeventlogs) for the [File Event](normalization-schema-file-event) schema.
-- [**ASimNetworkSessionLogs**](/en-us/azure/azure-monitor/reference/tables/asimnetworksessionlogs) for the [Network Session](normalization-schema-network) schema.
+- **[ASimFileEventLogs](/en-us/azure/azure-monitor/reference/tables/asimfileeventlogs)** for the [File Event](normalization-schema-file-event) schema.
+- **[ASimEmailEventLogs](/en-us/azure/azure-monitor/reference/tables/asimemaileventlogs)** for the [Email Event](/en-us/azure/sentinel/normalization-schema-email) schema.
+- **[ASimNetworkSessionLogs](/en-us/azure/azure-monitor/reference/tables/asimnetworksessionlogs)** for the [Network Session](normalization-schema-network) schema.
 - [**ASimProcessEventLogs**](/en-us/azure/azure-monitor/reference/tables/asimprocesseventlogs) for the [Process Event](normalization-schema-process-event) schema.
 - [**ASimRegistryEventLogs**](/en-us/azure/azure-monitor/reference/tables/asimregistryeventlogs) for the [Registry Event](normalization-schema-registry-event) schema.
 - [**ASimUserManagementActivityLogs**](/en-us/azure/azure-monitor/reference/tables/asimusermanagementactivitylogs) for the [User Management](normalization-schema-user-management) schema.
@@ -146,6 +143,12 @@ Content which uses ASIM includes solutions, analytics rules, workbooks, hunting 
 For more information, see [ASIM content](normalization-content).
 
 ## Getting started with ASIM
+
+| Goal | Recommended Path |
+| --- | --- |
+| Keep the source format, query already-storyed data, or adjust mappings without changing ingestion. | Query-time normalization with built-in or custom ASIM query functions. |
+| Store newly collected data in ASIM for without writing a transformatoin rule | Ingest-time normalizatoin with Microsoft-owned parsers, where available for the source. |
+| Store newly collected data in ASIM form when no managed parser fits. | Custom ingest-time normalization via data collection rules (DCR). |
 
 To start using ASIM:
 

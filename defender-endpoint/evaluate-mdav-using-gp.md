@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Evaluate Microsoft Defender Antivirus using Group Policy - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use this guide to evaluate and test the protection offered by Microsoft Defender Antivirus using Group Policy.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/evaluate-mdav-using-gp
-author: chrisda
-ms.author: chrisda
+platformId: 92260a46-965e-88b6-5698-30b1244e7f80
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use this guide to evaluate and test the protection offered by Microsoft Defender Antivirus using Group Policy.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.reviewer: yongrhee
 ms.subservice: ngp
 ms.collection:
@@ -22,31 +24,22 @@ ms.collection:
 - tier2
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 076121fc-e5af-3d4f-ac8a-acd0aeb82208
 document_version_independent_id: 076121fc-e5af-3d4f-ac8a-acd0aeb82208
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/evaluate-mdav-using-gp.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: evaluate-mdav-using-gp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/evaluate-mdav-using-gp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 92260a46-965e-88b6-5698-30b1244e7f80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/evaluate-mdav-using-gp.md
 ---
 
-# Evaluate Microsoft Defender Antivirus using Group Policy - Microsoft Defender for Endpoint | Microsoft Learn
+# Evaluate Microsoft Defender Antivirus using Group Policy - Microsoft Defender for Endpoint
 
 This guide helps you turn on and test key protection features in Microsoft Defender Antivirus and Microsoft Defender Exploit Guard. These features include real-time protection, cloud-delivered protection, scan settings, network protection, attack surface reduction rules, and controlled folder access. This guide applies to current versions of Windows and Windows Server. Use the Group Policy settings in this guide to set up these features for evaluation in domain-joined or workgroup environments.
 

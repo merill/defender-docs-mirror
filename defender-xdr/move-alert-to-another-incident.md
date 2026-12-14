@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Move alerts from one incident to another in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR | Microsoft Learn
+description: Learn how to detach an alert from an incident in the Microsoft Defender portal, to correct false and/or missed correlations, and attach the alert to another (new or existing) incident, so you can investigate and remediate security threats more effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/move-alert-to-another-incident
-author: guywi-ms
-ms.author: guywild
+platformId: 8b5d167c-6bc8-61c2-7e37-c5426dc4e7c1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to detach an alert from an incident in the Microsoft Defender portal, to correct false and/or missed correlations, and attach the alert to another (new or existing) incident, so you can investigate and remediate security threats more effectively.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -18,34 +20,25 @@ ms.collection:
 - usx-security
 - sentinel-only
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 60bd13fe-cf91-bf67-23d4-1c35a191edaa
 document_version_independent_id: 60bd13fe-cf91-bf67-23d4-1c35a191edaa
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/move-alert-to-another-incident.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: move-alert-to-another-incident
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/move-alert-to-another-incident.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 8b5d167c-6bc8-61c2-7e37-c5426dc4e7c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/move-alert-to-another-incident.md
 ---
 
-# Move alerts from one incident to another in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR | Microsoft Learn
+# Move alerts from one incident to another in the Microsoft Defender portal (Legacy) - Microsoft Defender XDR
 
 Note
 

@@ -1,49 +1,43 @@
 ---
-layout: Landing
 title: Microsoft Sentinel documentation | Microsoft Learn
+description: Microsoft Sentinel provides attack detection, threat visibility, proactive hunting, and threat response to help you stop threats before they cause harm.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/
+platformId: 4379f1c3-fc4c-ff50-9ab6-9c79239eb36b
+locale: en-us
+uhfHeaderId: azure
+page_type: landing
 summary: Microsoft Sentinel provides attack detection, threat visibility, proactive hunting, and threat response to help you stop threats before they cause harm.
-author: guywi-ms
-ms.author: guywild
+schema: Landing
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Microsoft Sentinel provides attack detection, threat visibility, proactive hunting, and threat response to help you stop threats before they cause harm.
 ms.topic: landing-page
-ms.date: 2025-01-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-03T00:00:00Z
 document_id: 3bfc9058-5207-8371-75e8-34bc992e897c
 document_version_independent_id: bc538b94-01fd-56a3-3a58-b8fa6499990e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/index.yml
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: landing
 toc_rel: toc.json
 asset_id: sentinel/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 4379f1c3-fc4c-ff50-9ab6-9c79239eb36b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/index.yml
 ---
 
 # Microsoft Sentinel documentation

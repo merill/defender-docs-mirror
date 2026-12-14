@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Conditional Access app control - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Learn how Microsoft Defender for Cloud Apps provides Conditional Access app control.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad
+platformId: 1bddb8be-e4a9-0a13-c3bf-a0783c3407bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 breadcrumb_path: /defender-cloud-apps/breadcrumb/toc.json
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: Mravela
+ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-description: Learn how Microsoft Defender for Cloud Apps provides Conditional Access app control.
-ms.date: 2024-02-29T00:00:00.0000000Z
+ms.date: 2024-02-29T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 06eae519-607a-1b9b-e13b-c47831679d7b
 document_version_independent_id: 06eae519-607a-1b9b-e13b-c47831679d7b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/proxy-intro-aad.md
 site_name: Docs
 depot_name: Learn.defender-cloud-apps
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: proxy-intro-aad
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud-apps/proxy-intro-aad.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1bddb8be-e4a9-0a13-c3bf-a0783c3407bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/proxy-intro-aad.md
 ---
 
-# Conditional Access app control - Microsoft Defender for Cloud Apps | Microsoft Learn
+# Conditional Access app control - Microsoft Defender for Cloud Apps
 
 In today’s workplace, it’s not enough to understand what happened in your cloud environment after the fact, you need to stop breaches and data leaks as they happen. That includes preventing employees from intentionally or accidentally putting your data and organization at risk. Microsoft Defender for Cloud Apps helps you strike the right balance: enabling productivity with the best cloud apps while protecting your data in real time. It delivers deep visibility and control over **browser-based sessions** through integration with any identity provider (IdP), using powerful [access](access-policy-aad) and [session](session-policy-aad) policies.
 

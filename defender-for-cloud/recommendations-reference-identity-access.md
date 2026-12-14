@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Reference table for all identity and access security recommendations in Microsoft Defender for cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists all Microsoft Defender for Cloud identity and access security recommendations that help you harden and protect your resources.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-identity-access
+platformId: 81ce51af-0056-0652-edcf-56ff1c63ad28
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists all Microsoft Defender for Cloud identity and access security recommendations that help you harden and protect your resources.
 ms.topic: reference
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.custom: generated
 ai-usage: ai-assisted
-locale: en-us
 document_id: e7ab8809-f97e-2c40-9d1b-ed2b4b9f04fa
 document_version_independent_id: dfd19088-0e53-5906-d6c5-db688e00691d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/recommendations-reference-identity-access.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/recommendations-reference-identity-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/recommendations-reference-identity-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-platformId: 81ce51af-0056-0652-edcf-56ff1c63ad28
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/recommendations-reference-identity-access.md
 ---
 
-# Reference table for all identity and access security recommendations in Microsoft Defender for cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Reference table for all identity and access security recommendations in Microsoft Defender for cloud - Microsoft Defender for Cloud
 
 This article lists all the identity and access security recommendations you might see in Microsoft Defender for Cloud.
 

@@ -1,52 +1,44 @@
 ---
-layout: Conceptual
 title: AMSI demonstrations with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Test AMSI detection in Microsoft Defender for Endpoint by using a benign sample. Learn how AMSI helps detect fileless and script-based threats and how to validate the engine safely.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/mde-demonstration-amsi
-author: limwainstein
-ms.author: lwainstein
+platformId: 2014f1f2-22a3-fc09-6f60-8c852328f0b1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Test AMSI detection in Microsoft Defender for Endpoint by using a benign sample. Learn how AMSI helps detect fileless and script-based threats and how to validate the engine safely.
 ms.reviewer: yongrhee
 ms.localizationpriority: medium
 ms.service: defender-endpoint
 ms.subservice: ngp
-ms.collection:
-- m365-security
+ms.collection: m365-security
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.custom:
 - msecd-doc-authoring-1016
 - partner-contribution
 ai-usage: ai-assisted
-locale: en-us
 document_id: ea14a0d5-6d44-f376-c27f-f025b5d002ea
 document_version_independent_id: ea14a0d5-6d44-f376-c27f-f025b5d002ea
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/mde-demonstration-amsi.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mde-demonstration-amsi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/mde-demonstration-amsi.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 2014f1f2-22a3-fc09-6f60-8c852328f0b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/mde-demonstration-amsi.md
 ---
 
-# AMSI demonstrations with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# AMSI demonstrations with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint uses the [Antimalware Scan Interface (AMSI)](amsi-on-mdav) to provide better protection against fileless malware, dynamic script-based attacks, and other nontraditional cyber threats. This article explains how to test the AMSI engine by using a benign sample.
 

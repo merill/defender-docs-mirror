@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Troubleshoot SIEM tool integration issues in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Troubleshoot issues that might arise when using SIEM tools with Microsoft Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-siem
-author: limwainstein
-ms.author: lwainstein
+platformId: 53226016-8256-3d6c-fbdb-9546a7a11629
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Troubleshoot issues that might arise when using SIEM tools with Microsoft Defender for Endpoint.
 ms.service: defender-endpoint
 ms.subservice: onboard
 ms.localizationpriority: medium
@@ -17,34 +19,23 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: troubleshooting
-ms.date: 2025-02-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-24T00:00:00Z
 document_id: 104add36-86b3-22e6-3b89-c3536424c407
 document_version_independent_id: 104add36-86b3-22e6-3b89-c3536424c407
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/troubleshoot-siem.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: troubleshoot-siem
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/troubleshoot-siem.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 53226016-8256-3d6c-fbdb-9546a7a11629
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/troubleshoot-siem.md
 ---
 
-# Troubleshoot SIEM tool integration issues in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Troubleshoot SIEM tool integration issues in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Note
 

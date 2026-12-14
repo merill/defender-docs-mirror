@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Antivirus in the Windows Security app - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how to view and manage Microsoft Defender Antivirus settings in the Windows Security app, including running scans, updating security intelligence, configuring exclusions, and setting up ransomware protection.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-security-center-antivirus
-author: chrisda
-ms.author: chrisda
+platformId: af2e5c35-5d28-1fbf-a2e8-f337eacbf1e7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how to view and manage Microsoft Defender Antivirus settings in the Windows Security app, including running scans, updating security intelligence, configuring exclusions, and setting up ransomware protection.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.topic: how-to
@@ -19,33 +21,24 @@ ms.subservice: ngp
 ms.collection:
 - m365-security
 - tier2
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 798b1d3d-d9a2-49c2-d372-cfc47d0fd0c6
 document_version_independent_id: 798b1d3d-d9a2-49c2-d372-cfc47d0fd0c6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/microsoft-defender-security-center-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-defender-security-center-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/microsoft-defender-security-center-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/691e3042-55ad-4ce1-b5e9-649b1cc47b5c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b7d11190-096c-4ddb-87db-63764f603aac
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: af2e5c35-5d28-1fbf-a2e8-f337eacbf1e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/microsoft-defender-security-center-antivirus.md
 ---
 
-# Microsoft Defender Antivirus in the Windows Security app - Microsoft Defender for Endpoint | Microsoft Learn
+# Microsoft Defender Antivirus in the Windows Security app - Microsoft Defender for Endpoint
 
 This article describes how to use the Windows Security app to manage Microsoft Defender Antivirus. You can run scans, check security intelligence updates, verify real-time protection, add exclusions, review threat detection history, and configure ransomware protection. These features are available in Windows 10, version 1703 and later. For more information about built-in security features, see [Windows Security](/en-us/windows/security/operating-system-security/system-security/windows-defender-security-center/windows-defender-security-center).
 

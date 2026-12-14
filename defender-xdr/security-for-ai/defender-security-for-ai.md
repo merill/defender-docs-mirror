@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Protect AI assets from emerging threats and vulnerabilities using Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft Defender secures AI workloads across their lifecycle - from build and configuration to runtime - and supports organizations in managing AI security risks.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/defender-security-for-ai
+platformId: ce35dcc1-febb-bec8-cbb5-9b8d1bf4dd42
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: shragar
 ms.author: shragar
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: itaicohen
 ms.service: microsoft-defender
 ms.update-cycle: 180-days
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 audience: Admin
 ms.topic: concept-article
-description: Learn how Microsoft Defender secures AI workloads across their lifecycle - from build and configuration to runtime - and supports organizations in managing AI security risks.
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1015
-locale: en-us
 document_id: 484a4579-07f3-536b-ce88-fa14f7805df0
 document_version_independent_id: 484a4579-07f3-536b-ce88-fa14f7805df0
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-for-ai/defender-security-for-ai.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/defender-security-for-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/security-for-ai/defender-security-for-ai.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: ce35dcc1-febb-bec8-cbb5-9b8d1bf4dd42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/security-for-ai/defender-security-for-ai.md
 ---
 
-# Protect AI assets from emerging threats and vulnerabilities using Microsoft Defender - Microsoft Defender XDR | Microsoft Learn
+# Protect AI assets from emerging threats and vulnerabilities using Microsoft Defender - Microsoft Defender XDR
 
 Adopting artificial intelligence (AI) introduces new security threats and vulnerabilities beyond the risks posed by traditional applications. AI exposes new attack surfaces across AI agents and applications, the AI models they use, plugins to these assets, and generative AI prompts and responses.
 

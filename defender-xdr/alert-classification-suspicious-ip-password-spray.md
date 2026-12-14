@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Alert classification for suspicious IP address related to password spraying activity - Microsoft Defender XDR | Microsoft Learn
+description: Investigate and review alerts related to suspicious IP address related to password spraying activity and take recommended actions to protect your network.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/alert-classification-suspicious-ip-password-spray
-author: guywi-ms
-ms.author: guywild
+platformId: f123aed4-3e83-5685-0c83-e09701e1acdb
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Investigate and review alerts related to suspicious IP address related to password spraying activity and take recommended actions to protect your network.
 ms.service: defender-xdr
 ms.localizationpriority: medium
 ms.collection:
@@ -20,35 +22,24 @@ ms.custom:
 - admindeeplinkDEFENDER
 - sfi-ropc-nochange
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 42ff1a75-f7e1-2abb-aae2-3585c0111b38
 document_version_independent_id: 42ff1a75-f7e1-2abb-aae2-3585c0111b38
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/alert-classification-suspicious-ip-password-spray.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alert-classification-suspicious-ip-password-spray
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/alert-classification-suspicious-ip-password-spray.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f123aed4-3e83-5685-0c83-e09701e1acdb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/alert-classification-suspicious-ip-password-spray.md
 ---
 
-# Alert classification for suspicious IP address related to password spraying activity - Microsoft Defender XDR | Microsoft Learn
+# Alert classification for suspicious IP address related to password spraying activity - Microsoft Defender XDR
 
 Threat actors use password guessing techniques to gain access to user accounts. In a password spray attack, the threat actor might resort to a few of the most used passwords against many different accounts. Attackers successfully compromise accounts using password spraying since many users still utilize default and weak passwords.
 

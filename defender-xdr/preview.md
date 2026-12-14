@@ -1,18 +1,19 @@
 ---
-layout: Conceptual
 title: Preview features in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+description: Learn about new features in Microsoft 365 security
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/preview
-author: guywi-ms
-ms.author: guywild
+platformId: 056d8d2e-5ff9-2ac5-dd8b-5fcdcc487814
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about new features in Microsoft 365 security
 ms.service: defender-xdr
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 audience: ITPro
 ms.collection:
@@ -22,31 +23,24 @@ ms.topic: install-set-up-deploy
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2024-05-08T00:00:00.0000000Z
+ms.date: 2024-05-08T00:00:00Z
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: fa19d583-4b25-63bc-28f6-51da49f8e701
 document_version_independent_id: fa19d583-4b25-63bc-28f6-51da49f8e701
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/preview.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: preview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/preview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: 056d8d2e-5ff9-2ac5-dd8b-5fcdcc487814
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/preview.md
 ---
 
-# Preview features in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
+# Preview features in Microsoft Defender XDR - Microsoft Defender XDR
 
 The Microsoft Defender XDR service is constantly being updated to include new feature enhancements and capabilities.
 

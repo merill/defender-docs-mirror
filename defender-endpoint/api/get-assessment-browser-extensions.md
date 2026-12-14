@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Export browser extensions assessment - Microsoft Defender for Endpoint | Microsoft Learn
+description: Returns a table with an entry for every unique combination of DeviceId, BrowserName, ExtensionID.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-browser-extensions
-author: paulinbar
-ms.author: painbar
+platformId: fe7981ba-37e5-49f5-1594-1e617294fefe
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Returns a table with an entry for every unique combination of DeviceId, BrowserName, ExtensionID.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.collection:
@@ -19,32 +21,23 @@ ms.collection:
 ms.topic: reference
 ms.subservice: reference
 ms.custom: api
-ms.date: 2025-11-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-10T00:00:00Z
 document_id: 267bfae0-027f-123d-7920-5684802072a8
 document_version_independent_id: 267bfae0-027f-123d-7920-5684802072a8
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/api/get-assessment-browser-extensions.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: api/get-assessment-browser-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/api/get-assessment-browser-extensions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/de8ce683-cbe1-461b-bae7-77db0888ec6d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a06cf482-4ca9-4582-a142-bcf842258d42
-platformId: fe7981ba-37e5-49f5-1594-1e617294fefe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/api/get-assessment-browser-extensions.md
 ---
 
-# Export browser extensions assessment - Microsoft Defender for Endpoint | Microsoft Learn
+# Export browser extensions assessment - Microsoft Defender for Endpoint
 
 Returns all known installed browser extensions and their details for all devices, on a per-device basis. Unless indicated otherwise, all export assessment methods listed are ***full export*** and ***by device*** (also referred to as ***per device***)
 

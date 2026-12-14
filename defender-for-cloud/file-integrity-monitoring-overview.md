@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Overview of file integrity monitoring in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn about tracking file change with file integrity monitoring in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/file-integrity-monitoring-overview
+platformId: b09a7edc-aaca-746a-b6c5-832047ac406b
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: RoySingero
+ms.author: t-roysinger
 ms.service: defender-for-cloud
-description: Learn about tracking file change with file integrity monitoring in Microsoft Defender for Cloud.
 ms.topic: concept-article
-ms.date: 2026-03-22T00:00:00.0000000Z
+ms.date: 2026-03-22T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 0935e2d5-7c57-4c30-b820-1ad99a8f8e3c
 document_version_independent_id: 645d90a9-0cf1-c014-da23-fe5a447f769b
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/file-integrity-monitoring-overview.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/file-integrity-monitoring-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/file-integrity-monitoring-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: b09a7edc-aaca-746a-b6c5-832047ac406b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/file-integrity-monitoring-overview.md
 ---
 
-# Overview of file integrity monitoring in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
+# Overview of file integrity monitoring in Microsoft Defender for Cloud - Microsoft Defender for Cloud
 
 The file integrity monitoring feature in Microsoft Defender for Cloud's [Defender for Servers Plan 2](plan-defender-for-servers-select-plan), scans operating system files, Windows registries, application software, and Linux system files. It analyzes these files for changes that might indicate an attack.
 

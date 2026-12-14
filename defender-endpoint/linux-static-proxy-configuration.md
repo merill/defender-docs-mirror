@@ -1,50 +1,45 @@
 ---
-layout: Conceptual
 title: Configure static proxy discovery for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure static proxy discovery for Microsoft Defender for Endpoint on Linux using the HTTPS_PROXY environment variable during installation and after deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/linux-static-proxy-configuration
-author: paulinbar
-ms.author: painbar
+platformId: c18e402f-5319-3c7b-b282-ab18c6fb9f51
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: meghapriyams
+ms.author: meghapriya
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 ms.reviewer: gopkr
-description: Configure static proxy discovery for Microsoft Defender for Endpoint on Linux using the HTTPS_PROXY environment variable during installation and after deployment.
 ms.service: defender-endpoint
+ms.subservice: linux
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
 - mde-linux
 ms.topic: how-to
-ms.subservice: linux
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 77b2f3f8-6e4e-e9d7-b135-0fc65783f46c
 document_version_independent_id: 77b2f3f8-6e4e-e9d7-b135-0fc65783f46c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/linux-static-proxy-configuration.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: linux-static-proxy-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/linux-static-proxy-configuration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: c18e402f-5319-3c7b-b282-ab18c6fb9f51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/linux-static-proxy-configuration.md
 ---
 
-# Configure static proxy discovery for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure static proxy discovery for Microsoft Defender for Endpoint on Linux - Microsoft Defender for Endpoint
 
 Microsoft Defender for Endpoint can discover a proxy server using the `HTTPS_PROXY` environment variable. The `HTTPS_PROXY` environment variable must be configured **both** at installation time and after the product has been installed.
 

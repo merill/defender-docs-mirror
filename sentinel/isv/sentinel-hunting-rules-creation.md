@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Create Hunting Queries for Microsoft Sentinel Solutions | Microsoft Learn
+description: This article guides you through the process of creating and publishing hunting queries to Microsoft Sentinel solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-hunting-rules-creation
-author: mberdugo
-ms.author: monaberdugo
+platformId: 19fd12b0-8c28-6763-16b9-977807d4e51f
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article guides you through the process of creating and publishing hunting queries to Microsoft Sentinel solutions.
 ms.reviewer: tbeerthuis
 ms.topic: how-to
-ms.date: 2026-06-25T00:00:00.0000000Z
+ms.date: 2026-06-25T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 3108815c-f167-1060-6301-c4e9f8a3296b
 document_version_independent_id: 07b6439c-b572-3d5b-6d70-64b2c7dec8c5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-hunting-rules-creation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-hunting-rules-creation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-hunting-rules-creation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 19fd12b0-8c28-6763-16b9-977807d4e51f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-hunting-rules-creation.md
 ---
 
-# Create Hunting Queries for Microsoft Sentinel Solutions | Microsoft Learn
+# Create Hunting Queries for Microsoft Sentinel Solutions
 
 Hunting queries are at the heart of the threat-hunting process in Microsoft Sentinel. Security analysts use advanced, customizable queries in Kusto Query Language (KQL) to sift through large volumes of data. These queries allow analysts to identify potential security threats, investigate suspicious activities, and gain visibility into their network and endpoints.
 

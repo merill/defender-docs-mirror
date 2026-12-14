@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Technical Onboarding Guide for Bright Security (preview) - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to use Bright Security with Microsoft Defender for Cloud to enhance your application security testing.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboarding-guide-bright
+platformId: 8e72fc4a-7aff-364c-8561-c3a3cd49039c
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to use Bright Security with Microsoft Defender for Cloud to enhance your application security testing.
-ms.date: 2026-07-03T00:00:00.0000000Z
+ms.date: 2026-07-03T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
 ai-usage: ai-assisted
-locale: en-us
 document_id: 21d20a1e-0cc7-c840-38b3-e82f4897e977
 document_version_independent_id: abfd415d-a3c5-9357-8e4a-c75533724752
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/onboarding-guide-bright.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/onboarding-guide-bright
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/onboarding-guide-bright.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 8e72fc4a-7aff-364c-8561-c3a3cd49039c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/onboarding-guide-bright.md
 ---
 
-# Technical Onboarding Guide for Bright Security (preview) - Microsoft Defender for Cloud | Microsoft Learn
+# Technical Onboarding Guide for Bright Security (preview) - Microsoft Defender for Cloud
 
 Bright provides a developer-centric enterprise Dynamic Application Security Testing (DAST) solution. It scans applications and APIs from the outside-in, mimicking how a hacker would approach the application, and tests for vulnerabilities that bad actors could use to exploit.
 

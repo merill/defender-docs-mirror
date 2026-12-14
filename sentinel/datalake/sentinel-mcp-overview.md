@@ -1,53 +1,45 @@
 ---
-layout: Conceptual
 title: What is Microsoft Sentinel’s support for MCP? - Microsoft Security | Microsoft Learn
+description: Learn how Model Context Protocol (MCP)
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview
-author: mberdugo
-ms.author: monaberdugo
+platformId: 262cfec2-e04f-2423-201a-5b6b6f13ed3a
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-platform
 search.appverid: met150
-description: Learn how Model Context Protocol (MCP)
 ms.topic: overview
-ms.date: 2026-05-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-07T00:00:00Z
 document_id: 7a3a1ca9-26ed-cc3e-2434-5e9b6ba953c0
 document_version_independent_id: dd3e812a-6e09-3541-4958-c02c3c3d4ad3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/datalake/sentinel-mcp-overview.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/datalake/sentinel-mcp-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/datalake/sentinel-mcp-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 262cfec2-e04f-2423-201a-5b6b6f13ed3a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/datalake/sentinel-mcp-overview.md
 ---
 
-# What is Microsoft Sentinel’s support for MCP? - Microsoft Security | Microsoft Learn
+# What is Microsoft Sentinel’s support for MCP? - Microsoft Security
 
 Microsoft Sentinel, Microsoft's security platform, introduces support for Model Context Protocol (MCP). This support includes multiple scenario-focused collections of security tools through a unified server interface. By using this support, you can interactively query security data in natural language and build effective security agents that can perform complex automation. This collection of security tools helps security teams bring AI into their daily security operations to assist with common tasks like data exploration, building agentic automation, and incident triage and threat hunting.
 

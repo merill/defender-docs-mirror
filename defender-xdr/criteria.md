@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: How Microsoft identifies malware and potentially unwanted applications - Microsoft Defender XDR | Microsoft Learn
+description: Learn how Microsoft reviews software for privacy violations and other negative behavior, to determine if it's malware or a potentially unwanted application.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/criteria
-author: poliveria
-ms.author: pauloliveria
+platformId: eeb1581b-1248-42fe-953f-89c7edc6780e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-xdr/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft reviews software for privacy violations and other negative behavior, to determine if it's malware or a potentially unwanted application.
 ms.service: defender-xdr
 ms.reviewer: andanut, elahehsamani
 ms.collection:
 - m365-security
 - tier2
 ms.topic: article
-ms.date: 2026-01-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-29T00:00:00Z
 document_id: bead14a3-7ecc-00f2-f1e5-aac8fef2c561
 document_version_independent_id: bead14a3-7ecc-00f2-f1e5-aac8fef2c561
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/criteria.md
 site_name: Docs
 depot_name: MSDN.defender-xdr
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: criteria
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-xdr/criteria.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: eeb1581b-1248-42fe-953f-89c7edc6780e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/criteria.md
 ---
 
-# How Microsoft identifies malware and potentially unwanted applications - Microsoft Defender XDR | Microsoft Learn
+# How Microsoft identifies malware and potentially unwanted applications - Microsoft Defender XDR
 
 Microsoft aims to provide a delightful and productive Windows experience by working to ensure you're safe and in control of your devices. Microsoft helps protect you from potential threats by identifying and analyzing software and online content. When you download, install, and run software, Microsoft checks the reputation of downloaded programs and ensures you're protected against known threats. You're also warned about software that's unknown to Microsoft.
 

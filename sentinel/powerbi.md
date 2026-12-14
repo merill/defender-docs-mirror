@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Create a Power BI report from Microsoft Sentinel data | Microsoft Learn
+description: Learn how to create a Power BI report from Microsoft Sentinel data by exporting a KQL query, building visualizations in Power BI Desktop, publishing to the Power BI service, and sharing the report in a Teams channel.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/powerbi
-author: guywi-ms
-ms.author: guywild
+platformId: 98dcf0d2-dd64-7b37-4d3a-1560eceda87d
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: Learn how to create a Power BI report from Microsoft Sentinel data by exporting a KQL query, building visualizations in Power BI Desktop, publishing to the Power BI service, and sharing the report in a Teams channel.
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 3947b92b-3f93-afe5-6932-f0e1993ce997
 document_version_independent_id: 0fd44b57-e700-b0cf-b899-3131ee3f2473
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/powerbi.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: sentinel/powerbi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/powerbi.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 98dcf0d2-dd64-7b37-4d3a-1560eceda87d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/powerbi.md
 ---
 
-# Create a Power BI report from Microsoft Sentinel data | Microsoft Learn
+# Create a Power BI report from Microsoft Sentinel data
 
 [Power BI](https://powerbi.microsoft.com/) is a reporting and analytics platform that turns data into coherent, immersive, interactive visualizations. Power BI lets you easily connect to data sources, visualize and discover relationships, and share insights with whoever you want.
 

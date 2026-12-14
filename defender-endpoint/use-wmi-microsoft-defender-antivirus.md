@@ -1,20 +1,22 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender Antivirus with WMI - Microsoft Defender for Endpoint | Microsoft Learn
+description: Use WMI classes and scripts to retrieve, modify, and update local Microsoft Defender Antivirus settings. Learn where WMI fits alongside Group Policy, Configuration Manager, and Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/use-wmi-microsoft-defender-antivirus
+platformId: 60a4e9e5-6925-6c81-3083-a1e92d657cb1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: contributor-sh
 ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Use WMI classes and scripts to retrieve, modify, and update local Microsoft Defender Antivirus settings. Learn where WMI fits alongside Group Policy, Configuration Manager, and Intune.
 ms.service: defender-endpoint
 ms.localizationpriority: medium
 ms.custom: nextgen, msecd-doc-authoring-1016
-ms.date: 2026-07-02T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-07-02T00:00:00Z
+ms.reviewer: ''
 ms.subservice: ngp
 ms.topic: how-to
 ms.collection:
@@ -22,33 +24,22 @@ ms.collection:
 - tier3
 - mde-ngp
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9fc68b65-5694-3d85-a7bd-eb84b1acabe9
 document_version_independent_id: 9fc68b65-5694-3d85-a7bd-eb84b1acabe9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/use-wmi-microsoft-defender-antivirus.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-wmi-microsoft-defender-antivirus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/use-wmi-microsoft-defender-antivirus.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 60a4e9e5-6925-6c81-3083-a1e92d657cb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/use-wmi-microsoft-defender-antivirus.md
 ---
 
-# Configure Microsoft Defender Antivirus with WMI - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure Microsoft Defender Antivirus with WMI - Microsoft Defender for Endpoint
 
 This article explains how to use Windows Management Instrumentation (WMI) classes and scripts to configure and manage Microsoft Defender Antivirus settings on local Windows endpoints.
 

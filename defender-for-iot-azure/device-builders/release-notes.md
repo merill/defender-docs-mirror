@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Defender for IoT for device builders - Microsoft Defender for IoT | Microsoft Learn
+description: Learn about the latest updates for Defender for IoT device builders.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/release-notes
-author: limwainstein
-ms.author: lwainstein
+platformId: e6055090-dd8e-45a5-1e93-a63bf2a0cb89
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-iot-blog/bg-p/MicrosoftDefenderIoTBlog
 feedback_help_link_type: ask-the-community
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: defender-for-iot
 ms.subservice: device-builders
-description: Learn about the latest updates for Defender for IoT device builders.
 ms.topic: whats-new
-ms.date: 2025-10-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-05T00:00:00Z
 document_id: dd9b4f2f-9f55-574b-b1f3-7429d96bbf2f
 document_version_independent_id: 872d0a81-29d7-c980-10a8-3c9c3ccc5a75
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-iot-azure/device-builders/release-notes.md
 site_name: Docs
 depot_name: Azure.d4iot-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 asset_id: defender-for-iot/device-builders/release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-iot-azure/device-builders/release-notes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1438b371-d010-4b69-a622-5b0950c389fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86b71af1-f926-4f84-ad97-652864405350
-platformId: e6055090-dd8e-45a5-1e93-a63bf2a0cb89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-iot-azure/device-builders/release-notes.md
 ---
 
-# What's new in Microsoft Defender for IoT for device builders - Microsoft Defender for IoT | Microsoft Learn
+# What's new in Microsoft Defender for IoT for device builders - Microsoft Defender for IoT
 
 This article lists new features and feature enhancements in Microsoft Defender for IoT for device builders.
 

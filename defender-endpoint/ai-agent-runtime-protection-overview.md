@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: AI Agent Runtime Protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint | Microsoft Learn
+description: Learn how Microsoft Defender for Endpoint provides runtime protection for local AI agents by detecting and blocking prompt injection attacks.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview
+platformId: 37e11f67-a65b-b20b-dfef-2569e4ee0cbd
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 author: j0shbregman
 ms.author: joshbregman
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn how Microsoft Defender for Endpoint provides runtime protection for local AI agents by detecting and blocking prompt injection attacks.
 ms.service: defender-endpoint
 ms.topic: overview
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-12-10T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2840101c-b02b-c6b4-ccda-603c72dcf7d6
 document_version_independent_id: 2840101c-b02b-c6b4-ccda-603c72dcf7d6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/ai-agent-runtime-protection-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai-agent-runtime-protection-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/ai-agent-runtime-protection-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 37e11f67-a65b-b20b-dfef-2569e4ee0cbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/ai-agent-runtime-protection-overview.md
 ---
 
-# AI Agent Runtime Protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint | Microsoft Learn
+# AI Agent Runtime Protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint
 
 Important
 
@@ -132,6 +125,26 @@ Important
 During preview, Claude Code might continue processing a tool response even when AI agent runtime protection is configured in **Block** mode and Defender reports a post-tool-response block. This is a blocking limitation, not just an alert-reporting issue. On affected devices, the block alert doesn't mean that runtime protection prevented the agent from processing the detected content.
 
 Don't rely on the alert title alone to determine whether a tool response was blocked. Continue investigating the detection to assess whether the activity is malicious. Post-tool-response inspection occurs after the tool runs and can't undo actions the tool has already completed.
+
+### Claude Enterprise server-managed settings can prevent Defender hooks from loading
+
+If your organization uses Claude Enterprise server-managed settings, Claude Code can ignore the device-installed hooks that Defender uses for agent-native event inspection. By default, Claude Code uses the highest-priority managed settings source instead of merging managed sources. As a result, enabling runtime protection on the device alone doesn't ensure that the Defender hooks load.
+
+To allow the Defender hooks to load, have your Claude Enterprise administrator add `"managedSourcesBehavior": "merge"` to the existing Claude server-managed settings. Preserve your organization's other settings. The following JSON shows the property to add, not a replacement for your existing policy:
+
+```json
+{
+  "managedSourcesBehavior": "merge"
+}
+```
+
+Merging managed sources requires Claude Code version 2.1.242 or later. This configuration applies to Claude Code CLI and the **Code** tab in the Claude desktop app. For configuration and precedence details, see Anthropic's [How Claude Code combines managed sources](https://code.claude.com/docs/en/managed-settings#how-claude-code-combines-managed-sources).
+
+Important
+
+Merging affects other managed settings, not just Defender hooks. Review the lower-priority managed settings that your organization deploys and assess the effect on your security policies before enabling merging.
+
+After the updated settings take effect, run the [AI agent runtime protection demonstration](defender-endpoint-demonstration-ai-agent-runtime-protection) on a test device to verify detection.
 
 ## Investigation
 

@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Configure automation folder exclusions - Microsoft Defender for Endpoint | Microsoft Learn
+description: Configure automation folder exclusions in Microsoft Defender for Endpoint to control which files automated investigation and remediation skips.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/automation-folder-exclusions-configure
-author: paulinbar
-ms.author: painbar
+platformId: a2041738-5f34-853f-c86e-e93ca8e1b62e
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Configure automation folder exclusions in Microsoft Defender for Endpoint to control which files automated investigation and remediation skips.
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: how-to
-ms.subservice: edr
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: e909a740-849b-e28f-c03c-ae861037dbfc
 document_version_independent_id: e909a740-849b-e28f-c03c-ae861037dbfc
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/automation-folder-exclusions-configure.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: automation-folder-exclusions-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/automation-folder-exclusions-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: a2041738-5f34-853f-c86e-e93ca8e1b62e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/automation-folder-exclusions-configure.md
 ---
 
-# Configure automation folder exclusions - Microsoft Defender for Endpoint | Microsoft Learn
+# Configure automation folder exclusions - Microsoft Defender for Endpoint
 
 Automation folder exclusions let you specify folders that [automated investigation and remediation](automated-investigations) skips in Microsoft Defender for Endpoint Plan 2. When an alert triggers an automated investigation, the investigation examines the evidence, reaches a verdict for each item, and then takes or recommends remediation actions based on your [automation level](automation-levels). Excluding a folder tells these investigations to leave its contents alone, which is useful for directories that hold known-good files that would otherwise slow down or complicate an investigation.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Connect your GitLab groups - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to connect your GitLab Environment to Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/quickstart-onboard-gitlab
+platformId: 8e8cb38d-bbd0-d864-188f-4545ef570442
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: Learn how to connect your GitLab Environment to Defender for Cloud.
-ms.date: 2025-05-13T00:00:00.0000000Z
+ms.date: 2025-05-13T00:00:00Z
 ms.topic: quickstart
 ms.custom: ignite-2023
 ai-usage: ai-assisted
-locale: en-us
 document_id: acbeb7ae-036e-8fb2-49f6-9534837dbf2b
 document_version_independent_id: 8c754cd4-3b87-794f-ec61-92e6e1d0a2cd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/quickstart-onboard-gitlab.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/quickstart-onboard-gitlab
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/quickstart-onboard-gitlab.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 8e8cb38d-bbd0-d864-188f-4545ef570442
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/quickstart-onboard-gitlab.md
 ---
 
-# Connect your GitLab groups - Microsoft Defender for Cloud | Microsoft Learn
+# Connect your GitLab groups - Microsoft Defender for Cloud
 
 In this quickstart, you connect your GitLab groups on the **Environment settings** page in Microsoft Defender for Cloud. This page provides a simple onboarding experience to automatically discover your GitLab resources.
 

@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Create Parsers for Microsoft Sentinel Solutions | Microsoft Learn
+description: This article guides you through the process of creating and publishing parsers for Microsoft Sentinel solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-parsers-creation
-author: mberdugo
-ms.author: monaberdugo
+platformId: 2adfc6de-72c6-1be2-ed0c-c56fcee356bb
+locale: en-us
+uhfHeaderId: azure
+page_type: conceptual
+author: yohasson
+ms.author: yohasson
 breadcrumb_path: ../breadcrumb/toc.json
 feedback_help_link_url: https://learn.microsoft.com/answers/tags/423/microsoft-sentinel/
 feedback_help_link_type: get-help-at-qna
 feedback_product_url: https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4
 feedback_system: Standard
-learn_banner_products:
-- azure
+learn_banner_products: azure
 permissioned-type: public
 recommendations: true
 recommendation_types:
 - Training
 - Certification
-uhfHeaderId: azure
 ms.suite: office
 adobe-target: true
 ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
-description: This article guides you through the process of creating and publishing parsers for Microsoft Sentinel solutions.
 ms.reviewer: tbeerthuis
 ms.topic: how-to
-ms.date: 2026-06-28T00:00:00.0000000Z
+ms.date: 2026-06-28T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7e110a5a-c40d-161c-51d1-bba7abfd00c5
 document_version_independent_id: f8ba2a8a-7c9e-b687-b86c-6a45d3cfda37
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/isv/sentinel-parsers-creation.md
 site_name: Docs
 depot_name: Azure.sentinel-azure
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 asset_id: sentinel/isv/sentinel-parsers-creation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: sentinel/isv/sentinel-parsers-creation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 2adfc6de-72c6-1be2-ed0c-c56fcee356bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/sentinel/isv/sentinel-parsers-creation.md
 ---
 
-# Create Parsers for Microsoft Sentinel Solutions | Microsoft Learn
+# Create Parsers for Microsoft Sentinel Solutions
 
 A parser is a Kusto function saved to your Log Analytics workspace that sits in front of raw log data and normalizes it into clean, queryable fields. Instead of writing field extraction logic in every query, customers call the parser alias once and get structured results. Parsers are defined as YAML files and deployed automatically when a customer installs your solution.
 

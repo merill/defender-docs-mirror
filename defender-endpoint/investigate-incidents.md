@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Investigate incidents in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: See associated alerts, manage the incident, and see alert metadata to help you investigate an incident
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/investigate-incidents
-author: chrisda
-ms.author: chrisda
+platformId: d9c292eb-1677-a0d9-fef1-3b5999eed9f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: contributor-sh
+ms.author: sihamilt
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: See associated alerts, manage the incident, and see alert metadata to help you investigate an incident
 ms.service: defender-endpoint
+ms.subservice: edr
 ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier1
 - mde-edr
 ms.topic: concept-article
-ms.subservice: edr
-ms.date: 2024-06-05T00:00:00.0000000Z
+ms.date: 2024-06-05T00:00:00Z
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c713d839-99c0-d24b-f39b-261a677ff417
 document_version_independent_id: c713d839-99c0-d24b-f39b-261a677ff417
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/investigate-incidents.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: investigate-incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/investigate-incidents.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: d9c292eb-1677-a0d9-fef1-3b5999eed9f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/investigate-incidents.md
 ---
 
-# Investigate incidents in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Investigate incidents in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Investigate incidents that affect your network, understand what they mean, and collate evidence to resolve them.
 

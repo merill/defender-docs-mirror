@@ -1,19 +1,22 @@
 ---
-layout: Conceptual
 title: Device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+description: Get an overview of device control, including removable storage access control and device installation policies in Defender for Endpoint.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-endpoint/device-control-overview
-author: limwainstein
-ms.author: lwainstein
+platformId: d565b957-f2d8-dbf6-35a0-305e77bc1a95
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: ericlaw1979
+ms.author: ericlaw
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Get an overview of device control, including removable storage access control and device installation policies in Defender for Endpoint.
-ms.date: 2024-08-28T00:00:00.0000000Z
-ms.topic: overview
+ms.reviewer: joshbregman
 ms.service: defender-endpoint
 ms.subservice: asr
+ms.date: 2024-08-28T00:00:00Z
+ms.topic: overview
 ms.collection:
 - m365-security
 - tier2
@@ -21,34 +24,22 @@ ms.collection:
 ms.custom:
 - partner-contribution
 - sfi-image-nochange
-ms.reviewer: joshbregman
-locale: en-us
 document_id: 4884ebe3-8d47-f203-d3a0-e993d1d56207
 document_version_independent_id: 4884ebe3-8d47-f203-d3a0-e993d1d56207
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/device-control-overview.md
 site_name: Docs
 depot_name: Learn.defender-endpoint
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-control-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-endpoint/device-control-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: d565b957-f2d8-dbf6-35a0-305e77bc1a95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/device-control-overview.md
 ---
 
-# Device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint | Microsoft Learn
+# Device control in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint
 
 Device control capabilities in Microsoft Defender for Endpoint enable your security team to control whether users can install and use peripheral devices, like removable storage (USB thumb drives, CDs, disks, etc.), printers, Bluetooth devices, or other devices with their computers. Your security team can configure device control policies to configure rules like these:
 

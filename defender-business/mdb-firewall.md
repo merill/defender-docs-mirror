@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Firewall in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+description: Learn about Windows Firewall settings in Defender for Business. Firewall can help prevent unwanted network traffic from flowing to your company devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-business/mdb-firewall
-author: chrisda
-ms.author: chrisda
+platformId: bc63cf2e-a9ca-4c0b-9f92-5a493a03718f
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: noa-cafri-microsoft
+ms.author: noacafri
 breadcrumb_path: /defender-business/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Learn about Windows Firewall settings in Defender for Business. Firewall can help prevent unwanted network traffic from flowing to your company devices.
 ms.topic: overview
 ms.service: defender-business
 ms.localizationpriority: medium
-ms.date: 2024-06-19T00:00:00.0000000Z
+ms.date: 2024-06-19T00:00:00Z
 ms.reviewer: nehabha
 ms.collection:
 - SMB
 - m365-security
 - tier1
-locale: en-us
 document_id: bec544ac-b67a-7c62-5bcd-b075c23996f5
 document_version_independent_id: bec544ac-b67a-7c62-5bcd-b075c23996f5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-business/mdb-firewall.md
 site_name: Docs
 depot_name: Learn.defender-business
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: mdb-firewall
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-business/mdb-firewall.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b11ae577-8d18-47ab-998c-ea182a941e71
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b1d24d-826d-4337-90a0-b6c35e4561f2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bc63cf2e-a9ca-4c0b-9f92-5a493a03718f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-business/mdb-firewall.md
 ---
 
-# Firewall in Microsoft Defender for Business - Microsoft Defender for Business | Microsoft Learn
+# Firewall in Microsoft Defender for Business - Microsoft Defender for Business
 
 Defender for Business includes firewall capabilities through [Windows Firewall](/en-us/windows/security/operating-system-security/network-security/windows-firewall/). Firewall protection helps secure devices by establishing rules that determine what network traffic is permitted to flow to and from devices.
 

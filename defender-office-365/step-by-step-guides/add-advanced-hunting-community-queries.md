@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Add Advanced Hunting community queries to Microsoft Defender XDR and Microsoft Sentinel - Microsoft Defender for Office 365 | Microsoft Learn
+description: Create or modify Advanced Hunting queries and publish them to the Community queries section in the Microsoft Defender portal. Share detections with other Defender users to support broader threat hunting.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/add-advanced-hunting-community-queries
-author: chrisda
-ms.author: chrisda
+platformId: d7c0a299-fb41-779c-6cab-b93e226ed473
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
+author: OzWilderMS
+ms.author: ozwilder
 breadcrumb_path: /defender-office-365/breadcrumb/toc.json
 permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
-description: Create or modify Advanced Hunting queries and publish them to the Community queries section in the Microsoft Defender portal. Share detections with other Defender users to support broader threat hunting.
 ms.service: defender-office-365
 ms.localizationpriority: medium
 ms.collection:
@@ -17,36 +19,25 @@ ms.collection:
 - m365-security
 - tier3
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
-locale: en-us
 document_id: 13afe1a0-62c4-1840-16ab-493394fa7158
 document_version_independent_id: 13afe1a0-62c4-1840-16ab-493394fa7158
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-office-365/step-by-step-guides/add-advanced-hunting-community-queries.md
 site_name: Docs
 depot_name: Learn.defender-office-365
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: step-by-step-guides/add-advanced-hunting-community-queries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-office-365/step-by-step-guides/add-advanced-hunting-community-queries.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: d7c0a299-fb41-779c-6cab-b93e226ed473
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-office-365/step-by-step-guides/add-advanced-hunting-community-queries.md
 ---
 
-# Add Advanced Hunting community queries to Microsoft Defender XDR and Microsoft Sentinel - Microsoft Defender for Office 365 | Microsoft Learn
+# Add Advanced Hunting community queries to Microsoft Defender XDR and Microsoft Sentinel - Microsoft Defender for Office 365
 
 You can create and share Advanced Hunting queries in Microsoft Defender. Shared queries help your own security work and help other Defender users find threats.
 

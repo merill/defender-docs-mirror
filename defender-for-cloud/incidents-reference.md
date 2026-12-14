@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Reference table for all incidents - Microsoft Defender for Cloud | Microsoft Learn
+description: This article lists the incidents visible in Microsoft Defender for Cloud and provides information on managing security incidents.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/incidents-reference
+platformId: fc19a779-58dd-b8ed-94c5-74a376ab5cf1
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
 author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
-description: This article lists the incidents visible in Microsoft Defender for Cloud and provides information on managing security incidents.
 ms.topic: reference
-ms.date: 2025-05-19T00:00:00.0000000Z
+ms.date: 2025-05-19T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: d2bbf114-c8ce-5294-9ff5-df580b183c7a
 document_version_independent_id: fef18620-e5da-5fb1-35a1-526cf65f0049
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/incidents-reference.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/incidents-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/incidents-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: fc19a779-58dd-b8ed-94c5-74a376ab5cf1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/incidents-reference.md
 ---
 
-# Reference table for all incidents - Microsoft Defender for Cloud | Microsoft Learn
+# Reference table for all incidents - Microsoft Defender for Cloud
 
 Note
 

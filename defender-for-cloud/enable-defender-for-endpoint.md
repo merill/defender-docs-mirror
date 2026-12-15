@@ -1,6 +1,6 @@
 ---
-title: Enable Defender for Endpoint Integration in Microsoft Defender for Cloud - Microsoft Defender for Cloud | Microsoft Learn
-description: Learn how to enable Microsoft Defender for Endpoint integration in Microsoft Defender for Cloud to protect your multicloud and on-premises machines.
+title: Configure Defender for Endpoint protection - Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how Defender for Endpoint protection is included in Defender for Servers and how to configure sensor provisioning.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-defender-for-endpoint
 platformId: 117525b1-d4b8-d027-4e11-5b9ee1e9545a
 locale: en-us
@@ -33,22 +33,26 @@ source_path: defender-for-cloud/enable-defender-for-endpoint.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/enable-defender-for-endpoint.md
 ---
 
-# Enable Defender for Endpoint Integration in Microsoft Defender for Cloud - Microsoft Defender for Cloud
+# Configure Defender for Endpoint protection - Microsoft Defender for Cloud
 
-Microsoft Defender for Cloud [integrates natively with Microsoft Defender for Endpoint](integration-defender-for-endpoint) to provide Defender for Endpoint and Defender Vulnerability Management capabilities in Defender for Cloud.
+Defender for Servers P1 and P2 include Microsoft Defender for Endpoint (MDE) Plan 2 capabilities for [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). If a covered server already has MDE Plan 1, it receives Plan 2 capabilities through the included Plan 2 entitlement. This article explains the Defender for Endpoint setting, which controls sensor provisioning and access to endpoint data.
 
-- When you enable the Defender for Servers plan in Defender for Cloud, Defender for Endpoint integration is enabled by default.
-- The integration deploys or uses an existing Defender for Endpoint installation on supported machines when prerequisites are met.
+- When you enable Defender for Servers, the Defender for Endpoint setting is enabled by default.
+- When prerequisites are met, Defender provisions the MDE sensor on [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning).
 
-This article explains how to manually enable Defender for Endpoint integration if it was previously turned off or if you have a legacy subscription that requires manual opt-in.
+Important
+
+Following the November 2026 billing policy update, Defender for Servers no longer automatically onboards Windows workstation operating systems, including AVD workstation scenarios. Use the appropriate Defender for Endpoint onboarding method and workstation licensing. Existing onboarded machines remain onboarded; verify that they have the appropriate license. The change applies to Plan 1 and Plan 2. See [supported server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning), [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems), and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
+
+This article explains how to manually enable the setting if it was previously turned off or if a legacy subscription requires manual opt-in.
 
 ## Prerequisites
 
-Before you enable Defender for Endpoint integration, review these requirements.
+Before you enable endpoint protection, review these requirements.
 
 | **Requirement** | **Details** |
 | --- | --- |
-| **Windows support** | Confirm that each Windows machine runs an [operating system version supported by Defender for Endpoint](/en-us/defender-endpoint/minimum-requirements). |
+| **Windows support** | Confirm that each Windows server runs an [operating system version supported by Defender for Endpoint](/en-us/defender-endpoint/minimum-requirements). |
 | **Linux support** | For Linux servers, install Python 3. Python 3 is required for Red Hat Enterprise Linux (RHEL) 8.x and Ubuntu 20.04 or later. Some [Linux security monitoring solutions that use fanotify can affect automatic deployment of Defender for Endpoint](/en-us/defender-endpoint/microsoft-defender-endpoint-linux#system-requirements). |
 | **Azure VMs** | Check that VMs can connect to the Defender for Endpoint service. If machines don't have direct access, proxy settings or firewall rules need to allow access to Defender for Endpoint URLs. Review [Windows proxy and internet configuration](/en-us/defender-endpoint/configure-proxy-internet) and [Linux static proxy configuration](/en-us/defender-endpoint/linux-static-proxy-configuration). |
 | **On-premises VMs** | We recommend that you [onboard on-premises machines as Azure Arc-enabled VMs](/en-us/azure/azure-arc/servers/learn/quick-enable-hybrid-vm). If you [onboard on-premises VMs directly](onboard-machines-with-defender-for-endpoint), Defender for Servers Plan 1 features are available, but some Defender for Servers Plan 2 capabilities aren't available without Azure Arc. |
@@ -58,7 +62,7 @@ Before you enable Defender for Endpoint integration, review these requirements.
 
 ## Pre-deployment validation
 
-Complete these checks before you enable Defender for Endpoint integration:
+Complete these checks before you enable endpoint protection:
 
 - Confirm that the machine is powered on and runs a [supported operating system](/en-us/defender-endpoint/minimum-requirements).
 - For Azure Arc-enabled machines, confirm that the Azure Connected Machine agent reports a healthy connection.
@@ -136,27 +140,34 @@ For legacy subscriptions created before spring 2022, follow the steps in Legacy 
 - Run `mdatp health` and confirm that `healthy` and `licensed` are true.
 - If installation fails, follow [Troubleshoot installation issues for Defender for Endpoint on Linux](/en-us/defender-endpoint/linux-support-install) and apply a remediation for a similarly worded error only after you confirm the actual failure in the installation or extension logs.
 
-## Enable Defender for Endpoint integration on a subscription
+## Enable Defender for Endpoint protection on a subscription
 
-When you enable a Defender for Servers plan, Defender for Endpoint integration is enabled by default. If you turn off integration on a subscription, you can manually turn it on again.
+When you enable Defender for Servers, the Defender for Endpoint setting is enabled by default. If you turn off the setting on a subscription, you can manually turn it on again.
 
-To enable Defender for Endpoint integration on a subscription:
+To enable the Defender for Endpoint setting on a subscription:
 
 1. Sign in to the [Azure portal](https://portal.azure.com/).
 2. Go to **Microsoft Defender for Cloud** &gt; **Environment settings**.
-3. Select the subscription containing the machines on which you want to deploy the Defender for Endpoint integration.
+3. Select the subscription containing the [servers running supported operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning) that you want to protect.
 4. Go to **Settings and monitoring** &gt; **Endpoint protection**.
 5. Toggle **Status** to **On**.
 
     [![Screenshot of Status toggle that enables Microsoft Defender for Endpoint.](media/integration-defender-for-endpoint/enable-defender-for-endpoint.png)](media/integration-defender-for-endpoint/enable-defender-for-endpoint.png#lightbox)
 6. Select **Continue**.
 7. Select **Save**.
-8. The Defender for Endpoint sensor is deployed to supported Windows and Linux machines that meet the prerequisites.
-9. Defender for Cloud detects an existing Defender for Endpoint installation and uses it when the device is associated with the same Defender for Endpoint organization (tenant). A device onboarded to another organization isn't automatically reassigned.
+8. The Defender for Endpoint sensor is deployed to machines running [supported Windows Server or Linux server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning) that meet the prerequisites.
+9. Defender detects an existing Defender for Endpoint installation and uses it when the device is associated with the same Defender for Endpoint organization (tenant). A device onboarded to another organization isn't automatically reassigned.
 
-Important
+### Onboarding timeframes
 
-If this is the first subscription that you're configuring for Defender for Endpoint integration in the tenant, onboarding can take up to 12 hours. After integration is enabled for the first time, onboarding new machines and subscriptions can take up to one hour.
+| Scenario | Onboarding time |
+| --- | --- |
+| First subscription where you enable the Defender for Endpoint setting in the tenant | Up to 12 hours |
+| New machines or additional subscriptions after the setting is enabled for the first time | Up to 1 hour |
+
+These are onboarding timeframes. The documentation doesn't specify a separate sensor-installation duration.
+
+For machines already onboarded to the same Defender for Endpoint organization, Defender detects and uses the existing installation. It doesn't automatically reassign a machine associated with another organization.
 
 Note
 
@@ -175,14 +186,14 @@ To verify Defender for Endpoint sensor installation on a Linux machine:
 
 Note
 
-On new subscriptions, Defender for Endpoint integration is automatically enabled and covers machines running a supported Windows Server or Linux operating system. The Enable Defender for Endpoint unified solution on Windows Server 2016/2012 R2 and Enable on Linux machines sections cover one-time opt-in procedures that might be required for legacy subscriptions.
+On new subscriptions, the Defender for Endpoint setting is automatically enabled for machines running [supported Windows Server or Linux server operating systems](support-matrix-defender-for-servers#operating-system-eligibility-for-mde-provisioning). The Enable Defender for Endpoint unified solution on Windows Server 2016/2012 R2 and Enable on Linux machines sections cover one-time opt-in procedures that might be required for legacy subscriptions.
 
 ## Legacy subscriptions (created before spring-2022): Enable Defender for Endpoint unified solution on Windows Server 2016/2012 R2
 
 If you enabled Defender for Servers and turned on Defender for Endpoint integration in a subscription that you created before spring 2022, you might need to manually enable integration of the unified solution for machines running Windows Server 2016 or Windows Server 2012 R2 in the subscription.
 
 1. Sign in to the [Azure portal](https://portal.azure.com/).
-2. Go to **Microsoft Defender for Cloud** &gt; **Environment settings**.
+2. In Defender, go to **Environment settings**.
 3. Select the subscription with the Windows machines that you want to receive Defender for Endpoint.
 
     The status of the **Endpoint protection** component is **Partial**, meaning that not all parts of the component are enabled.
@@ -196,9 +207,7 @@ If you enabled Defender for Servers and turned on Defender for Endpoint integrat
 7. Select **Save**.
 8. In **Settings and monitoring**, select **Continue**.
 
-Defender for Cloud onboards existing and new machines to Defender for Endpoint.
-
-If you're configuring Defender for Endpoint on the first subscription in your tenant, onboarding might take up to 12 hours. For new machines and subscriptions that you create after enabling the integration, onboarding takes up to an hour.
+Defender onboards existing and new machines to Defender for Endpoint. For expected onboarding times, see Onboarding timeframes.
 
 Note
 
@@ -209,7 +218,7 @@ Enabling Defender for Endpoint integration on Windows Server 2012 R2 and Windows
 If Defender for Servers is already enabled and Defender for Endpoint integration is on in a subscription that existed before summer 2021, you might need to manually enable the integration for Linux machines.
 
 1. Sign in to the [Azure portal](https://portal.azure.com/).
-2. Go to **Microsoft Defender for Cloud** &gt; **Environment settings**.
+2. In Defender, go to **Environment settings**.
 3. Select the subscription with the Linux machines that you want to receive Defender for Endpoint.
 
     The status of the **Endpoint protection** component is **Partial**, meaning that not all parts of the component are enabled.
@@ -222,9 +231,9 @@ If Defender for Servers is already enabled and Defender for Endpoint integration
 6. Select **Save** to save your settings.
 7. In **Settings and monitoring**, select **Continue**.
 
-    - Defender for Cloud onboards Linux machines to Defender for Endpoint.
-    - Defender for Cloud detects any previous Defender for Endpoint installations on Linux machines and reconfigures them to integrate with Defender for Cloud.
-    - If you're configuring Defender for Endpoint on the first subscription in your tenant, onboarding might take up to 12 hours. For new machines created after the integration has been enabled, onboarding takes up to an hour.
+    - Defender onboards Linux machines to Defender for Endpoint.
+    - Defender detects existing Defender for Endpoint installations on Linux machines and configures them for use with Defender.
+    - For expected onboarding times, see Onboarding timeframes.
 8. To verify Defender for Endpoint sensor installation on a Linux machine, run the following shell command on each machine.
 
     `mdatp health`
@@ -292,7 +301,7 @@ Use the following sequence instead of retrying the deployment without first iden
 | --- | --- | --- |
 | The `MDE.Windows` or `MDE.Linux` extension doesn't appear | Confirm that Defender for Servers and endpoint protection are enabled, the machine is powered on, and the operating system is supported. If the machine is connected through Azure Arc, verify that the Azure Connected Machine agent is healthy. | Resolve the missing prerequisite, and then allow the normal provisioning window to complete. |
 | The extension remains in **Creating** or reports **Provisioning failed** | Open the extension in the Azure portal and select **View detailed status**. Review the platform logs listed later in this section. | Run the Client Analyzer and address the reported connectivity, policy, package, or service issue before retrying. |
-| The extension succeeds, but the device doesn't appear in the Microsoft Defender portal | Verify onboarding status, connectivity, and that the device is associated with the intended Defender for Endpoint organization (tenant). | Allow up to 12 hours for the first subscription in a tenant or up to one hour for later machines. If the device belongs to another tenant, offboard it from that tenant before onboarding it to the intended tenant. |
+| The extension succeeds, but the device doesn't appear in the Microsoft Defender portal | Verify onboarding status, connectivity, and that the device is associated with the intended Defender for Endpoint organization (tenant). | Check the onboarding timeframes. If the device belongs to another tenant, offboard it from that tenant before onboarding it to the intended tenant. |
 | The device appears, but reports unhealthy or unlicensed | Review sensor health and licensing output rather than reinstalling the extension immediately. | Use the platform-specific Defender for Endpoint troubleshooting guidance and collect diagnostics if the issue continues. |
 
 ### Windows diagnostics

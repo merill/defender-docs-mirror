@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Support for the Defender for Servers plan - Microsoft Defender for Cloud | Microsoft Learn
+description: Review support requirements, network configurations, and feature support for Defender for Servers.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/support-matrix-defender-for-servers
+platformId: 913e4aad-8fd6-4fdc-d98a-b793b922c334
+locale: en-us
+uhfHeaderId: MSDocsHeader-MicrosoftDefender
+page_type: conceptual
 breadcrumb_path: /azure/breadcrumb/defender-for-cloud/toc.json
 feedback_help_link_url: https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/bd-p/MicrosoftDefenderCloud
 feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
-uhfHeaderId: MSDocsHeader-MicrosoftDefender
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: arielsaghiv
+ms.author: asaghiv
 ms.service: defender-for-cloud
-description: Review support requirements, network configurations, and feature support for the "Defender for Servers" plan in Microsoft Defender for Cloud.
 ms.topic: limits-and-quotas
-ms.custom: linux-related-content
-ms.date: 2026-05-10T00:00:00.0000000Z
+ms.custom: linux-related-content, msecd-doc-authoring-1032
+ms.date: 2026-12-11T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 080fca50-2c2e-ad22-c511-347dc793089b
 document_version_independent_id: 80c61f7f-dd2e-6e2e-40c8-41dcf774ce99
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud/support-matrix-defender-for-servers.md
 site_name: Docs
 depot_name: Learn.defender-for-cloud
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 feedback_system: None
 asset_id: defender-for-cloud/support-matrix-defender-for-servers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: defender-for-cloud/support-matrix-defender-for-servers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 913e4aad-8fd6-4fdc-d98a-b793b922c334
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/support-matrix-defender-for-servers.md
 ---
 
-# Support for the Defender for Servers plan - Microsoft Defender for Cloud | Microsoft Learn
+# Support for the Defender for Servers plan - Microsoft Defender for Cloud
 
 Important
 
@@ -50,15 +41,33 @@ All Microsoft Defender for Cloud features will be officially retired in the Azur
 
 Customers should work with their account representatives for Microsoft Azure operated by 21Vianet to assess the impact of this retirement on their own operations.
 
-This article summarizes support information for the Defender for Servers plan in Microsoft Defender for Cloud.
+This article summarizes support information for Defender for Servers.
+
+Important
+
+Defender for Servers Plan 1 and Plan 2 include Microsoft Defender for Endpoint Plan 2 capabilities for servers running supported operating systems. This matrix lists supported operating systems and provisioning paths.
+
+Following the November 2026 billing policy update, Defender for Servers no longer automatically onboards Windows workstation operating systems, including AVD workstation scenarios. Use the appropriate Defender for Endpoint onboarding method and workstation licensing. Existing onboarded machines remain onboarded; verify that they have the appropriate license. The change applies to Plan 1 and Plan 2. See [workstation guidance](tutorial-enable-servers-plan#workstation-operating-systems) and the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
 
 Note
 
 This article references CentOS, a Linux distribution that reaches end of support on June 30, 2024. See [End of support guidance](/en-us/azure/virtual-machines/workloads/centos/centos-end-of-life).
 
+## Operating-system eligibility for MDE provisioning
+
+Defender for Servers can automatically provision MDE on supported server operating systems. Following the November 2026 billing policy update, Windows workstation operating systems require a separate onboarding method and appropriate licensing. The linked support tables include version and architecture details.
+
+| Supported server operating systems for automatic provisioning | Workstation and client operating system examples |
+| --- | --- |
+| **Windows Server:** 2025, 2022, 2019, 2016, 2012 R2, and 2008 R2 SP1. See Windows machine support.**Linux server distributions:** Red Hat Enterprise Linux, CentOS, CentOS Stream, Ubuntu LTS and Pro, Debian, SUSE Linux Enterprise Server, openSUSE Leap, Oracle Linux, Amazon Linux, Fedora, Rocky Linux, AlmaLinux, Mariner, and Azure Linux. [See supported Linux versions and architectures](/en-us/defender-endpoint/mde-linux-prerequisites#supported-linux-distributions). | **Windows client and workstation examples:** Windows 11, Windows 10, Windows 8.1, Windows 7, Windows Enterprise multi-session (including AVD workstation scenarios), and Windows 10 IoT Enterprise.**Other client operating systems:** macOS, iOS, and Android. |
+
+Microsoft Defender for Endpoint supports Linux on both servers and workstations. The Linux distribution list describes supported MDE distributions; it doesn't determine a device's server or workstation role.
+
+For more information, see the [billing policy update](release-notes#defender-for-servers-changes-to-automatic-provisioning-following-the-new-billing-policy).
+
 ## Network requirements
 
-Validate the following endpoints are configured for outbound access so that Azure Arc extension can connect to Microsoft Defender for Cloud to send security data and events:
+Validate the following endpoints are configured for outbound access so that the Azure Arc extension can connect to Defender to send security data and events:
 
 - For Defender for Server multicloud deployments, make sure that the [addresses and ports required by Azure Arc](/en-us/azure/azure-arc/data/connectivity#details-on-internet-addresses-ports-encryption-and-proxy-server-support) are open.
 - For deployments with Google Cloud Platform (GCP) connectors, open port 443 to these URLs:
@@ -81,7 +90,7 @@ This table summarizes Azure cloud support for Defender for Servers features.
 
 | **Feature/Plan** | **Azure** | **Azure Government** | **Microsoft Azure operated by 21Vianet** **21Vianet** |
 | --- | --- | --- | --- |
-| [Microsoft Defender for Endpoint integration](integration-defender-for-endpoint) | GA | GA ^1^ | GA |
+| [Defender for Endpoint sensor support](integration-defender-for-endpoint) | GA | GA ^1^ | GA |
 | [Compliance standards](regulatory-compliance-dashboard)Compliance standards might differ depending on the cloud type. | GA | GA | GA |
 | [Machine OS misconfiguration](apply-security-baseline) | GA | GA | GA |
 | [Virtual Machines (VM) vulnerability scanning-agentless](concept-agentless-data-collection) | GA | GA | GA |
@@ -95,7 +104,7 @@ This table summarizes Azure cloud support for Defender for Servers features.
 | [System updates and patches](enable-periodic-system-updates) | GA | GA | GA |
 | [Kubernetes node protection](kubernetes-nodes-overview) | GA | GA | GA |
 
-1: In Government Community Cloud – Moderate (GCC-M) environments on Azure public cloud, the following Microsoft Defender for Endpoint integrations aren't supported: Direct onboarding, Vulnerability Assessment recommendations, and File Integrity Monitoring (FIM).
+1: In Government Community Cloud – Moderate (GCC-M) environments on Azure public cloud, the following Defender for Servers features aren't supported: Direct onboarding, Vulnerability Assessment recommendations, and File Integrity Monitoring (FIM).
 
 ## Windows machine support
 
@@ -103,7 +112,7 @@ The following table shows feature support for Windows machines in Azure, Azure A
 
 | **Feature** | **Azure VMs** **[Virtual Machine Scale Sets (Flexible orchestration)](/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-orchestration-modes#scale-sets-with-flexible-orchestration)**^1^ | **Azure Arc-enabled servers**(including Azure VMware solution) | **Defender for Servers required** |
 | --- | --- | --- | --- |
-| [Microsoft Defender for Endpoint integration](integration-defender-for-endpoint) | ✔ Available on: Windows Server 2025, 2022, 2019, 2016, 2012 R2, 2008 R2 SP1 | ✔ | Yes |
+| [Defender for Endpoint sensor support](integration-defender-for-endpoint) | ✔ Available on: Windows Server 2025, 2022, 2019, 2016, 2012 R2, 2008 R2 SP1 | ✔ | Yes |
 | [Virtual machine behavioral analytics (and security alerts)](alerts-reference) | ✔ | ✔ | Yes |
 | [Fileless security alerts](alerts-windows-machines) | ✔ | ✔ | Yes |
 | [Network-based security alerts](other-threat-protections#network-layer) | ✔ | - | Yes |
@@ -127,7 +136,7 @@ The following table shows feature support for Linux machines in Azure, Azure Arc
 
 | **Feature** | **Azure VMs** **[Virtual Machine Scale Sets (Flexible orchestration)](/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-orchestration-modes#scale-sets-with-flexible-orchestration)**^1^ | **Azure Arc-enabled machines** | **Defender for Servers required** |
 | --- | --- | --- | --- |
-| [Microsoft Defender for Endpoint integration](integration-defender-for-endpoint) | ✔  ([supported versions](/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint-linux)) | ✔ | Yes |
+| [Defender for Endpoint sensor support](integration-defender-for-endpoint) | ✔  ([supported versions](/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint-linux)) | ✔ | Yes |
 | [Virtual machine behavioral analytics (and security alerts)](azure-defender) | ✔ Supported versions | ✔ | Yes |
 | [Fileless security alerts](alerts-windows-machines) | - | - | Yes |
 | [Network-based security alerts](other-threat-protections#network-layer) | ✔ | - | Yes |
@@ -151,7 +160,7 @@ The following table shows feature support for AWS and GCP machines.
 
 | **Feature** | **Availability in AWS** | **Availability in GCP** |
 | --- | --- | --- |
-| [Microsoft Defender for Endpoint integration](integration-defender-for-endpoint) | ✔ | ✔ |
+| [Defender for Endpoint sensor support](integration-defender-for-endpoint) | ✔ | ✔ |
 | [Virtual machine behavioral analytics (and security alerts)](alerts-reference) | ✔ | ✔ |
 | Control plane security alerts | - | - |
 | [Fileless security alerts](alerts-windows-machines) | ✔ | ✔ |

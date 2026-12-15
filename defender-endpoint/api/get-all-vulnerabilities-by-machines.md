@@ -7,7 +7,7 @@ locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 page_type: conceptual
 author: noa-cafri-microsoft
-ms.author: noacafri
+ms.author: nagarmoshe
 breadcrumb_path: /defender-endpoint/breadcrumb/toc.json
 feedback_system: Standard
 permissioned-type: public
@@ -59,6 +59,10 @@ This API can be used for [Power BI integration](api-power-bi).
     - `$skip`
 
     See examples at [OData queries with Microsoft Defender for Endpoint](exposed-apis-odata-samples).
+
+## Limitations
+
+If the result set is too large, this API can return **413 Request Entity Too Large**. Use the software vulnerabilities assessment export APIs to retrieve the data instead. For more information, see [Export software vulnerabilities assessment per device](get-assessment-software-vulnerabilities).
 
 ## Permissions
 

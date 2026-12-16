@@ -534,17 +534,17 @@ In addition, you can expand the investigation by using advanced hunting. Look fo
 
 [![Screenshot of advanced hunting for user contain events.](/en-us/defender/media/defender-endpoint/user-contain-advanced-hunting.png)](/en-us/defender/media/defender-endpoint/user-contain-advanced-hunting.png#lightbox)
 
-## GPO hardening - predictive shielding (Preview)
+## GPO hardening
 
-The [predictive shielding](/en-us/defender-xdr/shield-predict-threats) (Preview) feature lets Defender for Endpoint apply the GPO hardening action. GPO hardening temporarily blocks new Group Policy Object policies on high-risk devices. This helps prevent compromise by limiting changes to key settings.
+Defender for Endpoint applies GPO hardening as part of [predictive shielding](/en-us/defender-xdr/shield-predict-threats). GPO hardening temporarily blocks new Group Policy Object policies on high-risk devices. This helps prevent compromise by limiting changes to key settings.
 
 To get better results from predictive shielding, use the Microsoft Defender for Identity sensor. For more information, see [Enrich predictive shielding with Microsoft Defender for Identity](/en-us/defender-xdr/shield-predict-threats-manage#enrich-predictive-shielding-data).
 
 After the action is applied, you can view its impact in the incident graph, track it in the Action center, and investigate with advanced hunting. For more information, see [Manage predictive shielding actions](/en-us/defender-xdr/shield-predict-threats-manage).
 
-## Safeboot hardening - predictive shielding (Preview)
+## Safeboot hardening
 
-As part of the [predictive shielding](/en-us/defender-xdr/shield-predict-threats) (Preview) feature, Defender for Endpoint automatically applies the Safeboot hardening action. Safeboot hardening helps protect devices from being compromised by enforcing stricter boot settings on devices that are predicted to be at high risk of compromise.
+Defender for Endpoint automatically applies Safeboot hardening as part of [predictive shielding](/en-us/defender-xdr/shield-predict-threats). Safeboot hardening helps protect devices from being compromised by enforcing stricter boot settings on devices that are predicted to be at high risk of compromise.
 
 To enrich predictive shielding actions, we recommend you use the Microsoft Defender for Identity sensor in your environment. For more information, see [Enrich predictive shielding with Microsoft Defender for Identity](/en-us/defender-xdr/shield-predict-threats-manage#enrich-predictive-shielding-data).
 

@@ -47,13 +47,14 @@ Before you can discover local AI agents on endpoints, make sure you meet the fol
 - Your environment is in the commercial cloud. Sovereign and national clouds aren't supported.
 - Your organization has a Microsoft Defender for Endpoint Plan 2 license. For more information, see Licensing.
 - Your devices are [onboarded to Microsoft Defender for Endpoint](onboard-configure).
-- Your devices run a supported version of Windows or macOS and meet the minimum Defender version requirements in the following table.
+- Your devices run a supported version of Windows, macOS, or Linux, or a supported Windows Subsystem for Linux (WSL) environment. Local AI agent discovery on Linux and WSL is in preview. On Linux, MCP server configuration discovery requires devices to be in the Insiders-Slow update channel.
 - Microsoft Defender Antivirus is running in active mode on your devices, with real-time protection enabled, except for the Windows and macOS VS Code extension inventory entries described in the following note.
 
 | Operating system | Minimum Defender version |
 | --- | --- |
 | Windows | Microsoft Defender Antivirus platform version `4.18.26090.9` (2609) or later. |
 | macOS | Microsoft Defender for Endpoint version `101.26072.0017` or later. |
+| Linux (Preview) | Microsoft Defender for Endpoint version `101.26102.0001` or later. |
 
 Note
 

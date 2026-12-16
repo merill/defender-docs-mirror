@@ -38,6 +38,8 @@ Local AI agents run with user-level permissions and can access files, tools, and
 
 Microsoft Defender discovers local AI agents and their configured MCP servers on onboarded devices. It surfaces these agents in the Microsoft Defender portal. This gives security teams a centralized view of AI agents present in the organization.
 
+Local AI agent discovery is available in preview on Linux and Windows Subsystem for Linux (WSL).
+
 [![Screenshot showing the local AI agents inventory in the Microsoft Defender portal with discovered agents listed.](media/local-agent-discovery-overview/discovery-overview.png)](media/local-agent-discovery-overview/discovery-overview.png#lightbox)
 
 Learn how local AI agent discovery works, review coverage for agents and MCP server configurations, and view discovered agents in the Microsoft Defender portal.
@@ -52,7 +54,11 @@ Discovery depends on the agent type. For process-based discovery, Defender ident
 
 On Windows and macOS, the onboarded Defender for Endpoint client also periodically collects installed VS Code extension data on the endpoint. The client must be running and reporting. Agent inventory discovery through this collection doesn't require antivirus active mode or the extension to run. See the entries marked with footnote 1 and their preview status in the [support matrix](ai-agent-support-matrix#ai-agent-discovery-support).
 
-MCP server configuration discovery still requires antivirus active mode and real-time protection. For details and requirements, see the [local AI agent discovery prerequisites](discover-local-ai-agents#prerequisites).
+On Windows and macOS, MCP server configuration discovery requires antivirus active mode and real-time protection.
+
+On Linux, local AI agent discovery works automatically on supported devices onboarded to Microsoft Defender for Endpoint. No additional feature enablement or configuration is required. MCP server configuration discovery requires devices to be in the Insiders-Slow update channel.
+
+For details and requirements, see the [local AI agent discovery prerequisites](discover-local-ai-agents#prerequisites).
 
 Local AI agent discovery isn't a complete inventory of installed software. It provides security context for agents that Defender observes on endpoints, including the device and account associated with the agent. To review known software installed on devices, use [Software inventory in Microsoft Defender Vulnerability Management](/en-us/defender-vulnerability-management/tvm-software-inventory).
 
@@ -64,9 +70,9 @@ When Defender identifies a local AI agent, the agent is displayed as a discovera
 
 ## Supported local AI agents and MCP server configurations
 
-Defender defines an agent as a combination of a user, a device, and an agent type. For example, if Claude Code runs in 15 different project folders on the same device for the same user, it appears as a single agent entry in the inventory.
+Defender discovers local AI agents on Windows and macOS endpoints, and in preview on Linux and Windows Subsystem for Linux (WSL). This includes supported command-line agents, desktop applications, agentic IDEs, VS Code extensions, and Claw-based agent implementations.
 
-Defender discovers local AI agents on Windows and macOS endpoints. This includes agents that run from the command line, desktop apps, agentic IDEs, VS Code extensions, and Claw-based local agent implementations. Microsoft Defender can also discover local and remote MCP server configurations associated with these agents.
+Microsoft Defender can also discover local and remote MCP server configurations associated with these agents.
 
 For coverage by agent, operating system, and MCP server configuration, see [Microsoft Defender for Endpoint AI agent support matrix](ai-agent-support-matrix).
 

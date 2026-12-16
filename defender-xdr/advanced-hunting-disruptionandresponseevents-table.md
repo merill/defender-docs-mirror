@@ -22,7 +22,7 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2025-06-11T00:00:00Z
+ms.date: 2026-12-13T00:00:00Z
 document_id: 0f63ce17-414b-20da-8290-86e87b52c092
 document_version_independent_id: 0f63ce17-414b-20da-8290-86e87b52c092
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-disruptionandresponseevents-table.md
@@ -42,6 +42,8 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 The `DisruptionAndResponseEvents` table in the [advanced hunting](advanced-hunting-overview) contains information about [automatic attack disruption](automatic-attack-disruption) and [predictive shielding](shield-predict-threats) events in Microsoft Defender. These events include both block and policy application events related to triggered attack disruption policies, and automatic actions that were taken across related workloads.
 
+The table also records the outcome of each automatic attack disruption action request (Preview), such as contain device, contain user or disable user, together with the alert that triggered the action.
+
 Users can use this table to increase their visibility and awareness of active, complex attacks disrupted by automatic attack disruption. Understanding the scope of even complex attacks, their context, impact, and why disruption actions were taken, can help users make better and faster decisions and allocate resources more efficiently.
 
 ## DisruptionAndResponseEvents table considerations
@@ -49,8 +51,8 @@ Users can use this table to increase their visibility and awareness of active, c
 The `DisruptionAndResponseEvents` table:
 
 - Is populated by records from various Microsoft security services. If your organization hasn't deployed the service in Microsoft Defender, queries that use the table aren't going to work or return complete results. For more information about how to deploy supported services in the Defender portal, read [Deploy supported services](deploy-supported-services).
-- Doesn't contain the execution of actions like contain user or disable user. The table only reflects the outcomes of these actions, such as blocked logon attempts or policy applications. For the full context of these actions, the [Action Center](m365d-action-center) logs all events.
-- Exposes only Defender for Endpoint-based controls.
+- (Preview) Includes the outcome of each automatic attack disruption action request, such as contain device, contain user or disable user. These events have a `ReportType` of `ActionRequestSucceeded`, `ActionRequestFailed` or `ActionRequestSkipped`. A succeeded request means the action was initiated. It doesn't confirm that a policy was applied on every device; device events such as blocks and policy applications show what was enforced. For the full context of these actions, the [Action center](m365d-action-center) logs all events.
+- (Preview) Covers automatic attack disruption actions on devices, user accounts, applications and other supported entities, not only Defender for Endpoint-based controls.
 
 ## Schema reference
 
@@ -62,16 +64,20 @@ For detailed information about the events types (`ActionType` values) supported 
 
 For information on other tables in the advanced hunting schema, [see the advanced hunting reference](advanced-hunting-schema-tables).
 
+Note
+
+Columns and values marked (Preview) are in public preview and might change before general availability.
+
 | Column name | Data type | Description |
 | --- | --- | --- |
 | `Timestamp` | `datetime` | Date and time when the event was recorded |
 | `ActionType` | `string` | Type of disruption action taken**Tip**: For more information, see ActionType values. |
-| `DeviceId` | `string` | Unique identifier for the device that reported the event; the reporting device can be the one that blocked the access, the compromised device itself, or even a different device that is aware of the attack |
+| `DeviceId` | `string` | Unique identifier for the device that reported the event; the reporting device can be the one that blocked the access, the compromised device itself, or even a different device that is aware of the attack. (Preview) For action request events, the device that the action targeted |
 | `SourceDeviceId` | `string` | Unique identifier for the device that the attack originated from |
 | `TargetDeviceId` | `string` | Unique identifier for the device that was targeted or attacked |
 | `TargetDeviceName ` | `string` | Name of the device that was targeted or attacked |
 | `TargetDomainName ` | `string` | Domain name of the device that was targeted or attacked |
-| `DeviceName` | `string` | Name of the device that reported the event; the reporting device can be the one that blocked the access, the compromised device itself, or even a different device that is aware of the attack |
+| `DeviceName` | `string` | Name of the device that reported the event; the reporting device can be the one that blocked the access, the compromised device itself, or even a different device that is aware of the attack. (Preview) For action request events, the device that the action targeted |
 | `DomainName` | `string` | Domain name that the device that reported the event is joined to; the reporting device can be the one that blocked the access, the compromised device itself, or even a different device that is aware of the attack |
 | `InitiatingProcessId` | `integer` | Process ID (PID) of the process that triggered that block action, based on the perspective of the reporting device |
 | `InitiatingProcessFileName` | `string` | Name of the process that triggered the block action, based on the perspective of the reporting device |
@@ -98,9 +104,15 @@ For information on other tables in the advanced hunting schema, [see the advance
 | `PolicyName` | `string` | Name of the policy |
 | `PolicyVersion` | `string` | Version of the policy |
 | `PolicyHash` | `string` | Unique hash of the policy |
-| `DataSources` | `string` | Products or services that provided information for the event; for example: Microsoft Defender for Endpoint |
+| `DataSource` | `string` | Products or services that provided information for the event; for example: Microsoft Defender for Endpoint |
 | `IsPolicyOn` | `boolean` | Indicates the current state of the policy on the device at the time of the disruption event; possible values: true (the policy is on, therefore it was applied or enforced), false (the policy was turned off or revoked from the device) |
-| `ReportType` | `string` | The nature and impact level of the reported event; possible values: Prevented (the action, such as a connection or authentication attempt, was fully blocked before execution), Blocked (an active connection or session was forcibly terminated, with partial impact on the device), PolicyUpdated (the client received and possibly applied a new policy) |
+| `ReportType` | `string` | The nature and impact level of the reported event; possible values: **Prevented** (the action, such as a connection or authentication attempt, was fully blocked before execution), **Blocked** (an active connection or session was forcibly terminated, with partial impact on the device), **PolicyUpdated** (the client received and possibly applied a new policy), **ActionRequestSucceeded** (Preview; an automatic attack disruption action was initiated successfully), **ActionRequestFailed** (Preview; the action request failed; see `FailureReason`), **ActionRequestSkipped** (Preview; the action request was skipped, for example because the protection was already active; see `FailureReason`) |
+| `AlertId` | `string` | (Preview) Unique identifier for the alert that triggered the action |
+| `FailureReason` | `string` | (Preview) Why the action request failed or was skipped |
+| `AccountObjectId` | `string` | (Preview) Identifier for the account that the action targeted, across Microsoft Entra ID and supported third-party identity providers |
+| `ApplicationId` | `string` | (Preview) Application or client identifier for OAuth application and service principal actions |
+| `ApplicationObjectId` | `string` | (Preview) Identifier for joining OAuth application actions to Microsoft Entra application inventory |
+| `ServicePrincipalObjectId` | `string` | (Preview) Identifier for joining service principal actions to Microsoft Entra service principal inventory |
 
 ### ActionType values
 
@@ -121,3 +133,25 @@ For information on other tables in the advanced hunting schema, [see the advance
 | `SafeBootGuardPolicyRemoved` | Removes the Safe Boot Guard policy from the device. | Predictive shielding |
 | `GroupPolicyHardeningPolicyApplied` | Applies the Group Policy Hardening policy to the device. | Predictive shielding |
 | `GroupPolicyHardeningPolicyRemoved` | Removes the Group Policy Hardening policy from the device. | Predictive shielding |
+
+## Action request events (Preview)
+
+Action request events record the outcome of each automatic attack disruption action. Their `ActionType` names the action and the outcome, in the format `<Action>Request<Outcome>`. For example:
+
+- `ContainDeviceRequestSucceeded`
+- `DisableUserRequestFailed`
+- `IsolateDeviceRequestSkipped`
+
+When a request fails or is skipped, `FailureReason` explains why. Common values include:
+
+| FailureReason | Meaning |
+| --- | --- |
+| `ScenarioNotSupported` | The action isn't supported for this entity or scenario |
+| `MDIIsNotEnabledOrConfigured` | Microsoft Defender for Identity isn't enabled or configured |
+| `TenantIsNotLicensed` | The tenant doesn't have the required license |
+| `IntegrationNotFound` | A required third-party integration or connector isn't available |
+| `UserIsExcludedFromAutomatedActions`, `DeviceIsExcludedFromAutomatedActions` | The user or device is excluded from automated actions |
+| `UserAlreadyContained`, `DeviceAlreadyContained`, `IPAlreadyContained`, `IsolateDeviceAlreadyApplied` | The protection was already active, so it wasn't applied again |
+| `PolicyExtended` | An existing protection was extended instead of applied again |
+
+Use `AlertId` to join action request events with the `AlertInfo` and `AlertEvidence` tables.

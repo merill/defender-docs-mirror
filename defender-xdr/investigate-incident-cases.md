@@ -14,7 +14,7 @@ feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 ms.service: microsoft-defender
 ms.subservice: unified-security-operations
-ms.date: 2026-11-04T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1

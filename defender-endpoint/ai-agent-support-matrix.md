@@ -40,7 +40,9 @@ Only supported combinations appear in the matrix. If a combination isn't listed,
 
 ## AI agent discovery support
 
-Local AI agent discovery is generally available on supported Windows and macOS devices, except for the preview scenarios identified in this section. For minimum Defender versions and other requirements, see [Discover local AI agents](discover-local-ai-agents#prerequisites).
+Local AI agent discovery is generally available on supported Windows and macOS devices, except for the preview scenarios identified in this section. Discovery on Linux and Windows Subsystem for Linux (WSL) is available in preview.
+
+For minimum Defender versions and other requirements, see [Discover local AI agents](discover-local-ai-agents#prerequisites).
 
 AI agent discovery identifies local AI agents and their configured Model Context Protocol (MCP) servers on onboarded devices. The `Name` values in these tables correspond to the `Name` column in the [`AgentsInfo`](/en-us/defender-xdr/advanced-hunting-agentsinfo-table) advanced hunting table. The `Vendor` values correspond to `RawAgentInfo.localAgentMetadata.vendor`.
 
@@ -129,15 +131,55 @@ For runtime protection support, see AI agent runtime protection support.
 | ZCode | Z.ai | ✓ | - |
 | ZeroClaw | Claw | ✓ | ✓ |
 
-#### Windows Subsystem for Linux (preview)
+### Windows Subsystem for Linux (WSL) (preview)
 
-The following local AI agents are supported when they run in Windows Subsystem for Linux (WSL). WSL support doesn't indicate support for native Linux endpoints.
+Microsoft Defender for Endpoint supports discovery of the following local AI agents running in supported Windows Subsystem for Linux (WSL) environments. MCP server discovery isn't currently supported on WSL.
 
-| `Name` | `Vendor` | Discovers agent | Discovers MCP |
-| --- | --- | --- | --- |
-| Claude Code | Anthropic | ✓ | - |
-| Codex CLI | OpenAI | ✓ | - |
-| GitHub Copilot CLI | GitHub | ✓ | - |
+| Name | Discovers Agent | Discovers MCP |
+| --- | --- | --- |
+| Amp CLI | ✓ | - |
+| Antigravity CLI | ✓ | - |
+| Antigravity Desktop | ✓ | - |
+| Antigravity IDE | ✓ | - |
+| Buzz | ✓ | - |
+| ChatGPT Desktop | ✓ | - |
+| Claude Code | ✓ | - |
+| Claude Desktop | ✓ | - |
+| Cline CLI | ✓ | - |
+| CoCo CLI | ✓ | - |
+| Codex CLI | ✓ | - |
+| Cursor | ✓ | - |
+| DeepSeek Harness | ✓ | - |
+| Devin CLI | ✓ | - |
+| Devin Desktop | ✓ | - |
+| Gemini CLI | ✓ | - |
+| GitHub Copilot App | ✓ | - |
+| GitHub Copilot CLI | ✓ | - |
+| Goose CLI | ✓ | - |
+| Goose Desktop | ✓ | - |
+| Grok Bot | ✓ | - |
+| Grok Build | ✓ | - |
+| Hermes Agent | ✓ | - |
+| Junie CLI | ✓ | - |
+| Kilo CLI | ✓ | - |
+| Kimi Code CLI | ✓ | - |
+| Kiro CLI | ✓ | - |
+| Kiro IDE | ✓ | - |
+| LM Studio | ✓ | - |
+| Nanobot | ✓ | - |
+| Oh My Pi | ✓ | - |
+| Ollama Desktop | ✓ | - |
+| OpenClaw | ✓ | - |
+| OpenCode | ✓ | - |
+| Pi Coder | ✓ | - |
+| Qwen Code | ✓ | - |
+| Qwen Code Desktop | ✓ | - |
+| Trae IDE | ✓ | - |
+| VSCode GitHub Copilot Extension | ✓ | - |
+| Warp | ✓ | - |
+| Windsurf | ✓ | - |
+| ZCode | ✓ | - |
+| ZeroClaw | ✓ | - |
 
 ### macOS
 
@@ -204,6 +246,62 @@ A checkmark in **Preview** means discovery of that agent is in preview.
 | Windsurf | Cognition | ✓ | ✓ | - |
 | ZCode | Z.ai | ✓ | - | - |
 | ZeroClaw | Claw | ✓ | - | - |
+
+### Linux (preview)
+
+Microsoft Defender for Endpoint supports discovery of the local AI agents listed in the following table on supported Linux devices.
+
+MCP server configuration discovery is supported for a subset of these agents, as indicated in the Discovers MCP column.
+
+Note
+
+MCP server configuration discovery on Linux requires devices to be in the Insiders-Slow update channel. Discovery is limited to supported MCP server configuration paths within user home directories. Custom MCP configuration paths aren't currently supported.
+
+| Name | Discovers Agent | Discovers MCP |
+| --- | --- | --- |
+| Amp CLI | ✓ | - |
+| Antigravity CLI | ✓ | - |
+| Antigravity Desktop | ✓ | - |
+| Antigravity IDE | ✓ | - |
+| Buzz | ✓ | - |
+| ChatGPT Desktop | ✓ | - |
+| Claude Code | ✓ | ✓ |
+| Claude Desktop | ✓ | ✓ |
+| Cline CLI | ✓ | - |
+| CoCo CLI | ✓ | - |
+| Codex CLI | ✓ | ✓ |
+| Cursor | ✓ | ✓ |
+| DeepSeek Harness | ✓ | - |
+| Devin CLI | ✓ | ✓ |
+| Devin Desktop | ✓ | ✓ |
+| Gemini CLI | ✓ | ✓ |
+| GitHub Copilot App | ✓ | ✓ |
+| GitHub Copilot CLI | ✓ | ✓ |
+| Goose CLI | ✓ | - |
+| Goose Desktop | ✓ | - |
+| Grok Bot | ✓ | - |
+| Grok Build | ✓ | - |
+| Hermes Agent | ✓ | - |
+| Junie CLI | ✓ | - |
+| Kilo CLI | ✓ | - |
+| Kimi Code CLI | ✓ | - |
+| Kiro CLI | ✓ | - |
+| Kiro IDE | ✓ | - |
+| LM Studio | ✓ | - |
+| Nanobot | ✓ | - |
+| Oh My Pi | ✓ | ✓ |
+| Ollama Desktop | ✓ | - |
+| OpenClaw | ✓ | ✓ |
+| OpenCode | ✓ | ✓ |
+| Pi Coder | ✓ | ✓ |
+| Qwen Code | ✓ | - |
+| Qwen Code Desktop | ✓ | - |
+| Trae IDE | ✓ | - |
+| VSCode GitHub Copilot Extension | ✓ | ✓ |
+| Warp | ✓ | - |
+| Windsurf | ✓ | ✓ |
+| ZCode | ✓ | - |
+| ZeroClaw | ✓ | - |
 
 ## AI agent runtime protection support
 

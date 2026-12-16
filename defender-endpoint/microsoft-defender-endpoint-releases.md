@@ -49,6 +49,7 @@ This table includes supported releases for all supported platforms in the past s
 
 | OS | Build | Month released | Details | Learn more |
 | --- | --- | --- | --- | --- |
+| Windows Antivirus | Platform 4.18.26110.10 / Engine 1.1.26110.10 | November 2026 | - Platform: 4.18.26110.10- Engine: 1.1.26110.10- Security intelligence: 1.467.1.0 | Release details and updates |
 | Android | 1.0.9603.0104 | Dec 2026 | - Build: 1.0.9603.0104- Release: Dec 9, 2026 | Release details and updates |
 | macOS | 101.26102.0009 | December 2026 | - Release version: 20.126102.9.0- Engine version: 1.1.26100.9000- Signature version: 1.463.291.0 | Release details and updates |
 | Linux | 101.26102.0001 | December 2026 | - Release version: 30.126102.0001.0- Engine version: 1.1.26100.2000- Signature version: 1.461.37.0 | Release details and updates |
@@ -1716,6 +1717,36 @@ For the latest UX improvements, see [iOS UX improvements](ios-new-ux).
 ## Microsoft Defender Antivirus releases
 
 For more information about Microsoft Defender Antivirus updates, see [Microsoft Defender Antivirus security intelligence product updates and support](microsoft-defender-antivirus-updates).
+
+### Windows Antivirus | November 2026 | Platform 4.18.26110.10 | Engine 1.1.26110.10
+
+#### Release details
+
+| Component | Version | Date |
+| --- | --- | --- |
+| Platform | 4.18.26110.10 | December 14, 2026 |
+| Engine | 1.1.26110.10 | December 14, 2026 |
+| Security intelligence^1^ | 1.467.1.0 | December 14, 2026 |
+| Support phase | Security and Critical Updates | - |
+
+^1^The security intelligence version listed here is relevant to the listed engine release. Newer versions of security intelligence are released regularly. For more information, see [Security intelligence updates for Microsoft Defender Antivirus and other Microsoft anti-malware](https://www.microsoft.com/wdsi/defenderupdates).
+
+#### Enhancements and features
+
+- Corrected catch-up scan logic when full catch-up scans are disabled but quick catch-up scans remain enabled.
+- Fixed valid certificate allow indicator failures after certificate-authority renewal.
+- Added an administrator-configurable approval requirement for unblocking attack surface reduction warnings.
+- Added a config (`AttackSurfaceReductionRequireAdminToUnblock`) so that standard users can unblock Attack Surface Reduction warn detections. The default remains administrator privilege.
+- Addressed excessive synchronous AMSI cloud queries amplified by engine network-resource plugin.
+- Fixed antivirus exclusions disappearing temporarily after security intelligence updates on managed devices.
+- Reduced incorrect blocking when controlled folder access evaluates applications during early startup.
+- Fixed Troubleshooting Mode daily limits failing to reset after the system clock moved backward.
+- Improved Device Control policy retention and recovery during Group Policy refreshes.
+- Fixed oversized network notifications causing repeated processing retries.
+- Corrected ASR Warn-mode unblock failures after over-the-shoulder UAC elevation using administrator credentials.
+- Fixed missing AI protection action details in the portal that prevented the ability to distinguish audit from block.
+- Fixed Defender Antivirus configuration-service fallback connecting outside the organization’s configured geography.
+- Device Control now enforces [documented XML policy](device-control-configure#define-device-control-groups-in-group-policy) root elements (`PolicyGroups` and `PolicyRules`); customers using incorrectly formatted policies should update their configurations.
 
 ### Windows Antivirus | October 2026 | Platform 4.18.26100.4 | Engine 1.1.26100.4
 

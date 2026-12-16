@@ -48,23 +48,7 @@ To see the available Training modules, open the Microsoft Defender portal at htt
 
 Note
 
-- The following training modules for QR codes are available:
-
-    - Malicious digital QR codes
-    - Malicious printed QR codes
-- The following modules will be retired from the training catalog. Avoid assigning the following trainings in new training campaigns:
-
-    - Security Essentials for IT Administrators 01: Introduction and Overview
-    - Security Essentials for IT Administrators 02: Core Principles of Cyber Security
-    - Security Essentials for IT Administrators 03: Security Program Management
-    - Security Essentials for IT Administrators 04: Security Maintenance and Hygiene
-    - Security Essentials for IT Administrators 05: Authentication and Authorization
-    - Security Essentials for IT Administrators 06: Data Protection
-    - Security Essentials for IT Administrators 07: Sample Attacks
-    - Security Essentials for IT Administrators 08: Attack Scenario
-    - Security Essentials for IT Administrators 10: Securing Cloud Computing Environments
-    - Security Essentials for IT Administrators 11: Securing Web Servers
-    - Security Essentials for IT Administrators 12: Attack Case Study, Supply Chain Attacks
+Training content is reviewed and updated based on feedback and evolving cybersecurity threats and trends. Available training modules might be added, revised, or retired as part of these updates.
 
 The **Training modules** page shows the following information for each module. You can sort the modules by clicking on an available column header. Select ![](media/defender-portal-icon-customize.png)**Customize columns** to change the columns that are shown. By default, all available columns are selected.
 

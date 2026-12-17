@@ -15,10 +15,10 @@ ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
 ms.reviewer: ngoldbart
-ms.date: 2026-12-03T00:00:00Z
+ms.date: 2026-12-14T00:00:00Z
 ms.topic: how-to
 ms.custom:
-- msecd-doc-authoring-1032
+- msecd-doc-authoring-1033
 - sfi-ga-blocked
 - sfi-image-nochange
 ai-usage: ai-assisted
@@ -67,14 +67,6 @@ By default, the following Microsoft 365 and [Microsoft Entra ID](/en-us/azure/ac
 
 ^\*^ Microsoft recommends that you use roles with the fewest permissions. Using least-privilege roles helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role.
 
-Note
-
-App governance supports Microsoft Entra ID roles and [Microsoft Defender unified role-based access control (RBAC)](/en-us/defender-xdr/manage-rbac) (Preview). In addition to supported Microsoft Entra ID roles, you can use unified RBAC custom roles to grant access to app governance.
-
-[Unified RBAC permissions in Defender for Cloud Apps](/en-us/defender-xdr/compare-rbac-roles#map-microsoft-defender-for-cloud-apps-permissions-to-the-microsoft-defender-xdr-unified-rbac-permissions-preview) also grant access to app governance data in the [OAuthAppInfo table in advanced hunting](/en-us/defender-xdr/advanced-hunting-oauthappinfo-table) and the [unified alerts and incidents experiences in Defender XDR](/en-us/defender-xdr/investigate-alerts).
-
-For more information about permissions in app governance, see [App governance roles](app-governance-get-started#roles).
-
 ### Roles and permissions
 
 | Permissions | GlobalAdmin | SecurityAdmin | ComplianceAdmin | ComplianceData Admin | SecurityOperator | SecurityReader | GlobalReader | PBI Admin | Cloud AppSecurity admin |
@@ -97,6 +89,12 @@ For more information about permissions in app governance, see [App governance ro
 | Perform OAuth policy actions | ✔ | ✔ |  |  |  |  |  | ✔ | ✔ |
 | View manage admin access | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |  | ✔ |
 | Manage admins and activity privacy | ✔ | ✔ |  |  |  |  |  |  | ✔ |
+
+## App governance access
+
+App governance supports Microsoft Entra ID roles and [Microsoft Defender unified role-based access control (RBAC)](/en-us/defender-xdr/manage-rbac) (Preview).
+
+Existing unified RBAC role assignments for Defender for Cloud Apps can also provide access to app governance, depending on their permissions and data source scope. For required permissions and data sources, see [App governance roles](app-governance-get-started#roles).
 
 ## Built-in admin roles in Defender for Cloud Apps
 

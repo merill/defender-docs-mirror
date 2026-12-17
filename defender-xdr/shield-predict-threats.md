@@ -20,7 +20,9 @@ ms.collection:
 - usx-security
 - usx-security
 ms.topic: concept-article
-ms.date: 2025-11-04T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1033
 document_id: b4eb1046-f5e4-4a6f-b464-14e9bd89c96e
 document_version_independent_id: b4eb1046-f5e4-4a6f-b464-14e9bd89c96e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/shield-predict-threats.md
@@ -118,3 +120,7 @@ This dynamic understanding allows Defender to move beyond reactive responses, en
 ## Predictive shielding actions
 
 Predictive shielding uses Defender for Endpoint-based actions. To use these actions, you need a Defender for Endpoint license. For a list of actions, see [Automated response actions](automatic-attack-disruption#automated-response-actions).
+
+## Trigger predictive shielding with custom detections
+
+You can use custom detections to trigger predictive shielding, even when Defender hasn't independently identified an active attack. Defender still evaluates the attack context and determines whether a suitable protection action is available. To enable protection for a detection, see [Configure protection actions](custom-detection-rules#configure-protection-actions).

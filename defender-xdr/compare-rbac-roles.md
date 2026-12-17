@@ -17,9 +17,12 @@ ms.localizationpriority: medium
 ms.collection:
 - m365-security
 - tier3
-ms.custom: sfi-ga-nochange
+ms.custom:
+- sfi-ga-nochange
+- msecd-doc-authoring-1033
+ai-usage: ai-assisted
 ms.topic: concept-article
-ms.date: 2026-07-30T00:00:00Z
+ms.date: 2026-12-14T00:00:00Z
 ms.reviewer: ''
 document_id: 9c491e8a-e592-1f4c-0f2d-183a5dec7c34
 document_version_independent_id: 9c491e8a-e592-1f4c-0f2d-183a5dec7c34
@@ -185,12 +188,7 @@ Identity security experiences also adhere to permissions granted from [SaaS Secu
 
 Important
 
-- Virtually all app governance experiences are controlled by Microsoft Entra ID roles **only**. The only exception is the [OAuthAppInfo table in advanced hunting](advanced-hunting-oauthappinfo-table). Unified RBAC permissions in SaaS Security grant access to the app governance data in this specific table.
-- In the [unified alerts and incidents experiences in Defender](investigate-alerts), access to app governance data is controlled by Microsoft Entra ID **only**.
-
-    For more information about permissions in app governance, see [App governance roles](/en-us/defender-cloud-apps/app-governance-get-started#roles).
-- [Activating SaaS Security integration with Defender unified RBAC](activate-defender-rbac) has the following results:
-
+- [Activating SaaS Security integration with Defender unified RBAC](activate-defender-rbac)has the following results:
     - After activating Defender for Cloud Apps integration with Defender unified RBAC, most Microsoft Entra ID roles continue to function as before. Compliance Administrator and Compliance Data Administrator are exceptions and no longer retain tuning permissions.
     - The following [built-in scoped roles in SaaS Security](/en-us/defender-cloud-apps/manage-admins#roles-and-permissions)are no longer supported:
         - **App/instance admin**

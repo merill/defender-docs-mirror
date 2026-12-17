@@ -1,6 +1,6 @@
 ---
 title: Overview of custom detections in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
-description: Understand how you can use advanced hunting to create custom detections and generate alerts.
+description: Use advanced hunting in Microsoft Defender XDR to create custom detections, generate alerts, and configure automated response or protection actions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/custom-detections-overview
 platformId: 47f92d5e-b9a8-e087-71bc-ec14ad9329e6
 locale: en-us
@@ -19,10 +19,12 @@ ms.collection:
 - m365-security
 - tier2
 ms.custom:
+- msecd-doc-authoring-1032
 - cx-ti
 - cx-ah
 ms.topic: overview
-ms.date: 2026-05-19T00:00:00Z
+ms.date: 2026-12-01T00:00:00Z
+ai-usage: ai-assisted
 document_id: d3bc7958-4828-b13c-3471-db4afa9eef15
 document_version_independent_id: d3bc7958-4828-b13c-3471-db4afa9eef15
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/custom-detections-overview.md
@@ -47,7 +49,7 @@ Custom detections work with [advanced hunting](advanced-hunting-overview), which
 Custom detections provide:
 
 - Alerts for rule-based detections built from advanced hunting queries
-- Automatic response actions
+- Automatic response actions, including [attack disruption](automatic-attack-disruption) and [predictive shielding](shield-predict-threats) for high-confidence detections.
 
 Optimizing your queries in custom detection rules is important in avoiding time-outs and ensuring efficiency. There are several resources available that provide guidance on optimizing your queries in [Advanced hunting query best practices](advanced-hunting-best-practices).
 

@@ -15,12 +15,12 @@ feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defen
 ms.topic: how-to
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.date: 2026-08-07T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 ms.custom:
-- msecd-doc-authoring-1015
+- msecd-doc-authoring-1032
 - autoir
 - admindeeplinkDEFENDER
 - sfi-ga-nochange
@@ -155,3 +155,13 @@ Your Microsoft Sentinel analytic workspace must be connected to the unified secu
 
 - For Okta integration and setup steps, see [Enable attack disruption actions in Okta with Microsoft Sentinel](okta-attack-disruption).
 - For AWS integration and setup steps, see [Enable attack disruption actions on AWS with Microsoft Sentinel](/en-us/azure/sentinel/aws-disruption?toc=/defender-xdr/toc.json&amp;bc=/defender-xdr/breadcrumb/toc.json).
+
+## Enable protection for custom detections
+
+Use a high-confidence custom detection to trigger attack disruption, predictive shielding, or both. This option requires permissions to create or edit custom detections and configure their actions.
+
+1. Create or edit a custom detection and map the impacted asset to its ID.
+2. In **Automated actions**, enable **Attack Disruption**, **Shielding**, or both.
+3. Set the scope to **All devices**, review the configuration, and save the rule.
+
+Protection actions are conditional and can target a different device from the one that triggered the detection. For requirements, limitations, and configuration steps, see [Configure protection actions](custom-detection-rules#configure-protection-actions).

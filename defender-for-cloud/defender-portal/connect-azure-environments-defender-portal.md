@@ -16,6 +16,7 @@ author: kerencarmeli80
 ms.author: kerencarmeli
 ms.service: defender-for-cloud
 ms.topic: how-to
+ms.custom: msecd-doc-authoring-1032
 ms.date: 2026-07-28T00:00:00Z
 ai-usage: ai-assisted
 document_id: d4e5c7b8-90a1-0371-765c-7a6d54084dc2
@@ -74,12 +75,14 @@ To connect an Azure environment:
 4. Select **Connector page**.
 5. Under **Microsoft Azure**, select **Connect**.
 6. Optionally, enter a display name for the connector.
-7. Select whether you want to connect a **Management Group** or **Subscription**.
-8. Enter the management group ID or subscription ID, depending on the environment type you selected.
+7. Select whether you want to connect a **Tenant Root group**, **Management Group**, or **Subscription**.
+8. If you selected **Management Group** or **Subscription**, enter the corresponding ID.
 
     If you don't enter a display name, this ID is used instead.
+
+    For **Tenant Root group**, this step is automatic and requires no input.
 9. Select **Next**.
-10. Select the capabilities that you want to enable for the environment:
+10. **Advanced:** Under **Access and permissions (advanced)**, select the capabilities that you want to enable for the environment:
 
     - **Discovery** identifies resources and builds the cloud inventory.
     - **Agent deployment** deploys and manages agents in the environment.

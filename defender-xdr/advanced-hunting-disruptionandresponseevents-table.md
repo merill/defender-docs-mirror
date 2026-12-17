@@ -19,10 +19,11 @@ ms.collection:
 - m365-security
 - tier3
 ms.custom:
+- msecd-doc-authoring-1033
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2026-12-13T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 document_id: 0f63ce17-414b-20da-8290-86e87b52c092
 document_version_independent_id: 0f63ce17-414b-20da-8290-86e87b52c092
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-disruptionandresponseevents-table.md
@@ -133,6 +134,7 @@ Columns and values marked (Preview) are in public preview and might change befor
 | `SafeBootGuardPolicyRemoved` | Removes the Safe Boot Guard policy from the device. | Predictive shielding |
 | `GroupPolicyHardeningPolicyApplied` | Applies the Group Policy Hardening policy to the device. | Predictive shielding |
 | `GroupPolicyHardeningPolicyRemoved` | Removes the Group Policy Hardening policy from the device. | Predictive shielding |
+| `VulnerabilityAppShieldingPolicyApplied` | Applies the Application Attack Path Shielding policy to the device. | Predictive shielding |
 
 ## Action request events (Preview)
 

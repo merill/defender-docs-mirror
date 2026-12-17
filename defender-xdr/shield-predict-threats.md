@@ -20,7 +20,7 @@ ms.collection:
 - usx-security
 - usx-security
 ms.topic: concept-article
-ms.date: 2026-12-15T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1033
 document_id: b4eb1046-f5e4-4a6f-b464-14e9bd89c96e
@@ -102,6 +102,10 @@ Defender uses multiple layers of insight to make accurate predictions:
 - Organizational exposure data is used to map how the environment is structured—which assets and identities are connected, which permissions these identities have, which vulnerabilities or misconfigurations exist, and how risk can propagate across them.
 
 Together, these insights create a dynamic understanding of the environment and its risks.
+
+#### Shield custom vulnerabilities (Preview)
+
+[Custom vulnerability rules](create-custom-vulnerability-rules) let you identify organization-specific vulnerable applications and assets that Defender doesn't track, including vulnerabilities without a CVE. The shielding logic considers these custom vulnerabilities alongside CVEs tracked by Defender.
 
 ### Graph-based logic
 

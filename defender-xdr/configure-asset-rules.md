@@ -1,5 +1,5 @@
 ---
-title: Create dynamic rules for devices in asset rule management - Microsoft Defender XDR | Microsoft Learn
+title: Create tagging rules in Microsoft Defender XDR - Microsoft Defender XDR | Microsoft Learn
 description: Use asset rule management in Microsoft Defender for Endpoint to configure dynamic tagging for devices.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-xdr/configure-asset-rules
 platformId: 1d206147-1fd5-39fc-6392-b50efbae3055
@@ -18,9 +18,9 @@ ms.collection:
 - m365-security
 - tier2
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: cec1bb9a-699f-339f-df5f-6479cff9f451
 document_version_independent_id: cec1bb9a-699f-339f-df5f-6479cff9f451
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/configure-asset-rules.md
@@ -36,7 +36,7 @@ source_path: defender-xdr/configure-asset-rules.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-xdr/configure-asset-rules.md
 ---
 
-# Create dynamic rules for devices in asset rule management - Microsoft Defender XDR
+# Create tagging rules in Microsoft Defender XDR - Microsoft Defender XDR
 
 Important
 

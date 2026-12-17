@@ -15,14 +15,14 @@ feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance
 ms.service: defender-endpoint
 ms.subservice: edr
 ms.localizationpriority: medium
-ms.date: 2026-07-23T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.collection:
 - m365-security
 - tier2
 - mde-edr
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1033
 document_id: b1f34a64-3009-5ec1-6d42-6067776b4136
 document_version_independent_id: b1f34a64-3009-5ec1-6d42-6067776b4136
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-endpoint/respond-machine-alerts.md
@@ -551,6 +551,14 @@ To enrich predictive shielding actions, we recommend you use the Microsoft Defen
 After the action is applied, you can view the action impact in the incident graph, track the actions in the Action center, and investigate further using advanced hunting. For more information, see [Manage predictive shielding actions](/en-us/defender-xdr/shield-predict-threats-manage).
 
 To view the current status of the Safeboot hardening action and other actions, see [Track the action status in the Activities tab (Preview)](/en-us/defender-xdr/autoad-results#track-the-action-status-in-the-activities-tab-preview).
+
+## Application Attack Path Shielding - predictive shielding (Preview)
+
+As part of the [predictive shielding](/en-us/defender-xdr/shield-predict-threats) (Preview) feature, Defender for Endpoint automatically applies Application Attack Path Shielding. The action blocks communication from a compromised device to a specific vulnerable process on a network-reachable target. It protects against exploitation of critical or custom vulnerabilities while leaving other connections unaffected.
+
+After the action is applied, you can view its impact in the incident graph and track it in the Action center. You can also investigate with advanced hunting. For more information, see [Manage predictive shielding actions](/en-us/defender-xdr/shield-predict-threats-manage).
+
+To view the current status of Application Attack Path Shielding and other actions, see [Track the action status in the Activities tab (Preview)](/en-us/defender-xdr/autoad-results#track-the-action-status-in-the-activities-tab-preview).
 
 ## Consult a threat expert
 

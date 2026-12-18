@@ -26,7 +26,7 @@ ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: ofshezaf
 ms.topic: how-to
-ms.date: 2026-12-10T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 document_id: d9442d89-b1cc-3f32-fca7-0ef3d76ae882
 document_version_independent_id: 22024a08-ff6b-a7ac-4d5e-fc85c5b04ffe
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/normalization-manage-ingest-time-parsers.md
@@ -54,7 +54,7 @@ You choose whether to store the normalized output, keep both outputs, or leave i
 
 ## Configure a Microsoft-owned parser
 
-1. In the Microsoft Defender portal, go to **Setup & configuration** &gt; **Data & connectors**. On the **Tables** tab, select the source table and open **Parsers** in the table details panel.
+1. In the Microsoft Defender portal, go to **Setup & configuration** &gt; **Data & connectors**. On the **Tables** tab, select the source table and open **Normalization** in the table details panel. If this tab is disabled, the selected source table does not have any supported parsers at the time.
 2. Select a parser that matches your source and event type. Review the target ASIM schema, the current output mode, and the version information. If the parser is active, review the version in use. If it's inactive, review the available version before you activate it.
 3. Activate the parser, choose the output to store, and apply your changes. The default when you activate a parser is normalized data only. To return to original-only output, deactivate the parser.
 

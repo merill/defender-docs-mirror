@@ -1,6 +1,6 @@
 ---
-title: Exempt resources from recommendations - Microsoft Defender for Cloud | Microsoft Learn
-description: Create exemption rules to remove resources or recommendations from secure score impact in Microsoft Defender for Cloud.
+title: Manage exemptions - Microsoft Defender for Cloud | Microsoft Learn
+description: Create and manage exemptions for resources and recommendations, including exemptions at scale, in Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource
 platformId: be5f7b8b-2603-aaf3-4f2f-6eed8bc412c9
 locale: en-us
@@ -17,8 +17,8 @@ author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
 ms.topic: how-to
-ms.custom: ignite-2023, msecd-doc-authoring-1032
-ms.date: 2026-10-28T00:00:00Z
+ms.custom: ignite-2023, msecd-doc-authoring-1033
+ms.date: 2026-12-17T00:00:00Z
 zone_pivot_groups: defender-portal-experience
 ai-usage: ai-assisted
 document_id: 92ccd18f-5671-dfad-71f1-5e3500bd6081
@@ -35,7 +35,7 @@ source_path: defender-for-cloud/exempt-resource.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud/exempt-resource.md
 ---
 
-# Exempt resources from recommendations - Microsoft Defender for Cloud
+# Manage exemptions - Microsoft Defender for Cloud
 
 ::: zone pivot="azure-portal"
 
@@ -118,7 +118,7 @@ If you run into issues after you create an exemption, see [Review and manage rec
 - [Deleting exemptions](review-exemptions#delete-an-exemption)
 - [Cleaning up duplicate exemptions](review-exemptions#resolve-duplicate-or-conflicting-exemptions)
 
-## Define an exemption
+## Create an exemption for a recommendation
 
 We recommend creating exemptions in the Defender for Cloud portal. Exemptions created through the Azure Policy API might not fully integrate with Defender for Cloud. They can cause unexpected results, such as exemptions that don't propagate across all relevant initiatives. If you need to use the API, see [Azure Policy exemption structure](/en-us/azure/governance/policy/concepts/exemption-structure).
 
@@ -150,6 +150,36 @@ To create an exemption rule:
 
     [![Screenshot of the settings for exempting a recommendation from a subscription or management group.](media/exempt-resource/defining-recommendation-exemption.png)](media/exempt-resource/defining-recommendation-exemption.png#lightbox)
 
+## Create exemptions at scale
+
+Create exemptions at scale for recommendations that aren't applicable or are already mitigated. You can select specific recommendations or a recommendation category for the exemption.
+
+1. Sign in to the [Azure portal](https://portal.azure.com).
+2. Search for and select **Microsoft Defender for Cloud**.
+3. Go to **Environment settings** &gt; **Exemptions**.
+
+    [![Screenshot that shows where the exemptions button is located on the environment settings screen.](media/exempt-resources-at-scale/exemptions.png)](media/exempt-resources-at-scale/exemptions.png#lightbox)
+4. Select **+ Create**.
+5. Enter an exemption name and, optionally, a description.
+
+    [![Screenshot that shows the exemption creation screen.](media/exempt-resources-at-scale/create-exemption.png)](media/exempt-resources-at-scale/create-exemption.png#lightbox)
+6. Select a cloud platform.
+7. Select a management group, subscription, or resource (per subscription).
+8. Select a category:
+
+    - **Mitigated (resolved through a third-party service)**.
+    - **Waiver (risk accepted)**.
+9. (Optional) Select an expiry date.
+10. Select **Next**.
+11. Select one of the following options:
+
+    - **Selected recommendations** and the specific recommendations to exempt.
+    - **Recommendation category** and the category to exempt.
+12. Select **Next**.
+13. Select **Create**.
+
+The exemption is created and applied to the selected resources or recommendations.
+
 ## After you create the exemption
 
 An exemption can take up to 24 hours to take effect. Defender for Cloud evaluates resources every 12 to 24 hours. After the exemption takes effect:
@@ -172,6 +202,14 @@ Preview recommendations have no impact on secure score regardless of exemption s
 ### Verify that the exemption is working
 
 If the recommendation still shows resources as unhealthy after 24 hours, see [Resolve an exemption that doesn't update the recommendation status](review-exemptions#resolve-an-exemption-that-doesnt-update-the-recommendation-status) for detailed steps.
+
+## Manage existing exemptions
+
+Edit or delete exemptions that no longer match your requirements.
+
+1. In Microsoft Defender for Cloud, return to **Environment settings** &gt; **Exemptions**.
+2. Select the ellipsis (**...**) next to the exemption you want to manage.
+3. Edit or delete the exemption as needed.
 
 ::: zone-end
 

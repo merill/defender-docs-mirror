@@ -53,7 +53,7 @@ In the old model, grouped recommendations use **disable rules** to suppress find
 
 [![Screenshot showing the disable rules interface for sub-assessment recommendations.](media/transition-disable-rules-exemptions/disable-rules.png)](media/transition-disable-rules-exemptions/disable-rules.png#lightbox)
 
-In the new model, individual and risk-based recommendations use **exemption rules**. For more information, see [Exempt resources at scale](exempt-resources-at-scale) and [Exempt resources from recommendations](exempt-resource).
+In the new model, individual and risk-based recommendations use **exemption rules**. For more information, see [Manage exemptions](exempt-resource).
 
 Disable rules that you created for grouped recommendations aren't supported in the new model.
 
@@ -99,7 +99,7 @@ Use the following steps to migrate your existing disable rules to exemptions.
     | where filters != ""
     ```
 2. **Translate to exemption conditions**: Use the preceding mapping table to convert each rule to its exemption equivalent.
-3. **Create the exemptions**: To create and manage exemptions, see [Exempt resources at scale](exempt-resources-at-scale) and [Exempt resources from recommendations](exempt-resource).
+3. **Create the exemptions**: To create and manage exemptions, see [Manage exemptions](exempt-resource).
 
     [![Screenshot showing how to create a new exemption in Defender for Cloud.](media/transition-disable-rules-exemptions/create-new-exemption.png)](media/transition-disable-rules-exemptions/create-new-exemption.png#lightbox)
 4. **Prefer reusable rules**: Where possible, use broader exemption conditions that apply across multiple recommendations to reduce duplication.

@@ -14,7 +14,7 @@ permissioned-type: public
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 ms.topic: whats-new
 ms.service: defender-endpoint
-ms.reviewer: noamhadash,  yongrhee
+ms.reviewer: moeghasemi, ericlaw, ryaoff, noamhadash
 ms.localizationpriority: medium
 ms.date: 2026-12-04T00:00:00Z
 ai-usage: ai-assisted

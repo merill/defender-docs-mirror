@@ -66,7 +66,7 @@ The following table shows how the family names map to the threat actors that we 
 
 | Threat actor category | Origin/Type | Family name |
 | --- | --- | --- |
-| Nation-state | AustraliaCanadaChinaGermanyIndiaIranIsraelNew ZealandNorth KoreaLebanonPakistanPalestinian AuthorityRussiaSingaporeSouth KoreaSpainSyriaTürkiyeUkraineUnited Arab EmiratesUnited KingdomUnited StatesVietnam | WaterspoutFreezeTyphoonGaleMonsoonSandstormHeatwaveSwellSleetRainVortexLightningBlizzardSquallHailDerechoHazeDustFrostGustFogTornadoCyclone |
+| Nation-state | AustraliaCanadaChinaGermanyIndiaIranIsraelNew ZealandNorth KoreaLebanonPakistanPalestinian AuthorityQatarRussiaSingaporeSouth KoreaSpainSyriaTürkiyeUkraineUnited Arab EmiratesUnited KingdomUnited StatesVietnamYemen | WaterspoutFreezeTyphoonGaleMonsoonSandstormHeatwaveSwellSleetRainVortexLightningAridBlizzardSquallHailDerechoHazeDustFrostGustFogTornadoCycloneTremor |
 | Financially motivated | Financially motivated | Tempest |
 | Private sector offensive actors | PSOAs | Tsunami |
 | Influence operations | Influence operations | Flood |
@@ -200,6 +200,7 @@ The following table lists publicly disclosed threat actor names with their origi
 | [Storm-1152](https://blogs.microsoft.com/on-the-issues/2023/12/13/cybercrime-cybersecurity-storm-1152-fraudulent-accounts/) | Financially motivated |  |
 | [Storm-1175](https://www.microsoft.com/en-us/security/blog/2026/04/06/storm-1175-focuses-gaze-on-vulnerable-web-facing-assets-in-high-tempo-medusa-ransomware-operations/) | China, Financially motivated |  |
 | Storm-1194 | Group in development | MONTI |
+| Storm-1229 | Group in development | Akira, PUNK SPIDER, GOLD SAHARA |
 | [Storm-1249](https://www.microsoft.com/en-us/security/blog/2025/05/29/defending-against-evolving-identity-attack-techniques/) | China |  |
 | [Storm-1567](https://www.microsoft.com/en-us/security/blog/2023/10/11/automatic-disruption-of-human-operated-attacks-through-containment-of-compromised-user-accounts/) | Financially motivated | PUNK SPIDER |
 | [Storm-1575](https://www.microsoft.com/en-us/security/blog/2026/01/14/inside-redvds-how-a-single-virtual-desktop-provider-fueled-worldwide-cybercriminal-operations/) | Group in development |  |
@@ -216,6 +217,7 @@ The following table lists publicly disclosed threat actor names with their origi
 | [Storm-2246](https://blogs.microsoft.com/on-the-issues/2025/09/16/microsoft-seizes-338-websites-to-disrupt-rapidly-growing-raccoono365-phishing-service/) | Group in development |  |
 | [Storm-2372](https://www.microsoft.com/en-us/security/blog/2025/02/13/storm-2372-conducts-device-code-phishing-campaign/) | Group in development |  |
 | Storm-2380 | Group in development | DragonForce, Hackledorb |
+| [Storm-2453](https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/) | Russia |  |
 | [Storm-2460](https://www.microsoft.com/en-us/security/blog/2025/08/18/dissecting-pipemagic-inside-the-architecture-of-a-modular-backdoor-framework/) | Group in development |  |
 | [Storm-2470](https://www.microsoft.com/en-us/security/blog/2026/01/14/inside-redvds-how-a-single-virtual-desktop-provider-fueled-worldwide-cybercriminal-operations/) | Group in development |  |
 | [Storm-2477](https://www.microsoft.com/en-us/security/blog/2025/05/21/lumma-stealer-breaking-down-the-delivery-techniques-and-capabilities-of-a-prolific-infostealer/) | Group in development | Lumma Stealer |
@@ -240,6 +242,8 @@ The following table lists publicly disclosed threat actor names with their origi
 | [Storm-3168](https://www.microsoft.com/en-us/security/blog/2026/09/25/storm-3168-agentic-driven-cloud-attacks-using-compromised-service-principals/) | Group in development | JADEPUFFER |
 | Storm-3189 | Group in development | ExfilSquad |
 | Storm-3202 | Group in development | ReDact, UNC6671 |
+| Storm-3206 | Group in development | Orova group |
+| Storm-3355 | Group in development | The n0n group |
 | [Storm-3358](https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/) | Financially motivated |  |
 | Strawberry Tempest | Financially motivated | DEV-0537, SLIPPY SPIDER, LAPSUS$ |
 | Sunglow Blizzard | Russia | DEV-0665 |

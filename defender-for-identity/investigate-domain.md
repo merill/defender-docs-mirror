@@ -14,9 +14,9 @@ ms.author: maschvar
 ms.collection: M365-security-compliance
 ms.service: microsoft-defender-for-identity
 ms.suite: ems
-ms.date: 2026-07-30T00:00:00Z
+ms.date: 2026-12-20T00:00:00Z
 ms.topic: concept-article
-ms.custom: msecd-doc-authoring-106
+ms.custom: msecd-doc-authoring-1034
 ai-usage: ai-assisted
 document_id: aea0d7dd-9615-ec1f-6e09-457e4850db3b
 document_version_independent_id: aea0d7dd-9615-ec1f-6e09-457e4850db3b
@@ -94,6 +94,32 @@ The tab includes default filters for **Status** (New, In progress) and **Alert s
 | **Categories** | The threat categories associated with the incident. |
 | **Impacted assets** | The assets affected by the incident. |
 | **Active alerts** | The number of active alerts in the incident. |
+
+## Identity Explorer tab
+
+Use the **Identity Explorer** tab to explore identity relationships and potential attack paths from the domain page. Identity Explorer uses interactive graphs in [advanced hunting](/en-us/defender-xdr/advanced-hunting-graph). Graph nodes represent entities, and edges show their relationships.
+
+Identity Explorer requires access to Microsoft Sentinel data lake and the hunting graph. You also need the required Microsoft Entra ID role and at least read-only access to Microsoft Security Exposure Management. Check the [hunting graph access requirements](/en-us/defender-xdr/advanced-hunting-graph#get-access) for eligibility and permissions. These requirements are additional to the prerequisites for viewing the domain page.
+
+To investigate the domain with Identity Explorer:
+
+1. Open the domain page and select **Identity Explorer**.
+2. Use [predefined scenarios](/en-us/defender-xdr/advanced-hunting-graph#use-predefined-scenarios-in-the-hunting-graph) to choose an identity-focused scenario.
+3. In the hunting graph, provide any required scenario inputs, review the filters, and select **Run scenario**.
+4. Select nodes and edges in the resulting graph to review entities and relationships. Expand or focus on entities to investigate the paths further.
+
+### Search with predefined scenarios
+
+Predefined scenarios help you investigate lateral movement paths, privilege escalation routes, and credential-access risks. The following table lists the four scenarios available in Identity Explorer on the domain page. Each row includes a description and the scenario's [MITRE ATT&CK](https://attack.mitre.org/) mapping.
+
+| Scenario | Description | MITRE Technique |
+| --- | --- | --- |
+| **Kerberoast paths to critical assets** | Find Kerberoastable users with paths to critical assets. Offline password attacks against these accounts could lead to privilege escalation. | Privilege Escalation, Credential Access |
+| **Paths to domain compromise (DCSync)** | Find paths from non-privileged users that could enable full Active Directory domain compromise through DCSync. Attackers could use these paths to extract domain credentials. | Lateral Movement, Privilege Escalation, Credential Access |
+| **AS-REP roast paths to critical assets** | Find AS-REP roastable accounts with paths to critical assets. These accounts lack Kerberos pre-authentication and could be targeted through offline password cracking. | Privilege Escalation, Credential Access |
+| **Paths to domain admins** | Find paths from non-privileged users to the Domain Admins group in fewer than five steps that could lead to privilege escalation. | Privilege Escalation, Lateral Movement |
+
+For scenario inputs, filters, and graph controls, see [Use predefined scenarios in the hunting graph](/en-us/defender-xdr/advanced-hunting-graph#use-predefined-scenarios-in-the-hunting-graph).
 
 ## Security recommendations (Preview)
 

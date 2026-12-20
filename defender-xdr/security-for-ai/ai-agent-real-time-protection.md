@@ -46,7 +46,17 @@ Real-time protection policies currently support Microsoft Foundry agents, Micros
 
 Important
 
-**Action required by December 23, 2026 to keep real-time protection for Copilot Studio agents enabled** If you set up Microsoft Defender real-time protection for Copilot Studio through the existing onboarding experience, your blocking settings won’t migrate when that experience retires on December 23, 2026. To keep blocking enabled, first disable the existing onboarding under **Settings &gt; Security for AI &gt; Get started &gt; Copilot Studio**, then re-create and enable your blocking rules before December 23. See **Configure real-time protection rules** on this page. Automatic tenant-level onboarding begins rolling out in public preview on November 22, 2026, for supported Copilot Studio agents in tenants with Security for AI agents enabled. After retirement, agents without an enabled blocking rule operate in audit mode, which generates security alerts without blocking actions.
+\*\*Action required by December 23, 2026, to keep blocking enabled for Copilot Studio agents The existing Microsoft Defender real-time protection onboarding experience for Copilot Studio retires on December 23, 2026. Automatic tenant-level onboarding began rolling out in public preview on November 22, 2026, for supported Copilot Studio agents in tenants with Security for AI agents enabled. Existing blocking settings won't migrate automatically. To maintain blocking, complete the following steps before December 23, 2026:
+
+1. Disable the existing onboarding under Settings &gt; Security for AI &gt; Get started &gt; Copilot Studio.
+2. If you configured Microsoft Defender as a threat detection provider in the Power Platform admin center:
+
+- Go to Security &gt; Threat detection &gt; Additional threat detection and protection for Copilot Studio agents.
+- Select the configured environment or environment group.
+- Clear the Endpoint link (\*\*https://mcsaiagents.security.core.microsoft/v1/protection) and the Azure Entra App ID registered for Defender.
+- Select Save and repeat for each configured environment or environment group.
+
+1. Re-create and enable your blocking rules as described in \*\*Configure real-time protection rules on this page. After retirement, real-time protection is managed exclusively through the new real-time protection rules. Agents not covered by an enabled blocking rule operate in audit mode, generating security alerts without blocking actions.
 
 ## Prerequisites
 
@@ -67,10 +77,8 @@ Real-time protection for Copilot Studio agents is supported only for agents buil
 
 There are two types of real-time protection rules:
 
-- **Default rule**: Audits all agents, recording matching activity as a behavior without stopping the action. This gives you visibility before you enforce blocking.
-- **Custom rules**: Block matching actions before they execute and record the behavior. Create custom rules for high-confidence threats and scope them to specific agents.
-
-When Microsoft Defender audits or blocks an action, it records the event as a behavior in the `BehaviorInfo` table, including what happened, why the action was considered risky, and which agent, user, and tool were involved. Security teams can query these behaviors to build custom detections, hunting queries, and downstream automation.
+- **Default rule**: Audits all agents, generating security alerts without blocking actions. This gives you visibility into threats before you enforce blocking.
+- **Custom rules**: Block matching actions before they execute and log them as behaviors in the `BehaviorInfo` table, enabling security teams to investigate threats, build custom detections, run hunting queries, and automate responses.
 
 Note
 

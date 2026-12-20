@@ -102,8 +102,6 @@ If a finding affects assets managed in Azure, you have two options:
 
 To delegate exemption management, go to **System** &gt; **Permissions** &gt; **Microsoft Defender XDR** &gt; **Roles** in the Microsoft Defender portal and create or update a role with the required permission and scope.
 
-[![Screenshot showing Security posture permissions for exemption management in Microsoft Defender unified RBAC.](media/manage-exemptions-defender/exemption-permissions.png)](media/manage-exemptions-defender/exemption-permissions.png#lightbox)
-
 ## Create an exemption
 
 Go to **Exposure Management** &gt; **Policies** &gt; **Exemption**, and then select **Create Exemption**. The creation process includes four decisions:
@@ -135,6 +133,52 @@ If the selection includes both Defender-managed and Azure-managed assets, the De
 Tip
 
 If your goal is to exempt all assets that currently have a specific recommendation, switch to the **By recommendation title** view before creating the exemption. This makes it easier to review all impacted assets and apply a consistent exemption decision across the entire recommendation set.
+
+## Create an exemption for vulnerabilities (CVEs)
+
+In addition to exempting recommendations, you can exempt specific vulnerabilities (CVEs) that were found on your cloud resources:
+
+Note
+
+CVE exemptions are available only for cloud resources in environments managed in Defender. For devices, use [exceptions in Microsoft Defender Vulnerability Management](/en-us/defender-vulnerability-management/tvm-exception).
+
+A CVE exemption targets the vulnerability itself, not the whole recommendation. Recommendations that contain the CVE are re-evaluated based on their remaining, non-exempted CVEs.
+
+### Create a CVE exemption
+
+To create a CVE exemption, go to **Exposure Management** &gt; **Policies** &gt; **Vulnerability**, and then select **Create exemption**.
+
+### CVE exemption conditions
+
+Each exemption rule uses a single condition. You can't combine multiple conditions in the same rule. Choose one of the following conditions:
+
+| Condition | What it exempts |
+| --- | --- |
+| **CVE ID** | The specific CVEs that you select. |
+| **Severity** | CVEs with a severity lower than the level that you select. The selected level itself isn't exempted. For example, if you select **High**, Medium and Low CVEs are exempted. |
+| **CVSS score (less than)** | CVEs with a CVSS score lower than the value that you specify. |
+
+Important
+
+Severity and CVSS conditions are dynamic. They also apply to new CVEs that match the condition in the future. To avoid exempting more than intended, combine these conditions with a narrow scope and a short duration.
+
+### How a CVE exemption affects your findings
+
+Note
+
+It can take several hours for a new, updated, or deleted CVE exemption to be reflected in your environment.
+
+While a CVE exemption is active:
+
+- The exempted CVE doesn't appear in the vulnerabilities list or on the asset and software pages for the selected scope.
+- The exempted CVE doesn't contribute to exposure, risk, or secure score calculations.
+- If **all** the CVEs in a recommendation are exempted, the recommendation doesn't appear in your environment.
+- If only **some** of the CVEs in a recommendation are exempted, the recommendation stays active. Only the non-exempted CVEs count toward its severity, exposure, and score.
+- If a new CVE that isn't covered by the exemption is added to a recommendation whose CVEs were all exempted, the recommendation appears again.
+
+Because exempted CVEs don't appear in the vulnerability, asset, or software views, review your exemption rules under **Exposure Management** &gt; **Policies** &gt; **Vulnerability** to see which CVEs are exempted and where each rule applies.
+
+When a CVE exemption is deleted or expires, Microsoft Defender re-evaluates the affected CVEs. CVEs that still apply return to an active state and count again in posture and risk calculations.
 
 ## Manage exemption lifecycle
 

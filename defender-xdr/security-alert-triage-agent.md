@@ -25,9 +25,9 @@ ms.topic: how-to
 search.appverid:
 - MOE150
 - MET150
-ms.date: 2026-11-18T00:00:00Z
+ms.date: 2026-12-20T00:00:00Z
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1023
+ms.custom: msecd-doc-authoring-1033
 document_id: 15b2fcbe-fb0c-2014-f952-b915f6de2704
 document_version_independent_id: 15b2fcbe-fb0c-2014-f952-b915f6de2704
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/security-alert-triage-agent.md
@@ -281,7 +281,13 @@ For every alert it processes, the agent provides a detailed explanation of its v
 
 ### Collaborate with the agent
 
-To maintain transparency, the agent routinely updates incident fields during the triage process. When triaging starts, the agent assigns the alert to itself and adds an **Agent** tag to the corresponding incident. Analysts can filter the incident queue to see only incidents tagged by the agent, which simplifies oversight and prioritization.
+To maintain transparency, the agent routinely updates incident fields during the triage process. When triaging starts, the agent assigns the alert to itself. The agent can add an **Agent** tag to the corresponding incident only if it has access to all alerts in that incident. Analysts can filter the incident queue to see only incidents tagged by the agent, which simplifies oversight and prioritization.
+
+Important
+
+If the agent can't access all alerts in an incident, the incident isn't tagged. The agent's activity also isn't shown on the incident page. You can still view the agent's runs on the Security Alert Triage Agent page.
+
+To resolve this issue, update the permissions assigned to the agent's identity so it can access all alerts in the incident.
 
 Tip
 
@@ -298,15 +304,14 @@ For each alert it processes, the Security Alert Triage Agent provides a detailed
 To review the agent’s findings, follow these steps:
 
 1. Select an incident from the incident queue.
-2. On the incident page, look for the Security Alert Triage Agent card in the Copilot or Tasks side panel under the Guided Response Triage section. The task is marked as completed and assigned to the agent. The card presents the agent’s verdict based on its classification, highlighting key pieces of incriminating evidence that informed the decision.
+2. On the incident page, open the **Tasks** panel and locate the agent's triage card, marked with the agent's icon and name as the provider.
+3. Select **View classifications** to review the agent's classification and supporting explanation for each alert it processed.
+4. To review the steps the agent took to reach the verdict, select **View agent activity**. This shows the logic behind the agent's final alert classification.
+5. You can select the **More actions** (...) ellipsis on the **Triage** card to copy the agent's classification to the clipboard or select **Manage agent** to review the agent page and configurations, including feedback management.
 
-    [![Screenshot of the incident page with the Security Alert Triage Agent card highlighted](media/security-alert-triage-agent/incident-main.png)](media/security-alert-triage-agent/incident-main.png#lightbox)
-3. You can select the **More actions** ellipsis to view more alert details, copy the agent’s classification details to the clipboard, or manage feedback.
+You can also review the agent's activity on the **Activities** tab of the incident page. Filter for activities with category **Agent**.
 
-    [![Screenshot highlighting the more actions options within the Security Alert Triage Agent card](media/security-alert-triage-agent/more-actions-card.png)](media/security-alert-triage-agent/more-actions-card.png#lightbox)
-4. To view the steps the agent took prior to reaching its classification, select **View agent activity** in the Security Alert Triage Agent card. This shows the logic behind the agent’s final classification.
-
-    [![Screenshot highlighting the View agent activity pane.](media/security-alert-triage-agent/view-agent-activity.png)](media/security-alert-triage-agent/view-agent-activity.png#lightbox)
+Outside the incident page, you can also review the agent's runs. Go to **Security Copilot** &gt; **Agents**, open the Security Alert Triage Agent page, and select a run under **Activity**.
 
 ## Teach the agent your organization's context through feedback
 
@@ -316,12 +321,12 @@ The feedback option is currently only available for email and collaboration aler
 
 For supported alert types, analysts can optionally provide feedback on agent classifications in plain, natural language, with no complex configurations required. Authorized users can review feedback, evaluate it, and explicitly apply it to influence how the agent classifies similar alerts in the future. This capability is currently available for email and collaboration alerts only.
 
+In an incident with multiple alerts, provide feedback for each eligible alert separately. Feedback applies to the selected alert, not to the entire incident.
+
 To provide feedback and teach the agent, follow these steps:
 
-1. In the incident page, look for the Security Alert Triage Agent card in the Copilot or Tasks side panel under the Guided Response Triage section.
-2. Review the agent's classification and reasoning displayed in the card's title and content. If the decision doesn't align with your organization's classification criteria, select **Change classification**. Alternatively, you can update the classification by selecting the specific alert from the **Alerts** tab, then choosing **Manage alert**.
-
-    [![Screenshot highlighting the Change classification option in the Security Alert Triage Agent card](media/security-alert-triage-agent/change-classification.png)](media/security-alert-triage-agent/change-classification.png#lightbox)
+1. On the incident page, open the **Tasks** panel, locate the **Triage** card, and select **View classifications**.
+2. Review the classification and reasoning for the specific email or collaboration alert you want to give feedback on. If the decision doesn't align with your organization's classification criteria, select **Change classification** for that alert. Alternatively, select the alert on the **Alerts** tab, then choose **Manage alert**.
 3. In the **Manage alert** pane, select the new classification from the **Classification** dropdown menu. Then, provide your reason for the change by filling out the **Why did you change this classification** field. This step records your input on the feedback management page for auditing purposes only. The agent won't use this feedback to improve its decision-making until you explicitly select **Use this feedback to teach the agent**. If you choose not to use this feedback for teaching the agent, you can select **Save**, which will only audit the feedback without inserting it into the agent's memory.
 
     [![Screenshot highlighting the classification and feedback fields in the Manage alert pane](media/security-alert-triage-agent/manage-alert-why.png)](media/security-alert-triage-agent/manage-alert-why.png#lightbox)
@@ -329,7 +334,7 @@ To provide feedback and teach the agent, follow these steps:
 
     Note
 
-    You can only provide feedback to the agent once per alert, and it can only be used to teach the agent how to classify email and collaboration alerts, specifically by selecting either True Positive (phishing) or False Positive (not malicious). Always review your feedback and verify the AI-generated response before saving the lesson.
+    You can only provide feedback to the agent once per alert, and it can only be used to teach the agent how to classify email and collaboration alerts, specifically by selecting either True Positive (phishing) or False Positive (not malicious). After a user changes an alert's classification, they can't use **Change classification** on the agent card or teach the agent again for that alert. They can still change its classification through **Manage alert**. To review or reject previously submitted feedback, use the Agent feedback page. Always review your feedback and verify the AI-generated response before saving the lesson.
 5. If the result meets your expectations, you can choose to insert the lesson into the agent's memory to influence its future decisions. Select **Save** to save the lesson and store it as a lesson in the agent's memory if applicable. All feedback is recorded for audit purposes, and lessons added to the agent's memory can be reviewed later in the feedback management page.
 
 The agent utilizes stored feedback to triage and classify similar alerts in the future. When a relevant alert that matches the feedback characteristics is received, the agent applies this feedback to determine its classification, incorporating it as supporting evidence in its decision-making process.
@@ -471,7 +476,7 @@ To view and manage user-submitted feedback:
 5. Check the details of the feedback provided, the agent’s lesson, the classification changes, and other important details.
 
     [![Screenshot of the Review feedback pane](/en-us/defender/media/agents-in-defender/phishing-triage/review-feedback-pane.png)](/en-us/defender/media/agents-in-defender/phishing-triage/review-feedback-pane.png#lightbox)
-6. To reject specific feedback, select **Reject feedback**. The agent stops using the feedback in future triage decisions.
+6. To reject specific feedback, select **Reject feedback**. The agent stops using the feedback in future triage decisions. The entry remains on the **Agent feedback** page with the status **Not in use** for auditing; rejection doesn't delete the entry.
 
     Note
 

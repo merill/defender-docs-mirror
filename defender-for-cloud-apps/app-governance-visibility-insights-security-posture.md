@@ -14,11 +14,11 @@ ms.author: andeshpande
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-09-28T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: shragar
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: f50a505b-4331-25c5-2bfc-70a70e7a5ae1
 document_version_independent_id: f50a505b-4331-25c5-2bfc-70a70e7a5ae1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/app-governance-visibility-insights-security-posture.md

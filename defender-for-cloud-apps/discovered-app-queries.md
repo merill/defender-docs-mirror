@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: bf71857a-9220-6f39-f279-7a1da0a513bd
 document_version_independent_id: bf71857a-9220-6f39-f279-7a1da0a513bd
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/discovered-app-queries.md
@@ -50,7 +50,7 @@ When you turn on **Advanced filters**, you'll see a list of possible filters, in
 - **Categories**: The categories filter, located on the left of the page, enables you to search for types of apps according to app categories. Example categories include social network apps, cloud storage apps, and hosting services. You can select multiple categories at a time, or a single category, then apply the basic and advanced filters on top.
 - **Compliance risk factor**: Lets you search for a specific standards, certification, and compliance that the app might comply with (HIPAA, ISO 27001, SOC 2, PCI-DSS, and more.).
 - **General risk factor**: Lets you search for general risk factors such as consumer popularity, data center locale, and more.
-- **Risk score**: Lets you filter apps by risk score so that you can focus on, for example, reviewing only highly risky apps. You can also override the risk score set by Defender for Cloud Apps. For more information, see [Working with the risk score](risk-score).
+- **Risk score**: Lets you filter apps by risk score so that you can focus on, for example, reviewing only highly risky apps. You can also override the risk score set by Microsoft Defender. For more information, see [Working with the risk score](risk-score).
 - **Security risk factor**: Enables you to filter based on specific security measures (such as Encryption at rest, multifactor authentication, etc.).
 - **Usage**: Lets you filter based on the usage statistics of this app. For example, you can find apps with less than or more than a specified number of **data uploads**, or apps with more than or less than a specified number of **Users**.
     - **Transaction**: One log line of usage between two devices.
@@ -85,7 +85,7 @@ To make investigating discovered apps even simpler, you can create custom querie
 
     ![Screenshot of the Saved queries list for selecting a previously saved discovered app query.](media/discovered-app-query.png)
 
-Defender for Cloud Apps also provides you with **Suggested queries** and enables you to save custom queries you frequently use. Suggested queries provide you with recommended avenues of investigation that filter your discovered apps by using the following optional suggested queries:
+Defender also provides you with **Suggested queries** and enables you to save custom queries you frequently use. Suggested queries provide you with recommended avenues of investigation that filter your discovered apps by using the following optional suggested queries:
 
 - **Cloud apps that allow anonymous use** - filters all your discovered apps to display only apps that are security risks because they don't require user authentication and allow users to upload data.
 - **Cloud apps that are CSA STAR certified** - filters all your discovered apps to display only apps that have CSA STAR certification either by self-assessment, certification, attestation, or continuous monitoring.

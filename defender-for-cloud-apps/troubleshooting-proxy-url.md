@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2024-05-15T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: troubleshooting
 document_id: 4f43e14d-b68f-e8fc-d8be-89dd75179344
 document_version_independent_id: 4f43e14d-b68f-e8fc-d8be-89dd75179344
@@ -33,15 +35,15 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Troubleshooting - What is mcas.ms, mcas-gov.us, or mcas-gov.ms? - Microsoft Defender for Cloud Apps
 
-This article provides information about the `mcas.ms`, `mcas-gov.us`, and `mcas-gov.ms` URL suffixes used by Microsoft Defender for Cloud Apps and Conditional Access app control.
+This article provides information about the `mcas.ms`, `mcas-gov.us`, and `mcas-gov.ms` URL suffixes used by Conditional Access app control, a SaaS security capability in Microsoft Defender.
 
-## Our system flagged a new domain name system (DNS) entry or generated certificate for `*.mcas.ms`, `*.mcas-gov.us`, or `*.mcas-gov.ms`, but we don't use Defender for Cloud Apps
+## Our system flagged a new domain name system (DNS) entry or generated certificate for `*.mcas.ms`, `*.mcas-gov.us`, or `*.mcas-gov.ms`, but we don't use SaaS security in Microsoft Defender
 
-This is normal behavior and results from Defender for Cloud Apps protecting your environment in a browser other than Microsoft Edge. Even if your organization doesn't use Defender for Cloud Apps, when someone visits your site or service from an environment that does, and they use a browser other than Microsoft Edge, their URLs are rewritten to protect their access.
+This is normal behavior and results from Conditional Access app control protecting access to cloud apps in a browser other than Microsoft Edge. Even if your organization doesn't use Conditional Access app control, when someone visits your site or service from an environment that does, and they use a browser other than Microsoft Edge, their URLs are rewritten to protect their access.
 
-For example, Contoso protects its environment using conditional access app control provided by Defender for Cloud Apps. When a Contoso user visits `fabrikam.com` from Google Chrome, the user is automatically redirected to `fabrikam.com.mcas.ms`. As a result, Fabrikam's phishing team sees a new DNS entry and certificate for `fabrikam.com.mcas.ms`.
+For example, Contoso protects its environment using conditional access app control provided by Defender. When a Contoso user visits `fabrikam.com` from Google Chrome, the user is automatically redirected to `fabrikam.com.mcas.ms`. As a result, Fabrikam's phishing team sees a new DNS entry and certificate for `fabrikam.com.mcas.ms`.
 
-So even though Fabrikam doesn't actually use Defender for Cloud Apps, they see the DNS entry or certificate because Contoso does.
+So even though Fabrikam doesn't use Conditional Access app control, they see the DNS entry or certificate because Contoso does.
 
 Note
 
@@ -68,7 +70,7 @@ You might also see the following domains in the transparency logs:
 
 This kind of URL is expected and indicates that your organization applies extra security controls to protect business-critical data.
 
-They do this by using Defender for Cloud Apps, a solution for protecting your organization's cloud environment, to replace all relevant URLs, and cookies relating to cloud apps that you use.
+They do this by using Conditional Access app control in Defender to replace relevant URLs and cookies relating to cloud apps that you use.
 
 So when you try accessing a cloud app such as Salesforce, SharePoint Online, or AWS, you notice that its URL is suffixed with `.mcas.ms`, `.mcas-gov.us`, or `.mcas-gov.ms`. For example, when using the XYZ app, the URL you're used to seeing changes from `XYZ.com` to `XYZ.com.mcas.ms`.
 
@@ -78,4 +80,4 @@ If you don't recognize the remaining portion of the URL, such as **myurl.com**.m
 
 Note
 
-Microsoft Edge users benefit from in-browser protection, and aren't redirected to a reverse proxy. Your URLs retain their original syntax in Microsoft Edge, even when access and sessions are protected by Defender for Cloud Apps. For more information, see [In-browser protection with Microsoft Edge for Business (Preview)](in-browser-protection).
+Microsoft Edge users benefit from in-browser protection, and aren't redirected to a reverse proxy. Your URLs retain their original syntax in Microsoft Edge, even when access and sessions are protected by Defender. For more information, see [In-browser protection with Microsoft Edge for Business (Preview)](in-browser-protection).

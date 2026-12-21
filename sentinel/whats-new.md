@@ -25,7 +25,7 @@ ms.service: microsoft-sentinel
 ms.subservice: sentinel-siem
 search.appverid: met150
 ms.topic: concept-article
-ms.date: 2026-11-16T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ai-usage: ai-assisted
 ms.custom:
 - build-2025
@@ -52,6 +52,19 @@ The listed features were released in the last six months. For information about 
 Note
 
 For information about feature availability in US Government clouds, see the Microsoft Sentinel tables in [Cloud feature availability for US Government customers](/en-us/azure/security/fundamentals/feature-availability).
+
+## December 2026
+
+- Export Lower Defender data costs recommendations to Excel
+- Stop duplicate ingestion one Defender XDR table at a time
+
+### Export Lower Defender data costs recommendations to Excel
+
+You can now download your **Lower Defender data costs** recommendations as one Excel file. The file lists each analytics rule, workbook, and Logic App playbook that uses a Microsoft Defender XDR table, with its migration status and the reason a rule can't migrate yet. Use it to plan the work for multiple tables and workspaces and to track your progress. For more information, see [Export your recommendations to Excel](transition-soc-optimization-recommendations#export-your-recommendations-to-excel).
+
+### Stop duplicate ingestion one Defender XDR table at a time
+
+You can now stop streaming a single Microsoft Defender XDR table to Log Analytics from the table's retention settings, as soon as the content that uses that table is updated. You no longer need to wait until the content for every table is ready. The data stays available in Advanced Hunting for its included retention period. For more information, see [Stop duplicate ingestion for one Defender XDR table](manage-table-tiers-retention-isoc#stop-streaming-for-a-table).
 
 ## November 2026
 

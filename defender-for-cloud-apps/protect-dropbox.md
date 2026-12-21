@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 0f14bc4d-2e9f-a550-b8ec-9c4acd619303
 document_version_independent_id: 0f14bc4d-2e9f-a550-b8ec-9c4acd619303
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-dropbox.md
@@ -38,11 +38,11 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Dropbox is a cloud storage and collaboration tool that lets users share documents across your organization and with partners. However, Dropbox can expose sensitive data to external collaborators or make it publicly available through a shared link. Malicious actors or unaware employees can cause these incidents.
 
-Connecting Dropbox to Defender for Cloud Apps gives you better insight into your users' activities. It provides threat detection through machine learning anomaly detections and information protection detections, such as detecting external information sharing. You can also enable automated remediation controls.
+Connecting Dropbox to Microsoft Defender gives you better insight into your users' activities. It provides threat detection through machine learning anomaly detections and information protection detections, such as detecting external information sharing. You can also enable automated remediation controls.
 
 Note
 
-Dropbox changed the way shared folders are stored, moving them to Team Spaces. The Defender for Cloud Apps file scan will be updated in due course to include Team Spaces.
+Dropbox changed the way shared folders are stored, moving them to Team Spaces. The Defender file scan will be updated in due course to include Team Spaces.
 
 ## Main threats
 
@@ -55,9 +55,9 @@ Dropbox environments face the following main threats:
 - Ransomware
 - Unmanaged bring your own device (BYOD)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Use the following best practices to protect your Dropbox environment with Defender for Cloud Apps:
+Use the following best practices to protect your Dropbox environment with Defender:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Discover, classify, label, and protect regulated and sensitive data stored in the cloud](best-practices#discover-classify-label-and-protect-regulated-and-sensitive-data-stored-in-the-cloud)
@@ -84,7 +84,7 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 | Activity policy template | Logon from a risky IP addressMass download by a single userPotential ransomware activity |
 | File policy template | Detect a file shared with an unauthorized domainDetect a file shared with personal email addressesDetect files with PII/PCI/PHI |
 
-For more information about creating policies, see [Create a policy in Defender for Cloud Apps](control-cloud-apps-with-policies#create-a-policy).
+For more information about creating policies, see [Create a policy for SaaS security in Microsoft Defender](control-cloud-apps-with-policies#create-a-policy).
 
 ## Automate governance controls
 
@@ -110,11 +110,11 @@ For more information, see:
 - [Security posture management for SaaS apps](security-saas)
 - [Microsoft Secure Score](/en-us/microsoft-365/security/defender/microsoft-secure-score)
 
-## Connect Dropbox to Microsoft Defender for Cloud Apps
+## Connect Dropbox to Defender
 
 Use the following instructions to connect Microsoft Defender for Cloud Apps to your existing Dropbox account using the connector APIs. Connector APIs let Defender for Cloud Apps connect directly to supported apps for monitoring and governance. This connection gives you visibility into and control over Dropbox use.
 
-Dropbox enables access to files from shared links without signing in. Defender for Cloud Apps registers users who access files without signing in as Unauthenticated users. If you see unauthenticated Dropbox users, it might indicate users who aren't from your organization, or they might be recognized users from within your organization who didn't sign in.
+Dropbox enables access to files from shared links without signing in. Defender registers users who access files without signing in as Unauthenticated users. If you see unauthenticated Dropbox users, it might indicate users who aren't from your organization, or they might be recognized users from within your organization who didn't sign in.
 
 **To connect Dropbox to Defender for Cloud Apps**
 
@@ -126,7 +126,7 @@ Dropbox enables access to files from shared links without signing in. Defender f
 4. In the **Enter details** window, enter the admin account email address.
 5. In the **Follow the link** window, select **Connect Dropbox**.
 
-    The Dropbox sign in page opens. Enter your credentials to allow Defender for Cloud Apps access to your team's Dropbox instance.
+    The Dropbox sign in page opens. Enter your credentials to allow Defender access to your team's Dropbox instance.
 6. Dropbox asks you if you want to allow Defender for Cloud Apps access to your team information, activity log, and perform activities as a team member. To proceed, select **Allow**.
 7. Back in the Defender for Cloud Apps console, you should receive a message that Dropbox was successfully connected.
 8. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**. Make sure the status of the connected App Connector is **Connected**.
@@ -135,6 +135,6 @@ Dropbox enables access to files from shared links without signing in. Defender f
 
 Note
 
-Any Dropbox events for adding a file are displayed in Defender for Cloud Apps as Upload file to align to all other apps connected to Defender for Cloud Apps.
+Any Dropbox events for adding a file are displayed in Defender as Upload file to align to all other apps connected to Defender.
 
 If you have any problems connecting the app, see [Troubleshooting App Connectors](troubleshooting-api-connectors-using-error-messages).

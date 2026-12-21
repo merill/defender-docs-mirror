@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: mayaabelson
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.reviewer: mayaabelson
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: 39bb27d1-66d6-932b-ca8f-35e433de6d55
 document_version_independent_id: 39bb27d1-66d6-932b-ca8f-35e433de6d55
@@ -36,7 +36,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Microsoft Defender for Cloud Apps policy templates - Microsoft Defender for Cloud Apps
 
-We recommend that you simplify policy creation by starting with existing templates whenever possible. This article lists several policy templates available with Microsoft Defender for Cloud Apps.
+We recommend that you simplify policy creation by starting with existing templates whenever possible. This article lists several policy templates available with Microsoft Defender.
 
 For the full list of templates, check the [Microsoft Defender Portal](https://security.microsoft.com).
 

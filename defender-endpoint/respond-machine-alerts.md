@@ -552,6 +552,14 @@ After the action is applied, you can view the action impact in the incident grap
 
 To view the current status of the Safeboot hardening action and other actions, see [Track the action status in the Activities tab (Preview)](/en-us/defender-xdr/autoad-results#track-the-action-status-in-the-activities-tab-preview).
 
+## Remote Registry Hardening
+
+When [predictive shielding](/en-us/defender-xdr/shield-predict-threats) identifies a Windows device at risk of credential theft, Defender for Endpoint can block a remote computer from saving that device's registry hives. The policy protects the predicted target, which might be a different device from the one that triggered the alert.
+
+The action restricts remote registry save operations. It doesn't disable the Remote Registry service or change local registry operations.
+
+To review the triggering alert and the devices affected by a shielding action, see [Manage predictive shielding](/en-us/defender-xdr/shield-predict-threats-manage#review-predictive-shielding-details-and-results).
+
 ## Application Attack Path Shielding - predictive shielding (Preview)
 
 As part of the [predictive shielding](/en-us/defender-xdr/shield-predict-threats) (Preview) feature, Defender for Endpoint automatically applies Application Attack Path Shielding. The action blocks communication from a compromised device to a specific vulnerable process on a network-reachable target. It protects against exploitation of critical or custom vulnerabilities while leaving other connections unaffected.

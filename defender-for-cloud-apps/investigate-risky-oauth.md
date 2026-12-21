@@ -62,7 +62,7 @@ This article uses samples and screenshots from the **OAuth apps** page, which is
 
 If you are using [preview features](/en-us/microsoft-365/security/defender/preview) and have app governance turned on, the same functionality is available from the **App governance** page instead.
 
-For more information, see [App governance in Microsoft Defender for Cloud Apps](app-governance-manage-app-governance).
+For more information, see [App governance for SaaS security in Microsoft Defender](app-governance-manage-app-governance).
 
 ## How to detect risky OAuth apps
 

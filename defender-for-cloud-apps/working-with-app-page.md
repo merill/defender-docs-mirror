@@ -14,9 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2024-05-15T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
 ms.topic: concept-article
-ms.custom: sfi-image-nochange
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 document_id: 80987275-8bf8-ab1a-5e98-d592dfd67be7
 document_version_independent_id: 80987275-8bf8-ab1a-5e98-d592dfd67be7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/working-with-app-page.md
@@ -40,9 +41,9 @@ Shadow IT, whether across pure web apps, or daily added OAuth apps, is a signifi
 
 An admin should be able to get all risk and usage-related information about applications in use to make the best decision for the organization.
 
-The app experience in Microsoft Defender for Cloud Apps provides the necessary high-level overview of an app's usage in the organization, combined with the risk that the app potentially exposes the organization to. Allowing a single experience to review all apps' shadow usage and risk enable the admin to make rapid, in-context decisions about the app's usage in the organization.
+The app experience for SaaS security in Microsoft Defender provides the necessary high-level overview of an app's usage in the organization, combined with the risk that the app potentially exposes the organization to. Allowing a single experience to review all apps' shadow usage and risk enable the admin to make rapid, in-context decisions about the app's usage in the organization.
 
-The experience covers both Discovered apps as part of the pure Shadow IT discovery capabilities of Defender for Cloud Apps and any discovered OAuth apps as part of its OAuth app discovery for Microsoft 365 apps.
+The experience covers both Discovered apps as part of the pure Shadow IT discovery capabilities of Defender and any discovered OAuth apps as part of its OAuth app discovery for Microsoft 365 apps.
 
 ## Discovered cloud apps
 
@@ -68,8 +69,8 @@ After analyzing the risk versus the usage of the application, an admin can decid
 
 - Tagging the app with built-in tags to enforce further access control on the network layer (endpoints or integrated 3rd party network appliances). For more information, see [Govern discovered apps](governance-discovery).
 - On-boarding the app to Microsoft Entra ID to manage logins and govern users when applicable. For more information, see [Add an application to your tenant](/en-us/azure/active-directory/manage-apps/add-application-portal).
-- Using Conditional Access app controls to monitor and control user sessions, prevent risky actions, and avert potential data exfiltration. For more information, see [Protect apps with Microsoft Defender for Cloud Apps Conditional Access app control](proxy-intro-aad).
-- Connecting the app via the app connectors in Defender for Cloud Apps when applicable. For more information, see [Connect apps](enable-instant-visibility-protection-and-governance-actions-for-your-apps).
+- Using Conditional Access app controls to monitor and control user sessions, prevent risky actions, and avert potential data exfiltration. For more information, see [Protect apps with SaaS security Conditional Access app control in Microsoft Defender](proxy-intro-aad).
+- Connecting the app via the app connectors in Defender when applicable. For more information, see [Connect apps](enable-instant-visibility-protection-and-governance-actions-for-your-apps).
 
 ## Discovered OAuth apps
 

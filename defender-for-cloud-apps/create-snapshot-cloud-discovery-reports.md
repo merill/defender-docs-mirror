@@ -14,9 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: cd1577ea-7b40-f30d-758d-96d85c8fccff
 document_version_independent_id: cd1577ea-7b40-f30d-758d-96d85c8fccff
@@ -37,9 +37,9 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 ## Create a Cloud Discovery snapshot report
 
-It's important to upload a log manually and let Microsoft Defender for Cloud Apps parse it before trying to use the automatic log collector. For information on how the log collector works and the expected log format, including required traffic log attributes and conditions, see Using traffic logs for cloud discovery.
+For cloud discovery, a SaaS security capability in Microsoft Defender, upload a log manually and let Defender parse it before trying to use the automatic log collector. For information on how the log collector works and the expected log format, including required traffic log attributes and conditions, see Using traffic logs for cloud discovery.
 
-This article explains how to create a Cloud Discovery snapshot report in Microsoft Defender for Cloud Apps by manually uploading traffic logs from your firewall or proxy. Use a snapshot report to validate your log format and get initial visibility into cloud app usage before setting up the automatic log collector.
+This article explains how to create a Cloud Discovery snapshot report in Defender by manually uploading traffic logs from your firewall or proxy. Use a snapshot report to validate your log format and get initial visibility into cloud app usage before setting up the automatic log collector.
 
 If you don't have a log yet and you want to see an example of what your log should look like, download a sample log file. Follow the snapshot report creation procedure to see what your log should look like.
 

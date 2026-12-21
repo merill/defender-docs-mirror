@@ -15,8 +15,8 @@ ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00Z
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.date: 2026-11-11T00:00:00Z
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: ca9b2b50-8047-5660-b8de-7b0aea430a26
 document_version_independent_id: ca9b2b50-8047-5660-b8de-7b0aea430a26

@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: ngoldbart
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.reviewer: ngoldbart
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: 687f2bb9-78e0-596e-80b4-b83e43224624
 document_version_independent_id: 687f2bb9-78e0-596e-80b4-b83e43224624
@@ -36,11 +36,11 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Configure Defender for Cloud Apps user email notifications - Microsoft Defender for Cloud Apps
 
-This article provides information about how to personalize the email notifications sent by Defender for Cloud Apps to your users when a breach is detected. You can customize the email design by uploading an HTML template that includes your company logo, policy-driven titles, and content placeholders. These customizations apply to end-user notifications such as security alerts, data loss prevention, and file sharing reports.
+This article provides information about how to personalize the SaaS security email notifications sent by Microsoft Defender to your users when a breach is detected. You can customize the email design by uploading an HTML template that includes your company logo, policy-driven titles, and content placeholders. These customizations apply to end-user notifications such as security alerts, data loss prevention, and file sharing reports.
 
 Note
 
-Custom email notification settings only affect the notifications sent to your end users, not the notifications sent to Defender for Cloud Apps administrators.
+Custom email notification settings only affect the notifications sent to your end users, not the notifications sent to Defender administrators.
 
 ## Set email notification preferences
 
@@ -48,13 +48,13 @@ Note
 
 Custom mail settings aren't available for US Government offering customers.
 
-Microsoft Defender for Cloud Apps enables you to customize the email notifications sent to end users involved in breaches. To set parameters for email notifications, follow this procedure. For information about the Microsoft Defender for Cloud Apps email server IP address that you should allow in your anti-spam service, see [Network requirements](network-requirements).
+Defender enables you to customize the email notifications sent to end users involved in breaches. To set parameters for email notifications, follow this procedure. For information about the Defender email server IP address that you should allow in your anti-spam service, see [Network requirements](network-requirements).
 
 1. In the Microsoft Defender Portal, select **Settings** &gt; **Cloud Apps** &gt; **System** &gt; **Mail settings**.
 
     ![Screenshot of the Mail settings tab in Microsoft Defender Portal.](media/mail-settings/email-settings.png)
 
-    The **Default settings** option is always selected for the **Email sender identity**, and Defender for Cloud Apps always sends notifications using the default settings.
+    The **Default settings** option is always selected for the **Email sender identity**, and Defender always sends notifications using the default settings.
 2. For the **Email design**, you can use an html file to customize and design the email messages sent from the system. The html file used for your template should include the following things:
 
     - All template CSS files should be inline in the template.

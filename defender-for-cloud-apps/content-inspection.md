@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: mayaabelson
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-ga-blocked, msecd-doc-authoring-1016
+ms.reviewer: mayaabelson
+ms.custom: sfi-ga-blocked, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: 975b1c39-4133-2ff8-379b-eb7196056f4d
 document_version_independent_id: 975b1c39-4133-2ff8-379b-eb7196056f4d
@@ -45,7 +45,7 @@ Data Loss Prevention (DLP) file policies in Microsoft Defender for Cloud Apps ar
 
 To maintain file-based data protection, [Migrate file policies to Microsoft Purview](migrate-file-policies-to-purview).
 
-Data loss prevention (DLP) in Microsoft Defender for Cloud Apps uses content inspection to detect sensitive information in files. When content inspection is enabled, Defender for Cloud Apps analyzes files for text patterns defined by expressions. Text that meets these expressions is treated as a match and can be used to determine a policy violation.
+Data loss prevention (DLP) in Microsoft Defender uses content inspection to detect sensitive information in files. When content inspection is enabled, Defender analyzes files for text patterns defined by expressions. Text that meets these expressions is treated as a match and can be used to determine a policy violation.
 
 You can use preset or custom expressions and define a threshold for when a match constitutes a violation. For example, you can set a threshold of 10 to alert when a file contains at least 10 credit card numbers.
 

@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: ngoldbart
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: ngoldbart
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: eb3dac26-ed7f-a900-cf12-a98e12001ad6
 document_version_independent_id: eb3dac26-ed7f-a900-cf12-a98e12001ad6
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/user-groups.md
@@ -36,9 +36,9 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Import user groups from connected apps - Microsoft Defender for Cloud Apps
 
-When you connect apps using API connectors, Microsoft Defender for Cloud Apps enables you to import user groups, for example from Microsoft 365 and Microsoft Entra ID. There are two types of user groups:
+When you connect apps using API connectors, the SaaS security capabilities in Microsoft Defender enable you to import user groups, for example from Microsoft 365 and Microsoft Entra ID. There are two types of user groups:
 
-- **Automatic groups:** Automatic groups are created by default by Microsoft Defender for Cloud Apps. For example, there's an automatic user group called **External** that combines all users from all apps who are external to your organization and have access to files or were in user activities in your tenant. The following automatic groups exist in Defender for Cloud Apps:
+- **Automatic groups:** Automatic groups are created by default by Microsoft Defender. For example, there's an automatic user group called **External** that combines all users from all apps who are external to your organization and have access to files or were in user activities in your tenant. The following automatic groups exist in Defender:
 
     - External
     - Dropbox administrator

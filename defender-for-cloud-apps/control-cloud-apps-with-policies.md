@@ -14,9 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: b2c73e91-07f0-8343-3544-a636e2f29820
 document_version_independent_id: b2c73e91-07f0-8343-3544-a636e2f29820
@@ -35,17 +35,17 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Control cloud apps with policies - Microsoft Defender for Cloud Apps
 
-Policies allow you to define the way you want your users to behave in the cloud. They enable you to detect risky behavior, violations, or suspicious data points and activities in your cloud environment. If your organization requires automated response, you can integrate remediation workflows to achieve complete risk mitigation. There are multiple types of policies that correlate to the different types of information you want to gather about your cloud environment and the types of remediation actions you may want to take.
+Policies for SaaS security in Microsoft Defender allow you to define the way you want your users to behave in the cloud. They enable you to detect risky behavior, violations, or suspicious data points and activities in your cloud environment. If your organization requires automated response, you can integrate remediation workflows to achieve complete risk mitigation. There are multiple types of policies that correlate to the different types of information you want to gather about your cloud environment and the types of remediation actions you may want to take.
 
 For example, if there's a data violation threat that you want to quarantine, you need a different type of policy in place than if you want to block a risky cloud app from being used by your organization.
 
 Note
 
-As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate. Defender for Cloud Apps policies and built-in detections use a separate data pipeline that isn't yet integrated with the [Identity inventory](/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't currently affect these features. For a full list of affected features, see [Enable Identity inventory integration](/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
+As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate. Defender policies and built-in detections use a separate data pipeline that isn't yet integrated with the [Identity inventory](/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't currently affect these features. For a full list of affected features, see [Enable Identity inventory integration](/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
 
 ## Policy types
 
-When you look at the **Policy management** page, the various policies and templates can be distinguished by type and icon to see which policies are available. The policies can be viewed together on the **All policies** tab, or in their respective category tabs. The available policies depend on the data source and what you have enabled in Defender for Cloud Apps for your organization. For example, if you uploaded cloud discovery logs, the policies relating to cloud discovery are displayed.
+When you look at the **Policy management** page, the various policies and templates can be distinguished by type and icon to see which policies are available. The policies can be viewed together on the **All policies** tab, or in their respective category tabs. The available policies depend on the data source and what you have enabled in Defender for your organization. For example, if you uploaded cloud discovery logs, the policies relating to cloud discovery are displayed.
 
 The following types of policies can be created:
 
@@ -62,7 +62,7 @@ The following types of policies can be created:
 
 ## Identifying risk
 
-Defender for Cloud Apps helps you mitigate different risks in the cloud. You can configure any policy and alert to be associated with one of the following risks:
+Defender helps you mitigate different risks in the cloud. You can configure any policy and alert to be associated with one of the following risks:
 
 - **Access control:** Who accesses what from where?
 
@@ -87,7 +87,7 @@ Defender for Cloud Apps helps you mitigate different risks in the cloud. You can
     Inspect the content of files and content in the cloud, and enforce internal and external sharing policies. Monitor collaboration and enforce sharing policies, such as blocking files from being shared outside your organization.
 - **Threat detection:** Are there suspicious activities threatening your cloud environment?
 
-    Receive real-time notifications for any policy violation or activity threshold via email. By applying machine learning algorithms, Defender for Cloud Apps enables you to detect behavior that could indicate that a user is misusing data.
+    Receive real-time notifications for any policy violation or activity threshold via email. By applying machine learning algorithms, Defender enables you to detect behavior that could indicate that a user is misusing data.
 
 ## How to control risk
 
@@ -99,7 +99,7 @@ Follow this process to control risk with policies:
 
 ### Create a policy
 
-You can either use the Defender for Cloud Apps policy templates as a basis for all your policies, or create policies from a query.
+You can either use the Defender policy templates as a basis for all your policies, or create policies from a query.
 
 Policy templates help you set the correct filters and configurations necessary to detect specific events of interest within your environment. The templates include policies of all types, and can apply to various services.
 
@@ -175,7 +175,7 @@ By default, after you create a new policy, it's enabled.
 
 ## View the Policies overview report
 
-Defender for Cloud Apps lets you export a policies overview report showing aggregated alert metrics per policy to help you monitor, understand, and customize your policies to better protect your organization.
+Defender lets you export a policies overview report showing aggregated alert metrics per policy to help you monitor, understand, and customize your policies to better protect your organization.
 
 To export a log, perform the following steps:
 

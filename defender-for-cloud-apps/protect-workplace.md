@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 98811c55-7c15-ec35-b703-9196065999ed
 document_version_independent_id: 98811c55-7c15-ec35-b703-9196065999ed
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-workplace.md
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Workplace by Meta is a collaboration tool built by Meta. It brings group work, instant messaging, video calls, and news sharing into one place. Cloud collaboration has many benefits, but it can also expose critical assets to threats. These assets include messages, posts, and files that might contain sensitive data or partnership details. You need continuous monitoring to stop malicious actors or careless insiders from leaking this data.
 
-Connect Workplace by Meta to Defender for Cloud Apps to get better insights into user activity and detect unusual behavior.
+Connect Workplace by Meta to Microsoft Defender to get better insights into user activity and detect unusual behavior.
 
 ## Main threats to Workplace by Meta
 
@@ -48,9 +48,9 @@ The main threats to Workplace by Meta include the following:
 - Insufficient security awareness
 - Unmanaged bring your own device (BYOD)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps protect your Workplace by Meta environment in the following ways:
+Defender helps protect your Workplace by Meta environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -89,7 +89,7 @@ For more information, see:
 - [Security posture management for SaaS apps](security-saas)
 - [Microsoft Secure Score](/en-us/microsoft-365/security/defender/microsoft-secure-score)
 
-## Connect Workplace by Meta to Microsoft Defender for Cloud Apps
+## Connect Workplace by Meta to Defender
 
 The following information describes the current support status for connecting Workplace by Meta to Defender for Cloud Apps using the API connector.
 

@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 352f68b7-9c0c-a713-ceb3-20ede5d78bd7
 document_version_independent_id: 352f68b7-9c0c-a713-ceb3-20ede5d78bd7
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/conditional-access-app-control-identity.md
@@ -36,13 +36,13 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Identity-managed devices with Conditional Access app control - Microsoft Defender for Cloud Apps
 
-This article explains how to configure Conditional Access app control access and session policies that use device-management signals. If you have Microsoft Entra, you can use Intune-compliant or Microsoft Entra hybrid joined device conditions. If you don't have Microsoft Entra, you can use client certificates to identify managed devices.
+Use Conditional Access app control for SaaS security in Microsoft Defender to configure access and session policies that use device-management signals. If you have Microsoft Entra, you can use Intune-compliant or Microsoft Entra hybrid joined device conditions. If you don't have Microsoft Entra, you can use client certificates to identify managed devices.
 
 ## Check for device management with Microsoft Entra
 
 If you have Microsoft Entra, have your policies check for Microsoft Intune-compliant devices, or Microsoft Entra hybrid joined devices.
 
-Microsoft Entra Conditional Access enables Intune-compliant and Microsoft Entra hybrid joined device information to be passed directly to Defender for Cloud Apps. In Defender for Cloud Apps, create an access or session policy that considers the device state. For more information, see the [What is a device identity?](/en-us/entra/identity/devices/overview)
+Microsoft Entra Conditional Access enables Intune-compliant and Microsoft Entra hybrid joined device information to be passed directly to Microsoft Defender. In Defender, create an access or session policy that considers the device state. For more information, see the [What is a device identity?](/en-us/entra/identity/devices/overview)
 
 Note
 
@@ -54,9 +54,9 @@ If you don't have Microsoft Entra, check for the presence of client certificates
 
 Make sure that the client certificate is installed in the user store and not the computer store. You then use the presence of those certificates to set access and session policies.
 
-Once the root or intermediate CA certificate is uploaded and a relevant policy is configured, when an applicable session traverses Defender for Cloud Apps and Conditional Access app control, Defender for Cloud Apps requests the browser to present the SSL/TLS client certificates. The browser serves the SSL/TLS client certificates that are installed with a private key. A certificate and its private key are typically packaged by using the PKCS #12 file format, such as .p12 or .pfx.
+Once the root or intermediate CA certificate is uploaded and a relevant policy is configured, when an applicable session traverses Defender and Conditional Access app control, Defender requests the browser to present the SSL/TLS client certificates. The browser serves the SSL/TLS client certificates that are installed with a private key. A certificate and its private key are typically packaged by using the PKCS #12 file format, such as .p12 or .pfx.
 
-When a client certificate check is performed, Defender for Cloud Apps checks for the following conditions:
+When a client certificate check is performed, Defender checks for the following conditions:
 
 - The selected client certificate is valid and is under the correct root or intermediate CA.
 - The certificate isn't revoked (if CRL is enabled).
@@ -69,7 +69,7 @@ Most major browsers support performing a client certificate check. However, mobi
 
 To request authentication from relevant devices using client certificates, you need an X.509 root or intermediate certificate authority (CA) SSL/TLS certificate, formatted as a *.PEM* file. Certificates must contain the public key of the CA, which is then used to sign the client certificates presented during a session.
 
-Upload your root or intermediate CA certificates to Defender for Cloud Apps in the **Settings &gt; Cloud Apps &gt; Conditional Access App Control &gt; Device identification** page.
+Upload your root or intermediate CA certificates to Defender in the **Settings &gt; Cloud Apps &gt; Conditional Access App Control &gt; Device identification** page.
 
 After the root or intermediate CA certificates are uploaded, you can create access and session policies based on **Device tag** and **Valid client certificate**.
 

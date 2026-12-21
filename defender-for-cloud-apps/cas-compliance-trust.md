@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2025-06-17T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: concept-article
 document_id: 19018d44-4afb-8bba-d145-88346b6971a0
 document_version_independent_id: 19018d44-4afb-8bba-d145-88346b6971a0
@@ -33,13 +35,13 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Microsoft Defender for Cloud Apps – privacy - Microsoft Defender for Cloud Apps
 
-Microsoft Defender for Cloud Apps is a critical component of the Microsoft cloud security stack, which helps you stay in control over your cloud applications with comprehensive visibility, auditing, and granular controls over your sensitive data.
+SaaS security capabilities in Microsoft Defender help you stay in control of your cloud applications with comprehensive visibility, auditing, and granular controls over your sensitive data.
 
-This article provides an overview of the data security and privacy practices for Microsoft Defender for Cloud Apps.
+The following data security and privacy practices apply to SaaS security capabilities in Defender, provided by Microsoft Defender for Cloud Apps. They don't describe the practices for other Defender capabilities.
 
-## Data collected by Defender for Cloud Apps
+## Data collected by SaaS security in Microsoft Defender
 
-Microsoft Defender for Cloud Apps collects information from your configured cloud apps and data sources. Information collected from those sources includes:
+For SaaS security, Defender collects information from your configured cloud apps and data sources. Information collected from those sources includes:
 
 - Network data
 - OAuth app configuration and usage
@@ -54,7 +56,7 @@ The data collected from the various applications is dependent on the customer-pr
 
 ## Data storage location
 
-Defender for Cloud Apps operates in the Microsoft Azure data centers in the following geographical regions:
+For SaaS security, Defender operates in the Microsoft Azure data centers in the following geographical regions:
 
 | Customer provisioning location | Data storage location |
 | --- | --- |
@@ -62,7 +64,7 @@ Defender for Cloud Apps operates in the Microsoft Azure data centers in the foll
 | **Customers whose tenants are provisioned in the European Union or the United Kingdom** | The European Union or the United Kingdom, depending on service availability. |
 | **Customers whose tenants are provisioned in any other region** | The United States and/or a data center in the region that's nearest to the location of where the customer's Microsoft Entra tenant has been provisioned. |
 
-In addition to the locations above, the App Governance features within Defender for Cloud Apps operate in the Microsoft Azure data centers in the following geographical regions listed below. Customer with App Governance enabled will have data stored within the data storage location the customer provisions in above, and in a second data storage location as described below:
+In addition to the locations above, the app governance features for SaaS security in Defender operate in the Microsoft Azure data centers in the following geographical regions. Customers with app governance enabled have data stored in the data storage location they provision above, and in a second data storage location as described below:
 
 | Customer provisioning location | Data storage location |
 | --- | --- |
@@ -78,23 +80,23 @@ In addition to the locations above, the App Governance features within Defender 
 | **Customers whose tenants are provisioned in Asia Pacific** | Asia Pacific |
 | **Customers whose tenants are provisioned in any other region** | The United States and/or a data center in the region that's nearest to the location of where the customer's Microsoft Entra tenant has been provisioned. |
 
-Customer data collected by Defender for Cloud Apps is either stored in your tenant location, as described in the previous tables, or in the geographic location of another online service that Defender for Cloud Apps shares data with, as defined by the data storage rules of that online service.
+Customer data collected for SaaS security in Defender is either stored in your tenant location, as described in the previous tables, or in the geographic location of another online service that the SaaS security capabilities share data with, as defined by the data storage rules of that online service.
 
 ### View your data storage location
 
-To view your Defender for Cloud Apps tenant location in the Microsoft Defender portal, go to **Settings &gt; Cloud Apps &gt; About &gt; Region**.
+To view your SaaS security tenant location in the Microsoft Defender portal, go to **Settings &gt; Cloud Apps &gt; About &gt; Region**.
 
 Note
 
-If Defender for Cloud Apps data is stored in your tenant location, your tenant isn't movable after having been created.
+If SaaS security data is stored in your tenant location, your tenant isn't movable after having been created.
 
 ## Data retention
 
-Data from Microsoft Defender for Cloud Apps is retained for up to 180 days, and is visible across the portal.
+SaaS security data in Defender is retained for up to 180 days and is visible in the portal.
 
 Your data is kept and is available to you while the license is under grace period or suspended mode. At the end of this period, that data is erased from Microsoft's systems to make it unrecoverable, no later than 180 days from contract termination or expiration.
 
-## Data sharing for Microsoft Defender for Cloud Apps
+## Data sharing for SaaS security in Microsoft Defender
 
 Defender for Cloud Apps shares data, including customer data, among the following Microsoft products also licensed by the customer. For customers in the Government Community Cloud (GCC), data sharing between government and commercial cloud environments might occur, depending on the location of the service offering.
 

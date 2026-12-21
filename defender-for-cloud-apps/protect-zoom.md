@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 1f8d0780-4750-fe10-b98c-6fbf24545c42
 document_version_independent_id: 1f8d0780-4750-fe10-b98c-6fbf24545c42
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-zoom.md
@@ -66,9 +66,9 @@ Before connecting Zoom to Defender for Cloud Apps, make sure that you have the f
 
 ### Limitations
 
-Be aware of the following limitations when connecting Zoom to Defender for Cloud Apps:
+Be aware of the following limitations when connecting Zoom to Microsoft Defender:
 
-- The admin account is used only to grant initial consent while connecting Zoom to Defender for Cloud Apps. Defender for Cloud Apps uses an OAuth app for daily transactions.
+- The admin account is used only to grant initial consent while connecting Zoom to Defender. Defender uses an OAuth app for daily transactions.
 - The authentication mechanism utilized in the Zoom connector doesn't support two separate connectors utilizing the same user credentials.
 - Creating a new instance with an existing authentication token revokes the old connector token and will cause a "Bad credentials" error.
 
@@ -79,9 +79,9 @@ The Zoom connector is subject to the following API rate limits:
 - **Pro accounts**: 30 requests per second
 - **Business accounts**: 80 requests per second
 
-## How to connect Zoom to Defender for Cloud Apps
+## How to connect Zoom to Defender
 
-Perform the following steps to connect Zoom to Microsoft Defender for Cloud Apps:
+Perform the following steps to connect Zoom to Defender:
 
 1. Sign into Zoom as an account owner or admin.
 2. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.

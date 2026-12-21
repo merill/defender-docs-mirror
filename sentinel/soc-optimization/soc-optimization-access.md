@@ -26,7 +26,7 @@ ms.subservice: sentinel-siem
 search.appverid: met150
 ms.collection: usx-security
 ms.topic: how-to
-ms.date: 2026-11-12T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
 ai-usage: ai-assisted
 document_id: 04afaee2-dc28-952d-e56f-cfe6a06fa23c
@@ -225,5 +225,5 @@ The following sample flow shows how to use SOC optimizations in either the Defen
     1. Select **View full details** to see the current coverage and suggested improvements.
     2. Select **View all MITRE ATT&CK technique improvement** to drill down and analyze the relevant tactics and techniques, helping you understand the coverage gap.
     3. Select **Go to Content hub** to view all recommended security content, filtered specifically for this optimization.
-4. Use the **Lower Defender data costs** recommendations to update content that uses Microsoft Defender XDR tables. After you complete all of them, make sure no content still uses these tables in Log Analytics and you don't need the data there for compliance. Then, in the Defender portal, go to **Table management** and select **Configure workspace** to stop ingesting Defender XDR data into Log Analytics for all Defender XDR tables in the workspace. This is what lowers your costs. For more information, see [Lower Defender data costs recommendations](soc-optimization-reference#lower-defender-data-costs-recommendations).
+4. Use the **Lower Defender data costs** recommendations to update content that uses Microsoft Defender XDR tables. After you complete a recommendation, make sure no content still uses the table in Log Analytics and you don't need the data there for compliance. Then stop ingesting the table into Log Analytics from its retention settings. This is what lowers your costs. For more information, see [Lower Defender data costs recommendations](soc-optimization-reference#lower-defender-data-costs-recommendations).
 5. After configuring new rules or making changes, update the recommendation status. For **Lower Defender data costs** recommendations, set the status to **Completed** yourself. For other types, mark the recommendation as completed or let the system update automatically.

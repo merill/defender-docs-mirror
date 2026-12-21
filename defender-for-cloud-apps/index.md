@@ -6,7 +6,7 @@ platformId: 93dfb5aa-c0e6-fa01-8b6c-aa63ed818d15
 locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 page_type: landing
-summary: Microsoft Defender for Cloud Apps delivers full protection for SaaS applications, helping you monitor and protect your cloud app data, using fundamental cloud access security broker (CASB) functionality, SaaS Security Posture Management (SSPM) features, advanced threat protection, and app-to-app protection.
+summary: Explore SaaS security capabilities in Microsoft Defender to discover cloud apps, assess security posture, protect sensitive data, and detect app-based threats.
 schema: Landing
 feedback_system: Standard
 feedback_product_url: https://docs.microsoft.com/cloud-app-security/support-and-ts
@@ -18,7 +18,9 @@ ms.service: defender-for-cloud-apps
 ms.suite: ems
 services: na
 ms.topic: landing-page
-ms.date: 2021-11-09T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 document_id: bd18f417-0f6b-f149-ceec-d6f08f9613a3
 document_version_independent_id: bd18f417-0f6b-f149-ceec-d6f08f9613a3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/index.yml
@@ -35,18 +37,18 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Microsoft Defender for Cloud Apps documentation
 
-Microsoft Defender for Cloud Apps delivers full protection for SaaS applications, helping you monitor and protect your cloud app data, using fundamental cloud access security broker (CASB) functionality, SaaS Security Posture Management (SSPM) features, advanced threat protection, and app-to-app protection.
+Explore SaaS security capabilities in Microsoft Defender to discover cloud apps, assess security posture, protect sensitive data, and detect app-based threats.
 
-## About Defender for Cloud Apps
+## About SaaS security in Microsoft Defender
 
 ### Overview
 
-- [What is Defender for Cloud Apps?](what-is-defender-for-cloud-apps)
-- [Defender for Cloud Apps and Zero Trust monitoring](zero-trust)
+- [What is SaaS security in Microsoft Defender?](what-is-defender-for-cloud-apps)
+- [SaaS security and Zero Trust monitoring](zero-trust)
 
 ### What's new
 
-- [What's new in Defender for Cloud Apps](release-notes)
+- [What's new for SaaS security](release-notes)
 
 ### Concept
 
@@ -56,7 +58,7 @@ Microsoft Defender for Cloud Apps delivers full protection for SaaS applications
 
 ### Quickstart
 
-- [Get started with Defender for Cloud Apps](get-started)
+- [Get started with SaaS security](get-started)
 
 ### How-To Guide
 

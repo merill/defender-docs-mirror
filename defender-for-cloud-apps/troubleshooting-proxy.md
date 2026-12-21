@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-08-07T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: troubleshooting
 ai-usage: ai-assisted
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1015
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 document_id: 8d44e230-9a80-16be-fba7-705067c961b2
 document_version_independent_id: 8d44e230-9a80-16be-fba7-705067c961b2
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/troubleshooting-proxy.md
@@ -35,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Troubleshoot access and session controls for admins - Microsoft Defender for Cloud Apps
 
-This article provides Microsoft Defender for Cloud Apps admins with guidance on how to investigate and resolve common access and session control issues as experienced by admins.
+This article provides admins of SaaS security capabilities in Microsoft Defender with guidance on how to investigate and resolve common access and session control issues as experienced by admins.
 
 Note
 
@@ -50,7 +50,7 @@ Before you start troubleshooting, make sure your environment meets the following
 | **Licensing** | Make sure you have a valid [license](https://aka.ms/M365EnterprisePlans) for Microsoft Defender for Cloud Apps. |
 | **Single Sign-On (SSO)** | Apps must be configured with one of the supported SSO solutions:  - Microsoft Entra ID using SAML 2.0 or OpenID Connect 2.0 - Non-Microsoft IdP using SAML 2.0 |
 | **Browser support** | Session controls are available for browser-based sessions on the latest versions of the following browsers: - Microsoft Edge- Google Chrome- Mozilla Firefox- Apple Safari In-browser protection for Microsoft Edge also has specific requirements, including the user signed in with their work profile. For more information, see [In-browser protection requirements](in-browser-protection#in-browser-protection-requirements). |
-| **Downtime** | Defender for Cloud Apps allows you to define the default behavior to apply if there's a service disruption, such as a component not functioning correctly. For example, when the normal policy controls can't be enforced, you might choose to harden (block) or bypass (allow) users from taking actions on potentially sensitive content. To configure the default behavior during system downtime, in Microsoft Defender XDR, go to **Settings** &gt; **Conditional Access App Control** &gt; **Default behavior** &gt; **Allow** or **Block** access. |
+| **Downtime** | Defender allows you to define the default behavior to apply if there's a service disruption, such as a component not functioning correctly. For example, when the normal policy controls can't be enforced, you might choose to harden (block) or bypass (allow) users from taking actions on potentially sensitive content. To configure the default behavior during system downtime, in Microsoft Defender XDR, go to **Settings** &gt; **Conditional Access App Control** &gt; **Default behavior** &gt; **Allow** or **Block** access. |
 
 ### In-browser protection requirements
 
@@ -100,7 +100,7 @@ Common network condition issues you might encounter include:
 
 ### Network errors when navigating to a browser page
 
-When you're first setting up Defender for Cloud Apps access and session controls for an app, common network errors that might arise include: *This site isn't secure* and *There's no internet connection*. These messages can indicate a general network configuration error.
+When you're first setting up Defender access and session controls for an app, common network errors that might arise include: *This site isn't secure* and *There's no internet connection*. These messages can indicate a general network configuration error.
 
 **Recommended steps**
 
@@ -119,10 +119,10 @@ When you're first setting up Defender for Cloud Apps access and session controls
     | **Mozilla Firefox** | 1. Open Mozilla Firefox2. In the address bar and search for "about:config"3. In the Search box, search for "TLS"4. Double-click the entry for **security.tls.version.min**5. Set the integer value to 3 to force TLS 1.2 as the minimum required version6. Select **Save** (check mark to the right of the value box)7. Restart your browser and verify that you're able to access the app |
     | **Safari** | If you're using Safari version 7 or greater, TLS 1.2 is automatically enabled |
 
-Defender for Cloud Apps uses Transport Layer Security (TLS) protocols 1.2+ to provide best-in-class encryption:
+Defender uses Transport Layer Security (TLS) protocols 1.2+ to provide best-in-class encryption:
 
 - Native client apps and browsers that don't support TLS 1.2+ aren't accessible when configured with session control.
-- SaaS apps that use TLS 1.1 or lower appear in the browser as using TLS 1.2+ when configured with Defender for Cloud Apps.
+- SaaS apps that use TLS 1.1 or lower appear in the browser as using TLS 1.2+ when configured with Defender.
 
 Tip
 
@@ -139,7 +139,7 @@ Configure your environment to remove any factors that might be causing slowness 
 1. Identify whether proxy chaining is occurring in your environment.
 2. Remove any forward proxies where possible.
 
-Some apps use a nonce hash during authentication to prevent replay attacks. By default, Defender for Cloud Apps assumes that an app uses a nonce. If the app you're working with doesn't use nonce, disable nonce-handling for this app in Defender for Cloud Apps:
+Some apps use a nonce hash during authentication to prevent replay attacks. By default, Defender assumes that an app uses a nonce. If the app you're working with doesn't use nonce, disable nonce-handling for this app in Defender:
 
 1. In the Defender portal, select **Settings** &gt; **Cloud Apps**.
 2. Under **Connected apps**, select **Conditional Access App Control apps**.
@@ -150,26 +150,26 @@ Some apps use a nonce hash during authentication to prevent replay attacks. By d
 
 ### More considerations for network conditions
 
-While troubleshooting network conditions, also consider the following notes about the Defender for Cloud Apps proxy:
+While troubleshooting network conditions, also consider the following notes about the Defender proxy:
 
-- **Verify whether your session is being routed to another data center**: Defender for Cloud Apps uses Azure Data Centers around the world to optimize performance through geolocation.
+- **Verify whether your session is being routed to another data center**: Defender uses Azure Data Centers around the world to optimize performance through geolocation.
 
     This means that a user's session might be hosted outside of a region, depending on traffic patterns and their location. However, to protect your privacy, no session data is stored in these data centers.
-- **Proxy performance**: Deriving a performance baseline depends on many factors outside of the Defender for Cloud Apps proxy, such as:
+- **Proxy performance**: Deriving a performance baseline depends on many factors outside of the Defender proxy, such as:
 
     - What other proxies or gateways sit in series with this proxy
     - Where the user is coming from
     - Where the targeted resource resides
     - Specific requests on the page
 
-    In general, any proxy adds latency. The advantages of the Defender for Cloud Apps proxy are:
+    In general, any proxy adds latency. The advantages of the Defender proxy are:
 
     - Using the global availability of Azure domain controllers to geolocate users to the nearest node and reduce their round-trip distance. Azure domain controllers can geolocate on a scale that few services around the world have.
     - Using the integration with Microsoft Entra Conditional Access to only route the sessions you want to proxy to our service, instead of all users in all situations.
 
 ## Device identification issues
 
-Defender for Cloud Apps provides the following options for identifying a device's management state.
+Defender provides the following options for identifying a device's management state.
 
 - Microsoft Intune compliance
 - Hybrid Microsoft Entra Domain joined
@@ -186,7 +186,7 @@ Common device identification issues you might encounter include:
 
 ### Misidentified Intune Compliant or Microsoft Entra hybrid joined devices
 
-Microsoft Entra Conditional Access enables Intune-compliant and Microsoft Entra hybrid joined device information to be passed directly to Defender for Cloud Apps. In Defender for Cloud Apps, use the device state as a filter for access or session policies.
+Microsoft Entra Conditional Access enables Intune-compliant and Microsoft Entra hybrid joined device information to be passed directly to Defender. In Defender, use the device state as a filter for access or session policies.
 
 For more information, see [Introduction to device management in Microsoft Entra ID](/en-us/azure/active-directory/devices/overview).
 
@@ -266,7 +266,7 @@ Certificates that are revoked by the CA are no longer trusted. Selecting this op
 
 ## Issues when onboarding an app
 
-Microsoft Entra ID apps are automatically onboarded to Defender for Cloud Apps for Conditional Access and session controls. You must manually onboard non-Microsoft IdP apps, including both catalog and custom apps.
+Microsoft Entra ID apps are automatically onboarded to Defender for Conditional Access and session controls. You must manually onboard non-Microsoft IdP apps, including both catalog and custom apps.
 
 For more information, see:
 
@@ -330,7 +330,7 @@ Built-in apps can be detected heuristically and you can use access policies to m
 
 ### *App isn't recognized* page appears
 
-Defender for Cloud Apps can recognize over 31,000 apps through the cloud app catalog.
+Defender can recognize over 31,000 apps through the cloud app catalog.
 
 If you're using a custom app that is configured through Microsoft Entra SSO, and isn't one of the supported apps, you come across an **App is not recognized** page. To resolve the issue, you must configure the app with Conditional Access app control.
 
@@ -372,23 +372,23 @@ While troubleshooting for onboarding apps, there are some extra things to consid
 
 - **Understand the difference between the Microsoft Entra Conditional Access policy settings: "Monitor only", "Block downloads", and "Use custom policy"**
 
-    In Microsoft Entra Conditional Access policies, you can configure the following built-in Defender for Cloud Apps controls: **Monitor only** and **Block downloads**. These settings apply and enforce the Defender for Cloud Apps proxy feature for cloud apps and conditions configured in Microsoft Entra ID.
+    In Microsoft Entra Conditional Access policies, you can configure the following built-in Defender controls: **Monitor only** and **Block downloads**. These settings apply and enforce the Defender proxy feature for cloud apps and conditions configured in Microsoft Entra ID.
 
-    For more complex policies, select **Use custom policy**, which allows you to configure access and session policies in Defender for Cloud Apps.
+    For more complex policies, select **Use custom policy**, which allows you to configure access and session policies in Defender.
 - **Understand the "Mobile and desktop" client app filter option in access policies**
 
-    In Defender for Cloud Apps access policies, unless the **Client app** filter is set to **Mobile and desktop**, the resulting access policy applies to browser sessions.
+    In Defender access policies, unless the **Client app** filter is set to **Mobile and desktop**, the resulting access policy applies to browser sessions.
 
     The reason for this is to prevent inadvertently proxying user sessions, which might be a byproduct of using this filter.
 
 ## Issues when creating access and session policies
 
-Defender for Cloud Apps provides the following configurable policies:
+Defender provides the following configurable policies:
 
 - [Access policies](access-policy-aad): Used to monitor or block access to browser, mobile, and/or desktop apps.
 - [Session policies](session-policy-aad). Used to monitor, block, and perform specific actions to prevent data infiltration and exfiltration scenarios in the browser.
 
-To use these policies in Defender for Cloud Apps, you must first configure a policy in Microsoft Entra Conditional Access to extend session controls:
+To use these policies in Defender, you must first configure a policy in Microsoft Entra Conditional Access to extend session controls:
 
 1. In the Microsoft Entra policy, under **Access controls**, select **Session** &gt; **Use Conditional Access App Control**.
 2. Select a built-in policy (**Monitor only** or **Block downloads**) or **Use custom policy** to set an advanced policy in Defender for Cloud Apps.
@@ -404,7 +404,7 @@ Common scenarios you might encounter while configuring these policies include:
 
 ### In Conditional Access policies, you can't see the conditional access app control option
 
-To route sessions to Defender for Cloud Apps, Microsoft Entra Conditional Access policies must be configured to include conditional access app control session controls.
+To route sessions to Defender, Microsoft Entra Conditional Access policies must be configured to include conditional access app control session controls.
 
 **Recommended steps**
 
@@ -510,7 +510,7 @@ To bypass the proxy, in the **Admin View** toolbar, select **Bypass experience**
 
 The Conditional Access proxy is used again in your next session.
 
-For more information, see [Microsoft Defender for Cloud Apps Conditional Access app control](proxy-intro-aad) and [In-browser protection with Microsoft Edge for Business (Preview)](in-browser-protection).
+For more information, see [SaaS security Conditional Access app control in Microsoft Defender](proxy-intro-aad) and [In-browser protection with Microsoft Edge for Business (Preview)](in-browser-protection).
 
 ### Second sign-in (also known as 'second login')
 
@@ -560,15 +560,15 @@ To manage your recordings, select a file and then select **Delete** or **Downloa
 
 ### Add domains for your app
 
-Associating the correct domains to an app allows Defender for Cloud Apps to enforce policies and audit activities.
+Associating the correct domains to an app allows Defender to enforce policies and audit activities.
 
 For example, if you've configured a policy that blocks downloading files for an associated domain, file downloads by the app from that domain will be blocked. However, file downloads by the app from domains not associated with the app won't be blocked and the action won't be audited in the activity log.
 
-If an admin browses in a proxied app to an unrecognized domain, that Defender for Cloud Apps doesn't consider to a part of the same app or any other app, the **Unrecognized domain** message appears, prompting the admin to add the domain so that it's protected next time. In such cases, if the admin doesn't want to add the domain, no action is needed.
+If an admin browses in a proxied app to an unrecognized domain, that Defender doesn't consider to a part of the same app or any other app, the **Unrecognized domain** message appears, prompting the admin to add the domain so that it's protected next time. In such cases, if the admin doesn't want to add the domain, no action is needed.
 
 Note
 
-Defender for Cloud Apps still adds a suffix to domains not associated with the app to ensure a seamless user experience.
+Defender still adds a suffix to domains not associated with the app to ensure a seamless user experience.
 
 **To add domains for your app**:
 
@@ -586,4 +586,4 @@ Defender for Cloud Apps still adds a suffix to domains not associated with the a
 
         For example, `sub1.contoso.com`,`sub2.contoso.com` are examples of specific domains. To add both of these domains at once, as well as other sibling domains, use `*.contoso.com`.
 
-For more information, see [Protect apps with Microsoft Defender for Cloud Apps Conditional Access app control](proxy-intro-aad).
+For more information, see [Protect apps with SaaS security Conditional Access app control in Microsoft Defender](proxy-intro-aad).

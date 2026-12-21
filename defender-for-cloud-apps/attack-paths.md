@@ -15,8 +15,8 @@ ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00Z
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.date: 2026-11-11T00:00:00Z
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: ca93a922-a469-7a86-f4fd-9be27945ad2a
 document_version_independent_id: ca93a922-a469-7a86-f4fd-9be27945ad2a
@@ -35,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Investigate OAuth application attack paths in Defender for Cloud Apps - Microsoft Defender for Cloud Apps
 
-[Microsoft Security Exposure Management](/en-us/security-exposure-management/microsoft-security-exposure-management) helps you to manage your company's attack surface and exposure risk effectively. By combining assets and techniques, [attack paths](/en-us/security-exposure-management/review-attack-paths) illustrate the end-to-end paths that attackers can use to move from an entry point within your organization to your critical assets. Microsoft Defender for Cloud Apps observed an increase in attackers using OAuth applications to access sensitive data in business-critical applications like Microsoft Teams, SharePoint, Outlook, and more. To support investigation and mitigation, these applications are integrated into the attack path and attack surface map views in Microsoft Security Exposure Management.
+[Microsoft Security Exposure Management](/en-us/security-exposure-management/microsoft-security-exposure-management) helps you to manage your company's attack surface and exposure risk effectively. By combining assets and techniques, [attack paths](/en-us/security-exposure-management/review-attack-paths) illustrate the end-to-end paths that attackers can use to move from an entry point within your organization to your critical assets. Microsoft Defender observed an increase in attackers using OAuth applications to access sensitive data in business-critical applications like Microsoft Teams, SharePoint, Outlook, and more. To support investigation and mitigation, these applications are integrated into the attack path and attack surface map views in Microsoft Security Exposure Management.
 
 ## Prerequisites
 

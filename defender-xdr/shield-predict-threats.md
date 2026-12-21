@@ -60,6 +60,8 @@ In a typical attack, defenders react after malicious activity is detected — bu
 - Defender identifies other assets that are likely targets based on exposure data, attacker behavior patterns, and organizational topology.
 - Instead of waiting for the attacker to reach those assets, predictive shielding proactively applies targeted restrictions — such as containing at-risk user accounts, hardening GPO settings, or enforcing Safeboot — to cut off the attack path.
 
+For example, if Defender predicts that a Windows device is at risk of credential theft, [Remote Registry Hardening](/en-us/defender-endpoint/respond-machine-alerts#remote-registry-hardening) can block remote registry save operations on that device without restricting local registry operations.
+
 This means security teams gain critical response time. Rather than racing to manually isolate every potentially affected asset, Defender autonomously narrows the attacker's options while analysts investigate.
 
 ## How predictive shielding expands on automatic attack disruption

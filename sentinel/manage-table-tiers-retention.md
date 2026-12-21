@@ -26,7 +26,7 @@ ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-07-02T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
 document_id: 2aefff74-c751-476e-24bf-8c0ff3782d97
@@ -197,7 +197,7 @@ In the following examples, XDR data is available through advanced hunting for at
 
 To configure table retention and tier settings in the Microsoft Defender portal, follow these steps:
 
-1. Select **Microsoft Sentinel** &gt; **Configuration** &gt; **Tables** from the left navigation pane.
+1. Select **Setup & Configuration** &gt; **Data management** &gt; **Data & connectors** from the left navigation pane, and then select the **Tables** tab.
 
     The **Tables** page lists all the tables you can manage in the Microsoft Defender portal and each table's current settings.
 
@@ -207,22 +207,22 @@ To configure table retention and tier settings in the Microsoft Defender portal,
 2. To manage Microsoft Sentinel and custom tables in a different Microsoft Sentinel workspace, select the workspace name at the top left corner of the screen to switch between workspaces.
 3. Select a table on the **Tables** screen.
 
-    Selecting a table opens the table details side panel with more information about the table, including data sources, table description, tier, and retention details.
+    Selecting a table opens the table details panel. The panel has tabs, such as **Overview**, **Data Sources**, **Schema**, **Transformations**, and **Retention**.
 
-    [![Screenshot that shows the table details side panel for the CommonSecurityLog table, including data sources, on the Table Management screen in the Defender portal.](media/manage-data-overview/table-management-microsoft-defender-portal.png)](media/manage-data-overview/table-management-microsoft-defender-portal.png#lightbox)
-4. Select **Manage table**.
+    [![Screenshot of the Tables page with the AlertEvidence table selected and its details panel open on the Overview tab.](media/manage-data-overview/table-management-microsoft-defender-portal.png)](media/manage-data-overview/table-management-microsoft-defender-portal.png#lightbox)
+4. Select the **Retention** tab.
 
-    The **Manage table** screen lets you modify retention settings in the current tier and change the storage tier, if necessary.
+    The **Retention** tab lets you modify retention settings in the current tier and change the storage tier, if necessary. To show or hide the settings for a tier, select **Show Data retention settings** or **Hide Data retention settings**.
 
     Available settings depend on the table. Review the options and warnings shown for the selected table rather than assuming that every table supports the full ranges listed here.
 
-    [![Screenshot that shows the Manage table screen for the CommonSecurityLog table in the Defender portal.](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png)](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png#lightbox)
+    [![Screenshot of the Retention tab for the CommonSecurityLog table, showing Analytics retention and Total retention settings.](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png)](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png#lightbox)
 
     - **Analytics tier retention settings**:
 
         - **Analytics retention**: Set a value from 30 days to two years.
         - **Total retention**: Set a value up to 12 years of long-term storage in the Data Lake.
-    - **Data Lake tier**: Set **Retention** to a value between 30 days and 12 years. Selecting **Data Lake tier** stores data exclusively in the Data Lake.
+    - **Data Lake tier**: Set **Retention** to a value between 30 days and 12 years. Selecting **Data Lake tier** stores data exclusively in the Data Lake. This option appears only when the workspace is onboarded to the Microsoft Sentinel data lake.
     - **Tier changes**: If necessary, you can change tiers at any time based on your cost management and data usage needs.
 
         Important

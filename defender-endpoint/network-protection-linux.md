@@ -132,9 +132,9 @@ Legacy network protection won't be supported starting with Defender for Endpoint
 
 How you're affected depends on how legacy network protection was turned on:
 
-- **Enabled by Microsoft from the backend (through Sense):** Microsoft will turn off legacy network protection for these devices by January 31, 2027. You don't need to do anything.
+- **Enabled through policy in the Microsoft Defender portal and enabled** **by Microsoft from the backend:** Microsoft will turn off legacy network protection for these devices by **January 31, 2027**. Linux devices will not apply this setting, so it will have no effect. The setting in the portal must be changed to **Not configured**.
 - **Enabled through managed configuration (JSON):** Legacy network protection won't be supported starting with version 101.27012.\*. Remove the network protection setting from your managed configuration before you upgrade to this version.
-- **Enabled through policy in the Microsoft Defender portal:** Linux devices don't apply this setting, so it currently has no effect. Change the setting to **Not configured**.
+- **Enabled through policy in the Microsoft Defender portal without getting it enabled by Microsoft from the backend:** Linux devices don't apply this setting, so it currently has no effect. Change the setting to **Not configured**.
 
 Note
 

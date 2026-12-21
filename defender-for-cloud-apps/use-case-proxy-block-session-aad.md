@@ -14,9 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2024-05-15T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: tutorial
+ms.reviewer: amitmishaeli
 document_id: e8589e7c-8408-3ac6-df97-045d144c5d99
 document_version_independent_id: e8589e7c-8408-3ac6-df97-045d144c5d99
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/use-case-proxy-block-session-aad.md
@@ -49,7 +51,7 @@ In this case, your users sign into Salesforce using their corporate credentials,
 
 ## The solution
 
-Protect your organization by monitoring and controlling cloud app use with Defender for Cloud Apps Conditional Access app control.
+Protect your organization by monitoring and controlling cloud app use with Conditional Access app control, a SaaS security capability in Microsoft Defender.
 
 ## Prerequisites
 
@@ -59,9 +61,9 @@ Protect your organization by monitoring and controlling cloud app use with Defen
 
 ## Create a block download policy for unmanaged devices
 
-This procedure describes how to create a Defender for Cloud Apps session policy only, which allows you to restrict a session based on a device's state.
+This procedure describes how to create a Defender session policy only, which allows you to restrict a session based on a device's state.
 
-To control a session using a device as a *condition*, you must also create a Defender for Cloud Apps access policy. For more information, see [Create Microsoft Defender for Cloud Apps access policies](access-policy-aad).
+To control a session using a device as a *condition*, you must also create a Defender access policy. For more information, see [Create SaaS security access policies in Microsoft Defender](access-policy-aad).
 
 **To create your session policy**
 

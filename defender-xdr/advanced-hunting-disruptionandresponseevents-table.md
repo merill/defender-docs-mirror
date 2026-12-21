@@ -23,7 +23,8 @@ ms.custom:
 - cx-ti
 - cx-ah
 ms.topic: reference
-ms.date: 2026-12-15T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
+ai-usage: ai-assisted
 document_id: 0f63ce17-414b-20da-8290-86e87b52c092
 document_version_independent_id: 0f63ce17-414b-20da-8290-86e87b52c092
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/advanced-hunting-disruptionandresponseevents-table.md
@@ -61,7 +62,7 @@ Use this reference to construct queries that return information from this table.
 
 Tip
 
-For detailed information about the events types (`ActionType` values) supported by this table, see ActionType values.
+For detailed information about the event types (`ActionType` values) supported by this table, use the [built-in schema reference in the Defender portal](advanced-hunting-schema-tables#get-schema-information-in-the-security-center).
 
 For information on other tables in the advanced hunting schema, [see the advanced hunting reference](advanced-hunting-schema-tables).
 
@@ -72,7 +73,7 @@ Columns and values marked (Preview) are in public preview and might change befor
 | Column name | Data type | Description |
 | --- | --- | --- |
 | `Timestamp` | `datetime` | Date and time when the event was recorded |
-| `ActionType` | `string` | Type of disruption action taken**Tip**: For more information, see ActionType values. |
+| `ActionType` | `string` | Type of activity that triggered the event. See the [in-portal schema reference](advanced-hunting-schema-tables#get-schema-information-in-the-security-center) for details. |
 | `DeviceId` | `string` | Unique identifier for the device that reported the event; the reporting device can be the one that blocked the access, the compromised device itself, or even a different device that is aware of the attack. (Preview) For action request events, the device that the action targeted |
 | `SourceDeviceId` | `string` | Unique identifier for the device that the attack originated from |
 | `TargetDeviceId` | `string` | Unique identifier for the device that was targeted or attacked |
@@ -109,40 +110,22 @@ Columns and values marked (Preview) are in public preview and might change befor
 | `IsPolicyOn` | `boolean` | Indicates the current state of the policy on the device at the time of the disruption event; possible values: true (the policy is on, therefore it was applied or enforced), false (the policy was turned off or revoked from the device) |
 | `ReportType` | `string` | The nature and impact level of the reported event; possible values: **Prevented** (the action, such as a connection or authentication attempt, was fully blocked before execution), **Blocked** (an active connection or session was forcibly terminated, with partial impact on the device), **PolicyUpdated** (the client received and possibly applied a new policy), **ActionRequestSucceeded** (Preview; an automatic attack disruption action was initiated successfully), **ActionRequestFailed** (Preview; the action request failed; see `FailureReason`), **ActionRequestSkipped** (Preview; the action request was skipped, for example because the protection was already active; see `FailureReason`) |
 | `AlertId` | `string` | (Preview) Unique identifier for the alert that triggered the action |
+| `ActionReason` | `string` | (Preview) Reason an action was initiated, undone, or extended |
 | `FailureReason` | `string` | (Preview) Why the action request failed or was skipped |
 | `AccountObjectId` | `string` | (Preview) Identifier for the account that the action targeted, across Microsoft Entra ID and supported third-party identity providers |
 | `ApplicationId` | `string` | (Preview) Application or client identifier for OAuth application and service principal actions |
 | `ApplicationObjectId` | `string` | (Preview) Identifier for joining OAuth application actions to Microsoft Entra application inventory |
 | `ServicePrincipalObjectId` | `string` | (Preview) Identifier for joining service principal actions to Microsoft Entra service principal inventory |
 
-### ActionType values
-
-| Action | Description | Defense strategy |
-| --- | --- | --- |
-| `ContainedRestrictedUserSmbFileOpenBlocked` | Logs an event when a user who is a member of a restricted user group attempts to open a specific Server Message Block (SMB) shared file and the action is blocked. | Automatic attack disruption |
-| `ContainedUserLogonBlocked` | Logs an event when a contained user's logon attempt is blocked. | Automatic attack disruption |
-| `ContainedUserLogonBlockedByDomainController` | Logs an event when a user's logon attempt to a device in the domain is blocked by the Domain Controller due to containment policies. | Automatic attack disruption |
-| `ContainedUserRemoteDesktopSessionDisconnected` | Logs an event when a contained user's remote desktop session is forcibly disconnected using `WTSDisconnectSession`. | Automatic attack disruption |
-| `ContainedUserRemoteDesktopSessionStopped` | Logs an event when a contained user's remote desktop session is stopped using `WTSLogoffSession`. | Automatic attack disruption |
-| `ContainedUserRpcAccessBlocked` | Logs an event when a contained user's attempt to access a resource via RPC is blocked. | Automatic attack disruption |
-| `ContainedUserSmbFileOpenBlocked` | Logs an event when a contained user attempts to open an SMB shared file and the attempt is blocked. | Automatic attack disruption |
-| `ContainedUserSmbFileOpenBlockedAggregation` | Same as `ContainedUserSmbFileOpenBlocked`, but aggregated for cases where the same contained user accesses more than 10 files within a one-minute window. | Automatic attack disruption |
-| `ContainedUserSmbSessionStopped` | Logs an event when an SMB session initiated by a contained user is forcibly ended. | Automatic attack disruption |
-| `GroupPolicyAccessBlocked` | Blocks access to the **SYSVOL** directory, preventing the device from pulling group policy updates. | Predictive shielding |
-| `SafeBootBlocked` | Prevents the device from being rebooted into safe mode. | Predictive shielding |
-| `SafeBootGuardPolicyApplied` | Applies the Safe Boot Guard policy to the device. | Predictive shielding |
-| `SafeBootGuardPolicyRemoved` | Removes the Safe Boot Guard policy from the device. | Predictive shielding |
-| `GroupPolicyHardeningPolicyApplied` | Applies the Group Policy Hardening policy to the device. | Predictive shielding |
-| `GroupPolicyHardeningPolicyRemoved` | Removes the Group Policy Hardening policy from the device. | Predictive shielding |
-| `VulnerabilityAppShieldingPolicyApplied` | Applies the Application Attack Path Shielding policy to the device. | Predictive shielding |
-
 ## Action request events (Preview)
 
-Action request events record the outcome of each automatic attack disruption action. Their `ActionType` names the action and the outcome, in the format `<Action>Request<Outcome>`. For example:
+Action request events record the outcome of each automatic attack disruption action. Their `ActionType` names the action and the outcome, in the format `<Action>Request<Outcome>`. The following examples are illustrative, not an exhaustive list of supported `ActionType` values:
 
-- `ContainDeviceRequestSucceeded`
-- `DisableUserRequestFailed`
-- `IsolateDeviceRequestSkipped`
+- `ContainDeviceRequestSucceeded`.
+- `DisableUserRequestFailed`.
+- `IsolateDeviceRequestSkipped`.
+
+`ActionReason` explains why an action was initiated, undone, or extended. It distinguishes the reason for the action from its outcome: `ReportType` records the outcome, while `FailureReason` explains why a request failed or was skipped.
 
 When a request fails or is skipped, `FailureReason` explains why. Common values include:
 

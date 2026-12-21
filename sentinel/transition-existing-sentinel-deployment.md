@@ -31,7 +31,7 @@ ms.collection:
 - usx-security
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.date: 2026-11-15T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 document_id: 4052d5ab-2736-0593-a7d6-04a33aaf55da
 document_version_independent_id: 9bd213c3-8d9f-4396-fcbb-b1c54f0fb843
@@ -166,6 +166,8 @@ Only stop duplicate ingestion after validating that dependent detections, workbo
 
     ![Screenshot of the Tables page showing Configure workspace to prepare the workspace for an ISOC upgrade.](media/transition-existing-sentinel-deployment/configure-workspace.png)
 3. If you have multiple workspaces, repeat this step for each workspace.
+
+To stop one table at a time instead, see [Stop duplicate ingestion for one Defender XDR table](manage-table-tiers-retention-isoc#stop-streaming-for-a-table).
 
 For information about supported data, included retention, and additional ingestion charges, see [Data ingestion, retention, and billing for ISOC in Microsoft Defender](/en-us/defender-xdr/integrated-security-operations-data-billing-retention).
 

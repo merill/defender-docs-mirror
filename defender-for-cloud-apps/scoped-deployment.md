@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: bb957acb-e94f-d9c7-0e5e-20eb13657214
 document_version_independent_id: bb957acb-e94f-d9c7-0e5e-20eb13657214
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/scoped-deployment.md
@@ -35,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Scope your Defender for Cloud Apps deployment by users and groups - Microsoft Defender for Cloud Apps
 
-Microsoft Defender for Cloud Apps enables you to scope your deployment. Scoping allows you to select certain user groups to be monitored for apps or excluded from monitoring.
+Microsoft Defender enables you to scope your deployment of SaaS security capabilities. Scoping allows you to select certain user groups to be monitored for apps or excluded from monitoring.
 
 Note
 
@@ -43,18 +43,18 @@ Scoped deployment **doesn't** reduce the number of files, OAuth applications, or
 
 Note
 
-As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate. Scoped deployment uses a separate data pipeline that isn't yet integrated with the [Identity inventory](/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect scoped deployment. For a full list of affected features, see [Enable Identity inventory integration](/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
+As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate. Scoped deployment uses a separate data pipeline that isn't yet integrated with the [Identity inventory](/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect scoped deployment. For a full list of affected features, see [Enable Identity inventory integration](/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
 
 ## Include or exclude user groups
 
 You might not want to use Microsoft Defender for Cloud Apps for all the users in your organization. Scoping is especially useful when you want to limit your deployment because of license restrictions. You might also need to limit because of compliance regulations requiring you not monitor users from certain countries/regions. For example, use scoped deployment to only monitor US-based employees. Alternatively, you can avoid showing any activities for your users based in Germany.
 
-- To scope your deployment, you must first [import user groups](user-groups) to Microsoft Defender for Cloud Apps. By default, you'll see the following groups:
+- To scope your deployment, you must first [import user groups](user-groups) to Defender. By default, you'll see the following groups:
 
     - **Application** user group - A built-in group that you can use to see activities performed by Microsoft 365 and Microsoft Entra applications.
     - **External users** group - All users who aren't members of any of the managed domains you configured for your organization.
 - Setting an include rule automatically excludes all groups not within the included group. For example, if you set a rule to include all members of the US-office groups, any groups not included in the US-office groups won't be monitored.
-- Excluded user groups override included user groups. If you include the user group **UK-employees** but exclude **Marketing**, Microsoft Defender for Cloud Apps doesn't monitor marketing members from the UK even if they're members of the **UK-employees** group.
+- Excluded user groups override included user groups. If you include the user group **UK-employees** but exclude **Marketing**, Defender doesn't monitor marketing members from the UK even if they're members of the **UK-employees** group.
 
 1. In the Microsoft Defender portal, select **Settings**. Then choose **Cloud Apps**. Under **System**, select **Scoped deployment and privacy**.
 2. To scope your deployment to include or exclude specific groups, [import user groups](user-groups) into Microsoft Defender for Cloud Apps.
@@ -78,14 +78,14 @@ You might not want to use Microsoft Defender for Cloud Apps for all the users in
 
 ## Example results for include and exclude rules
 
-The include and exclude rules you create work together to scope the overall monitoring that Microsoft Defender for Cloud Apps performs. Here's an example of include and exclude rules you can create, and the final result of what Microsoft Defender for Cloud Apps monitors after the example include and exclude rules are applied.
+The include and exclude rules you create work together to scope the overall monitoring that Defender performs. Here's an example of include and exclude rules you can create, and the final result of what Defender monitors after the example include and exclude rules are applied.
 
 If you create the following rules:
 
 - Exclude user group "Germany all users"
 - Include for user group "Global sales" only Microsoft 365 activities
 - Include for user group "Sales managers" only Power BI activities
-- Salesforce is connected to Microsoft Defender for Cloud Apps and no rules are set for it
+- Salesforce is connected to Defender and no rules are set for it
 
 The following user activities are monitored:
 

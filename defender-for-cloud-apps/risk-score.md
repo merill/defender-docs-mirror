@@ -14,9 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: 44282b7e-b430-6e77-4bbd-030d1892dae3
 document_version_independent_id: 44282b7e-b430-6e77-4bbd-030d1892dae3
@@ -35,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Cloud app catalog and risk scores - Microsoft Defender for Cloud Apps
 
-The Microsoft Defender for Cloud Apps **Cloud app catalog** page provides a full list of over 31,000 discoverable cloud apps. Defender for Cloud Apps discovery analyzes your traffic logs against discoverable cloud apps to give you ongoing visibility into cloud use, Shadow IT, and risks posed to your organization. Use the **Cloud apps catalog** to identify the apps that fit into your organization's security requirements.
+For SaaS security in Microsoft Defender, the **Cloud app catalog** page provides a full list of over 31,000 discoverable cloud apps. Defender discovery analyzes your traffic logs against discoverable cloud apps to give you ongoing visibility into cloud use, Shadow IT, and risks posed to your organization. Use the **Cloud apps catalog** to identify the apps that fit into your organization's security requirements.
 
 For example:
 
@@ -45,13 +45,13 @@ Apps in the cloud app catalog are scored based on more than 90 risk factors. The
 
 Tip
 
-By default, Defender for Cloud Apps can't discover apps that aren't in the catalog. To see Defender for Cloud Apps data for an app that's not currently in the catalog, we recommend that you [check the Microsoft 365 roadmap for Defender for Identity](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=Microsoft%20Defender%20for%20Identity), suggest a change to the cloud app catalog, or [create a custom cloud app](cloud-discovery-custom-apps).
+By default, Defender can't discover apps that aren't in the catalog. To see Defender data for an app that's not currently in the catalog, we recommend that you [check the Microsoft 365 roadmap for Defender for Identity](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=Microsoft%20Defender%20for%20Identity), suggest a change to the cloud app catalog, or [create a custom cloud app](cloud-discovery-custom-apps).
 
 ## Risk scoring process
 
-Defender for Cloud Apps rates risks based on regulatory certification, industry standards, and best practices. The score represents the Defender for Cloud Apps assessment of each app's maturity of use for enterprises.
+Defender rates risks based on regulatory certification, industry standards, and best practices. The score represents the Defender assessment of each app's maturity of use for enterprises.
 
-The total score of any given app is a weighted average of subscores for the following risk categories, which Defender for Cloud Apps considers when assessing reliability:
+The total score of any given app is a weighted average of subscores for the following risk categories, which Defender considers when assessing reliability:
 
 | Risk category | Description |
 | --- | --- |
@@ -123,7 +123,7 @@ You might want to override the risk score for a specific app without changing th
 
 ## Request a risk score update
 
-You might want to request a review by the Defender for Cloud Apps security analysis team for a new risk factor, a score update, or app data that's outdated.
+You might want to request a review by the Defender security analysis team for a new risk factor, a score update, or app data that's outdated.
 
 **To request a risk score change**:
 
@@ -136,7 +136,7 @@ You might want to request a review by the Defender for Cloud Apps security analy
 
 ## Suggest a change to the cloud app catalog
 
-If you find a new app in your environment that hasn't been scored by Defender for Cloud Apps, request a review of the app by our security analysis team. You might also want to request a review for new risk factor, a score update, or app data that is outdated.
+If you find a new app in your environment that hasn't been scored by Defender, request a review of the app by our security analysis team. You might also want to request a review for new risk factor, a score update, or app data that is outdated.
 
 **To suggest a new app:**
 
@@ -150,7 +150,7 @@ If you find a new app in your environment that hasn't been scored by Defender fo
 
 Note
 
-If your organization has enabled integration between Defender for Endpoint and Defender for Cloud Apps, block indicators are created in Defender for Endpoint for all unsanctioned cloud applications. While Microsoft does its best to keep the list of urls or indicators for an app up to date, however it is beyond control that the app vendors could add, change, use different urls for different types of their app such as web, desktop, or mobile, and so on, resulting in inconsistent unsanctioned behavior for an app or app type due to missing url or an indicator in the catalog. If app vendors use additional or changed URLs that aren't yet represented in the catalog, suggest a change to the cloud app catalog to add those URLs.
+If your organization has enabled integration between endpoint security and SaaS security capabilities in Defender, block indicators are created in Defender for Endpoint for all unsanctioned cloud applications. While Microsoft does its best to keep the list of urls or indicators for an app up to date, however it is beyond control that the app vendors could add, change, use different urls for different types of their app such as web, desktop, or mobile, and so on, resulting in inconsistent unsanctioned behavior for an app or app type due to missing url or an indicator in the catalog. If app vendors use additional or changed URLs that aren't yet represented in the catalog, suggest a change to the cloud app catalog to add those URLs.
 
 ## Supported filters and categories
 

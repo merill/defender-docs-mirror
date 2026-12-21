@@ -31,7 +31,7 @@ ms.collection:
 - usx-security
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.date: 2026-11-15T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 document_id: a6b1c2de-7bed-2f65-c84c-97b8836ba90d
 document_version_independent_id: 98eb7ef5-b61b-b623-521d-538a6e87bc16
@@ -54,7 +54,7 @@ Most Microsoft Defender tables have the same name in Microsoft Sentinel and Adva
 
 Important
 
-Before you stop ingestion, update and validate all dependent queries, detections, workbooks, and automation for all Defender XDR tables. **Configure workspace** stops ingestion for the supported Defender XDR tables at the same time. If ingestion stops first, dependent content might reference data that is no longer arriving in the Microsoft Sentinel workspace.
+Before you stop ingestion for a table, update and validate all dependent queries, detections, workbooks, and automation for that table. If you use **Configure workspace**, it stops ingestion for all supported Defender XDR tables at the same time, so validate every table first. If ingestion stops first, dependent content might reference data that is no longer arriving in the Microsoft Sentinel workspace.
 
 For the full Advanced Hunting schema, see [Understand the Advanced Hunting schema](/en-us/defender-xdr/advanced-hunting-schema-tables).
 
@@ -282,4 +282,4 @@ Before you stop ingestion in Microsoft Sentinel:
 2. **Validate detections.** Confirm that analytics rules and custom detections return the expected results.
 3. **Validate workbooks.** Check tiles, filters, and parameters that reference changed columns or data types.
 4. **Validate automation.** Test playbooks, Logic Apps, and API integrations against the Advanced Hunting response format, and confirm Microsoft Defender permissions and workload scoping for automation identities.
-5. **Stop ingestion.** When all content is updated and validated, stop ingestion for the supported Defender XDR tables. For steps, see [Optimize Microsoft Defender XDR data ingestion](transition-optimize-xdr-ingestion).
+5. **Stop ingestion.** When the content for a table is updated and validated, stop ingestion for that table. For steps, see [Optimize Microsoft Defender XDR data ingestion](transition-optimize-xdr-ingestion).

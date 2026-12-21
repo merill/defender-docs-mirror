@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 1f04bfc8-4a8e-89e8-5dd4-189cc541f2e3
 document_version_independent_id: 1f04bfc8-4a8e-89e8-5dd4-189cc541f2e3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-onelogin.md
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 As an identity and access management solution, OneLogin holds the keys to your organizations most business critical services. OneLogin manages the authentication and authorization processes for your users. Any abuse of OneLogin by a malicious actor or any human error might expose your most critical assets and services to potential attacks.
 
-Connecting OneLogin to Defender for Cloud Apps gives you improved insights into your OneLogin admin activities and managed users sign-ins and provides threat detection for anomalous behavior.
+Connecting OneLogin to Microsoft Defender gives you improved insights into your OneLogin admin activities and managed users sign-ins and provides threat detection for anomalous behavior.
 
 ## Main threats to your OneLogin environment
 
@@ -49,9 +49,9 @@ The main threats to consider in a OneLogin environment include:
 - Insufficient security awareness
 - Unmanaged bring your own device (BYOD)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps you protect your OneLogin environment in the following ways:
+Defender helps you protect your OneLogin environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -81,7 +81,7 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review our best practices for [securing and collaborating with external users](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect OneLogin to Microsoft Defender for Cloud Apps
+## Connect OneLogin to Defender
 
 The following instructions explain how to connect Microsoft Defender for Cloud Apps to your existing OneLogin app using the App Connector APIs. This connection gives you visibility into and control over your organization's OneLogin use.
 
@@ -100,9 +100,9 @@ Perform the following steps in OneLogin to create the credentials required for t
 3. Name the application **Microsoft Defender for Cloud Apps**, and assign **Read all** permissions.
 4. Copy the **Client ID** and the **Client Secret**. You'll enter them when you configure the OneLogin connector in Defender for Cloud Apps.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
-Perform the following steps in Defender for Cloud Apps to create the OneLogin connector:
+Perform the following steps in Defender to create the OneLogin connector:
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. In the **App connectors** page, select **+Connect an app**, followed by **OneLogin**.

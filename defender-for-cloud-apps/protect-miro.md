@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 298ff3c7-e839-03d1-ea92-188981f2d8ae
 document_version_independent_id: 298ff3c7-e839-03d1-ea92-188981f2d8ae
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-miro.md
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Miro is an online workspace that enables distributed, cross-functional teams organize and collaborate on projects. Miro holds critical data of your organization, which makes Miro a target for malicious actors.
 
-Connecting Miro to Defender for Cloud Apps gives you improved insights into your users' activities and provides threat detection using machine learning based anomaly detections. Before you connect, review the prerequisites for connecting Miro to Defender for Cloud Apps to ensure your environment is ready.
+Connecting Miro to Microsoft Defender gives you improved insights into your users' activities and provides threat detection using machine learning based anomaly detections. Before you connect, review the prerequisites for connecting Miro to SaaS security in Microsoft Defender to ensure your environment is ready.
 
 ## Main threats to your Miro environment
 
@@ -49,16 +49,16 @@ The main threats to consider in a Miro environment include the following:
 - Insufficient security awareness
 - Unmanaged bring your own device (BYOD)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps protect your Miro environment in the following ways:
+Defender helps protect your Miro environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
 
 ## Control Miro with policies
 
-The following table lists the detection policies available for Miro in Defender for Cloud Apps.
+The following table lists the detection policies available for Miro in Defender.
 
 | **Type** | **Name** |
 | --- | --- |
@@ -81,7 +81,7 @@ The following table lists the governance actions supported for Miro.
 
 For more information about remediating threats from apps, see [Governing connected apps](governance-actions).
 
-## Connect Miro to Microsoft Defender for Cloud Apps
+## Connect Miro to Defender
 
 This section provides instructions for connecting Microsoft Defender for Cloud Apps to your existing Miro account using the App Connector APIs. This connection gives you visibility into and control over Miro usage.
 
@@ -103,9 +103,9 @@ Perform the following steps in Miro to create the app registration needed for th
 - ‘auditlogs:read’
 - ‘organization:read’
 
-### Connect Microsoft Defender for Cloud Apps
+### Configure the connector in Defender
 
-After you configure Miro, complete the connection in Defender for Cloud Apps by following these steps:
+After you configure Miro, complete the connection in Defender by following these steps:
 
 1. In the [Defender for Cloud Apps](https://portal.cloudAppSecurity.com) portal, navigate to Investigate &gt; Connected apps.
 2. In the **App connectors** page, select **Connect an app**, and choose **Miro**.

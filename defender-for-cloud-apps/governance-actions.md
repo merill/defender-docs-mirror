@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 2f3abc18-bd23-3d69-c082-67a110262ae5
 document_version_independent_id: 2f3abc18-bd23-3d69-c082-67a110262ae5
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/governance-actions.md
@@ -44,11 +44,11 @@ Data Loss Prevention (DLP) file policies in Microsoft Defender for Cloud Apps ar
 
 To maintain file-based data protection, [Migrate file policies to Microsoft Purview](migrate-file-policies-to-purview).
 
-Governance enables you to control what your users do across apps. For connected apps, you can apply governance actions to files or activities. Governance actions are integrated actions you can run on files or activities directly from Microsoft Defender for Cloud Apps. Governance actions control what your users do across connected apps.
+Governance enables you to control what your users do across apps. For connected apps, you can apply governance actions to files or activities. Governance actions are integrated actions you can run on files or activities directly from Microsoft Defender. Governance actions control what your users do across connected apps.
 
 Note
 
-When Microsoft Defender for Cloud Apps attempts to run a governance action on a file but fails because the file is locked, it automatically retries the governance action.
+When Defender attempts to run a governance action on a file but fails because the file is locked, it automatically retries the governance action.
 
 ## Available file governance actions
 
@@ -115,7 +115,7 @@ Note
 
 In SharePoint and OneDrive, Defender for Cloud Apps supports user quarantine only for files in Shared Documents libraries and only for files with Shared Documents in path in English (SharePoint Online) and files in the Documents library (OneDrive for Business). In addition, you must enable the service principal (see [Get servicePrincipal - Microsoft Graph API](/en-us/graph/api/serviceprincipal-get)) to get Malware detection and response support (this service API is enabled by default). Once API is enabled, Defender for Cloud Apps starts getting the logs (with a delay of 24-72 hours).
 
-Microsoft Defender for Office 365 customers can control detected malware files in SharePoint and OneDrive on the **Files** tab of the **Quarantine** page in the Microsoft Defender portal at https://security.microsoft.com/quarantine?viewid=Files. For example, supported activities include recovering files, deleting files, and downloading files in password-protected ZIP files. These activities are limited to files that were not already quarantined by Microsoft Defender for Cloud Apps.
+Microsoft Defender for Office 365 customers can control detected malware files in SharePoint and OneDrive on the **Files** tab of the **Quarantine** page in the Microsoft Defender portal at https://security.microsoft.com/quarantine?viewid=Files. For example, supported activities include recovering files, deleting files, and downloading files in password-protected ZIP files. These activities are limited to files that were not already quarantined by Defender.
 
 Malware governance actions show only for connected apps.
 
@@ -151,11 +151,11 @@ As part of governing connected apps, you can also manage OAuth app permissions. 
 
 ## Governance conflicts
 
-After creating multiple policies, a situation might arise in which the governance actions in multiple policies overlap. In this case, Defender for Cloud Apps processes the governance actions as follows:
+After creating multiple policies, a situation might arise in which the governance actions in multiple policies overlap. In this case, Defender processes the governance actions as follows:
 
 ### Conflicts between policies
 
-Defender for Cloud Apps handles overlapping governance actions between policies based on the following outcomes:
+Defender handles overlapping governance actions between policies based on the following outcomes:
 
 - If two policies contain actions that are contained on in each other (for example, **Remove external shares** is included in **Make private**), Defender for Cloud Apps resolves the conflict and the stronger action is enforced.
 - If the actions are unrelated (for example, **Notify owner** and **Make private**). Both actions take place.
@@ -169,11 +169,11 @@ User sync between on-premises Active Directory and Microsoft Entra ID can affect
 
 ## Review the governance log
 
-The Governance log provides a status record of each task that you set Defender for Cloud Apps to run, including both manual and automatic tasks. These tasks include those you set in policies, governance actions that you set on files and users, and any other action you set Defender for Cloud Apps to take. The Governance log also provides information about the success or failure of these actions. You can choose to retry or revert some of the governance actions from the Governance log.
+The Governance log provides a status record of each task that you set Defender to run, including both manual and automatic tasks. These tasks include those you set in policies, governance actions that you set on files and users, and any other action you set Defender to take. The Governance log also provides information about the success or failure of these actions. You can choose to retry or revert some of the governance actions from the Governance log.
 
 To view the governance log, in the Microsoft Defender Portal, under **Cloud Apps**, select **Governance log**.
 
-The following table is the full list of actions Microsoft Defender for Cloud Apps enables you to take. These actions are enabled in various places throughout the console as described in the **Location** column. Each governance action taken is listed in the Governance Log. When multiple policies overlap, Defender for Cloud Apps enforces the stronger action and resolves conflicts automatically. For detailed information about how governance actions are treated when there are policy conflicts, see the separate [Control cloud apps with policies](control-cloud-apps-with-policies) article.
+The following table is the full list of actions Defender enables you to take. These actions are enabled in various places throughout the console as described in the **Location** column. Each governance action taken is listed in the Governance Log. When multiple policies overlap, Defender enforces the stronger action and resolves conflicts automatically. For detailed information about how governance actions are treated when there are policy conflicts, see the separate [Control cloud apps with policies](control-cloud-apps-with-policies) article.
 
 | Location | Target object type | Governance action | Description | Related connectors |
 | --- | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ The following table is the full list of actions Microsoft Defender for Cloud App
 | File policy and Files | File | Remove editors' ability to share | In Google Drive, the default editor permissions of a file allow sharing as well. This governance action restricts this option and restricts file sharing to the owner. | Google Workspace |
 | File policy and Files | File | [Put in admin quarantine](use-case-admin-quarantine) | Removes any permissions from the file and moves the file to a quarantine folder in a location for the admin. This action enables the admin to review the file and remove it. | Microsoft 365 SharePoint, OneDrive for Business, Box |
 | File policy and Files | File | Apply sensitivity label | Applies a Microsoft Purview Information Protection sensitivity label to files automatically based on the conditions set in the policy. | Box, One Drive, Google Workspace, SharePoint |
-| File policy and Files | File | Remove sensitivity label | Removes a Microsoft Purview Information Protection sensitivity label from files automatically based on the conditions set in the policy. You can remove labels only if they do not include protection, and they were applied from within Defender for Cloud Apps, not labels applied directly in Information Protection. | Box, One Drive, Google Workspace, SharePoint |
+| File policy and Files | File | Remove sensitivity label | Removes a Microsoft Purview Information Protection sensitivity label from files automatically based on the conditions set in the policy. You can remove labels only if they do not include protection, and they were applied from within Defender, not labels applied directly in Information Protection. | Box, One Drive, Google Workspace, SharePoint |
 | File policy, Activity policy, Alerts | App | Require users to sign in again | You can require users to sign in again to all Microsoft 365 and Microsoft Entra apps as a quick and effective remediation for suspicious user activity alerts and compromised accounts. You can find the new governance in the policy settings and the alert pages, next to the Suspend user option. | Microsoft 365, Microsoft Entra ID |
 | Files | File | Restore from user quarantine | Restores a user from being quarantined. | Box |
 | Files | File | Grant read permissions to myself | Grants read permissions for the file for yourself so you can access the file and understand if it has a violation or not. | Google Workspace |

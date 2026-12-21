@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 2a2f1b2b-fe97-e646-2718-1206aa39fe92
 document_version_independent_id: 2a2f1b2b-fe97-e646-2718-1206aa39fe92
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-azure.md
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Azure is a cloud provider that lets your organization host and manage its workloads. Cloud hosting has many benefits, but it can also expose critical assets to threats. These assets include storage with sensitive data, compute resources that run key apps, ports, and virtual private networks.
 
-When you connect Azure to Defender for Cloud Apps, you can secure your assets and spot threats. The service monitors admin and sign-in activity. It alerts you to brute force attacks, misuse of privileged accounts, and unusual VM deletions.
+When you connect Azure to Microsoft Defender, you can secure your assets and spot threats. The service monitors admin and sign-in activity. It alerts you to brute force attacks, misuse of privileged accounts, and unusual VM deletions.
 
 ## Main threats
 
@@ -49,9 +49,9 @@ The main threats to your Azure environment include:
 - Data leakage
 - Resource misconfiguration and insufficient access control
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Use the following best practices to protect your Azure environment with Defender for Cloud Apps:
+Use the following best practices to protect your Azure environment with Defender:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Limit exposure of shared data and enforce collaboration policies](best-practices#limit-exposure-of-shared-data-and-enforce-collaboration-policies)
@@ -81,7 +81,7 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review best practices for [securing and collaborating with guests](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Azure to Microsoft Defender for Cloud Apps
+## Connect Azure to Defender
 
 Use the app connector API to connect your Azure account to Defender for Cloud Apps. This connection gives you visibility into and control over Azure use. To learn how Defender for Cloud Apps protects Azure, see [Protect Azure](protect-azure).
 
@@ -93,17 +93,17 @@ Before you connect Azure to Microsoft Defender for Cloud Apps, make sure that th
 
 ### Scope and limitations
 
-When you connect Azure to Defender for Cloud Apps, keep in mind the following scope and limitations:
+When you connect Azure to Defender, keep in mind the following scope and limitations:
 
 > 
 > - Defender for Cloud Apps displays activities from **all** subscriptions.
-> - User account information is populated in Defender for Cloud Apps as users perform activities in Azure.
-> - Defender for Cloud Apps monitors ARM activities only.
+> - User account information is populated in Defender as users perform activities in Azure.
+> - Defender monitors ARM activities only.
 > 
 
-### Connect Azure to Defender for Cloud Apps
+### Connect Azure to Defender
 
-To connect Azure to Defender for Cloud Apps, follow these steps:
+To connect Azure to Defender, follow these steps:
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. In the **App connectors** page, select **+Connect an app**, followed by **Microsoft Azure**.
@@ -116,4 +116,4 @@ To connect Azure to Defender for Cloud Apps, follow these steps:
 
 Note
 
-After the Azure connection is established, Defender for Cloud Apps pulls data from that point forward.
+After the Azure connection is established, Defender pulls data from that point forward.

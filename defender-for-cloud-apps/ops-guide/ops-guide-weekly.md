@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2023-11-28T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: reference
 document_id: 3ecbc4e9-83e1-780a-9803-348ec498b686
 document_version_independent_id: 3ecbc4e9-83e1-780a-9803-348ec498b686
@@ -33,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Weekly operational guide - Microsoft Defender for Cloud Apps
 
-This article lists weekly operational activities that we recommend you perform with Microsoft Defender for Cloud Apps.
+This article lists weekly operational activities that we recommend you perform with Microsoft Defender.
 
 ## Review SaaS security posture management
 
@@ -41,9 +43,9 @@ This article lists weekly operational activities that we recommend you perform w
 
 **Persona**: Security and Compliance administrators, SOC analysts
 
-SaaS Security Posture Management (SSPM) capabilities in Microsoft Defender for Cloud Apps enable you to get deeper visibility, automatically identify SaaS app misconfigurations, and help you remediate those misconfigurations to improve your organizational security.
+SaaS Security Posture Management (SSPM) capabilities in Defender enable you to get deeper visibility, automatically identify SaaS app misconfigurations, and help you remediate those misconfigurations to improve your organizational security.
 
-Defender for Cloud Apps SSPM features are integrated into Microsoft Defender so that security teams can see their holistic security posture across the enterprise with Microsoft Secure Score.
+Defender SSPM features contribute to Microsoft Secure Score so that security teams can review SaaS security posture alongside other security recommendations.
 
 To view Secure Score recommendations per product, in Microsoft Defender XDR, select **Secure Score** &gt; **Recommended actions**, and group the list by **Product**.
 
@@ -53,7 +55,7 @@ To view Secure Score recommendations per product, in Microsoft Defender XDR, sel
 
 **Persona**: Security and Compliance administrators, SOC analysts
 
-System alerts are raised when a connector, agent, or log collector fails and it's impossible to send a notification to a Defender for Cloud Apps administrator. We recommend checking for system alerts regularly to monitor the health of your app connectors, log collectors, and SIEM agents.
+System alerts are raised when a connector, agent, or log collector fails and it's impossible to send a notification to a Defender administrator. We recommend checking for system alerts regularly to monitor the health of your app connectors, log collectors, and SIEM agents.
 
 If you're using a SIEM agent, system alerts can be sent directly to your SIEM system. In Microsoft Defender XDR, select **Settings &gt; Cloud apps &gt; System &gt; SIEM Agents**, and [configure your SIEM agent](../siem). In the **Data Types** section, select **Alerts**, and make sure the **Alert type filter** contains system alerts.
 
@@ -68,8 +70,8 @@ We also recommend reviewing the following settings to ensure that they're correc
 
 For more information, see:
 
-- [Connect apps to get visibility and control with Microsoft Defender for Cloud Apps](../enable-instant-visibility-protection-and-governance-actions-for-your-apps)
-- [Protect apps with Microsoft Defender for Cloud Apps conditional access app control](../proxy-intro-aad)
+- [Connect apps to get visibility and control with SaaS security in Microsoft Defender](../enable-instant-visibility-protection-and-governance-actions-for-your-apps)
+- [Protect apps with SaaS security conditional access app control in Microsoft Defender](../proxy-intro-aad)
 - [Configure automatic log upload for continuous reports](../discovery-docker)
 - [Managing API tokens](../api-authentication)
 
@@ -79,7 +81,7 @@ For more information, see:
 
 **Persona**: Security administrators
 
-The Microsoft 365 **Message center** helps you to keep track of upcoming changes, including new features, planned maintenance, or other important announcements that might affect your Defender for Cloud Apps environment.
+The Microsoft 365 **Message center** helps you to keep track of upcoming changes, including new features, planned maintenance, or other important announcements that might affect your Defender environment.
 
 For more information, see [Track new and changed features in the Microsoft 365 Message center](/en-us/microsoft-365/admin/manage/message-center).
 
@@ -89,6 +91,6 @@ For more information, see [Track new and changed features in the Microsoft 365 M
 
 **Persona**: Security and Compliance administrators
 
-The Governance log provides a status record of each task that you configure Defender for Cloud Apps to run, including both manual and automatic tasks. These tasks include tasks configured in policies, governance actions that you set on files and users, and any other action you set Defender for Cloud Apps to take.
+The Governance log provides a status record of each task that you configure Defender to run, including both manual and automatic tasks. These tasks include tasks configured in policies, governance actions that you set on files and users, and any other action you set Defender to take.
 
 For more information, see [Governing connected apps](../governance-actions).

@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: adipavekatz
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: adipavekatz
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 47a94209-1960-43b7-54f6-24c167af1720
 document_version_independent_id: 47a94209-1960-43b7-54f6-24c167af1720
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/access-policy-aad.md
@@ -59,9 +59,9 @@ Before you start, make sure that you have the following prerequisites:
     - [Onboard non-Microsoft IdP catalog apps for Conditional Access app control](proxy-deployment-featured-idp)
     - [Onboard non-Microsoft IdP custom apps for Conditional Access app control](proxy-deployment-any-app-idp)
 
-### Sample: Create Microsoft Entra ID Conditional Access policies for use with Defender for Cloud Apps
+### Sample: Create Microsoft Entra ID Conditional Access policies for use with SaaS security in Microsoft Defender
 
-This procedure provides a high-level example of how to create a Conditional Access policy for use with Defender for Cloud Apps.
+This procedure provides a high-level example of how to create a Conditional Access policy for use with Microsoft Defender.
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Conditional Access Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference#conditional-access-administrator).
 2. Browse to **Entra ID** &gt; **Conditional Access** &gt; **Policies**.
@@ -84,7 +84,7 @@ For more information, see [Conditional Access policies](/en-us/azure/active-dire
 
 Note
 
-Microsoft Defender for Cloud Apps uses the **Microsoft Defender for Cloud Apps - Session Controls** enterprise application for user sign-in through Conditional Access App Control. To protect software as a service (SaaS) applications with session controls, allow access to this application.
+Defender uses the **Microsoft Defender for Cloud Apps - Session Controls** enterprise application for user sign-in through Conditional Access App Control. To protect software as a service (SaaS) applications with session controls, allow access to this application.
 
 A Microsoft Entra Conditional Access policy that selects **Block access** under **Grant** and targets this application prevents users from accessing protected applications through session controls. For policies that block all or selected applications, exclude the session controls application under **Target resources** unless blocking it is intentional.
 
@@ -98,9 +98,9 @@ New-MgServicePrincipal -AppId 8a0c2593-9cbc-4f86-a247-beb7aab00d83
 
 Include the **Microsoft Defender for Cloud Apps - Session Controls** application in location-based Conditional Access policies to ensure the policies work correctly.
 
-## Create a Defender for Cloud Apps access policy
+## Create an access policy
 
-This procedure describes how to create a new access policy in Defender for Cloud Apps.
+This procedure describes how to create a new access policy in Microsoft Defender.
 
 1. In Microsoft Defender, select the **Cloud Apps &gt; Policies &gt; Policy management &gt; Conditional Access** tab.
 2. Select **Create policy** &gt; **Access policy**. For example:

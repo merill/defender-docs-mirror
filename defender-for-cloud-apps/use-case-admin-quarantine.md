@@ -14,9 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: mayaabelson
-ms.date: 2025-08-20T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: tutorial
+ms.reviewer: mayaabelson
 document_id: 07d6d03d-c5a4-124e-81c4-de89c4f7708c
 document_version_independent_id: 07d6d03d-c5a4-124e-81c4-de89c4f7708c
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/use-case-admin-quarantine.md
@@ -45,7 +47,7 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 
 [File policies](data-protection-policies) are a great tool for finding threats to your information protection policies. For instance, create file policies that find places where users stored sensitive information, credit card numbers, and third-party ICAP files in your cloud.
 
-In this tutorial, you'll learn how to use Microsoft Defender for Cloud Apps to detect unwanted files stored in your cloud that leave you vulnerable, and take immediate action to stop them in their tracks and lock down the files that pose a threat by using **Admin quarantine** to protect your files in the cloud, remediate problems, and prevent future leaks from occurring.
+In this tutorial, you'll learn how to use the SaaS security capabilities in Microsoft Defender to detect unwanted files stored in your cloud that leave you vulnerable, and take immediate action to stop them in their tracks and lock down the files that pose a threat by using **Admin quarantine** to protect your files in the cloud, remediate problems, and prevent future leaks from occurring.
 
 - Understand how quarantine works
 - Set up admin quarantine
@@ -55,8 +57,8 @@ In this tutorial, you'll learn how to use Microsoft Defender for Cloud Apps to d
 Note
 
 - For a list of apps that support admin quarantine, see the list of [governance actions](governance-actions).
-- Files labeled by Defender for Cloud Apps can't be quarantined.
-- Defender for Cloud Apps admin quarantine actions is limited to 100 actions per day.
+- Files labeled by Defender can't be quarantined.
+- Defender admin quarantine actions is limited to 100 actions per day.
 - Sharepoint sites that are renamed either directly or as part of domain rename can't be used as a folder location for admin quarantine.
 
 1. When a file matches a policy, the **Admin quarantine** option is available for the file.
@@ -111,5 +113,5 @@ When you restore a file:
 
         Note
 
-        Defender for Cloud Apps creates a quarantine folder on the selected site.
+        Defender creates a quarantine folder on the selected site.
     2. For Box, the quarantine folder location and user message can't be customized. The folder location is the drive of the admin who connected Box to Defender for Cloud Apps and the user message is: This file was quarantined to your administrator's drive because it might violate your company's security and compliance policies. Contact your IT administrator for help.

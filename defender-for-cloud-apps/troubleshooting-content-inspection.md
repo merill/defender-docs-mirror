@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2023-01-29T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: troubleshooting-general
 document_id: 78b4e4b0-0c7a-54c2-88d9-82cf8dd818cf
 document_version_independent_id: 78b4e4b0-0c7a-54c2-88d9-82cf8dd818cf
@@ -53,15 +55,15 @@ The table lists each content inspection status and its description.
 | Completed | The content inspection completed successfully. |
 | Not applicable | Content inspection wasn't applicable for this file. This status might appear because no policy requires content inspection of this file or because the file type isn't supported. |
 | Pending | The file is currently in the content inspection queue. |
-| Failed: Download error | Microsoft Defender for Cloud Apps couldn't download the file for inspection. |
+| Failed: Download error | Microsoft Defender couldn't download the file for inspection. |
 | Failed: File is encrypted | The file couldn't be decrypted. If the [Inspect protected files](content-inspection#content-inspection-for-protected-files) setting is active and the file policy has the **Inspect protected files** checkbox selected, this status is expected and can be safely disregarded. |
 | Failed: File is corrupted | The file is corrupted in some way and couldn't be inspected. |
 | Failed: Internal error | Something undetermined went wrong when trying to inspect the file. |
 | Failed: File size exceeded | The file exceeded the maximum file size of 30 MB. |
 | Failed: File is too long and was partially scanned | The file exceeded the maximum of 1 million characters. For the part of the content that was scanned, relevant policy matches were applied. |
-| Failed: File access denied | The file is external to your cloud and couldn't be accessed by Defender for Cloud Apps. |
+| Failed: File access denied | The file is external to your cloud and couldn't be accessed by Defender. |
 | Failed: File was deleted | The file no longer exists in your cloud and couldn't be inspected. |
-| Failed: Unsupported file type | Defender for Cloud Apps can't perform content inspection on this file type. This status may appear because the file type isn't supported or because the file isn't actually in the format of the expected file type. |
+| Failed: Unsupported file type | Defender can't perform content inspection on this file type. This status may appear because the file type isn't supported or because the file isn't actually in the format of the expected file type. |
 
 Note
 

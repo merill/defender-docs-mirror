@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-02-05T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: tutorial
 document_id: 84e966b0-6562-205a-c4c0-e7a6e9504abd
 document_version_independent_id: 84e966b0-6562-205a-c4c0-e7a6e9504abd
@@ -33,18 +35,18 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Detect suspicious user activity using UEBA - Microsoft Defender for Cloud Apps
 
-Microsoft Defender for Cloud Apps includes detections for compromised users, insider threats, data exfiltration, and ransomware activity. The service uses anomaly detection, user and entity behavior analytics (UEBA), and rule-based activity detections to analyze user activity across connected apps.
+Microsoft Defender includes SaaS security detections for compromised users, insider threats, data exfiltration, and ransomware activity. The service uses anomaly detection, user and entity behavior analytics (UEBA), and rule-based activity detections to analyze user activity across connected apps.
 
 Unauthorized or unexpected changes in a cloud environment can introduce security and operational risks. For example, changes to key corporate resources like the servers running your public website or service that you're providing to customers can be compromised.
 
-Defender for Cloud Apps captures and analyzes data from several sources to identify app and user activities in your organization. This analysis gives your security analysts visibility into cloud use. The collected data is correlated, standardized, and enriched with threat intelligence and location details, to provide an accurate, consistent view of suspicious activities.
+Defender captures and analyzes data from several sources to identify app and user activities in your organization. This analysis gives your security analysts visibility into cloud use. The collected data is correlated, standardized, and enriched with threat intelligence and location details, to provide an accurate, consistent view of suspicious activities.
 
 Before tuning detections, configure the following data sources:
 
 | Source | Description |
 | --- | --- |
 | **[Activity log](activity-filters)** | Activities from your [API connected apps](enable-instant-visibility-protection-and-governance-actions-for-your-apps). |
-| **[Discovery log](tutorial-shadow-it)** | Activities extracted from firewall and proxy traffic log that you forward to Defender for Cloud Apps. The logs are analyzed against the [cloud app catalog](risk-score), ranked, and scored based on more than 90 risk factors. |
+| **[Discovery log](tutorial-shadow-it)** | Activities extracted from firewall and proxy traffic log that you forward to Defender. The logs are analyzed against the [cloud app catalog](risk-score), ranked, and scored based on more than 90 risk factors. |
 | **[Proxy log](proxy-intro-aad)** | Activities from your [conditional access app control apps](tutorial-proxy#phase-1-monitor-user-activities-for-anomalies). |
 
 Fine-tune the following policies by setting filters and dynamic thresholds (UEBA) to train their detection models. You can also set suppressions to reduce common false positive detections:
@@ -70,17 +72,17 @@ Learn how to tune user activity detections to identify true compromises and redu
 
 Note
 
-Defender for Cloud Apps uses IP ranges across the service, not only for detections. IP ranges are used in the activity log, Conditional Access, and more. For example, identifying your physical office IP addresses lets you customize the way you view and investigate logs and alerts.
+Defender uses IP ranges across the service, not only for detections. IP ranges are used in the activity log, Conditional Access, and more. For example, identifying your physical office IP addresses lets you customize the way you view and investigate logs and alerts.
 
 ### Review anomaly detection alerts
 
-Defender for Cloud Apps includes a set of anomaly detection alerts to identify different security scenarios. They start to profile user activity and generate alerts as soon as you connect the relevant [app connectors](enable-instant-visibility-protection-and-governance-actions-for-your-apps).
+Defender includes a set of anomaly detection alerts to identify different security scenarios. They start to profile user activity and generate alerts as soon as you connect the relevant [app connectors](enable-instant-visibility-protection-and-governance-actions-for-your-apps).
 
 Start by familiarizing yourself with the [different detection policies](control-cloud-apps-with-policies). Prioritize the top scenarios that you think are most relevant for your organization, and tune the policies accordingly.
 
 ## Phase 2: Tune anomaly detection policies
 
-Defender for Cloud Apps includes several built-in [anomaly detection policies](anomaly-detection-policy#anomaly-detection-policies) that are preconfigured for common security use cases. Popular detections include:
+Defender includes several built-in [anomaly detection policies](anomaly-detection-policy#anomaly-detection-policies) that are preconfigured for common security use cases. Popular detections include:
 
 | Detection | Description |
 | --- | --- |

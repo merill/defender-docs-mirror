@@ -41,7 +41,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 > 
 > *Applies to: Microsoft Defender for Cloud Apps*
 
-This article is updated frequently to let you know what's new in the latest release of Microsoft Defender for Cloud Apps.
+Learn about the latest updates to SaaS security capabilities in Microsoft Defender.
 
 For more information on what's new with other Microsoft Defender security products, see:
 
@@ -81,15 +81,15 @@ For setup guidance, see [Protect your GitHub Enterprise environment](protect-git
 
 ### Automatic enablement of SaaS accounts integration with Identity inventory
 
-Starting **October 15, 2026**, the SaaS accounts integration between Microsoft Defender for Cloud Apps and Identity inventory will transition from opt-in to automatic enablement. The integration will be enabled automatically for eligible tenants that don't use the **User group admin** or **App/instance admin** roles. Eligible tenants don't need to take any action.
+Starting **October 15, 2026**, the SaaS accounts integration between Defender and Identity inventory will transition from opt-in to automatic enablement. The integration will be enabled automatically for eligible tenants that don't use the **User group admin** or **App/instance admin** roles. Eligible tenants don't need to take any action.
 
 For more information, see [Identity inventory integration](https://aka.ms/saas-accounts-integration).
 
 ## August 2026
 
-### Unified RBAC is enabled by default for new Defender for Cloud Apps customers
+### Unified RBAC is enabled by default for new SaaS security customers in Microsoft Defender
 
-Starting in August 2026, Microsoft Defender unified role-based access control (RBAC) is automatically enabled for **new** Defender for Cloud Apps customers. No manual workload activation is required.
+Starting in August 2026, Microsoft Defender unified role-based access control (RBAC) is automatically enabled for **new** Microsoft Defender for Cloud Apps customers. No manual workload activation is required.
 
 Unified RBAC provides a centralized experience for managing roles and permissions across Microsoft Defender products. For more information, see [Microsoft Defender unified role-based access control](/en-us/defender-xdr/manage-rbac) and [Configure admin access in Defender for Cloud Apps](manage-admins).
 
@@ -97,7 +97,7 @@ Unified RBAC provides a centralized experience for managing roles and permission
 
 ### File policies retiring January 6, 2027
 
-File-based data protection is moving from Defender for Cloud Apps to Microsoft Purview. File policies retire on **January 6, 2027**. Review your existing file policies and recreate them as Microsoft Purview DLP or auto-labeling policies before the retirement date. For detailed guidance, including parity gaps and governance action mapping, see [Migrate file policies to Microsoft Purview](migrate-file-policies-to-purview).
+File-based data protection for SaaS security is moving from Defender to Microsoft Purview. File policies retire on **January 6, 2027**. Review your existing file policies and recreate them as Microsoft Purview DLP or auto-labeling policies before the retirement date. For detailed guidance, including parity gaps and governance action mapping, see [Migrate file policies to Microsoft Purview](migrate-file-policies-to-purview).
 
 ### Salesforce connector enhancements (Preview)
 
@@ -127,14 +127,14 @@ To improve accuracy and better protect organizational identities, some security 
 
 The Workday connector now requires only “View” permissions to function. We have removed the “Modify” permission requirement to better align with the principle of least privilege. While existing configurations will continue to work, admins are encouraged to update the Workday account settings to remove these unnecessary rights as a security best practice.
 
-For more information see: [How Defender for Cloud Apps helps protect your Workday environment](protect-workday)
+For more information see: [Protect your Workday environment with SaaS security in Microsoft Defender](protect-workday)
 
 ## December 2025
 
-### Microsoft Defender for Cloud Apps permissions are now integrated with Microsoft Defender unified RBAC
+### SaaS security permissions are now integrated with Microsoft Defender unified RBAC
 
 [Integration of Microsoft Defender for Cloud Apps permissions with Microsoft Defender unified RBAC](/en-us/defender-xdr/whats-new-in-microsoft-defender-urbac#microsoft-defender-for-cloud-apps-permissions-are-now-integrated-with-microsoft-defender-xdr-unified-rbac) is now available worldwide. For more information, see [Map Microsoft Defender for Cloud Apps permissions to the Microsoft Defender unified RBAC permissions](/en-us/defender-xdr/compare-rbac-roles#map-microsoft-defender-xdr-unified-rbac-permissions-to-existing-rbac-permissions). To activate the Defender for Cloud Apps workload, see [Activate Microsoft Defender unified RBAC](/en-us/defender-xdr/activate-defender-rbac).
 
 ### Increased availability of App governance unused app insights feature (Preview)
 
-The Microsoft Defender for Cloud Apps app governance unused app insights feature helps administrators identify and manage unused Microsoft 365-connected OAuth apps, enforce policy-based governance, and use advanced hunting queries for better security. This feature is now available for most commercial cloud customers. For more information, see [Secure apps with app hygiene features](app-governance-secure-apps-app-hygiene-features).
+The Defender app governance unused app insights feature helps administrators identify and manage unused Microsoft 365-connected OAuth apps, enforce policy-based governance, and use advanced hunting queries for better security. This feature is now available for most commercial cloud customers. For more information, see [Secure apps with app hygiene features](app-governance-secure-apps-app-hygiene-features).

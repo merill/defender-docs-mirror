@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-10-14T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1030
+ms.custom: msecd-doc-authoring-1032
 document_id: 81db79b3-9a9b-e0eb-bdb1-bc97c64a0de1
 document_version_independent_id: 81db79b3-9a9b-e0eb-bdb1-bc97c64a0de1
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/caac-known-issues.md
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 ## Overview
 
-This article lists known limits for Conditional Access app control in Microsoft Defender for Cloud Apps. These limits cover file size, content inspection, encrypted files, IPv6 support, reverse proxy sessions, and Microsoft Edge in-browser protection. Review this page when you set up policies or fix unexpected behavior.
+This article lists known limits for Conditional Access app control for SaaS security in Microsoft Defender. These limits cover file size, content inspection, encrypted files, IPv6 support, reverse proxy sessions, and Microsoft Edge in-browser protection. Review this page when you set up policies or fix unexpected behavior.
 
 To learn more about security limitations, contact our support team.
 
@@ -98,7 +98,7 @@ The following built-in app, context loss, and file upload limitations apply only
 
 ### Built-in app and browser plug-in limitations
 
-Conditional Access app control in Defender for Cloud Apps modifies underlying application code. It doesn't currently support built-in apps or browser extensions.
+Conditional Access app control in Defender modifies underlying application code. It doesn't currently support built-in apps or browser extensions.
 
 As an administrator, you might want to define default system behavior for when a policy can't be enforced. You can choose to either allow access or totally block it.
 
@@ -135,7 +135,7 @@ The following table lists example results when you define the **Block upload of 
 
 ### Teams add-ins launched from proxied Google Workspace sessions
 
-When you use Defender for Cloud Apps session control with Google Workspace, launching Microsoft Teams or Teams-integrated functionality from within a proxied Gmail session might not be supported. Certain third-party and nested application authentication flows use separate authentication contexts that can't be maintained through the session proxy. In these scenarios, the Teams experience might bypass the proxied session or fail to load as expected. This behavior is by design and is a known limitation of the current architecture.
+When you use Defender session control with Google Workspace, launching Microsoft Teams or Teams-integrated functionality from within a proxied Gmail session might not be supported. Certain third-party and nested application authentication flows use separate authentication contexts that can't be maintained through the session proxy. In these scenarios, the Teams experience might bypass the proxied session or fail to load as expected. This behavior is by design and is a known limitation of the current architecture.
 
 To work around this limitation, access Microsoft Teams directly rather than launching it from within the proxied Google Workspace session.
 
@@ -173,7 +173,7 @@ When a session policy is enforced using Microsoft Edge in-browser protection and
 
 Example Scenario:
 
-A user was originally assigned a CA policy for Salesforce along with a Defender for Cloud Apps session policy to block file downloads. As a result, downloads were blocked when the user accessed Salesforce in Microsoft Edge.
+A user was originally assigned a CA policy for Salesforce along with a Defender session policy to block file downloads. As a result, downloads were blocked when the user accessed Salesforce in Microsoft Edge.
 
 Although the admin later removed the CA policy, the user still experiences the download block in Microsoft Edge due to cached policy data.
 

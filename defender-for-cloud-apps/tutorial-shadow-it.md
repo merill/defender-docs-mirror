@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2023-01-29T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: tutorial
 document_id: db4eba66-321b-1861-73b1-891b61338729
 document_version_independent_id: db4eba66-321b-1861-73b1-891b61338729
@@ -45,9 +47,9 @@ In this tutorial, you'll learn how to use cloud discovery to discover which apps
 
 Tip
 
-By default, Defender for Cloud Apps can't discover apps that aren't in the catalog.
+By default, Microsoft Defender can't discover apps that aren't in the catalog.
 
-To see Defender for Cloud Apps data for an app that's not currently in the catalog, we recommend that you [check our roadmap](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=Microsoft%20Defender%20for%20Identity) or [create a custom app](cloud-discovery-custom-apps).
+To see Defender data for an app that's not currently in the catalog, we recommend that you [check our roadmap](https://www.microsoft.com/en-us/microsoft-365/roadmap?filters=Microsoft%20Defender%20for%20Identity) or [create a custom app](cloud-discovery-custom-apps).
 
 ## How to discover and manage Shadow IT in your network
 
@@ -60,8 +62,8 @@ Use this process to roll out Shadow IT cloud discovery in your organization.
 1. **Discover Shadow IT**: Identify your organization's security posture by running cloud discovery in your organization to see what's actually happening in your network. For more information, see [Set up cloud discovery](set-up-cloud-discovery). This can be done using any of the following methods:
 
     - Get up and running quickly with cloud discovery by integrating with [Microsoft Defender for Endpoint](mde-integration). This native integration enables you to immediately start collecting data on cloud traffic across your Windows 10 and Windows 11 devices, on and off your network.
-    - For coverage on all devices connected to your network, it's important to deploy the [Defender for Cloud Apps log collector](discovery-docker) on your firewalls and other proxies to collect data from your endpoints and send it to Defender for Cloud Apps for analysis.
-    - Integrate Defender for Cloud Apps with your proxy. Defender for Cloud Apps natively integrates with some third-party proxies, including [Zscaler](zscaler-integration).
+    - For coverage on all devices connected to your network, it's important to deploy the [Defender for Cloud Apps log collector](discovery-docker) on your firewalls and other proxies to collect data from your endpoints and send it to Defender for analysis.
+    - Integrate Defender with your proxy. Defender natively integrates with some third-party proxies, including [Zscaler](zscaler-integration).
 
     Because policies are different across user groups, regions, and business groups, you might want to create a dedicated Shadow IT report for each of these units. For more information, see [Create custom continuous reports](discovery-docker-windows#optional---create-custom-continuous-reports).
 
@@ -85,8 +87,8 @@ Use this process to roll out Shadow IT cloud discovery in your organization.
 
 ### Phase 3: Manage your apps
 
-- **Manage cloud apps**: Defender for Cloud Apps helps you with the process for managing app use in your organization. After you identified the different patterns and behaviors used in your organization, you can create new custom app tags in order to classify each app according to its business status or justification. These tags can be then used for specific monitoring purposes, for example, identify high traffic that is going to apps that are tagged as risky cloud storage apps. App tags can be managed under **Settings** &gt; **Cloud Apps** &gt; **Cloud Discovery** &gt; **App tags**. These tags can then be used later for filtering in the cloud discovery pages and creating policies using them.
-- **Manage discovered apps using Microsoft Entra Gallery**: Defender for Cloud Apps also uses its native integration with Microsoft Entra ID to enable you to manage your discovered apps in Microsoft Entra Gallery. For apps that already appear in the Microsoft Entra Gallery, you can apply single sign-on and manage the app with Microsoft Entra ID. To do so, on the row where the relevant app appears, choose the three dots at the end of the row, and then choose **Manage app with Microsoft Entra ID**.
+- **Manage cloud apps**: Defender helps you with the process for managing app use in your organization. After you identified the different patterns and behaviors used in your organization, you can create new custom app tags in order to classify each app according to its business status or justification. These tags can be then used for specific monitoring purposes, for example, identify high traffic that is going to apps that are tagged as risky cloud storage apps. App tags can be managed under **Settings** &gt; **Cloud Apps** &gt; **Cloud Discovery** &gt; **App tags**. These tags can then be used later for filtering in the cloud discovery pages and creating policies using them.
+- **Manage discovered apps using Microsoft Entra Gallery**: Defender also uses its native integration with Microsoft Entra ID to enable you to manage your discovered apps in Microsoft Entra Gallery. For apps that already appear in the Microsoft Entra Gallery, you can apply single sign-on and manage the app with Microsoft Entra ID. To do so, on the row where the relevant app appears, choose the three dots at the end of the row, and then choose **Manage app with Microsoft Entra ID**.
 
     [![Manage app in Microsoft Entra gallery.](media/manage-app-in-azure-ad-gallery.png)](media/manage-app-in-azure-ad-gallery.png#lightbox)
 - **Continuous monitoring**: Now that you've thoroughly investigated the apps, you might want to set policies that monitor the apps and provide control where needed.
@@ -97,7 +99,7 @@ Look at the alerts page and use the **Policy type** filter to look at app discov
 
 ### Phase 4: Advanced Shadow IT discovery reporting
 
-In addition to the reporting options available in Defender for Cloud Apps, you can integrate cloud discovery logs into Microsoft Sentinel for further investigation and analysis. Once the data is in Microsoft Sentinel, you can view it in dashboards, run queries using Kusto query language, export queries to Microsoft Power BI, integrate with other sources, and create custom alerts. For more information, see [Microsoft Sentinel integration](siem-sentinel).
+In addition to the reporting options available in Defender, you can integrate cloud discovery logs into Microsoft Sentinel for further investigation and analysis. Once the data is in Microsoft Sentinel, you can view it in dashboards, run queries using Kusto query language, export queries to Microsoft Power BI, integrate with other sources, and create custom alerts. For more information, see [Microsoft Sentinel integration](siem-sentinel).
 
 ### Phase 5: Control sanctioned apps
 

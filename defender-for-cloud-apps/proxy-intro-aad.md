@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2024-02-29T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: concept-article
 document_id: 06eae519-607a-1b9b-e13b-c47831679d7b
 document_version_independent_id: 06eae519-607a-1b9b-e13b-c47831679d7b
@@ -33,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Conditional Access app control - Microsoft Defender for Cloud Apps
 
-In today’s workplace, it’s not enough to understand what happened in your cloud environment after the fact, you need to stop breaches and data leaks as they happen. That includes preventing employees from intentionally or accidentally putting your data and organization at risk. Microsoft Defender for Cloud Apps helps you strike the right balance: enabling productivity with the best cloud apps while protecting your data in real time. It delivers deep visibility and control over **browser-based sessions** through integration with any identity provider (IdP), using powerful [access](access-policy-aad) and [session](session-policy-aad) policies.
+In today’s workplace, it’s not enough to understand what happened in your cloud environment after the fact, you need to stop breaches and data leaks as they happen. That includes preventing employees from intentionally or accidentally putting your data and organization at risk. Microsoft Defender helps you strike the right balance: enabling productivity with the best cloud apps while protecting your data in real time. It delivers deep visibility and control over **browser-based sessions** through integration with any identity provider (IdP), using powerful [access](access-policy-aad) and [session](session-policy-aad) policies.
 
 For example:
 
@@ -48,17 +50,17 @@ For example:
 
 Microsoft Edge users benefit from [direct, in-browser protection](in-browser-protection). A lock ![](media/in-browser-protection/lock.png) icon on the browser's address bar indicates this protection.
 
-Users of other browsers are redirected via reverse proxy to Defender for Cloud Apps. Those browsers display an `*.mcas.ms` suffix in the link's URL. For example, if the app URL is `myapp.com`, the app URL is updated to `myapp.com.mcas.ms`.
+Users of other browsers are redirected via reverse proxy to Defender. Those browsers display an `*.mcas.ms` suffix in the link's URL. For example, if the app URL is `myapp.com`, the app URL is updated to `myapp.com.mcas.ms`.
 
 To prevent bypassing this protection, admins should configure access policies to block native client access and allow only browser-based sessions.
 
-This article describes Conditional Access app control in Defender for Cloud Apps through [Microsoft Entra Conditional Access](/en-us/entra/identity/conditional-access/overview) policies.
+This article describes Conditional Access app control in Defender through [Microsoft Entra Conditional Access](/en-us/entra/identity/conditional-access/overview) policies.
 
 ## Activities in Conditional Access app control
 
 Conditional Access app control uses access policies and session policies to monitor and control user app access and sessions in real time, across your organization.
 
-Each policy has conditions to define *who* (which user or group of users), *what* (which cloud apps), and *where* (which locations and networks) the policy is applied to. After you determine the conditions, route your users first to Defender for Cloud Apps. There, you can apply the access and session controls to help protect your data.
+Each policy has conditions to define *who* (which user or group of users), *what* (which cloud apps), and *where* (which locations and networks) the policy is applied to. After you determine the conditions, route your users first to Defender. There, you can apply the access and session controls to help protect your data.
 
 Conditional Access policies are applied at the application level, not at the individual file level. As a result, you can't exclude specific files from the policy settings.
 
@@ -77,22 +79,22 @@ Access and session policies include the following types of activities:
 
 For more information, see:
 
-- [Create Microsoft Defender for Cloud Apps access policies](access-policy-aad)
-- [Create Microsoft Defender for Cloud Apps session policies](session-policy-aad)
+- [Create SaaS security access policies in Microsoft Defender](access-policy-aad)
+- [Create SaaS security session policies in Microsoft Defender](session-policy-aad)
 
 ## Usability
 
 Conditional Access app control doesn't require you to install anything on the device, so it's ideal when you're monitoring or controlling sessions from unmanaged devices or partner users.
 
-Defender for Cloud Apps uses patented heuristics to identify and control user activities in the target app. The heuristics are designed to optimize and balance security with usability.
+Defender uses patented heuristics to identify and control user activities in the target app. The heuristics are designed to optimize and balance security with usability.
 
 In some rare scenarios, blocking activities on the server side renders the app unusable, so organizations secure these activities only on the client side. This approach makes them potentially susceptible to exploitation by malicious insiders.
 
 ## System performance and data storage
 
-Defender for Cloud Apps uses Azure datacenters around the world to provide optimized performance through geolocation. A user's session might be hosted outside a particular region, depending on traffic patterns and their location. However, to help protect user privacy, these datacenters don't store any session data.
+Defender uses Azure datacenters around the world to provide optimized performance through geolocation. A user's session might be hosted outside a particular region, depending on traffic patterns and their location. However, to help protect user privacy, these datacenters don't store any session data.
 
-Defender for Cloud Apps proxy servers don't store data at rest. When we cache content, we follow the requirements laid out in [RFC 7234 (HTTP caching)](https://tools.ietf.org/html/rfc7234) and cache only public content.
+Defender proxy servers don't store data at rest. When we cache content, we follow the requirements laid out in [RFC 7234 (HTTP caching)](https://tools.ietf.org/html/rfc7234) and cache only public content.
 
 ## Supported apps and clients
 
@@ -105,11 +107,11 @@ Additionally, if you're using Microsoft Entra ID apps, apply session and access 
 
 Microsoft Entra ID apps are also automatically onboarded for Conditional Access app control, whereas apps that use other IdPs must be [onboarded manually](conditional-access-app-control-how-to-overview).
 
-Defender for Cloud Apps identifies apps by using data from the cloud app catalog. If you customized apps with plug-ins, you must add any associated custom domains to the relevant app in the catalog. For more information, see [Find your cloud app and calculate risk scores](risk-score).
+Defender identifies apps by using data from the cloud app catalog. If you customized apps with plug-ins, you must add any associated custom domains to the relevant app in the catalog. For more information, see [Find your cloud app and calculate risk scores](risk-score).
 
 Note
 
-You can't use installed apps that have *noninteractive* sign-in flows, such as the Authenticator app and other built-in apps, with access controls. Our recommendation in that case is to craft an access policy in the Microsoft Entra admin center in addition to Microsoft Defender for Cloud Apps access policies.
+You can't use installed apps that have *noninteractive* sign-in flows, such as the Authenticator app and other built-in apps, with access controls. Our recommendation in that case is to craft an access policy in the Microsoft Entra admin center in addition to Defender access policies.
 
 ## Scope of support for session control
 
@@ -149,6 +151,6 @@ After configuring policies, verify behavior across supported and unsupported cli
 
 ## App support for TLS 1.2+
 
-Defender for Cloud Apps uses Transport Layer Security (TLS) 1.2+ protocols to provide encryption. Built-in client apps and browsers that don't support TLS 1.2+ aren't accessible when you configure them with session control.
+Defender uses Transport Layer Security (TLS) 1.2+ protocols to provide encryption. Built-in client apps and browsers that don't support TLS 1.2+ aren't accessible when you configure them with session control.
 
-However, software as a service (SaaS) apps that use TLS 1.1 or earlier appear in the browser as using TLS 1.2+ when you configure them with Defender for Cloud Apps.
+However, software as a service (SaaS) apps that use TLS 1.1 or earlier appear in the browser as using TLS 1.2+ when you configure them with Defender.

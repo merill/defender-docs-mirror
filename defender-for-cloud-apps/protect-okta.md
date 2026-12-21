@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.reviewer: amitmishaeli
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: 65831163-8ddb-a181-d64a-621765842201
 document_version_independent_id: 65831163-8ddb-a181-d64a-621765842201
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 As an identity and access management solution, Okta holds the keys to your organizations most business critical services. Okta manages the authentication and authorization processes for your users and customers. Any abuse of Okta by a malicious actor or any human error might expose your most critical assets and services to potential attacks.
 
-Connecting Okta to Defender for Cloud Apps gives you improved insights into your Okta admin activities, managed users, and customer sign-ins and provides threat detection for anomalous behavior.
+Connecting Okta to Microsoft Defender gives you improved insights into your Okta admin activities, managed users, and customer sign-ins and provides threat detection for anomalous behavior.
 
 Use this app connector to access SaaS Security Posture Management (SSPM) features, via security controls reflected in Microsoft Secure Score. [Learn more](/en-us/microsoft-365/security/defender/microsoft-secure-score).
 
@@ -46,16 +46,16 @@ Use this app connector to access SaaS Security Posture Management (SSPM) feature
 
 - Compromised accounts and insider threats
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps you protect your Okta environment with the following best practices:
+Defender helps you protect your Okta environment with the following best practices:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
 
 ## SaaS security posture management for Okta
 
-Connect Okta to Microsoft Defender for Cloud Apps using the procedure below to automatically get security recommendations in Microsoft Secure Score.
+Connect Okta to Defender using the procedure below to automatically get security recommendations in Microsoft Secure Score.
 
 In Secure Score, select **Recommended actions** and filter by **Product** = **Okta**. For example, recommendations for Okta include:
 
@@ -97,7 +97,7 @@ To connect Okta to Defender for Cloud Apps:
 - Make sure you use an account with Super Admin permissions.
 - Make sure your Okta account is verified.
 
-## Connect Okta to Microsoft Defender for Cloud Apps
+## Connect Okta to Defender
 
 The following procedure provides instructions for connecting Microsoft Defender for Cloud Apps to your existing Okta account using the connector APIs. This connection gives you visibility into and control over Okta use. For information about how Defender for Cloud Apps protects Okta, see [Protect Okta](protect-okta).
 
@@ -107,9 +107,9 @@ Use this app connector to access SaaS Security Posture Management (SSPM) feature
 
 In the Okta console, create a token for the API. Copy the token value. You will need the token value later.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
-Perform the following steps in Defender for Cloud Apps to complete the Okta connection:
+Perform the following steps in Defender to complete the Okta connection:
 
 1. In the Microsoft Defender Portal, select **Settings** &gt; **Cloud Apps**.
 2. Under **Connected apps**, select **App Connectors**.

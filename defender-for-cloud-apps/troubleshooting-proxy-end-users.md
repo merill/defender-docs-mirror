@@ -14,9 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2024-05-15T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
 ms.topic: troubleshooting
-ms.custom: sfi-image-nochange
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 document_id: d2bb8ce0-279a-d905-0599-2aa716f74db4
 document_version_independent_id: d2bb8ce0-279a-d905-0599-2aa716f74db4
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/troubleshooting-proxy-end-users.md
@@ -34,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Troubleshooting access and session controls for end-users - Microsoft Defender for Cloud Apps
 
-This article provides Microsoft Defender for Cloud Apps admins with guidance on how to investigate and resolve common access and session control issues as experienced by end-users.
+This article provides admins of SaaS security capabilities in Microsoft Defender with guidance on how to investigate and resolve common access and session control issues as experienced by end-users.
 
 ## Check minimum requirements
 
@@ -45,11 +46,11 @@ Before you start troubleshooting, make sure your environment meets the following
 | **Licensing** | Make sure you have a valid [license](https://aka.ms/M365EnterprisePlans) for Microsoft Defender for Cloud Apps. |
 | **Single Sign-On (SSO)** | Apps must be configured with one of the supported single sign-on (SSO) solutions:  - Microsoft Entra ID using SAML 2.0 or OpenID Connect 2.0 - Non-Microsoft IdP using SAML 2.0 |
 | **Browser support** | Session controls are available for browser-based sessions on the latest versions of the following browsers: - Microsoft Edge- Google Chrome- Mozilla Firefox- Apple Safari In-browser protection for Microsoft Edge also has specific requirements, including the user signed in with their work profile. For more information, see [In-browser protection requirements](in-browser-protection#in-browser-protection-requirements). |
-| **Downtime** | Defender for Cloud Apps allows you to define the default behavior to apply if there's a service disruption, such as a component not functioning correctly. For example, you might choose to harden (block) or bypass (allow) users from taking actions on potentially sensitive content when the normal policy controls can't be enforced. To configure the default behavior during system downtime, in Microsoft Defender XDR, go to **Settings** &gt; **Conditional Access App Control** &gt; **Default behavior** &gt; **Allow** or **Block** access. |
+| **Downtime** | Defender allows you to define the default behavior to apply if there's a service disruption, such as a component not functioning correctly. For example, you might choose to harden (block) or bypass (allow) users from taking actions on potentially sensitive content when the normal policy controls can't be enforced. To configure the default behavior during system downtime, in Microsoft Defender XDR, go to **Settings** &gt; **Conditional Access App Control** &gt; **Default behavior** &gt; **Allow** or **Block** access. |
 
 ## User monitoring page isn't appearing
 
-When routing a user through the Defender for Cloud Apps, you can notify the user that their session is monitored. By default, the user monitoring page is enabled.
+When routing a user through the Defender, you can notify the user that their session is monitored. By default, the user monitoring page is enabled.
 
 This section describes the troubleshooting steps we recommend you taking if the user monitoring page is enabled but doesn't appear as expected.
 
@@ -162,7 +163,7 @@ In some scenarios, navigating to a link might result in the user landing on the 
 
 Tip
 
-Defender for Cloud Apps maintains a list of apps that are known to suffer from context loss. For more information, see [Context loss limitations](caac-known-issues#context-loss-limitations).
+Defender maintains a list of apps that are known to suffer from context loss. For more information, see [Context loss limitations](caac-known-issues#context-loss-limitations).
 
 **Recommended steps**
 
@@ -176,7 +177,7 @@ Microsoft Edge users benefit from in-browser protection, aren't redirected to a 
 
 ## Blocking downloads cause PDF previews to be blocked
 
-Occasionally, when you preview or print PDF files, apps initiate a download of the file. This causes Defender for Cloud Apps to intervene to ensure the download is blocked and that data isn't leaked from your environment.
+Occasionally, when you preview or print PDF files, apps initiate a download of the file. This causes Defender to intervene to ensure the download is blocked and that data isn't leaked from your environment.
 
 For example, if you created a session policy to block downloads for Outlook Web Access (OWA), then previewing or printing PDF files might be blocked, with a message like this:
 
@@ -215,7 +216,7 @@ If you receive a message like this, contact Microsoft’s support to address it 
 
 Attackers can craft URLs that appear to lead to trusted domains but actually redirect users to malicious sites. For users protected by the session/suffix-based solution, an attacker might attempt to bypass controls by appending the mcas.ms suffix to a malicious URL, exploiting the assumption that such URLs are safe.
 
-To mitigate this, Microsoft Defender for Cloud Apps redirects any mcas.ms URL lacking valid session context to Entra ID for authentication, effectively blocking such exploits.
+To mitigate this, Defender redirects any mcas.ms URL lacking valid session context to Entra ID for authentication, effectively blocking such exploits.
 
 However, legitimate mcas.ms URLs without context can exist, for example, if a user clicks on an old browser bookmark. In such cases, the user will first be redirected to Entra ID. If their identity provider (IdP) is not Entra ID, they will need to manually remove the mcas.ms suffix to proceed.
 
@@ -223,5 +224,5 @@ However, legitimate mcas.ms URLs without context can exist, for example, if a us
 
 When troubleshooting apps, there are some more things to consider:
 
-- **Session controls support for modern browsers** Defender for Cloud Apps session controls now includes support for the new Microsoft Edge browser based on Chromium. While we continue supporting the most recent versions of Internet Explorer and the legacy version of Microsoft Edge, the support is limited and we recommend using the new Microsoft Edge browser.
-- **Session controls protect limitation** Co-Auth labeling under **"protect"** action isn't supported by Defender for Cloud Apps session controls. For more information, see [Enable coauthoring for files encrypted with sensitivity labels](/en-us/purview/sensitivity-labels-coauthoring#if-you-need-to-disable-this-feature).
+- **Session controls support for modern browsers** Defender session controls now includes support for the new Microsoft Edge browser based on Chromium. While we continue supporting the most recent versions of Internet Explorer and the legacy version of Microsoft Edge, the support is limited and we recommend using the new Microsoft Edge browser.
+- **Session controls protect limitation** Co-Auth labeling under **"protect"** action isn't supported by Defender session controls. For more information, see [Enable coauthoring for files encrypted with sensitivity labels](/en-us/purview/sensitivity-labels-coauthoring#if-you-need-to-disable-this-feature).

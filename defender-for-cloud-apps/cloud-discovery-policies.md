@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: dfc81556-3815-02eb-ccb4-93e02c386164
 document_version_independent_id: dfc81556-3815-02eb-ccb4-93e02c386164
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/cloud-discovery-policies.md
@@ -35,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Create cloud discovery policies - Microsoft Defender for Cloud Apps
 
-You can create app discovery policies to alert you when new apps are detected. Defender for Cloud Apps also searches all the logs in your cloud discovery for anomalies. This article explains how to create and configure app discovery policies to monitor newly discovered apps, and how to use cloud discovery anomaly detection to identify unusual usage patterns in your environment.
+Use the SaaS security capabilities in Microsoft Defender to create app discovery policies that alert you when new apps are detected. Microsoft Defender also searches all the logs in your cloud discovery for anomalies. This article explains how to create and configure app discovery policies to monitor newly discovered apps, and how to use cloud discovery anomaly detection to identify unusual usage patterns in your environment.
 
 ## Creating an app discovery policy
 
@@ -78,7 +78,7 @@ In the **Trigger a policy match if all the following occur on the same day** sec
 
 ## Cloud discovery anomaly detection
 
-Defender for Cloud Apps searches all the logs in your cloud discovery for anomalies. For instance, when a user, who never used Dropbox before, suddenly uploads 600 GB to it, or when there are a lot more transactions than usual on a particular app. The anomaly detection policy is enabled by default. It's not necessary to configure a new policy for it to work. However, you can fine-tune which types of anomalies you want to be alerted about in the default policy.
+Defender searches all the logs in your cloud discovery for anomalies. For instance, when a user, who never used Dropbox before, suddenly uploads 600 GB to it, or when there are a lot more transactions than usual on a particular app. The anomaly detection policy is enabled by default. It's not necessary to configure a new policy for it to work. However, you can fine-tune which types of anomalies you want to be alerted about in the default policy.
 
 1. In the Microsoft Defender Portal, under **Cloud Apps**, go to **Policies** -&gt; **Policy management**. Then select the **Shadow IT** tab.
 2. Select **Create policy** and select **Cloud Discovery anomaly detection policy**.
@@ -94,7 +94,7 @@ Defender for Cloud Apps searches all the logs in your cloud discovery for anomal
 
     Important
 
-    When you configure an app discovery policy and select **Apply to &gt; All continuous reports**, multiple alerts are generated for each discovery stream, including the global stream which aggregates data from all sources. To control alert volume, select **Apply to &gt; Specific continuous reports** and choose only the relevant streams for your policy. Learn more: [Defender for Cloud apps continuous risk assessment reports](set-up-cloud-discovery#snapshot-and-continuous-risk-assessment-reports)
+    When you configure an app discovery policy and select **Apply to &gt; All continuous reports**, multiple alerts are generated for each discovery stream, including the global stream which aggregates data from all sources. To control alert volume, select **Apply to &gt; Specific continuous reports** and choose only the relevant streams for your policy. Learn more: [SaaS security continuous risk assessment reports in Microsoft Defender](set-up-cloud-discovery#snapshot-and-continuous-risk-assessment-reports)
 6. Select the dates during which the anomalous activity occurred to trigger the alert under **Raise alerts only for suspicious activities occurring after date.**
 7. Set a **Daily alert limit** under **Alerts**. Select if the alert is sent as an email. Then provide email addresses as needed.
 

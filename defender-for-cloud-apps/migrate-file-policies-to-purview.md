@@ -15,8 +15,8 @@ ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
 ms.topic: how-to
-ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-08-28T00:00:00Z
+ms.custom: msecd-doc-authoring-1032
+ms.date: 2026-11-11T00:00:00Z
 ai-usage: ai-assisted
 document_id: 0b8afd93-874d-1529-e6e7-ee85ffaea0c7
 document_version_independent_id: 0b8afd93-874d-1529-e6e7-ee85ffaea0c7
@@ -37,14 +37,14 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Important
 
-Data Loss Prevention (DLP) file policies in Microsoft Defender for Cloud Apps are being retired:
+Data loss prevention (DLP) file policies for SaaS security in Microsoft Defender are retiring:
 
 - SharePoint and OneDrive workloads: January 6, 2027.
 - Non-Microsoft workloads: April 30, 2027.
 
 To maintain file-based data protection, Migrate file policies to Microsoft Purview.
 
-Defender for Cloud Apps continues to provide SaaS app discovery, posture management, and threat detection. File-based data protection is moving to Microsoft Purview.
+Defender continues to provide SaaS app discovery, posture management, and threat detection. File-based data protection is moving to Microsoft Purview.
 
 ## Prerequisites
 
@@ -206,10 +206,10 @@ If an issue persists after you try the workaround, contact your support channel 
 
 The following table compares file policy capabilities with their Microsoft Purview equivalents. Use it to confirm where protection stays the same and to plan alternatives for capabilities that don't have a direct equivalent.
 
-| Capability | Defender for Cloud Apps | Microsoft Purview | Recommended action |
+| Capability | Defender | Microsoft Purview | Recommended action |
 | --- | --- | --- | --- |
 | Architecture | API-based scanning of existing files | API-based for cloud apps, plus proactive scanning for Exchange, Teams, and endpoints | No action needed; protection is equivalent or better |
-| Policy structure | One policy with one set of filters and actions | One policy with multiple rules, each with its own conditions and actions | Recreate each Defender for Cloud Apps file policy as one or more Purview DLP rules |
+| Policy structure | One policy with one set of filters and actions | One policy with multiple rules, each with its own conditions and actions | Recreate each Defender file policy as one or more Purview DLP rules |
 | Sensitivity labeling | Governance action inside file policy | Separate auto-labeling policy in Information Protection | Create a Purview auto-labeling policy for each labeling file policy |
 | Sharing remediation | Remove specific collaborators, change link access, remove public access | Block everyone, people outside the organization, or specific external domains or users; doesn't change existing sharing | Use Restrict access actions; use Power Automate to remove existing sharing |
 | User quarantine | Dedicated user quarantine folder | File quarantine for SharePoint and OneDrive moves the file to an admin-controlled quarantine site and removes user access | Use the native file quarantine action; use Power Automate only for custom destination or workflow requirements |
@@ -222,9 +222,9 @@ The following table compares file policy capabilities with their Microsoft Purvi
 
 ### File policy condition mapping
 
-The following table maps specific Defender for Cloud Apps file policy conditions to their Purview equivalents.
+The following table maps specific Defender file policy conditions to their Purview equivalents.
 
-| Defender for Cloud Apps condition | Purview equivalent | Equivalent support | Notes |
+| Defender condition | Purview equivalent | Equivalent support | Notes |
 | --- | --- | --- | --- |
 | Access level: External or Public | Content is shared from Microsoft 365 with people outside my organization | Equivalent |  |
 | Access level: Internal | Content is shared from Microsoft 365 only with people inside my organization | Equivalent |  |
@@ -244,14 +244,14 @@ The following table maps specific Defender for Cloud Apps file policy conditions
 
 ### Microsoft app support
 
-| Defender for Cloud Apps app | Purview location | Equivalent support | Notes |
+| Defender app | Purview location | Equivalent support | Notes |
 | --- | --- | --- | --- |
 | SharePoint Online | SharePoint sites | Equivalent |  |
 | OneDrive for Business | OneDrive accounts | Equivalent |  |
 
 Important
 
-Policies in Defender for Cloud Apps and Purview can't coexist. Running equivalent policies in both products at the same time creates enforcement conflicts. Disable Defender for Cloud Apps policies only after you validate and turn on the Purview policies.
+Equivalent file policies in Defender and Purview can't coexist. Running equivalent policies in both products at the same time creates enforcement conflicts. Disable Defender policies only after you validate and turn on the Purview policies.
 
 ## Migrate Defender DLP detection and response policies to Microsoft Purview DLP policies
 
@@ -268,7 +268,7 @@ Create equivalent DLP policies in Microsoft Purview for each file policy you cat
     - If your file policy used regular expression patterns, recreate them as custom sensitive information types in Purview.
 6. Configure protective actions that match your file policy governance actions:
 
-    | Defender for Cloud Apps governance action | Purview DLP equivalent | Equivalent support | Notes |
+    | Defender governance action | Purview DLP equivalent | Equivalent support | Notes |
     | --- | --- | --- | --- |
     | Notify file owner | User notifications: Notify who last modified | Equivalent |  |
     | Notify specific users | User notifications: Notify specific people | Equivalent |  |

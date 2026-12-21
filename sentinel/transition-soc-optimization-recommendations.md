@@ -32,7 +32,7 @@ ms.collection:
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-ms.date: 2026-11-15T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 document_id: f0fba616-f658-fe93-3175-418d441b449e
 document_version_independent_id: 490ec67e-9ff6-e671-eb97-4a81d543d7f9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/transition-soc-optimization-recommendations.md
@@ -60,7 +60,7 @@ The migration tool and the migration, validation, completion, and alert compatib
 
 Important
 
-Update and validate dependent content table by table, including queries, detections, permissions, workbooks, automation, and data collection rules (DCRs). You can't stop ingestion for a single table. After all tables are done, **Configure workspace** stops ingestion for the supported Defender XDR tables in the workspace at the same time, except tables with analytics retention set to 180 days or more, which stay ingested. If ingestion stops before content is updated, existing content can stop receiving data, which creates coverage gaps.
+Update and validate dependent content table by table, including queries, detections, permissions, workbooks, automation, and data collection rules (DCRs). After the content for a table is validated, stop ingestion for that table in its retention settings. You can also stop all supported Defender XDR tables in the workspace at once with **Configure workspace**. If ingestion stops before content is updated, existing content can stop receiving data, which creates coverage gaps.
 
 ## Prerequisites
 
@@ -91,9 +91,9 @@ Review SOC optimization recommendations to identify Microsoft Defender XDR table
 4. Note the table and the workspace for each recommendation.
 5. For each table, identify all content and integrations that depend on the corresponding Microsoft Sentinel data.
 
-The recommendation details pane and the **Update your content to use Defender data** side panel include a **Before stopping ingestion** section. It explains how data collection rules (DCRs) and user and entity behavior analytics (UEBA) are affected when you stop ingestion. For what this means and what to do, see Check data collection rules and transformations before you stop ingestion.
+The recommendation details pane and the **Update your content to use Defender data** side panel can include a **Before stopping ingestion** section. It appears for some tables and tenants. It explains how data collection rules (DCRs) and user and entity behavior analytics (UEBA) are affected when you stop ingestion. For what this means and what to do, see Check data collection rules and transformations before you stop ingestion.
 
-Don't stop ingestion until you've reviewed and validated the dependencies for all affected tables.
+Don't stop ingestion for a table until you've reviewed and validated its dependencies.
 
 ## Track your progress
 
@@ -105,17 +105,128 @@ To see what to do and track your progress, select **See what you need to do** on
 
 The **Update your content to use Defender data** side panel opens. The panel shows:
 
-- **Content counts**: the number of analytics rules, workbooks, and playbooks that use the tables.
+- **Content counts**: the number of analytics rules, workbooks, and Logic App playbooks that use the tables.
 - **Lower Defender data costs recommendations**: a progress bar for **Resolved recommendations** (for example, 3/10), and the number of recommendations in each status: **Not started**, **In progress**, **Completed**, and **Dismissed**.
+- **Export recommendations**: downloads one Excel file with all your recommendations and the content that uses each table. See Export your recommendations to Excel.
 - **What you gain**: the value of moving your content to Defender data.
 - **What to do**: the steps to follow. These match the steps in Work through Lower Defender data costs recommendations.
-- **Before stopping ingestion**: how data collection rules (DCRs) and UEBA are affected when you stop ingestion.
+- **Before stopping ingestion** (for some tables and tenants): how data collection rules (DCRs) and UEBA are affected when you stop ingestion.
 - **Required permissions**: the roles you need.
 - A note that only tables with 90 days of retention or less are included.
 
-[![Screenshot of the Update your content to use Defender data side panel, showing content counts and recommendation progress.](media/transition-soc-optimization-recommendations/soc-optimization-progress-panel.png)](media/transition-soc-optimization-recommendations/soc-optimization-progress-panel.png#lightbox)
+[![Screenshot of the Update your content to use Defender data side panel with content counts, progress, and Export recommendations.](media/transition-soc-optimization-recommendations/soc-optimization-progress-panel.png)](media/transition-soc-optimization-recommendations/soc-optimization-progress-panel.png#lightbox)
 
-A recommendation is resolved when its status is set to **Completed** or **Dismissed**. When all **Lower Defender data costs** recommendations are **Completed** or **Dismissed**, the banner and the section header link no longer appear. After you've updated and validated all dependent content, stop ingestion as described in Work through Lower Defender data costs recommendations.
+A recommendation is resolved when its status is set to **Completed** or **Dismissed**. When all **Lower Defender data costs** recommendations are **Completed** or **Dismissed**, the banner and the section header link no longer appear. After you've updated and validated the content for a table, stop ingestion for that table as described in Work through Lower Defender data costs recommendations.
+
+## Export your recommendations to Excel
+
+Use the export to download one Excel file with your **Lower Defender data costs** recommendations and the analytics rules, workbooks, and Logic App playbooks that use each table. Use the file to plan the work for multiple tables and workspaces, assign owners, and track progress outside the portal.
+
+The file is created when you select the button. It shows the data at the time of export. To get the latest status, export again.
+
+Before you export:
+
+- You need the **Security operations** &gt; **Security data** &gt; **Security data basics (read)** permission in Defender unified role-based access control (RBAC).
+- The file includes only the workspaces that you have permission to view. If you can't see a workspace in the portal, its recommendations aren't in your file.
+- The export isn't available in multitenant management. Open the Defender portal for one tenant.
+
+### Export the file
+
+You can export from two places. Both create the same file, with all Lower Defender data costs recommendations for the workspaces you can view.
+
+- **Side panel:** On the **SOC optimization** page, select **See what you need to do** (or **View progress**) on the **Lower Defender data costs** banner. In the **Update your content to use Defender data** side panel, select **Export recommendations**.
+- **Recommendation page:** Open a Lower Defender data costs recommendation, select **View full details**, and then select **Export all recommendations for this tenant**. The file includes all recommendations, not only the one that's open.
+
+When the file is ready, the portal shows **Download started**. The file name includes the tenant name and the export time in UTC, for example `Lower-Defender-data-costs_Contoso_2026-12-21_0930.xlsx`.
+
+If the portal says **There's nothing to export**, no content in the workspaces you can view uses these tables, and no file is downloaded.
+
+### What's in the file
+
+The file has three sheets.
+
+| Sheet | What it shows |
+| --- | --- |
+| **Read me** | What the file is, the export details (tenant, export time in UTC, schema version, workspaces included), any warnings, how to use the file, and what each status and column means. |
+| **Summary** | For each table, the number of items in each migration status, and a total. An item that uses several tables is counted once per table. |
+| **Recommendations** | One row for each analytics rule, workbook, or Logic App playbook that uses a table, in each workspace. Filters are on. The header rows and the first two columns are frozen. Rows are sorted by table, workspace, type, and name. |
+
+An item that uses more than one table appears once for each table. The **OtherDefenderTablesQueried** column lists the other tables, so you can update the item once.
+
+#### Columns on the Recommendations sheet
+
+| Group | Columns | What they tell you |
+| --- | --- | --- |
+| Recommendation | RowType, Table, RecommendationName, RecommendationState | The table and the recommendation. **RecommendationState** is the status in the portal: Active, In progress, Completed, or Dismissed. It's separate from **MigrationStatus**. |
+| Workspace | WorkspaceName | The workspace that the recommendation applies to. |
+| Artifact | ArtifactType, ArtifactName, OtherDefenderTablesQueried, ArtifactEnabledState | The analytics rule, workbook, or Logic App playbook, and the other tables it uses. For analytics rules, **ArtifactEnabledState** is Enabled, Disabled, or Unknown. |
+| Migration | MigrationStatus, Reason, BlockerCategory, BlockerCode, BlockerDetail | Where the item stands and, for analytics rules that can't migrate yet, why. |
+| Customer tracking | CustomerOwner, CustomerOutcomeVerified, CustomerCutoverApproved, CustomerNotes | Empty columns for your own tracking. **CustomerOutcomeVerified** and **CustomerCutoverApproved** have a Yes/No list. Microsoft doesn't fill in or read these columns. |
+| Details & IDs | DiscoveryNote, WorkspaceId, ArtifactId | A note about the row, if something couldn't be loaded, and the IDs. |
+
+#### Migration status values
+
+| MigrationStatus | Applies to | Meaning | What to do |
+| --- | --- | --- | --- |
+| **Ready to migrate** | Analytics rules | The rule can move to a custom detection. | Migrate it. See Migrate analytics rules with the migration tool. |
+| **Migration unavailable** | Analytics rules | The rule can't migrate yet. **Reason** names the blocker category, and **BlockerDetail** explains each blocker. | Fix the rule, or [convert it manually](transition-custom-detections). |
+| **Validation required** | Analytics rules | The rule was migrated. Review and validate the new custom detection. | Validate it, then complete the migration. |
+| **Completed** | Analytics rules | Migration is done. | Check the other dependencies for the table. |
+| **Manual update needed** | Workbooks and Logic App playbooks | The migration tool doesn't cover this content, and its updates can't be tracked automatically. | Update it to use Defender data. Track your progress in the Customer columns. |
+| *(blank)* | Analytics rules | The status couldn't be read when you exported. **Reason** says why. | See the next table. |
+
+Some rows need a closer look:
+
+| What you see | What it means | What to do |
+| --- | --- | --- |
+| **MigrationStatus** is blank, and **BlockerCategory** is **Check failed – not a rule problem** | The migration check couldn't finish because of a service error. This isn't a problem with the rule. | Nothing. The rule is checked again automatically. If you change the rule, it's checked again sooner. Export again later. |
+| **MigrationStatus** is blank, and **Reason** is **Status unavailable – export again** | The export couldn't read the status for this rule. | Export again. |
+| **Ready to migrate**, and **BlockerCategory** is **Migration step failed – try again** | The last migration attempt didn't finish. This isn't a problem with the rule. | Migrate the rule again. |
+| **DiscoveryNote** has text | Something about this row couldn't be loaded, for example the name. The ID is shown instead. | Check the item in the portal before you act on the row. |
+
+Note
+
+On the **Analytic rules** tab, a rule whose check failed shows **Migration unavailable**. In the file, the same rule has a blank **MigrationStatus** and the category **Check failed – not a rule problem**, so you can tell it apart from a real blocker.
+
+#### Blocker categories
+
+| BlockerCategory | What it covers |
+| --- | --- |
+| **Rule setting not supported** | A rule setting that custom detections don't support yet, such as some alert grouping, incident, or threshold settings. |
+| **Entity mapping** | Entity types or identifiers that can't be mapped. |
+| **Query not supported** | Query features that custom detections don't support, such as some functions, cross-workspace queries, or near-real-time limits. |
+| **Query error** | The query has errors, or the hunting service rejected it. |
+| **Schedule or limit** | Frequency, lookback, or tenant limits. |
+| **Check failed – not a rule problem** | A service error during the check. |
+| **Migration step failed – try again** | A migration attempt that didn't finish. |
+| **Other – see detail** | Any other blocker. Read **BlockerDetail**. |
+
+A rule can have more than one blocker. **BlockerCategory** lists each category once. **BlockerCode** and **BlockerDetail** have one line for each blocker.
+
+### Use the file to track your work
+
+Use the **Recommendations** sheet to plan the work for each table and record your progress:
+
+1. On the **Recommendations** sheet, filter by **Table** or **WorkspaceName**.
+2. Check **MigrationStatus**. Start with **Migration unavailable**. **Reason** and **BlockerDetail** say why each rule can't migrate yet.
+3. Migrate the **Ready to migrate** rules, and update the **Manual update needed** workbooks and Logic App playbooks.
+4. Use the Customer columns to record an owner, whether the outcome is verified, and whether the cutover is approved.
+
+Important
+
+- Each export is a new file. Your entries in the Customer columns aren't saved to the portal, and a new export doesn't include them. To keep them, copy them to the new file by **WorkspaceId**, **Table**, and **ArtifactId**.
+- The file doesn't change any status in the portal. Set the status of each recommendation in the portal, as described in Work through Lower Defender data costs recommendations.
+- Before you stop ingesting a table, check that your detections, workbooks, and Logic App playbooks work on Defender data, including content that the file doesn't list. See Identify dependent content.
+
+### What the file doesn't include
+
+- **Content that hasn't used the table in the last 90 days.** Content is found from usage in the last 90 days. Deleted or changed items might still appear, and some items, such as functions, parsers, or very new content, might be missing.
+- **Tables that no content uses.** A table that no analytics rule, workbook, or Logic App playbook uses isn't listed.
+- **Tables with more than 90 days of retention.** Only tables with 90 days of retention or less have Lower Defender data costs recommendations.
+- **Workspaces that you can't view.**
+- **Other content**, such as hunting queries, summary rules, data collection rules (DCRs), and external tools. Check these separately.
+
+If the export couldn't read everything, the **Read me** sheet lists the warnings, and the **Summary** sheet shows a warning line. For example, **This file is not complete: some workspaces could not be read. Export again.** If your environment is larger than Excel's row limit, the last row on the **Recommendations** sheet says that some recommendations are missing.
 
 ## Review a Lower Defender data costs recommendation
 
@@ -125,34 +236,34 @@ Each recommendation covers one table in one workspace. Select a recommendation t
 | --- | --- |
 | **Why we recommend this** | Why SOC optimization recommends this change for the table. |
 | **Monthly estimated data volume** | The estimated monthly data volume for the table. |
-| **What we've found** | The number of analytics rules, workbooks, and playbooks that use the table. |
-| **What to do** | The steps to update your content. |
-| **Before stopping ingestion** | How data collection rules (DCRs) and, for some tables, UEBA are affected when you stop ingestion. |
+| **What we've found** | The number of analytics rules, workbooks, and Logic App playbooks that use the table. |
+| **What to do** | The steps to update your content. The last step has an **Open table settings** button that opens the table's settings, where you can stop ingesting the table. |
+| **Before stopping ingestion** | Shown for some tables and tenants. How data collection rules (DCRs) and, for some tables, UEBA are affected when you stop ingestion. |
 | **Table details** | Details about the table. The pane shows: "Data is calculated and refreshed every 24 hours." |
 
 In the pane, you can select **Change status**, **Provide feedback**, or **View full details**.
 
 [![Screenshot of a Lower Defender data costs recommendation details pane with Why we recommend this, What we've found, and What to do sections.](media/transition-soc-optimization-recommendations/soc-optimization-recommendation-pane.png)](media/transition-soc-optimization-recommendations/soc-optimization-recommendation-pane.png#lightbox)
 
-Select **View full details** to open the recommendation page. The **Analytic rules**, **Playbooks**, and **Workbooks** tabs list the content that uses the table. To migrate analytics rules, use the **Analytic rules** tab. For more information, see Migrate analytics rules with the migration tool.
+Select **View full details** to open the recommendation page. The **Analytic rules**, **Logic App playbooks**, and **Workbooks** tabs list the content that uses the table. To download all your recommendations in one Excel file, select **Export all recommendations for this tenant**. For more information, see Export your recommendations to Excel. To migrate analytics rules, use the **Analytic rules** tab. For more information, see Migrate analytics rules with the migration tool.
 
-[![Screenshot of a Lower Defender data costs recommendation page with the Analytic rules, Playbooks, and Workbooks tabs.](media/transition-soc-optimization-recommendations/soc-optimization-recommendation-page.png)](media/transition-soc-optimization-recommendations/soc-optimization-recommendation-page.png#lightbox)
+[![Screenshot of a Lower Defender data costs recommendation page with the export button and the content tabs.](media/transition-soc-optimization-recommendations/soc-optimization-recommendation-page.png)](media/transition-soc-optimization-recommendations/soc-optimization-recommendation-page.png#lightbox)
 
 Note
 
-- The **Analytic rules**, **Playbooks**, and **Workbooks** tabs list content that queried the table in the last 90 days. The lists refresh every 24 hours, so recent changes might not show yet, and deleted content might still be listed. A list can also include content that uses the table through a parser or function, or that only mentions the table in a comment. For analytics rules, this includes detections that use Advanced Security Information Model (ASIM) normalization. Review each item before you change it.
-- The list shows only analytics rules, workbooks, and playbooks. If it's empty, still check for other content that uses the table, such as hunting queries, summary rules, DCRs, and external tools, before you set the status to **Completed**.
+- The **Analytic rules**, **Logic App playbooks**, and **Workbooks** tabs list content that queried the table in the last 90 days. The lists refresh every 24 hours, so recent changes might not show yet, and deleted content might still be listed. A list can also include content that uses the table through a parser or function, or that only mentions the table in a comment. For analytics rules, this includes detections that use Advanced Security Information Model (ASIM) normalization. Review each item before you change it.
+- The list shows only analytics rules, workbooks, and Logic App playbooks. If it's empty, still check for other content that uses the table, such as hunting queries, summary rules, DCRs, and external tools, before you set the status to **Completed**.
 
 ## Work through Lower Defender data costs recommendations
 
-Do steps 1–5 for each recommendation. Do step 6 once, after all recommendations are complete.
+Do these steps for each recommendation.
 
 1. Update Defender role-based access control (RBAC). Make sure that the users, groups, and automation identities that use the data have the required permissions in Microsoft Defender. For more information, see Update permissions and roles.
 2. Open each **Lower Defender data costs** recommendation, and review the content that uses the table.
 3. Update the content to query Defender data with Advanced Hunting. To migrate analytics rules, see Migrate analytics rules with the migration tool. For other content, see Update dependent content.
 4. Test the updated content. For more information, see Validate your updated content.
 5. Set the status of the recommendation manually. When you start, select **Change status** &gt; **In progress**. When you finish, set the status to **Completed**. If you don't plan to act on the recommendation, set the status to **Dismissed**.
-6. After you complete all **Lower Defender data costs** recommendations, stop ingesting Defender XDR data into Log Analytics for the supported Defender XDR tables in the workspace. In the Defender portal, go to **Setup & configuration** &gt; **Data management** &gt; **Data & connectors**, select the **Tables** tab, and then select **Configure workspace**. Stopping this ingestion lowers your costs.
+6. After you complete the recommendation, stop ingesting the table into Log Analytics. In the recommendation's **What to do** section, select **Open table settings** &gt; **Data retention settings**, and then select **Stop streaming to Log Analytics**. For details, see [Stop duplicate ingestion for one Defender XDR table](manage-table-tiers-retention-isoc#stop-streaming-for-a-table). Stopping this ingestion lowers your costs. To stop all supported tables at once after all recommendations are complete, select **Configure workspace** on the **Tables** tab.
 
 Note
 
@@ -259,7 +370,7 @@ Use the preview migration tool to migrate one rule or all eligible rules in a re
 
 Important
 
-The original analytics rule remains enabled while the custom detection is created and validated. Only **Complete migration** disables the original rule. Don't stop ingestion until you've validated all dependent content for all Defender XDR tables.
+The original analytics rule remains enabled while the custom detection is created and validated. Only **Complete migration** disables the original rule. Don't stop ingestion for a table until you've validated all content that depends on it.
 
 ### Review rule eligibility
 
@@ -393,11 +504,11 @@ Complete validation for one table before continuing to the next table.
 
 Some organizations use a [data collection rule (DCR)](/en-us/azure/azure-monitor/data-collection/data-collection-rule-overview) to change Microsoft Defender XDR data before it's stored in their Microsoft Sentinel workspace. For example, they filter rows, send part of the data to the data lake, hide fields, or add new fields. This is also called a [workspace transformation, or a workspace transformation DCR](/en-us/azure/azure-monitor/data-collection/data-collection-transformations). [Filter and split rules](transformation-filter-split) that you create on the **Tables** page in the Defender portal also use a DCR.
 
-This section applies to you if a DCR changes a Microsoft Defender XDR table (XDR table). Most of it matters when you stop ingestion with **Configure workspace**. The user and entity behavior analytics (UEBA) part applies if UEBA uses the DeviceLogonEvents table. If you don't use DCRs on XDR tables, you can skip this section.
+This section applies to you if a DCR changes a Microsoft Defender XDR table (XDR table). Most of it matters when you stop ingestion for the table. The user and entity behavior analytics (UEBA) part applies if UEBA uses the DeviceLogonEvents table. If you don't use DCRs on XDR tables, you can skip this section.
 
 ### What happens when you stop ingestion
 
-A DCR runs only on data that's ingested into your Microsoft Sentinel workspace. When you select **Configure workspace** on the **Tables** tab of **Data & connectors**, Defender XDR tables are no longer ingested into the workspace, so the DCR no longer applies to them. Tables with analytics retention set to 180 days or more stay ingested, and their DCR keeps working. The original, unchanged data stays available in Defender for 90 days, and you can query it in [Advanced Hunting](/en-us/defender-xdr/advanced-hunting-overview).
+A DCR runs only on data that's ingested into your Microsoft Sentinel workspace. When you stop streaming a table to Log Analytics, from the table's retention settings or for all supported tables with **Configure workspace**, the table is no longer ingested into the workspace, so the DCR no longer applies to it. Tables that you keep ingesting, including tables with analytics retention set to 180 days or more, keep their DCR working. The original, unchanged data stays available in Defender for 90 days, and you can query it in [Advanced Hunting](/en-us/defender-xdr/advanced-hunting-overview).
 
 You might already see unfiltered data in Advanced Hunting today. [Filter and split rules on XDR tables don't show in Advanced Hunting for the first 30 days of data](transformation-filter-split#known-limitations).
 
@@ -453,16 +564,16 @@ The query lists only the DCR that's linked to each workspace, and skips DCRs tha
 Keep the table ingested in your Microsoft Sentinel workspace. The DCR stays in place and keeps running.
 
 1. In the Defender portal, go to **Setup & configuration** &gt; **Data management** &gt; **Data & connectors**, and select the **Tables** tab.
-2. Select the table, then select **Manage table**. For details, see [Configure table settings in Microsoft Sentinel](manage-table-tiers-retention).
-3. Set the analytics retention to **180 days or more**, and save.
+2. Select the table, then select the **Retention** tab. For details, see [Configure table settings in Microsoft Sentinel](manage-table-tiers-retention).
+3. Don't stop streaming this table. If you plan to use **Configure workspace** for the other tables, first set this table's analytics retention to **180 days or more**, and save.
 
-Do this before you select **Configure workspace**. Data that was already deleted before you change the setting isn't restored.
+Change the retention before you stop ingestion. Data that was already deleted before you change the setting isn't restored.
 
 Additional charges apply when you extend retention beyond the 90 days included with ISOC. For details and pricing, see [Data ingestion, retention, and billing for ISOC in Microsoft Defender](/en-us/defender-xdr/integrated-security-operations-data-billing-retention).
 
 **Option 2: Use the data in Defender**
 
-Keep the table's analytics retention under 180 days. When you select **Configure workspace**, ingestion stops for the table, and you use the original data in Defender, which is kept for 90 days:
+Keep the table's analytics retention at 90 days or less, so that you can stop ingestion for the table. After you stop ingestion, you use the original data in Defender, which is kept for 90 days:
 
 - **Added fields (`_CF`):** calculate them in the query. The source data is in the Defender table. See [Update Microsoft Sentinel content to use Advanced Hunting tables](transition-advanced-hunting-tables).
 - **Exports:** use [streaming export from Defender](/en-us/defender-xdr/streaming-api).
@@ -488,10 +599,10 @@ Before making ingestion changes, review the retention available for the Microsof
 
 Eligible ISOC customers receive 90 days of included retention for supported Microsoft Defender data, Azure Activity data, and Office 365 Activity data.
 
-If you need to keep a DCR working on a table, set that table's retention to 180 days or more before you select **Configure workspace**. See Check data collection rules and transformations.
+If you need to keep a DCR working on a table, don't stop streaming that table. If you use **Configure workspace**, set the table's retention to 180 days or more first. See Check data collection rules and transformations.
 
 For information about supported data, retention, and billing, see [Data ingestion, retention, and billing for ISOC in Microsoft Defender](/en-us/defender-xdr/integrated-security-operations-data-billing-retention).
 
-After you complete all **Lower Defender data costs** recommendations, stop ingesting Defender XDR data into Log Analytics for the supported Defender XDR tables in the workspace. In the Defender portal, go to **Setup & configuration** &gt; **Data management** &gt; **Data & connectors**, select the **Tables** tab, and then select **Configure workspace**. Stopping this ingestion lowers your costs.
+After you complete a **Lower Defender data costs** recommendation, stop ingesting that table into Log Analytics. For steps, see [Stop duplicate ingestion for one Defender XDR table](manage-table-tiers-retention-isoc#stop-streaming-for-a-table).
 
 For more information, see [Optimize Microsoft Defender XDR data ingestion](transition-optimize-xdr-ingestion).

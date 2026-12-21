@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2023-12-13T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: reference
 document_id: d013ad97-10b6-01cd-a28a-6a1fc88602e8
 document_version_independent_id: d013ad97-10b6-01cd-a28a-6a1fc88602e8
@@ -33,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Monthly operational guide - Microsoft Defender for Cloud Apps
 
-This article lists monthly operational activities that we recommend you perform with Microsoft Defender for Cloud Apps.
+This article lists monthly operational activities that we recommend you perform with Microsoft Defender.
 
 Monthly activities can be performed more frequently or as needed, depending on your environment and needs.
 
@@ -45,7 +47,7 @@ Monthly activities can be performed more frequently or as needed, depending on y
 
 Review the policies and make any necessary updates to ensure they're still appropriate for your organization.
 
-- **Check for false positive and benign true positive rates, and adjust policies where rates are too high**. For example, ensure that any new corporate IP address is properly configured in your Defender for Cloud Apps settings to avoid impossible travel false positives.
+- **Check for false positive and benign true positive rates, and adjust policies where rates are too high**. For example, ensure that any new corporate IP address is properly configured in your Defender settings to avoid impossible travel false positives.
 - **Review business needs and assess requirements for custom policies**. For example, is the threat detected by each policy still relevant? Or is there a new, built in solution to detect that threat?
 - **Clear old alerts**. For example:
 

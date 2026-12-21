@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: cb6d12f5-cc5b-d056-3695-71a7e6ff2a82
 document_version_independent_id: cb6d12f5-cc5b-d056-3695-71a7e6ff2a82
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-citrix-sharefile.md
@@ -38,22 +38,22 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Citrix ShareFile is a secure content collaboration, file sharing and sync solution that supports all the document-centric tasks and workflow needs of small and large businesses. Citrix ShareFile holds critical data of your organization, and that critical role makes it a target for malicious actors.
 
-Connecting Citrix ShareFile to Defender for Cloud Apps gives you improved insights into your users' activities and provides threat detection using machine learning based anomaly detections. Before you start, make sure you meet the prerequisites described later in this article.
+Connecting Citrix ShareFile to Microsoft Defender gives you improved insights into your users' activities and provides threat detection using machine learning based anomaly detections. Before you start, make sure you meet the prerequisites described later in this article.
 
 Use this app connector to access SaaS Security Posture Management (SSPM) features, via security controls reflected in Microsoft Secure Score. [Learn more](/en-us/microsoft-365/security/defender/microsoft-secure-score).
 
 ## Main threats to your Citrix ShareFile environment
 
-Connecting Citrix ShareFile to Defender for Cloud Apps helps you address the following threats:
+Connecting Citrix ShareFile to Defender helps you address the following threats:
 
 - Compromised accounts and insider threats
 - Data leakage
 - Insufficient security awareness
 - Unmanaged bring your own device (BYOD)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps can help protect your Citrix ShareFile environment in the following ways:
+Defender can help protect your Citrix ShareFile environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -75,9 +75,9 @@ For more information, see:
 - [Security posture management for SaaS apps](security-saas)
 - [Microsoft Secure Score](/en-us/microsoft-365/security/defender/microsoft-secure-score)
 
-## Connect Citrix ShareFile to Defender for Cloud Apps
+## Connect Citrix ShareFile to Defender
 
-Complete the following prerequisites and steps to connect Citrix ShareFile to Microsoft Defender for Cloud Apps.
+Complete the following prerequisites and steps to connect Citrix ShareFile to Defender.
 
 ### Prerequisites
 
@@ -107,9 +107,9 @@ Perform the following steps to create the API keys required for the connector:
 5. Select **Generate API Key**.
 6. Copy the *Client ID* and *Client Secret*.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
-Use the following steps to configure the Citrix ShareFile connector in Defender for Cloud Apps:
+Use the following steps to configure the Citrix ShareFile connector in Defender:
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. In the **App connectors** page, select **+Connect an app**, followed by **Citrix ShareFile**.

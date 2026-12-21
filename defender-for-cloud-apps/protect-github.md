@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 GitHub Enterprise Cloud is a service that helps organizations store and manage their code, as well as track and control changes to their code. Along with the benefits of building and scaling code repositories in the cloud, your organization's most critical assets might be exposed to threats. Exposed assets include repositories with potentially sensitive information, collaboration and partnership details, and more. Preventing exposure of this data requires continuous monitoring to prevent any malicious actors or security-unaware insiders from exfiltrating sensitive information.
 
-Connecting GitHub Enterprise Cloud to Defender for Cloud Apps gives you improved insights into your users' activities and provides threat detection for anomalous behavior.
+Connecting GitHub Enterprise Cloud to Microsoft Defender gives you improved insights into your users' activities and provides threat detection for anomalous behavior.
 
 Use this app connector to access SaaS Security Posture Management (SSPM) features, via security controls reflected in Microsoft Secure Score. [Learn more](/en-us/microsoft-365/security/defender/microsoft-secure-score).
 
@@ -52,9 +52,9 @@ The main threats to GitHub Enterprise Cloud environments include:
 - Insufficient security awareness
 - Unmanaged bring your own device (BYOD)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps protect your GitHub Enterprise environment with the following best practices:
+Defender helps protect your GitHub Enterprise environment with the following best practices:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -79,9 +79,9 @@ For more information, see:
 
 ## Protect GitHub in real time
 
-Review Defender for Cloud Apps best practices for [securing and collaborating with guests](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls).
+Review Defender best practices for [securing and collaborating with guests](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls).
 
-## Connect GitHub Enterprise Cloud to Microsoft Defender for Cloud Apps
+## Connect GitHub Enterprise Cloud to Defender
 
 Use the following steps to connect Microsoft Defender for Cloud Apps to your existing GitHub Enterprise Cloud organization using the App Connector APIs. This connection gives you visibility into and control over your organization's GitHub Enterprise Cloud use. You can connect at either the **Organization** level or the **Enterprise** level. For more information about how Defender for Cloud Apps protects GitHub Enterprise Cloud, see [Protect GitHub Enterprise](protect-github).
 
@@ -122,7 +122,7 @@ Before you connect GitHub Enterprise Cloud to Defender for Cloud Apps, make sure
 
 ### Verify your GitHub domains
 
-Verifying your domains is optional. We recommend that you do verify your domains so that Defender for Cloud Apps can match the domain emails of your GitHub organization's members to their corresponding Azure Active Directory user.
+Verifying your domains is optional. We recommend that you do verify your domains so that Defender can match the domain emails of your GitHub organization's members to their corresponding Azure Active Directory user.
 
 Domain verification is optional and separate from the GitHub Enterprise Cloud app configuration process. Skip this procedure if your domains are already verified.
 
@@ -131,7 +131,7 @@ Domain verification is optional and separate from the GitHub Enterprise Cloud ap
 
     Note
 
-    Make sure to verify each of the managed domains listed in your Defender for Cloud Apps settings. Managed domains are listed in the Microsoft Defender Portal under **Settings** &gt; **Cloud Apps** &gt; **System** &gt; **Organizational details** &gt; **Managed domains**.
+    Make sure to verify each of the managed domains listed in your Defender settings. Managed domains are listed in the Microsoft Defender Portal under **Settings** &gt; **Cloud Apps** &gt; **System** &gt; **Organizational details** &gt; **Managed domains**.
 
 ### Configure GitHub Enterprise Cloud
 
@@ -167,7 +167,7 @@ Domain verification is optional and separate from the GitHub Enterprise Cloud ap
     - Apps owned by an organization have access to the organization's apps. For more information, see [About OAuth App access restrictions](https://help.github.com/en/github/setting-up-and-managing-organizations-and-teams/about-oauth-app-access-restrictions).
 5. Select the OAuth App you created, and copy the **Client ID** and **Client Secret**.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. In the **App connectors** page, select **+Connect an app**, followed by **GitHub**.
@@ -187,7 +187,7 @@ Domain verification is optional and separate from the GitHub Enterprise Cloud ap
     If you choose **Organization** as the connection level, enter **Client ID**, **Client Secret**, **Organization Login Name**, and **Enterprise slug**.
 6. Select **Connect GitHub**.
 
-    If necessary, enter your GitHub administrator credentials to allow Defender for Cloud Apps access to your team's GitHub Enterprise Cloud instance.
+    If necessary, enter your GitHub administrator credentials to allow Defender access to your team's GitHub Enterprise Cloud instance.
 7. Request access and authorize the app. Defender for Cloud Apps requires different OAuth scopes by connection level:
 
     **Enterprise-level connection**
@@ -209,10 +209,10 @@ Domain verification is optional and separate from the GitHub Enterprise Cloud ap
 
     For more information about OAuth scopes, see [Understanding scopes for OAuth Apps](https://docs.github.com/developers/apps/building-oauth-apps/scopes-for-oauth-apps).
 
-    Back in the Defender for Cloud Apps console, you should receive a message that GitHub was successfully connected.
+    Back in the Defender console, you should receive a message that GitHub was successfully connected.
 8. Work with your GitHub organization owner to grant organization access to the OAuth app created under the GitHub **Third-party access** settings, if your organization enforces OAuth app access restrictions. For more information, see [Enabling OAuth app access restrictions for your organization](https://docs.github.com/en/organizations/managing-oauth-access-to-your-organizations-data/enabling-oauth-app-access-restrictions-for-your-organization).
 
-    The organization owner will find the request from the OAuth app only after connecting GitHub to Defender for Cloud Apps.
+    The organization owner will find the request from the OAuth app only after connecting GitHub to Defender.
 9. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**. Make sure the status of the connected App Connector is **Connected**.
 
 After connecting GitHub Enterprise Cloud, you'll receive events for 7 days prior to connection.

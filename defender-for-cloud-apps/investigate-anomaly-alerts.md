@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: gayasalomon
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: gayasalomon
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: b815843b-055b-21e3-177d-631005071b45
 document_version_independent_id: b815843b-055b-21e3-177d-631005071b45
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/investigate-anomaly-alerts.md
@@ -36,19 +36,19 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # How to investigate anomaly detection alerts - Microsoft Defender for Cloud Apps
 
-Microsoft Defender for Cloud Apps provides security detections and alerts for malicious activities. The purpose of this guide is to provide you with general and practical information on each alert, to help with your investigation and remediation tasks. Included in this guide is general information about the conditions for triggering alerts. However, it's important to note that since anomaly detections are nondeterministic by nature, they're only triggered when there's behavior that deviates from the norm. Finally, some alerts might be in preview, so regularly review the official documentation for updated alert status.
+Microsoft Defender provides SaaS security detections and alerts for malicious activities. The purpose of this guide is to provide you with general and practical information on each alert, to help with your investigation and remediation tasks. Included in this guide is general information about the conditions for triggering alerts. However, it's important to note that since anomaly detections are nondeterministic by nature, they're only triggered when there's behavior that deviates from the norm. Finally, some alerts might be in preview, so regularly review the official documentation for updated alert status.
 
 Important
 
-Starting June 2025, Microsoft Defender for Cloud Apps began transitioning anomaly detection policies to a dynamic threat detection model. This model automatically adapts detection logic to the evolving threat landscape, keeping detections current without manual configuration or policy updates. As part of these improvements to overall security, and to provide more accurate and timely alerts the legacy policies will be disabled from the "Policy Management" page.
+Starting June 2025, Microsoft Defender began transitioning anomaly detection policies to a dynamic threat detection model. This model automatically adapts detection logic to the evolving threat landscape, keeping detections current without manual configuration or policy updates. As part of these improvements to overall security, and to provide more accurate and timely alerts the legacy policies will be disabled from the "Policy Management" page.
 
 You will continue to receive the same standard of protection without disruption to your existing security coverage. No action is required from your side.
 
 ## MITRE ATT&CK coverage for anomaly detection alerts
 
-To explain and make it easier to map the relationship between Defender for Cloud Apps alerts and the familiar MITRE ATT&CK Matrix, we've categorized the alerts by their corresponding MITRE ATT&CK tactic. This MITRE ATT&CK mapping makes it easier to understand the suspected attack technique potentially in use when a Defender for Cloud Apps alert is triggered.
+To explain and make it easier to map the relationship between Defender alerts and the familiar MITRE ATT&CK Matrix, we've categorized the alerts by their corresponding MITRE ATT&CK tactic. This MITRE ATT&CK mapping makes it easier to understand the suspected attack technique potentially in use when a Defender alert is triggered.
 
-This guide provides information about investigating and remediating Defender for Cloud Apps alerts in the following MITRE ATT&CK tactic categories:
+This guide provides information about investigating and remediating Defender alerts in the following MITRE ATT&CK tactic categories:
 
 - Initial Access
 - Persistence
@@ -59,7 +59,7 @@ This guide provides information about investigating and remediating Defender for
 
 ## Security alert classifications
 
-Following proper investigation, all Defender for Cloud Apps alerts can be classified as one of the following activity types:
+Following proper investigation, all Defender alerts can be classified as one of the following activity types:
 
 - **True positive (TP)**: An alert on a confirmed malicious activity.
 - **Benign true positive (B-TP)**: An alert on suspicious but not malicious activity, such as a penetration test or other authorized suspicious action.
@@ -83,7 +83,7 @@ The Initial Access alerts indicate that a malicious actor might be attempting to
 
 Note
 
-As part of ongoing improvements to Defender for Cloud Apps alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Activity from a TOR IP address** and **Anonymous proxy activity**.
+As part of ongoing improvements to Defender alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Activity from a TOR IP address** and **Anonymous proxy activity**.
 
 **Description**
 
@@ -138,7 +138,7 @@ The infrequent country detection requires time to learn normal location patterns
 
 Note
 
-As part of ongoing improvements to Defender for Cloud Apps alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Successful logon from a suspicious IP address**.
+As part of ongoing improvements to Defender alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Successful logon from a suspicious IP address**.
 
 Activity from an IP address that has been identified as risky by Microsoft Threat Intelligence or by your organization. These IP addresses were identified as being involved in malicious activities, such as performing password spray, botnet command and control (C&C), and might indicate a compromised account.
 
@@ -161,7 +161,7 @@ Activity from an IP address that has been identified as risky by Microsoft Threa
 
 Activity from the same user in different locations within a time period that is shorter than the expected travel time between the two locations. This can indicate a credential breach, however, it's also possible that the user's actual location is masked, for example, by using a VPN.
 
-To improve accuracy and alert only when there's a strong indication of a breach, Defender for Cloud Apps establishes a baseline on each user in the organization and will alert only when the unusual behavior is detected. The impossible travel policy can be fine-tuned to your requirements.
+To improve accuracy and alert only when there's a strong indication of a breach, Defender establishes a baseline on each user in the organization and will alert only when the unusual behavior is detected. The impossible travel policy can be fine-tuned to your requirements.
 
 **Learning period**
 
@@ -179,7 +179,7 @@ The Impossible travel detection uses a machine learning algorithm that ignores o
     **Recommended action**: Dismiss the alert.
 3. **FP** (Untagged VPN): If you're able to confirm that the IP address range is from a sanctioned VPN.
 
-    **Recommended action**: Dismiss the alert and [add the VPN's IP address range](ip-tags#create-an-ip-address-range) to Defender for Cloud Apps and then use it to tag the VPN's IP address range.
+    **Recommended action**: Dismiss the alert and [add the VPN's IP address range](ip-tags#create-an-ip-address-range) to Defender and then use it to tag the VPN's IP address range.
 
 **Understand the scope of the breach**
 
@@ -239,7 +239,7 @@ The Persistence alerts indicate that a malicious actor might be attempting to ma
 
 ### Activity performed by terminated user
 
-Activity performed by a terminated user can indicate that a terminated employee who still has access to corporate resources is trying to perform a malicious activity. Defender for Cloud Apps profiles users in the organization and triggers an alert when a terminated user performs an activity.
+Activity performed by a terminated user can indicate that a terminated employee who still has access to corporate resources is trying to perform a malicious activity. Defender profiles users in the organization and triggers an alert when a terminated user performs an activity.
 
 **TP**, **B-TP**, or **FP**?
 
@@ -265,7 +265,7 @@ Activity performed by a terminated user can indicate that a terminated employee 
 
 Note
 
-As part of ongoing improvements to Defender for Cloud Apps alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Suspicious email deletion activity**.
+As part of ongoing improvements to Defender alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Suspicious email deletion activity**.
 
 Activities in a single session indicating that, a user performed suspicious email deletions. The deletion type was the "hard delete" type, which makes the email item deleted and not available in the user's mailbox. The deletion was made from a connection that includes uncommon preferences such as ISP, country/region, and user agent. This can indicate an attempted breach of your organization, such as attackers attempting to mask operations by deleting emails related to spam activities.
 
@@ -292,9 +292,9 @@ Activities in a single session indicating that, a user performed suspicious emai
 
 Note
 
-As part of ongoing improvements to Defender for Cloud Apps alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model. If you previously configured governance actions or email notifications for this policy, you can re-enable it at any time in the Microsoft Defender portal &gt; Cloud Apps &gt; Policy management page.
+As part of ongoing improvements to Defender alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model. If you previously configured governance actions or email notifications for this policy, you can re-enable it at any time in the Microsoft Defender portal &gt; Cloud Apps &gt; Policy management page.
 
-Activities indicating that an attacker gained access to a user's inbox and created a suspicious rule. Manipulation rules, such as deleting or moving messages, or folders, from a user's inbox might be an attempt to exfiltrate information from your organization. Similarly, they can indicate an attempt to manipulate information that a user sees or to use their inbox to distribute spam, phishing emails, or malware. Defender for Cloud Apps profiles your environment and triggers alerts when suspicious inbox manipulation rules are detected on a user's inbox. Detecting suspicious inbox manipulation rules might indicate that the user's account is compromised.
+Activities indicating that an attacker gained access to a user's inbox and created a suspicious rule. Manipulation rules, such as deleting or moving messages, or folders, from a user's inbox might be an attempt to exfiltrate information from your organization. Similarly, they can indicate an attempt to manipulate information that a user sees or to use their inbox to distribute spam, phishing emails, or malware. Defender profiles your environment and triggers alerts when suspicious inbox manipulation rules are detected on a user's inbox. Detecting suspicious inbox manipulation rules might indicate that the user's account is compromised.
 
 **TP**, **B-TP**, or **FP**?
 
@@ -319,7 +319,7 @@ The Privilege Escalation alerts indicate that a malicious actor might be attempt
 
 ### Unusual administrative activity (by user)
 
-Activities indicating that an attacker has compromised a user account and performed administrative actions that aren't common for that user. For example, an attacker can try to change a security setting for a user, an operation that is relatively rare for a common user. Defender for Cloud Apps creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
+Activities indicating that an attacker has compromised a user account and performed administrative actions that aren't common for that user. For example, an attacker can try to change a security setting for a user, an operation that is relatively rare for a common user. Defender creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
 
 **Learning period**
 
@@ -345,7 +345,7 @@ The Credential Access alerts indicate that a malicious actor might be attempting
 
 ### Multiple failed login attempts
 
-Failed sign in attempts could indicate on an attempt to breach an account. However, failed logins can also be normal behavior. For example, when a user entered a wrong password by mistake. To achieve accuracy and alert only when there's a strong indication of an attempted breach, Defender for Cloud Apps establishes a baseline of sign in habits for each user in the organization and will only alert when the unusual behavior is detected.
+Failed sign in attempts could indicate on an attempt to breach an account. However, failed logins can also be normal behavior. For example, when a user entered a wrong password by mistake. To achieve accuracy and alert only when there's a strong indication of an attempted breach, Defender establishes a baseline of sign in habits for each user in the organization and will only alert when the unusual behavior is detected.
 
 **Learning period**
 
@@ -461,7 +461,7 @@ Activities indicating that a user shared a Power BI report that might contain se
 
 ### Unusual impersonated activity (by user)
 
-In some software, there are options to allow other users to impersonate other users. For example, email services allow users to authorize other users to send email on their behalf. This activity is commonly used by attackers to create phishing emails in an attempt to extract information about your organization. Defender for Cloud Apps creates a baseline based on the user's behavior and creates an activity when an unusual impersonation activity is detected.
+In some software, there are options to allow other users to impersonate other users. For example, email services allow users to authorize other users to send email on their behalf. This activity is commonly used by attackers to create phishing emails in an attempt to extract information about your organization. Defender creates a baseline based on the user's behavior and creates an activity when an unusual impersonation activity is detected.
 
 **Learning period**
 
@@ -493,9 +493,9 @@ The Exfiltration alerts indicate that a malicious actor might be attempting to s
 
 Note
 
-As part of ongoing improvements to Defender for Cloud Apps alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Suspicious email forwarding rule created by third-party app**.
+As part of ongoing improvements to Defender alert threat protection capabilities, this policy has been disabled, migrated to the new dynamic model and renamed to **Suspicious email forwarding rule created by third-party app**.
 
-Activities indicating that an attacker gained access to a user's inbox and created a suspicious rule. Manipulation rules, such as forward all or specific emails to another email account might be an attempt to exfiltrate information from your organization. Defender for Cloud Apps profiles your environment and triggers alerts when suspicious inbox manipulation rules are detected on a user's inbox. This might indicate that the user's account is compromised.
+Activities indicating that an attacker gained access to a user's inbox and created a suspicious rule. Manipulation rules, such as forward all or specific emails to another email account might be an attempt to exfiltrate information from your organization. Defender profiles your environment and triggers alerts when suspicious inbox manipulation rules are detected on a user's inbox. This might indicate that the user's account is compromised.
 
 **TP**, **B-TP**, or **FP**?
 
@@ -519,7 +519,7 @@ Activities indicating that an attacker gained access to a user's inbox and creat
 
 ### Unusual file download (by user)
 
-Activities indicating that a user performed an unusual number of file downloads from a cloud storage platform when compared to the baseline learned. This can indicate an attempt to gain information about the organization. Defender for Cloud Apps creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
+Activities indicating that a user performed an unusual number of file downloads from a cloud storage platform when compared to the baseline learned. This can indicate an attempt to gain information about the organization. Defender creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
 
 **Learning period**
 
@@ -544,7 +544,7 @@ Establishing a new user's activity pattern requires an initial learning period o
 
 ### Unusual file access (by user)
 
-Activities indicating that a user performed an unusual number of file accesses in SharePoint or OneDrive to files that contain financial data or network data as compared to the baseline learned. This can indicate an attempt to gain information about the organization, whether for financial purposes or for credential access and lateral movement. Defender for Cloud Apps creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
+Activities indicating that a user performed an unusual number of file accesses in SharePoint or OneDrive to files that contain financial data or network data as compared to the baseline learned. This can indicate an attempt to gain information about the organization, whether for financial purposes or for credential access and lateral movement. Defender creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
 
 **Learning period**
 
@@ -566,7 +566,7 @@ The learning period depends on the user's activity. Generally, the learning peri
 
 ### Unusual file share activity (by user)
 
-Activities indicating that a user performed an unusual number of file sharing actions from a cloud storage platform when compared to the baseline learned. This can indicate an attempt to gain information about the organization. Defender for Cloud Apps creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
+Activities indicating that a user performed an unusual number of file sharing actions from a cloud storage platform when compared to the baseline learned. This can indicate an attempt to gain information about the organization. Defender creates a baseline based on the user's behavior and triggers an alert when the unusual behavior is detected.
 
 **Learning period**
 
@@ -589,11 +589,11 @@ Establishing a new user's activity pattern requires an initial learning period o
 
 ### Ransomware activity
 
-Ransomware is a cyberattack in which an attacker locks victims out of their devices or blocks them from accessing their files until the victim pays a ransom. Ransomware can be spread by a malicious shared file or compromised network. Defender for Cloud Apps uses security research expertise, threat intelligence, and learned behavioral patterns to identify ransomware activity. For example, a high rate of file uploads, or files deletions, might represent an encryption process that is common among ransomware operations.
+Ransomware is a cyberattack in which an attacker locks victims out of their devices or blocks them from accessing their files until the victim pays a ransom. Ransomware can be spread by a malicious shared file or compromised network. Defender uses security research expertise, threat intelligence, and learned behavioral patterns to identify ransomware activity. For example, a high rate of file uploads, or files deletions, might represent an encryption process that is common among ransomware operations.
 
 This detection establishes a baseline of the normal working patterns of each user in your organization, such as when the user accesses the cloud and what they commonly do in the cloud.
 
-The Defender for Cloud Apps automated threat detection policies start running in the background from the moment you connect. Using our security research expertise to identify behavioral patterns that reflect ransomware activity in our organization, Defender for Cloud Apps provides comprehensive coverage against sophisticated ransomware attacks.
+The Defender automated threat detection policies start running in the background from the moment you connect. Using our security research expertise to identify behavioral patterns that reflect ransomware activity in our organization, Defender provides comprehensive coverage against sophisticated ransomware attacks.
 
 **Learning period**
 
@@ -619,7 +619,7 @@ Establishing a new user's activity pattern requires an initial learning period o
 
 ### Unusual file deletion activity (by user)
 
-Activities indicating that a user performed an unusual file deletion activity when compared to the baseline learned. This can indicate ransomware attack. For example, an attacker can encrypt a user's files and delete all the originals, leaving only the encrypted versions that can be used to coerce the victim to pay a ransom. Defender for Cloud Apps creates a baseline based on the user's normal behavior and triggers an alert when the unusual behavior is detected.
+Activities indicating that a user performed an unusual file deletion activity when compared to the baseline learned. This can indicate ransomware attack. For example, an attacker can encrypt a user's files and delete all the originals, leaving only the encrypted versions that can be used to coerce the victim to pay a ransom. Defender creates a baseline based on the user's normal behavior and triggers an alert when the unusual behavior is detected.
 
 **Learning period**
 

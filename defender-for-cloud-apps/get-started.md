@@ -14,9 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2025-07-24T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
 ms.topic: quickstart
-ms.custom: sfi-image-nochange
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 document_id: 6dda3bb3-f0b8-9f4b-b027-becd2d5a0392
 document_version_independent_id: 6dda3bb3-f0b8-9f4b-b027-becd2d5a0392
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/get-started.md
@@ -34,9 +35,9 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Get started - Microsoft Defender for Cloud Apps
 
-This quickstart describes how to start working with Microsoft Defender for Cloud Apps on the Microsoft Defender Portal.
+Use the SaaS security capabilities in Microsoft Defender to gain visibility into cloud app use and protect your organization's data. Set up and manage these capabilities in the Defender portal.
 
-Defender for Cloud Apps can help you use the benefits of cloud applications while maintaining control of your corporate resources. Defender for Cloud Apps improves your visibility into cloud activity and helps increase protection over your corporate data.
+Defender can help you use the benefits of cloud applications while maintaining control of your corporate resources. Defender improves your visibility into cloud activity and helps increase protection over your corporate data.
 
 Tip
 
@@ -58,7 +59,7 @@ Microsoft Defender for Cloud Apps depends on the following Microsoft Entra ID ap
 - Microsoft Defender for Cloud Apps - MIP Server (ID: 0858ddce-8fca-4479-929b-4504feeed95e)
 - Microsoft Defender for Cloud Apps - Data Loss Prevention - SPO (ID: 71559765-2fa9-4207-b59f-a8bd85269d4a)
 
-## Access Defender for Cloud Apps
+## Access SaaS security in the Defender portal
 
 1. Obtain a Defender for Cloud Apps license for each user you want protected by Defender for Cloud Apps. For more information, see the [Microsoft 365 licensing datasheet](https://aka.ms/M365EnterprisePlans).
 
@@ -141,7 +142,7 @@ You can use policies to help you monitor trends, see security threats, and gener
 
 **How to page**: [Set up cloud discovery](set-up-cloud-discovery)
 
-**Required task**: Enable Defender for Cloud Apps to view your cloud app use
+**Required task**: Enable Defender to view your cloud app use
 
 1. [Integrate with Microsoft Defender for Endpoint](mde-integration) to automatically enable Defender for Cloud Apps to monitor your Windows 10 and Windows 11 devices inside and outside your corporation.
 2. If you use [Zscaler, integrate](zscaler-integration) it with Defender for Cloud Apps.
@@ -152,7 +153,7 @@ You can use policies to help you monitor trends, see security threats, and gener
     3. On the **Data sources** tab, add your sources.
     4. On the **Log collectors** tab, configure the log collector.
 
-**Migration recommendation** We recommend using Defender for Cloud Apps discovery in parallel with your current CASB solution. Start by configuring automatic firewall log upload to Defender for Cloud Apps [log collectors](discovery-docker). If you use Defender for Endpoint, in the Defender portal, make sure you [turn on the option](mde-integration#how-to-integrate-microsoft-defender-for-endpoint-with-defender-for-cloud-apps) to forward signals to Defender for Cloud Apps. Configuring cloud discovery won't conflict with the log collection of your current CASB solution.
+**Migration recommendation** We recommend using Defender discovery in parallel with your current CASB solution. Start by configuring automatic firewall log upload to Defender [log collectors](discovery-docker). If you use Defender for Endpoint, in the Defender portal, make sure you [turn on the option](mde-integration#how-to-integrate-microsoft-defender-for-endpoint-with-defender-for-cloud-apps) to forward signals to Defender. Configuring cloud discovery won't conflict with the log collection of your current CASB solution.
 
 ### To create a snapshot cloud discovery report
 

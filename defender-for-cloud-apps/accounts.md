@@ -16,10 +16,10 @@ ms.service: defender-for-cloud-apps
 ms.suite: ems
 ms.reviewer: gayasalomon
 ai-usage: ai-assisted
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.custom:
-- msecd-doc-authoring-1016
+- msecd-doc-authoring-1032
 - sfi-image-nochange
 document_id: 2e0fe252-465d-10de-ebdc-922b0d7e0f0a
 document_version_independent_id: 2e0fe252-465d-10de-ebdc-922b0d7e0f0a
@@ -38,11 +38,11 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Investigate accounts from connected apps - Microsoft Defender for Cloud Apps
 
-Microsoft Defender for Cloud Apps shows you account information from your connected applications. This article explains how to view and use the Cloud application accounts inventory to investigate accounts, filter by account type, and take actions on accounts from connected apps.
+Microsoft Defender provides SaaS security capabilities that show you account information from your connected applications. This article explains how to view and use the Cloud application accounts inventory to investigate accounts, filter by account type, and take actions on accounts from connected apps.
 
 After you connect an app using the [App connector](/en-us/defender-cloud-apps/enable-instant-visibility-protection-and-governance-actions-for-your-apps), Defender for Cloud Apps reads account data including permissions, group memberships, aliases, and app usage.
 
-When Defender for Cloud Apps detects a new account in a connected app, for example through activities or file sharing, it adds the account to the accounts list. This lets you see activity from people outside the organization in your cloud apps.
+When Defender detects a new account in a connected app, for example through activities or file sharing, it adds the account to the accounts list. This lets you see activity from people outside the organization in your cloud apps.
 
 You can view the **Cloud application accounts** inventory from the tile at the top of the [Identity Inventory page](/en-us/defender-for-identity/identity-inventory).
 
@@ -78,7 +78,7 @@ Predefined filters include:
 
     ![Icon indicating an admin account, shown as a red tie.](media/accounts-admin-icon.png)
 - **App**: Filter by any connected app used by accounts in your organization.
-- **Groups**: Filter by members of user groups in Defender for Cloud Apps, both built-in and imported user groups.
+- **Groups**: Filter by members of user groups in Defender, both built-in and imported user groups.
 - **Show Admins only**: Filter for admin accounts only.
 
 ### Additional actions for cloud application accounts

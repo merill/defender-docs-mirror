@@ -26,7 +26,7 @@ ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: noak
 ms.topic: how-to
-ms.date: 2026-11-13T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
 document_id: 6fe7ce50-1d91-c3f4-a8bb-67653435110a
@@ -222,22 +222,22 @@ To configure table retention and tier settings in the Microsoft Defender portal,
     The **Tables** page lists all the tables you can manage in the Microsoft Defender portal and each table's current settings.
 2. Select a table on the **Tables** screen.
 
-    Selecting a table opens the table details side panel with more information about the table, including data sources, table description, tier, and retention details.
+    Selecting a table opens the table details panel. The panel has tabs, such as **Overview**, **Data Sources**, **Schema**, **Transformations**, and **Retention**.
 
-    [![Screenshot that shows the table details side panel for the CommonSecurityLog table, including data sources, on the Table Management screen in the Defender portal.](media/manage-data-overview/table-management-microsoft-defender-portal.png)](media/manage-data-overview/table-management-microsoft-defender-portal.png#lightbox)
-3. Select **Manage table**.
+    [![Screenshot of the Tables page with the AlertEvidence table selected and its details panel open on the Overview tab.](media/manage-data-overview/table-management-microsoft-defender-portal.png)](media/manage-data-overview/table-management-microsoft-defender-portal.png#lightbox)
+3. Select the **Retention** tab.
 
-    The **Manage table** screen lets you modify retention settings in the current tier and change the storage tier, if necessary.
+    The **Retention** tab lets you modify retention settings in the current tier and change the storage tier, if necessary. To show or hide the settings for a tier, select **Show Data retention settings** or **Hide Data retention settings**.
 
     Available settings depend on the table. Review the options and warnings shown for the selected table rather than assuming that every table supports the full ranges listed here.
 
-    [![Screenshot that shows the Manage table screen for the CommonSecurityLog table in the Defender portal.](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png)](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png#lightbox)
+    [![Screenshot of the Retention tab for the CommonSecurityLog table, showing Analytics retention and Total retention settings.](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png)](media/manage-data-overview/manage-table-settings-microsoft-defender-portal.png#lightbox)
 
     - **Analytics tier retention settings**:
 
         - **Analytics retention**: Select a retention period from the available values for the table.
         - **Total retention**: Set a value up to 12 years of long-term storage in the Data Lake.
-    - **Data Lake tier**: Set **Retention** to a value between 30 days and 12 years. Selecting **Data Lake tier** stores data exclusively in the Data Lake.
+    - **Data Lake tier**: Set **Retention** to a value between 30 days and 12 years. Selecting **Data Lake tier** stores data exclusively in the Data Lake. This option appears only when the workspace is onboarded to the Microsoft Sentinel data lake.
     - **Tier changes**: If necessary, you can change tiers at any time based on your cost management and data usage needs.
 
         Important
@@ -257,9 +257,35 @@ To configure table retention and tier settings in the Microsoft Defender portal,
         - Custom detection rules
 5. Select **Save** to apply the new settings.
 
+## Stop duplicate ingestion for one Defender XDR table
+
+When your workspace still ingests a supported Microsoft Defender XDR table into Log Analytics, you pay for the same data twice. After you update and validate the content that uses the table, stop streaming the table to Log Analytics. The data stays available in Advanced Hunting for its included retention period.
+
+To stop streaming a table, you need permission to change table settings in the workspace, such as the **Log Analytics Contributor** role on the workspace.
+
+Before you start, make sure that no analytics rules, workbooks, playbooks, summary rules, search jobs, or other content still need this table in Log Analytics. If a data collection rule (DCR) changes the table, see [Check data collection rules and transformations before you stop ingestion](transition-soc-optimization-recommendations#dcr-xdr-tables).
+
+Important
+
+- The option is available for supported Defender XDR tables with 90 days of included retention whose analytics retention is 90 days or less. Tables listed in Retention exceptions keep 30 days of included retention.
+- There's no option to turn streaming back on. To stream the table to Log Analytics again, set its analytics retention to at least the number of days that the confirmation dialog shows. Ingestion and retention charges apply.
+
+1. In the Microsoft Defender portal, go to **Setup & Configuration** &gt; **Data management** &gt; **Data & connectors**, and select the **Tables** tab. Select the table.
+2. Select the **Retention** tab.
+3. Under **Analytics tier**, check that **Duplicate streaming in Log Analytics** is **On**, and then select **Stop streaming to Log Analytics**.
+
+    ![Screenshot of the AlertEvidence Retention tab with Duplicate streaming in Log Analytics set to On and the Stop streaming button.](media/manage-data-overview/stop-streaming-xdr-table.png)
+4. Review the dialog, and then confirm.
+
+You can also start from a **Lower Defender data costs** recommendation. In the **What to do** section, select **Open table settings**, and then select **Data retention settings**. Select **Stop streaming to Log Analytics**, review the dialog, and then confirm.
+
+Streaming to Log Analytics stops for this table only. Retention in Microsoft Defender XDR is set to 90 days, and the data is available in Advanced Hunting for that period. All other tables stay as they are.
+
+To stop all supported Defender XDR tables in the workspace at once instead, select **Configure workspace** on the **Tables** tab. Tables with analytics retention of more than 90 days don't change.
+
 ## Retention pricing
 
-When you change a table's retention settings in **Manage table**, you might see an estimated retention price. This price shows the cost of retaining 1 GB of ingested data for the full selected retention period.
+When you change a table's retention settings, you might see an estimated retention price. This price shows the cost of retaining 1 GB of ingested data for the full selected retention period.
 
 The estimate includes the components described below, not your total data cost.
 

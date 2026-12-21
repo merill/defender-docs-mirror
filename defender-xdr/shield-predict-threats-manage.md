@@ -20,7 +20,7 @@ ms.collection:
 - usx-security
 - usx-security
 ms.topic: how-to
-ms.date: 2026-12-16T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
 document_id: bb2d8cbf-3ccc-0fc4-bfbd-2e02ce1ff105
@@ -134,49 +134,71 @@ This example scenario shows how enriched data enhances predictive shielding:
 
 ## Track policy modifications in advanced hunting
 
-You can use specific queries in [advanced hunting](advanced-hunting-overview) to track policy modifications in your environment.
+Use [advanced hunting](advanced-hunting-overview) to investigate policy changes and blocked activity on a device.
+
+### Investigate Remote Registry Hardening
+
+To find out whether [Remote Registry Hardening](/en-us/defender-endpoint/respond-machine-alerts#remote-registry-hardening) prevented a remote registry save, look for `RemoteRegistryRpcBlocked` with `ReportType` set to `Prevented`. The `RemoteRegistryHardeningPolicyApplied` and `RemoteRegistryHardeningPolicyRemoved` events report policy changes, not blocked attempts.
+
+For these three events, `PolicyName` is `RemoteRegistryHardening`.
+
+| ActionType | Description |
+| --- | --- |
+| `RemoteRegistryRpcBlocked` | A remote registry save operation was prevented on the protected device (`ReportType` = `Prevented`). |
+| `RemoteRegistryHardeningPolicyApplied` | The device applied the policy (`ReportType` = `PolicyUpdated`, `IsPolicyOn` = `true`). |
+| `RemoteRegistryHardeningPolicyRemoved` | The device removed the policy (`ReportType` = `PolicyUpdated`, `IsPolicyOn` = `false`). |
+
+The following query shows all three events in time order. Replace `YOUR_DEVICE_ID` with the Defender device ID of the protected device.
+
+```kusto
+let affectedDevice = "YOUR_DEVICE_ID";
+DisruptionAndResponseEvents
+| where Timestamp > ago(7d) and DeviceId == affectedDevice
+| where PolicyName == "RemoteRegistryHardening"
+| where (ReportType == "Prevented" and ActionType == "RemoteRegistryRpcBlocked")
+    or (ReportType == "PolicyUpdated" and ActionType in ("RemoteRegistryHardeningPolicyApplied", "RemoteRegistryHardeningPolicyRemoved"))
+| project Timestamp, DeviceName, ActionType, ReportType, IsPolicyOn
+| order by Timestamp asc
+```
 
 ### Track enabled predictive shielding hardening policies
 
-The following query retrieves events related to changes in predictive shielding hardening policies, and allows you to monitor when policies are enabled or disabled for specific domains. The query uses the [DisruptionAndResponseEvents table](advanced-hunting-disruptionandresponseevents-table).
+To find devices in a domain whose latest reported policy state was enabled in the last seven days, replace `YOUR_DOMAIN`. The example uses Remote Registry Hardening. To investigate a different policy, change `selectedPolicy`.
 
 ```kusto
-  DisruptionAndResponseEvents
-let hardeningPolicyType = 
-let lookBackTime = 
+let selectedPolicy = "RemoteRegistryHardening";
+let selectedDomain = "YOUR_DOMAIN";
 DisruptionAndResponseEvents
-| where Timestamp > lookBackTime
-| where PolicyName == hardeningPolicyType
-| where DomainName == domainName
-| summarize arg_max(Timestamp, IsPolicyOn) by DeviceId
+| where Timestamp > ago(7d) and ReportType == "PolicyUpdated"
+| where PolicyName == selectedPolicy and DomainName =~ selectedDomain
+| summarize arg_max(Timestamp, IsPolicyOn, DeviceName) by DeviceId
 | where IsPolicyOn
 ```
 
 ### Track policy modification events in the environment
 
-The following query retrieves policy modification events in the environment, including application and removal of hardening policies from devices onboarded to Defender for Endpoint. The query uses the [DisruptionAndResponseEvents table](advanced-hunting-disruptionandresponseevents-table).
+To see when policies were applied or removed, query `PolicyUpdated` events and inspect `IsPolicyOn`. The examples below select GPO, Safeboot, and Remote Registry hardening.
 
 ```kusto
-  DisruptionAndResponseEvents
-let hardeningPolicyType = dynamic(["GpoPrevention", "SafebootPrevention"]);
-let lookBackTime = datetime("");
+let selectedPolicies = dynamic(["GpoPrevention", "SafebootPrevention", "RemoteRegistryHardening"]);
 DisruptionAndResponseEvents
-| where PolicyName in (hardeningPolicyType)
-| where Timestamp > lookBackTime
-| where ReportType == 'PolicyUpdated' and IsPolicyOn == '1'
-| summarize arg_max(Timestamp, DeviceName) , PoliciesApplied = make_set(PolicyName)  by DeviceId
+| where Timestamp > ago(7d) and PolicyName in (selectedPolicies)
+| where ReportType == "PolicyUpdated"
+| project Timestamp, DeviceId, DeviceName, PolicyName, ActionType, IsPolicyOn
+| order by Timestamp desc
 ```
 
 ### Track blocked events related to predictive shielding hardening policies
 
-The following query retrieves blocked events related to predictive shielding hardening policies, and allows you to monitor when specific actions were blocked on devices. The query uses the [DisruptionAndResponseEvents table](advanced-hunting-disruptionandresponseevents-table).
+To see reported enforcement rather than policy changes, use the same policy names and filter on `ReportType`. `Prevented` means the operation was stopped before execution; `Blocked` means an active connection or session was stopped. For field definitions, see [DisruptionAndResponseEvents](advanced-hunting-disruptionandresponseevents-table).
 
 ```kusto
-  DisruptionAndResponseEvents
-let hardeningPolicyType = dynamic(["GpoPrevention", "SafebootPrevention"]);
+let selectedPolicies = dynamic(["GpoPrevention", "SafebootPrevention", "RemoteRegistryHardening"]);
 DisruptionAndResponseEvents
-| where PolicyName in (hardeningPolicyType)
-| where ReportType == 'Prevented'
+| where Timestamp > ago(7d) and PolicyName in (selectedPolicies)
+| where ReportType in ("Prevented", "Blocked")
+| project Timestamp, DeviceId, DeviceName, PolicyName, ActionType, ReportType
+| order by Timestamp desc
 ```
 
 ## Undo actions triggered by predictive shielding

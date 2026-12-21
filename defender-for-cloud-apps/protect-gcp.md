@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.reviewer: amitmishaeli
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: dc2f639d-eb96-8dca-68df-9f9e7b896dba
 document_version_independent_id: dc2f639d-eb96-8dca-68df-9f9e7b896dba
@@ -38,20 +38,20 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Google Cloud Platform (GCP) is a cloud provider that lets your organization host and manage workloads in the cloud. The cloud offers many benefits, but it can also expose critical assets to threats. These assets include storage with sensitive data, compute resources that run key apps, ports, and virtual private networks.
 
-When you connect GCP to Defender for Cloud Apps, you can better secure your assets and detect threats. The service monitors admin and sign-in activities. It alerts you to brute force attacks, misuse of privileged accounts, and unusual deletions of virtual machines (VMs).
+When you connect GCP to Microsoft Defender, you can better secure your assets and detect threats. The service monitors admin and sign-in activities. It alerts you to brute force attacks, misuse of privileged accounts, and unusual deletions of virtual machines (VMs).
 
 ## Main threats to your GCP environment
 
-Defender for Cloud Apps helps you find and address these GCP threats:
+Defender helps you find and address these GCP threats:
 
 - Abuse of cloud resources
 - Compromised accounts and insider threats
 - Data leakage
 - Resource misconfiguration and insufficient access control
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Review the following best practices to learn how Defender for Cloud Apps helps protect your GCP environment:
+Review the following best practices to learn how Defender helps protect your GCP environment:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -81,11 +81,11 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review our best practices for [securing and collaborating with external users](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Google Cloud Platform to Microsoft Defender for Cloud Apps
+## Connect Google Cloud Platform to Defender
 
 The following instructions describe how to connect Microsoft Defender for Cloud Apps to your existing Google Cloud Platform (GCP) account using the connector APIs. The connector gives you visibility into and control over GCP use. For information about how Defender for Cloud Apps protects GCP, see [Protect GCP](protect-gcp).
 
-We recommend that you use a dedicated project for the Defender for Cloud Apps–GCP integration and restrict access to the project to maintain stable integration and prevent deletions or modifications of the setup process.
+We recommend that you use a dedicated project for the Defender–GCP integration and restrict access to the project to maintain stable integration and prevent deletions or modifications of the setup process.
 
 Note
 
@@ -95,7 +95,7 @@ The instructions for connecting your GCP environment for auditing follow [Google
 - [Pub/Sub topic – GCP project level](https://cloud.google.com/logging/docs/export/using_exported_logs#pubsub-overview)
 - [Pub/Sub subscription – GCP project level](https://cloud.google.com/logging/docs/export/using_exported_logs#pubsub-overview)
 
-The Defender for Cloud Apps auditing connection only imports Admin Activity audit logs; Data Access and System Event audit logs aren't imported. For more information about GCP logs, see [Cloud Audit Logs](https://go.microsoft.com/fwlink/?linkid=2109230).
+The Defender auditing connection only imports Admin Activity audit logs; Data Access and System Event audit logs aren't imported. For more information about GCP logs, see [Cloud Audit Logs](https://go.microsoft.com/fwlink/?linkid=2109230).
 
 ### Prerequisites
 
@@ -140,9 +140,9 @@ To generate a private key for the service account, perform the following steps:
 
 Make a note of your **Organization ID**. You'll need the Organization ID later. For more information, see [Getting your organization ID](https://cloud.google.com/resource-manager/docs/creating-managing-organization#retrieving_your_organization_id).
 
-### Connect Google Cloud Platform auditing to Defender for Cloud Apps
+### Connect Google Cloud Platform auditing to Defender
 
-This procedure describes how to add the GCP connection details to connect Google Cloud Platform auditing to Defender for Cloud Apps.
+This procedure describes how to add the GCP connection details to connect Google Cloud Platform auditing to Defender.
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. In the **App connectors** page, to provide the GCP connector credentials, do one of the following:

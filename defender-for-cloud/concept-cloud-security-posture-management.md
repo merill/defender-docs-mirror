@@ -113,6 +113,7 @@ The following table summarizes Azure features available in Foundational CSPM and
 | [API security posture management](enable-api-security-posture) | - | ![](media/icons/yes-icon.png) |
 | [Attack path analysis](how-to-manage-attack-path) | - | ![](media/icons/yes-icon.png) |
 | [Azure Kubernetes Service security dashboard (Preview)](cluster-security-dashboard) | - | ![](media/icons/yes-icon.png) |
+| [Cloud infrastructure entitlement management (CIEM)](permissions-management) | - | ![](media/icons/yes-icon.png) |
 | [Critical assets protection](critical-assets-protection) | - | ![](media/icons/yes-icon.png) |
 | [Custom Recommendations](create-custom-recommendations) | - | ![](media/icons/yes-icon.png) |
 | [Data security posture management (DSPM), Sensitive data scanning](concept-data-security-posture) | - | ![](media/icons/yes-icon.png) |
@@ -166,6 +167,7 @@ The following table summarizes AWS capabilities available in Foundational CSPM a
 | [AI security posture management](ai-security-posture) | - | ![](media/icons/yes-icon.png) |
 | [Attack path analysis](how-to-manage-attack-path) | - | ![](media/icons/yes-icon.png) |
 | [AWS CloudTrail ingestion (Preview)](integrate-cloud-trail) | - | ![](media/icons/yes-icon.png) |
+| [Cloud infrastructure entitlement management (CIEM)](permissions-management) | - | ![](media/icons/yes-icon.png) |
 | [Critical assets protection](critical-assets-protection) | - | ![](media/icons/yes-icon.png) |
 | [Custom Recommendations](create-custom-recommendations) | - | ![](media/icons/yes-icon.png) |
 | [Data security posture management (DSPM), Sensitive data scanning](concept-data-security-posture) | - | ![](media/icons/yes-icon.png) |
@@ -212,6 +214,7 @@ The following table summarizes GCP capabilities available in Foundational CSPM a
 | [Agentless VM vulnerability scanning](enable-agentless-scanning-vms) | - | ![](media/icons/yes-icon.png) |
 | [AI security posture management](ai-security-posture) | - | ![](media/icons/yes-icon.png) |
 | [Attack path analysis](how-to-manage-attack-path) | - | ![](media/icons/yes-icon.png) |
+| [Cloud infrastructure entitlement management (CIEM)](permissions-management) | - | ![](media/icons/yes-icon.png) |
 | [Critical assets protection](critical-assets-protection) | - | ![](media/icons/yes-icon.png) |
 | [Custom Recommendations](create-custom-recommendations) | - | ![](media/icons/yes-icon.png) |
 | [Data security posture management (DSPM), Sensitive data scanning](concept-data-security-posture) | - | ![](media/icons/yes-icon.png)^5^ |

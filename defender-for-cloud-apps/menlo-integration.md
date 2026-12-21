@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2023-01-29T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: how-to
 document_id: 3cda12a9-bf16-16bf-8398-e49835df2708
 document_version_independent_id: 3cda12a9-bf16-16bf-8398-e49835df2708
@@ -33,10 +35,10 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Integrate with Menlo Security - Microsoft Defender for Cloud Apps
 
-If you work with both Defender for Cloud Apps and Menlo Security, you can integrate the two products to enhance your security cloud discovery experience. Menlo Security, as a standalone Secure Web Gateway, monitors your organization's traffic enabling you to set policies for blocking transactions. Together, Defender for Cloud Apps and Menlo Security provide the following capabilities:
+If you work with both Microsoft Defender and Menlo Security, you can integrate the two products to enhance your security cloud discovery experience. Menlo Security, as a standalone Secure Web Gateway, monitors your organization's traffic enabling you to set policies for blocking transactions. Together, Defender and Menlo Security provide the following capabilities:
 
-- Seamless deployment of cloud discovery - Use Menlo Security to proxy your traffic and send it to Defender for Cloud Apps. This eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
-- Menlo Security's block capabilities are automatically applied on apps you set as unsanctioned in Defender for Cloud Apps.
+- Seamless deployment of cloud discovery - Use Menlo Security to proxy your traffic and send it to Defender. This eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
+- Menlo Security's block capabilities are automatically applied on apps you set as unsanctioned in Defender.
 
 ## Prerequisites
 

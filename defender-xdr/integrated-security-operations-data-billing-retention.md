@@ -23,7 +23,7 @@ ms.collection:
 ms.topic: concept-article
 ms.service: microsoft-sentinel
 ai-usage: ai-assisted
-ms.date: 2026-11-24T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 document_id: a3018aa1-e3e0-007c-d45a-e48fa92f6945
 document_version_independent_id: a3018aa1-e3e0-007c-d45a-e48fa92f6945
@@ -162,6 +162,10 @@ Additional ingestion and retention charges will apply depending on the data you 
 ## Threat intelligence ingestion
 
 Threat intelligence ingestion is free for ISOC customers through all ingestion methods, including TAXII, upload APIs, STIX APIs, and threat intelligence vendor connectors.
+
+## Defender for Servers Plan 2 data ingestion benefit
+
+If you have Microsoft Defender for Servers Plan 2, the 500 MB per server per day [data ingestion benefit](/en-us/azure/defender-for-cloud/data-ingestion-benefit) continues to apply after you move to ISOC. The benefit applies to eligible security tables ingested into the ISOC analytics tier.
 
 ## Choose a retention option
 

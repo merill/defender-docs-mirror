@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: d5005b15-a221-aa72-087c-58c9b382715d
 document_version_independent_id: d5005b15-a221-aa72-087c-58c9b382715d
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-webex.md
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 As a communication and collaboration platform, Cisco Webex enables streamlined communication and collaboration across your organization. Using Cisco Webex for your data and assets exchange may expose your sensitive organizational information to external users, for example, in chat rooms where they may also be participating in a conversation with your employees.
 
-Connecting Cisco Webex to Defender for Cloud Apps gives you improved insights into your users' activities, provides information protection detections, and enables automated governance controls.
+Connecting Cisco Webex to Microsoft Defender gives you improved insights into your users' activities, provides information protection detections, and enables automated governance controls.
 
 ## Main threats
 
@@ -50,9 +50,9 @@ Cisco Webex usage can expose your organization to the following threats:
 - Ransomware
 - Unmanaged bring your own device (BYOD)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps protect your Cisco Webex environment with the following best practices:
+Defender helps protect your Cisco Webex environment with the following best practices:
 
 - [Enforce DLP and compliance policies for data stored in the cloud](best-practices#enforce-dlp-and-compliance-policies-for-data-stored-in-the-cloud)
 - [Limit exposure of shared data and enforce collaboration policies](best-practices#limit-exposure-of-shared-data-and-enforce-collaboration-policies)
@@ -79,9 +79,9 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 
 Note
 
-After connecting Cisco Webex, and when using Webex Meetings, attachments are ingested to Defender for Cloud Apps only when they're shared in chats. Attachments shared in meetings aren't ingested.
+After connecting Cisco Webex, and when using Webex Meetings, attachments are ingested to Defender only when they're shared in chats. Attachments shared in meetings aren't ingested.
 
-For more information about creating policies, see [Create a policy in Defender for Cloud Apps](control-cloud-apps-with-policies#create-a-policy).
+For more information about creating policies, see [Create a policy for SaaS security in Microsoft Defender](control-cloud-apps-with-policies#create-a-policy).
 
 ## Automate governance controls
 
@@ -98,13 +98,13 @@ For more information about remediating threats from apps, see [Governance action
 
 Review our best practices for [securing and collaborating with external users](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Cisco Webex to Microsoft Defender for Cloud Apps
+## Connect Cisco Webex to Defender
 
 Use the connector APIs to connect Microsoft Defender for Cloud Apps to your existing Cisco Webex account. Connecting Microsoft Defender for Cloud Apps to your Cisco Webex account gives you visibility into and control over Webex users, activities, and files. For information about how Defender for Cloud Apps protects Cisco Webex, see [Protect Cisco Webex](protect-webex).
 
 **Prerequisites**:
 
-- We suggest that you create a dedicated service account for the connection. This enables you to see that governance actions performed in Webex as being performed from this account, such as delete messages sent in Webex. Otherwise, the name of the admin who connected Defender for Cloud Apps to Webex will appear as the user who performed the actions.
+- We suggest that you create a dedicated service account for the connection. This enables you to see that governance actions performed in Webex as being performed from this account, such as delete messages sent in Webex. Otherwise, the name of the admin who connected Defender to Webex will appear as the user who performed the actions.
 - You must have Full Administrator **and** Compliance Officer roles in Webex (under **Roles and Security** &gt; **Administrator Roles**).
 
     ![Screenshot of the prerequisite Full Administrator and Compliance Officer roles required in Webex.](media/connect-webex-roles.png)

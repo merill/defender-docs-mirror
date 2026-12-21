@@ -1,6 +1,6 @@
 ---
-title: Configure SaaS security admin access in Microsoft Defender - Microsoft Defender for Cloud Apps | Microsoft Learn
-description: Set up role-based administrator access for SaaS security in Microsoft Defender and understand how Microsoft Entra ID and Microsoft 365 roles affect permissions.
+title: Configure admin access - Microsoft Defender for Cloud Apps | Microsoft Learn
+description: Set up role-based administrator access in Defender for Cloud Apps and understand how Microsoft Entra ID and Microsoft 365 roles affect permissions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-cloud-apps/manage-admins
 platformId: 9b9b9bfc-e2b3-6150-4e73-59369de1bfc6
 locale: en-us
@@ -14,9 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: ngoldbart
 ms.date: 2026-12-14T00:00:00Z
 ms.topic: how-to
+ms.reviewer: ngoldbart
 ms.custom:
 - msecd-doc-authoring-1033
 - sfi-ga-blocked
@@ -37,7 +37,7 @@ source_path: defender-for-cloud-apps/manage-admins.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-cloud-apps/manage-admins.md
 ---
 
-# Configure SaaS security admin access in Microsoft Defender - Microsoft Defender for Cloud Apps
+# Configure admin access - Microsoft Defender for Cloud Apps
 
 SaaS security capabilities in Microsoft Defender support role-based access control. This article provides instructions for setting access to Microsoft Defender for Cloud Apps for your admins. For more information about assigning administrator roles, see the articles for [Microsoft Entra ID](/en-us/azure/active-directory/roles/permissions-reference) and [Microsoft 365](/en-us/microsoft-365/admin/add-users/assign-admin-roles).
 
@@ -45,13 +45,13 @@ SaaS security capabilities in Microsoft Defender support role-based access contr
 
 Note
 
-- Microsoft 365 and Microsoft Entra roles aren't listed in the Defender for Cloud Apps **Manage admin access** page. To assign roles in Microsoft 365 or Microsoft Entra ID, go to the relevant RBAC settings for that service.
-- Defender for Cloud Apps uses Microsoft Entra ID to determine the user's [directory level inactivity timeout setting](/en-us/azure/azure-portal/set-preferences#change-the-directory-timeout-setting-admin). If a user is configured in Microsoft Entra ID to never sign out when inactive, the same setting applies in Defender for Cloud Apps as well.
+- Microsoft 365 and Microsoft Entra roles aren't listed in the Microsoft Defender **Manage admin access** page. To assign roles in Microsoft 365 or Microsoft Entra ID, go to the relevant RBAC settings for that service.
+- Defender uses Microsoft Entra ID to determine the user's [directory level inactivity timeout setting](/en-us/azure/azure-portal/set-preferences#change-the-directory-timeout-setting-admin). If a user is configured in Microsoft Entra ID to never sign out when inactive, the same setting applies in Defender as well.
 - Defender for Cloud Apps Information Protection enablement requires a Microsoft Entra Admin ID, such as: Application Administrator or Cloud Application Administrator. For more details, see [Microsoft Entra built-in roles](/en-us/entra/identity/role-based-access-control/permissions-reference) and [Protect your Microsoft 365 environment](/en-us/defender-cloud-apps/protect-office-365)
 
 Note
 
-As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate. Defender for Cloud Apps RBAC scoping uses a separate data pipeline that isn't yet integrated with the [Identity inventory](/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect Defender for Cloud Apps scoping. For a full list of affected features, see [Enable Identity inventory integration](/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
+As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate. SaaS security RBAC scoping uses a separate data pipeline that isn't yet integrated with the [Identity inventory](/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect SaaS security scoping. For a full list of affected features, see [Enable Identity inventory integration](/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
 
 By default, the following Microsoft 365 and [Microsoft Entra ID](/en-us/azure/active-directory/roles/permissions-reference) admin roles have access to SaaS security capabilities in Microsoft Defender:
 
@@ -63,7 +63,7 @@ By default, the following Microsoft 365 and [Microsoft Entra ID](/en-us/azure/ac
 | **Compliance data administrator** | Has read-only permissions, can create and modify file policies, allow file governance actions, and view all discovery reports. Can't access Security recommendations for cloud platforms. |
 | **Security operator** | Has read-only permissions and can manage alerts. These admins are restricted from doing the following actions: <br>- Create policies or edit and change existing ones<br>- Performing any governance actions<br>- Uploading discovery logs<br>- Banning or approving non-Microsoft apps<br>- Accessing and viewing the IP address range settings page<br>- Accessing and viewing any system settings pages<br>- Accessing and viewing the Discovery settings<br>- Accessing and viewing the App connectors page<br>- Accessing and viewing the Governance log<br>- Accessing and viewing the Manage snapshot reports page |
 | **Security reader** | Has read-only permissions and can create API access tokens. These admins are restricted from doing the following actions: <br>Create policies or edit and change existing ones- Performing any governance actions<br>- Uploading discovery logs<br>- Banning or approving non-Microsoft apps<br>- Accessing and viewing the IP address range settings page<br>- Accessing and viewing any system settings pages<br>- Accessing and viewing the Discovery settings<br>- Accessing and viewing the App connectors page<br>- Accessing and viewing the Governance log<br>- Accessing and viewing the Manage snapshot reports page |
-| **Global reader** | Has full read-only access to all aspects of Defender for Cloud Apps. Can't change any settings or take any actions. |
+| **Global reader** | Has full read-only access to SaaS security capabilities. Can't change any settings or take any actions. |
 
 ^\*^ Microsoft recommends that you use roles with the fewest permissions. Using least-privilege roles helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role.
 
@@ -96,13 +96,13 @@ App governance supports Microsoft Entra ID roles and [Microsoft Defender unified
 
 Existing unified RBAC role assignments for Defender for Cloud Apps can also provide access to app governance, depending on their permissions and data source scope. For required permissions and data sources, see [App governance roles](app-governance-get-started#roles).
 
-## Built-in admin roles in Defender for Cloud Apps
+## Built-in admin roles for SaaS security in Microsoft Defender
 
 The following specific admin roles can be configured in the Microsoft Defender portal, in the **Permissions &gt; Cloud Apps &gt; Roles** area:
 
 | Role name | Description |
 | --- | --- |
-| **Global administrator** | Has **Full access** similar to the Microsoft Entra Global Administrator role but only to Defender for Cloud Apps. |
+| **Global administrator** | Has **Full access** similar to the Microsoft Entra Global Administrator role but only for SaaS security capabilities. |
 | **Compliance administrator** | Grants the same permissions as the Microsoft Entra Compliance administrator role but only to Defender for Cloud Apps. |
 | **Security reader** | Grants the same permissions as the Microsoft Entra Security reader role but only to Defender for Cloud Apps. |
 | **Security operator** | Grants the same permissions as the Microsoft Entra Security operator role but only to Defender for Cloud Apps. |
@@ -131,7 +131,7 @@ You can't override Microsoft Entra roles that already grant Full access (Global 
 
 ## Add additional admins
 
-You can add additional admins to Defender for Cloud Apps without adding users to Microsoft Entra administrative roles.
+You can add additional admins to Defender without adding users to Microsoft Entra administrative roles.
 
 ### Prerequisites
 
@@ -164,18 +164,18 @@ To add additional admins, perform the following steps:
 
 ## Invite external admins
 
-Defender for Cloud Apps enables you to invite external admins (MSSPs) as administrators of your organization's (MSSP customer) Defender for Cloud Apps service. To add MSSPs, make sure Defender for Cloud Apps is enabled on the MSSPs tenant, and then add the MSSPs as [Microsoft Entra B2B collaboration users](/en-us/azure/active-directory/external-identities/add-users-administrator) in the MSSP customer's Azure portal. Once added, MSSPs can be configured as administrators and assigned any of the roles available in Defender for Cloud Apps.
+Defender enables you to invite external admins (MSSPs) as administrators of your organization's (MSSP customer) Defender service. To add MSSPs, make sure Defender is enabled on the MSSPs tenant, and then add the MSSPs as [Microsoft Entra B2B collaboration users](/en-us/azure/active-directory/external-identities/add-users-administrator) in the MSSP customer's Azure portal. Once added, MSSPs can be configured as administrators and assigned any of the roles available in Defender.
 
-### To add MSSPs to the MSSP customer Defender for Cloud Apps service
+### To add MSSPs to the MSSP customer SaaS security service in Microsoft Defender
 
-To add MSSPs to the MSSP customer Defender for Cloud Apps service, complete the following steps:
+To add MSSPs to the MSSP customer Defender service, complete the following steps:
 
 1. Add MSSPs as people outside the organization in the MSSP customer directory using the steps under [Add people outside the organization to the directory](/en-us/azure/active-directory/external-identities/add-users-administrator#add-guest-users-to-the-directory).
 2. Add MSSPs and assign an administrator role in the MSSP customer Defender for Cloud Apps using the steps under Add additional admins. Provide the same external email address used when adding them as guests in the MSSP customer directory.
 
-### Access for MSSPs to the MSSP customer Defender for Cloud Apps service
+### Access for MSSPs to the MSSP customer SaaS security service in Microsoft Defender
 
-By default, Managed Security Service Providers (MSSPs) access their Defender for Cloud Apps tenant through the following URL: `https://security.microsoft.com`.
+By default, Managed Security Service Providers (MSSPs) access their Defender tenant through the following URL: `https://security.microsoft.com`.
 
 MSSPs however, need to access the MSSP customer Microsoft Defender Portal using a tenant-specific URL in the following format: `https://security.microsoft.com/?tid=<tenant_id>`.
 
@@ -188,7 +188,7 @@ To obtain the MSSP customer portal tenant ID and access the tenant-specific URL,
 
 ## Admin activity auditing
 
-Defender for Cloud Apps lets you export a log of admin sign-in activities and an audit of views of a specific user or alerts carried out as part of an investigation.
+Defender lets you export a log of admin sign-in activities and an audit of views of a specific user or alerts carried out as part of an investigation.
 
 To export a log, perform the following steps:
 

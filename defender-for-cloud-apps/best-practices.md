@@ -34,7 +34,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Best practices for protecting your organization - Microsoft Defender for Cloud Apps
 
-This article provides best practices for protecting your organization by using Microsoft Defender for Cloud Apps. These best practices come from our experience with Defender for Cloud Apps and the experiences of customers like you.
+Use these best practices to protect your organization with SaaS security capabilities in Microsoft Defender. These best practices come from our experience with Defender and the experiences of customers like you.
 
 The best practices discussed in this article include:
 
@@ -51,13 +51,13 @@ The best practices discussed in this article include:
 
 ## Discover and assess cloud apps
 
-Integrating Defender for Cloud Apps with Microsoft Defender for Endpoint gives you the ability to use cloud discovery beyond your corporate network or secure web gateways. With the combined user and device information, you can identify risky users or devices, see what apps they are using, and investigate further in the Defender for Endpoint portal.
+Connecting SaaS security and endpoint security capabilities in Defender lets you use cloud discovery beyond your corporate network or secure web gateways. With the combined user and device information, you can identify risky users or devices, see what apps they are using, and investigate further in the Defender for Endpoint portal.
 
 **Best practice**: Enable Shadow IT Discovery using Defender for Endpoint**Detail**: Cloud discovery analyzes traffic logs collected by Defender for Endpoint, Firewall and Secure Web Gateways and assesses identified apps against the cloud app catalog to provide compliance and security information. By configuring cloud discovery, you gain visibility into cloud use, Shadow IT, and continuous monitoring of the unsanctioned apps being used by your users.
 
 **For more information**:
 
-- [Microsoft Defender for Endpoint integration with Defender for Cloud Apps](mde-integration)
+- [Microsoft Defender for Endpoint integration with SaaS security in Microsoft Defender](mde-integration)
 - [Set up cloud discovery](set-up-cloud-discovery)
 - [Discover and manage shadow IT in your network](tutorial-shadow-it)
 
@@ -84,12 +84,12 @@ Microsoft Defender provides you with the ability to investigate and monitor the 
 
 ## Limit exposure of shared data and enforce collaboration policies
 
-**Best practice**: Connect Microsoft 365**Detail**: Connecting Microsoft 365 to Defender for Cloud Apps gives you immediate visibility into your users' activities, files they are accessing, and provides governance actions for Microsoft 365, SharePoint, OneDrive, Teams, Power BI, Exchange, and Dynamics.
+**Best practice**: Connect Microsoft 365**Detail**: Connecting Microsoft 365 to Defender gives you immediate visibility into your users' activities, files they are accessing, and provides governance actions for Microsoft 365, SharePoint, OneDrive, Teams, Power BI, Exchange, and Dynamics.
 
 **For more information**:
 
 - [Connect apps](enable-instant-visibility-protection-and-governance-actions-for-your-apps)
-- [Connect Microsoft 365 to Microsoft Defender for Cloud Apps](connect-office-365)
+- [Connect Microsoft 365 to SaaS security in Microsoft Defender](connect-office-365)
 
 **Best practice**: Connect your apps**Detail**: Connecting your apps to Defender for Cloud Apps gives you improved insights into your users' activities, threat detection, and governance capabilities. To see which third-party app APIs are supported, go to [Connect apps](enable-instant-visibility-protection-and-governance-actions-for-your-apps).
 
@@ -97,7 +97,7 @@ Microsoft Defender provides you with the ability to investigate and monitor the 
 
 - [Connect apps](enable-instant-visibility-protection-and-governance-actions-for-your-apps)
 
-**Best practice**: Create policies to remove sharing with personal accounts**Detail**: Connecting Microsoft 365 to Defender for Cloud Apps gives you immediate visibility into your users' activities, files they are accessing, and provides governance actions for Microsoft 365, SharePoint, OneDrive, Teams, Power BI, Exchange, and Dynamics.
+**Best practice**: Create policies to remove sharing with personal accounts**Detail**: Connecting Microsoft 365 to Defender gives you immediate visibility into your users' activities, files they are accessing, and provides governance actions for Microsoft 365, SharePoint, OneDrive, Teams, Power BI, Exchange, and Dynamics.
 
 **For more information**:
 
@@ -148,25 +148,25 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 
 **For more information**:
 
-- [Protect apps with Microsoft Defender for Cloud Apps Conditional Access app control](proxy-intro-aad)
+- [Protect apps with SaaS security Conditional Access app control in Microsoft Defender](proxy-intro-aad)
 - [Session policies](session-policy-aad)
 
 ## Secure collaboration with external users by enforcing real-time session controls
 
 **Best practice**: Monitor sessions with external users using conditional access app control**Detail**: To secure collaboration in your environment, you can create a session policy to monitor sessions between your internal and external users. This not only gives you the ability to monitor the session between your users (and notify them that their session activities are being monitored), but it also enables you to limit specific activities as well. When creating session policies to monitor activity, you can choose the apps and users you'd like to monitor.**For more information**:
 
-- [Protect apps with Microsoft Defender for Cloud Apps Conditional Access app control](proxy-intro-aad)
+- [Protect apps with SaaS security Conditional Access app control in Microsoft Defender](proxy-intro-aad)
 - [Session policies](session-policy-aad)
 
 ## Detect cloud threats, compromised accounts, malicious insiders, and ransomware
 
 **Best practice**: Tune Anomaly policies, set IP ranges, send feedback for alerts**Detail**: Anomaly detection policies provide out-of-the-box user and entity behavioral analytics (UEBA) and machine learning (ML) so that you can immediately run advanced threat detection across your cloud environment.
 
-Anomaly detection policies are triggered when there are unusual activities performed by the users in your environment. Defender for Cloud Apps continually monitors your users' activities and uses UEBA and ML to learn and understand the *normal* behavior of your users. You can tune policy settings to fit your organizations requirements, for example, you can set the sensitivity of a policy, as well as scope a policy to a specific group.
+Anomaly detection policies are triggered when there are unusual activities performed by the users in your environment. Defender continually monitors your users' activities and uses UEBA and ML to learn and understand the *normal* behavior of your users. You can tune policy settings to fit your organizations requirements, for example, you can set the sensitivity of a policy, as well as scope a policy to a specific group.
 
 - **Tune and Scope Anomaly Detection Policies**: As an example, to reduce the number of false positives within the impossible travel alert, you can set the policy's sensitivity slider to low. If you have users in your organization that are frequent corporate travelers, you can add them to a user group and select that group in the scope of the policy.
-- **Set IP Ranges**: Defender for Cloud Apps can identify known IP addresses once IP address ranges are set. With IP address ranges configured, you can tag, categorize, and customize the way logs and alerts are displayed and investigated. Adding IP address ranges helps to reduce false positive detections and improve the accuracy of alerts. If you choose not to add your IP addresses, you may see an increased number of possible false positives and alerts to investigate.
-- **Send Feedback for alerts**: When dismissing or resolving alerts, make sure to send feedback with the reason you dismissed the alert or how it's been resolved. This information assists Defender for Cloud Apps to improve our alerts and reduce false positives.
+- **Set IP Ranges**: Defender can identify known IP addresses once IP address ranges are set. With IP address ranges configured, you can tag, categorize, and customize the way logs and alerts are displayed and investigated. Adding IP address ranges helps to reduce false positive detections and improve the accuracy of alerts. If you choose not to add your IP addresses, you may see an increased number of possible false positives and alerts to investigate.
+- **Send Feedback for alerts**: When dismissing or resolving alerts, make sure to send feedback with the reason you dismissed the alert or how it's been resolved. This information assists Defender to improve our alerts and reduce false positives.
 
 **For more information**:
 
@@ -197,15 +197,15 @@ When dismissing alerts, it's important to investigate and understand why they ar
 
 ## Secure IaaS services and custom apps
 
-**Best practice**: Connect Azure, AWS and GCP**Detail**: Connecting each of these cloud platforms to Defender for Cloud Apps helps you improve your threat detections capabilities. By monitoring administrative and sign-in activities for these services, you can detect and be notified about possible brute force attack, malicious use of a privileged user account, and other threats in your environment. For example, you can identify risks such as unusual deletions of VMs, or even impersonation activities in these apps.
+**Best practice**: Connect Azure, AWS and GCP**Detail**: Connecting each of these cloud platforms to Defender helps you improve your threat detections capabilities. By monitoring administrative and sign-in activities for these services, you can detect and be notified about possible brute force attack, malicious use of a privileged user account, and other threats in your environment. For example, you can identify risks such as unusual deletions of VMs, or even impersonation activities in these apps.
 
 **For more information**:
 
-- [Connect Azure to Microsoft Defender for Cloud Apps](protect-azure#connect-azure-to-microsoft-defender-for-cloud-apps)
-- [Connect Amazon Web Services to Microsoft Defender for Cloud Apps](protect-aws#connect-amazon-web-services-to-microsoft-defender-for-cloud-apps)
-- [Connect Google Workspace to Microsoft Defender for Cloud Apps](protect-google-workspace#connect-google-workspace-to-microsoft-defender-for-cloud-apps)
+- [Connect Azure to SaaS security in Microsoft Defender](protect-azure#connect-azure-to-microsoft-defender-for-cloud-apps)
+- [Connect Amazon Web Services to SaaS security in Microsoft Defender](protect-aws#connect-amazon-web-services-to-microsoft-defender-for-cloud-apps)
+- [Connect Google Workspace to SaaS security in Microsoft Defender](protect-google-workspace#connect-google-workspace-to-microsoft-defender-for-cloud-apps)
 
-**Best practice**: Onboard custom apps**Detail**: To gain additional visibility into activities from your line-of-business apps, you can onboard custom apps to Defender for Cloud Apps. Once custom apps are configured, you see information about who's using them, the IP addresses they are being used from, and how much traffic is coming into and out of the app.
+**Best practice**: Onboard custom apps**Detail**: To gain additional visibility into activities from your line-of-business apps, you can onboard custom apps to Defender. Once custom apps are configured, you see information about who's using them, the IP addresses they are being used from, and how much traffic is coming into and out of the app.
 
 Additionally, you can onboard a custom app as a conditional access app control app to monitor their low-trust sessions. Microsoft Entra ID apps are automatically onboarded.
 

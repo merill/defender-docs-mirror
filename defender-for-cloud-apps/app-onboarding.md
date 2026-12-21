@@ -14,10 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: adipavekatz
-ms.date: 2024-10-10T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
 ms.topic: concept-article
-ms.custom: QuickDraft, ai-usage
+ms.custom: QuickDraft, ai-usage, msecd-doc-authoring-1032
+ms.reviewer: adipavekatz
 search.appverid: MET150
 document_id: 361f7039-5be2-438d-8d1b-a29a301be278
 document_version_independent_id: 361f7039-5be2-438d-8d1b-a29a301be278
@@ -53,7 +54,7 @@ Fully performing and testing the procedures in this article requires that you ha
 
 ## Supported Apps
 
-All SaaS apps listed in the Microsoft Entra ID catalog will be available for filtering within the Microsoft Defender for Cloud Apps session and access policies. Each app chosen in the filter will automatically be onboarded into the system and will be controlled.
+All SaaS apps listed in the Microsoft Entra ID catalog will be available for filtering within the Microsoft Defender session and access policies. Each app chosen in the filter will automatically be onboarded into the system and will be controlled.
 
 ![Screenshot of the filter showing automatically onboarded apps.](media/caac-app-onboarding/filter.png)
 

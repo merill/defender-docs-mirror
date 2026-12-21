@@ -48,7 +48,7 @@ The following samples and screenshots are from the **OAuth apps** page, which is
 
 If you are using [Microsoft Defender preview features](/en-us/microsoft-365/security/defender/preview) and have app governance turned on, OAuth app permissions management is available from the **App governance** page instead.
 
-For more information, see [App governance in Microsoft Defender for Cloud Apps](app-governance-manage-app-governance).
+For more information, see [App governance for SaaS security in Microsoft Defender](app-governance-manage-app-governance).
 
 ## Prerequisites
 

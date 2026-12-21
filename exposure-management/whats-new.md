@@ -14,7 +14,7 @@ permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance-and-identity/ct-p/MicrosoftSecurityandCompliance
 ms.topic: overview
-ms.date: 2026-10-28T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
 document_id: aed2aa1e-1cb3-37e5-da44-4b86bddfddf7
@@ -45,6 +45,43 @@ Tip
 Get notified when this page is updated by copying and pasting the following URL into your feed reader:
 
 `https://aka.ms/msem/rss`
+
+## December 2026
+
+### Effective business roles and departments for users (limited public preview)
+
+December 21, 2026
+
+Two AI-generated properties, `effectiveBusinessRoles` and `effectiveDepartments`, are now available in limited public preview on user nodes in the enterprise exposure graph. These properties map each user's job title and department, as recorded in Microsoft Entra ID or on-premises Active Directory, to a predefined set of normalized business roles, such as *Manager - Sales*, and departments, such as *Sales*.
+
+Each property contains:
+
+- `type`: The property type, `EffectiveBusinessRoles` or `EffectiveDepartments`.
+- `confidence`: The confidence level of the AI inference: `High`, `Medium`, or `Low`.
+- `names`: The normalized business roles or departments.
+- `inferenceMethod`: How and when the values were generated. For example, `AI (Entra / AD Data), 2026-12-02T11:29:24.590993Z` means that AI generated the values from Microsoft Entra ID or Active Directory data at the time shown, in UTC.
+
+These properties are available only in the enterprise exposure graph. Query them in advanced hunting through the `NodeProperties` column of the [ExposureGraphNodes](/en-us/defender-xdr/advanced-hunting-exposuregraphnodes-table) table. For example:
+
+```kusto
+ExposureGraphNodes
+| where NodeProperties has_any ("effectiveBusinessRoles", "effectiveDepartments")
+| extend Roles = NodeProperties.rawData.effectiveBusinessRoles
+| extend Departments = NodeProperties.rawData.effectiveDepartments
+| project NodeName,
+    RoleNames = Roles.names,
+    RoleConfidence = tostring(Roles.confidence),
+    RoleInferenceMethod = tostring(Roles.inferenceMethod),
+    DepartmentNames = Departments.names,
+    DepartmentConfidence = tostring(Departments.confidence),
+    DepartmentInferenceMethod = tostring(Departments.inferenceMethod)
+```
+
+Important
+
+AI generates the values of these properties, so they might be inaccurate or incomplete. Review the values before you rely on them. Exposure Management doesn't currently use these properties to assess asset criticality or to classify critical assets.
+
+For more information, see [Query the enterprise exposure graph](query-enterprise-exposure-graph).
 
 ## November 2026
 

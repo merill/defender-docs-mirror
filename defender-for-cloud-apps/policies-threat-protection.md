@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: e1bee1a7-a772-a923-1c8d-1bfcdcba1da9
 document_version_independent_id: e1bee1a7-a772-a923-1c8d-1bfcdcba1da9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/policies-threat-protection.md
@@ -35,11 +35,11 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Common threat protection policies - Microsoft Defender for Cloud Apps
 
-This article describes common threat protection policies in Defender for Cloud Apps and explains how to configure them. Use these policies to identify high-risk use, detect abnormal user behavior, and prevent threats in your sanctioned cloud apps. Each section covers the prerequisites and steps to set up a specific policy, including both built-in anomaly detections and custom activity policies.
+This article describes common threat protection policies in Microsoft Defender and explains how to configure them. Use these policies to identify high-risk use, detect abnormal user behavior, and prevent threats in your sanctioned cloud apps. Each section covers the prerequisites and steps to set up a specific policy, including both built-in anomaly detections and custom activity policies.
 
 Note
 
-When integrating Defender for Cloud Apps with Microsoft Defender for Identity, policies from Defender for Identity also appear on the policies page. For a list of Defender for Identity policies, see [Security Alerts](/en-us/defender-for-identity/suspicious-activity-guide).
+When you connect SaaS security and identity security capabilities in Microsoft Defender, identity security policies also appear on the policies page. For a list of Defender for Identity policies, see [Security Alerts](/en-us/defender-for-identity/suspicious-activity-guide).
 
 ## Detect and control user activity from unfamiliar locations
 
@@ -105,7 +105,7 @@ You must have at least one app connected using [app connectors](enable-instant-v
 
 ## Detect and alert when Admin activity is detected on risky IP addresses
 
-A risky IP address is one that Defender for Cloud Apps identifies as suspicious based on threat intelligence. Detect admin activities performed from a risky IP address, and notify the system admin for further investigation or set a governance action on the acting administrator's account. Learn more [how to work with IP ranges and Risky IP](/en-us/defender-cloud-apps/ip-tags).
+A risky IP address is one that Defender identifies as suspicious based on threat intelligence. Detect admin activities performed from a risky IP address, and notify the system admin for further investigation or set a governance action on the acting administrator's account. Learn more [how to work with IP ranges and Risky IP](/en-us/defender-cloud-apps/ip-tags).
 
 ### Prerequisites
 
@@ -171,7 +171,7 @@ Automatic detection of potential Ransomware activity.
 
 ## Detect malware in the cloud
 
-Detect files containing malware in your cloud environments by utilizing the Defender for Cloud Apps integration with Microsoft Threat Intelligence, Microsoft's security analysis capability that identifies known malicious indicators such as malware signatures and suspicious IP addresses.
+Detect files containing malware in your cloud environments by utilizing the Defender integration with Microsoft Threat Intelligence, Microsoft's security analysis capability that identifies known malicious indicators such as malware signatures and suspicious IP addresses.
 
 ### Prerequisites
 
@@ -215,7 +215,7 @@ If a suspicious inbox rule was set on a user's inbox, it may indicate that the u
 
 When cyber criminals compromise valid passwords of legitimate users, they often share those credentials. This is usually done by posting them publicly on the dark web or paste sites or by trading or selling the credentials on the black market.
 
-Defender for Cloud Apps utilizes Microsoft's Threat intelligence to match such credentials to the ones used inside your organization.
+Defender utilizes Microsoft's Threat intelligence to match such credentials to the ones used inside your organization.
 
 ### Prerequisites
 
@@ -257,7 +257,7 @@ Detect activities from a location that wasn't recently or was never visited by t
 
 Note
 
-This detection requires an initial learning period of 7 days. During the learning period, Defender for Cloud Apps does not generate alerts for new locations.
+This detection requires an initial learning period of 7 days. During the learning period, Defender does not generate alerts for new locations.
 
 ### Prerequisites
 

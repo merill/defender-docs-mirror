@@ -14,7 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2023-12-13T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: reference
 document_id: fd83402a-6bfa-0062-a81f-028a83a95a25
 document_version_independent_id: fd83402a-6bfa-0062-a81f-028a83a95a25
@@ -33,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Operational guide - Microsoft Defender for Cloud Apps
 
-This section of the Microsoft Defender for Cloud Apps documentation helps security operations (SOC) teams and security administrators to plan and run regular security activities with Microsoft Defender for Cloud Apps.
+This section helps security operations center (SOC) teams and security administrators plan and run regular SaaS security activities in Microsoft Defender.
 
 ## Prerequisites
 
@@ -41,7 +43,7 @@ The activities in this article assume that you deployed Defender for Cloud Apps.
 
 ## Activity reference
 
-The following table lists activities that we recommend you perform regularly with Defender for Cloud Apps:
+The following table lists activities that we recommend you perform regularly with Defender:
 
 | Frequency | Activities |
 | --- | --- |

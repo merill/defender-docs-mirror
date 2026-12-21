@@ -14,10 +14,10 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.custom:
-- msecd-doc-authoring-1016
+- msecd-doc-authoring-1032
 - sfi-ga-nochange
 - sfi-image-nochange
 ai-usage: ai-assisted
@@ -38,13 +38,13 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Filter and query activities - Microsoft Defender for Cloud Apps
 
-This article describes how to use activity filters and saved queries in Microsoft Defender for Cloud Apps to investigate events, narrow search results, and monitor user and app behavior. You'll learn about the available filter fields, how to create and save custom queries, and how to query or export activities from up to six months back.
+This article describes how to use activity filters and saved queries in Microsoft Defender to investigate events, narrow search results, and monitor user and app behavior. You'll learn about the available filter fields, how to create and save custom queries, and how to query or export activities from up to six months back.
 
 ## Use activity filters
 
 The following list describes the activity filters that can be applied. Most filters support multiple values and *NOT* to provide you with a powerful tool for policy creation.
 
-- Activity ID - Search only for specific activities by their ID. This filter is useful when you connect Microsoft Defender for Cloud Apps to your SIEM (using the SIEM agent) and you want to further investigate alerts using Defender for Cloud Apps.
+- Activity ID - Search only for specific activities by their ID. This filter is useful when you connect Defender to your SIEM (using the SIEM agent) and you want to further investigate alerts using Defender.
 - Activity objects – Search for the objects the activity was done on. This filter applies to files, folders, users, or app objects.
 
     - Activity object ID - the ID of the object (file, folder, user, or app ID).
@@ -63,7 +63,7 @@ The following list describes the activity filters that can be applied. Most filt
 
     Note
 
-    Defender for Cloud Apps classifies all GCP activities as administrative activities.
+    Defender classifies all GCP activities as administrative activities.
 - Alert ID - Search by alert ID.
 - App – Search only for activities within specific apps.
 - Applied action - Search by governance action applied: Blocked, Bypass proxy, Decrypted, Encrypted, Encryption failed, No action.
@@ -79,7 +79,7 @@ The following list describes the activity filters that can be applied. Most filt
 
     - Raw IP address - Enables you to search for activities that were performed on or by raw IP addresses. The raw IPs can equal, don't equal, start with, or don't start with a particular sequence.
     - IP category - The category of the IP address from which the activity was performed, for example, all activities from the administrative IP address range. The categories need to be configured to include the relevant IP addresses. Some IPs might be categorized by default. for example, there are IP addresses that are considered by Microsoft threat intelligence sources will be categorized as risky. To learn how to configure the IP categories, see [Work with IP address tags and ranges](ip-tags).
-    - IP tag - The tag of the IP address from which the activity was performed, for example, all activities from anonymous proxy IP addresses. Defender for Cloud Apps creates a set of built-in IP tags that aren't configurable. Additionally, you can configure your IP tags. For more information about configuring your IP tags, see [Work with IP address tags](ip-tags). The built-in IP tags include the following:
+    - IP tag - The tag of the IP address from which the activity was performed, for example, all activities from anonymous proxy IP addresses. Defender creates a set of built-in IP tags that aren't configurable. Additionally, you can configure your IP tags. For more information about configuring your IP tags, see [Work with IP address tags](ip-tags). The built-in IP tags include the following:
         - Microsoft apps (14 of them)
         - Anonymous proxy
 
@@ -132,7 +132,7 @@ To make investigation even simpler, you can now create custom queries and save t
 
     ![Screenshot of the Saved queries list where you select a previously saved activity query to reuse.](media/select-activity-query.png)
 
-Defender for Cloud Apps also provides you with **Suggested queries**. Suggested queries provide you with recommended avenues of investigation that filter your activities. You can edit these queries and save them as custom queries. The following are optional suggested queries:
+Defender also provides you with **Suggested queries**. Suggested queries provide you with recommended avenues of investigation that filter your activities. You can edit these queries and save them as custom queries. The following are optional suggested queries:
 
 - Admin activities - Filters all your activities to display only those activities that involve admins.
 - Download activities - Filters all your activities to display only those activities that were download activities, including downloading user list as a .csv file, downloading shared content, and downloading a folder.

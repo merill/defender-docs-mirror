@@ -14,9 +14,9 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: 0af2ab7c-033d-5769-c3a2-a7060c0996e6
 document_version_independent_id: 0af2ab7c-033d-5769-c3a2-a7060c0996e6
@@ -35,7 +35,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Govern discovered apps - Microsoft Defender for Cloud Apps
 
-Microsoft Defender for Cloud Apps lets you govern discovered apps by approving safe apps (**Sanctioned**) or prohibiting unwanted apps (**Unsanctioned**). Sanctioned apps are marked as approved for use, while unsanctioned apps can be monitored or blocked. This article covers how to sanction or unsanction apps, block apps by using built-in streams or block scripts, and resolve governance conflicts.
+Microsoft Defender lets you govern discovered apps by approving safe apps (**Sanctioned**) or prohibiting unwanted apps (**Unsanctioned**). Sanctioned apps are marked as approved for use, while unsanctioned apps can be monitored or blocked. This article covers how to sanction or unsanction apps, block apps by using built-in streams or block scripts, and resolve governance conflicts.
 
 ## Prerequisites
 
@@ -63,7 +63,7 @@ If your tenant uses Zscaler NSS, iboss, Corrata, Menlo, or Open Systems, unsanct
 
 ## Block apps by exporting a block script
 
-Defender for Cloud Apps enables you to block access to unsanctioned apps by using your existing on-premises security appliances. You can generate a dedicated block script and import it to your appliance. Using a block script doesn't require redirection of all of the organization's web traffic to a proxy.
+Defender enables you to block access to unsanctioned apps by using your existing on-premises security appliances. You can generate a dedicated block script and import it to your appliance. Using a block script doesn't require redirection of all of the organization's web traffic to a proxy.
 
 Before you begin, make sure you have a supported on-premises security appliance configured and available to import the block script.
 
@@ -89,7 +89,7 @@ In the **Discovered apps** page, filter all *Unsanctioned* apps and then use the
 
 ## Nonblockable applications
 
-Some services are critical to business operations. To prevent downtime, you can't block these services in Defender for Cloud Apps, whether through the UI or policies:
+Some services are critical to business operations. To prevent downtime, you can't block these services in Defender, whether through the UI or policies:
 
 - Microsoft Defender for Cloud Apps
 - Microsoft Defender Security Center

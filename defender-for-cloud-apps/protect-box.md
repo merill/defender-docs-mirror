@@ -14,11 +14,11 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.reviewer: amitmishaeli
-ms.date: 2026-07-03T00:00:00Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
+ms.reviewer: amitmishaeli
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1032
 document_id: 4f9776ca-b5bb-0b01-2e49-7a0949550ee3
 document_version_independent_id: 4f9776ca-b5bb-0b01-2e49-7a0949550ee3
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-cloud-apps/protect-box.md
@@ -38,7 +38,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Box is a cloud storage and collaboration tool that lets your users share documents across your organization and with partners. However, using Box might expose sensitive data to external collaborators or make it publicly available via a shared link. These incidents can be caused by malicious actors or by unaware employees.
 
-When you connect Box to Defender for Cloud Apps, you get better insights into your users' activities. The connection provides threat detection through machine learning, helps detect external information sharing, and enables automated remediation controls.
+When you connect Box to Microsoft Defender, you get better insights into your users' activities. The connection provides threat detection through machine learning, helps detect external information sharing, and enables automated remediation controls.
 
 ## Main threats
 
@@ -51,9 +51,9 @@ The main threats to consider in a Box environment include:
 - Ransomware
 - Unmanaged bring your own device (BYOD)
 
-## Ways Defender for Cloud Apps protects your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps protects your Box environment by helping you:
+Defender protects your Box environment by helping you:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Discover, classify, label, and protect regulated and sensitive data stored in the cloud](best-practices#discover-classify-label-and-protect-regulated-and-sensitive-data-stored-in-the-cloud)
@@ -97,7 +97,7 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review our best practices for [securing and collaborating with external users](best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Box to Microsoft Defender for Cloud Apps
+## Connect Box to Defender
 
 You can connect Microsoft Defender for Cloud Apps to your existing Box account using the App Connector APIs, which are the API-based integration method that Defender for Cloud Apps uses to connect to supported SaaS apps. The connection gives you visibility into and control over Box use. For information about how Defender for Cloud Apps protects Box, see [Protect Box](protect-box).
 
@@ -123,11 +123,11 @@ Deploying with an account that isn't an Admin account leads to a failure in the 
 | EU1 | `me9cm6n7kr4mfz135yt0ab9f5k4ze8qp` |
 | EU2 | `uwdy5r40t7jprdlzo85v8suw1l4cdsbf` |
 
-Your data center details are shown in the Defender for Cloud Apps **About** page in the **Settings** area. For more information, see [View your data center](network-requirements#view-your-data-center).
+Your data center details are shown in the Defender **About** page in the **Settings** area. For more information, see [View your data center](network-requirements#view-your-data-center).
 
-### Connect Box to Defender for Cloud Apps
+### Connect Box to Defender
 
-After you configure Box, complete the following steps to connect your Box instance to Defender for Cloud Apps:
+After you configure Box, complete the following steps to connect your Box instance to Defender:
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. In the **App connectors** page, select **+Connect an app**, and then select **Box**.
@@ -143,6 +143,6 @@ After you configure Box, complete the following steps to connect your Box instan
 **After connecting Box**:
 
 - You'll receive events for the 7 days prior to connection.
-- Defender for Cloud Apps will perform a full scan of all files. Depending on how many files and users you have, completing the full scan can take a while.
+- Defender will perform a full scan of all files. Depending on how many files and users you have, completing the full scan can take a while.
 
 To enable near real-time scanning, files on which activities are detected are moved to the beginning of the scan queue. For example, a file that is edited, updated, or shared is scanned right away rather than waiting for the regular scan process. Near real-time scanning doesn't apply to files that aren't inherently modified. For example, files that are viewed, previewed, printed, or exported are scanned as part of the regularly scheduled scan.

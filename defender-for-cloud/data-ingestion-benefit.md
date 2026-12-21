@@ -17,7 +17,7 @@ ms.author: asaghiv
 ms.service: defender-for-cloud
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1013
-ms.date: 2026-07-12T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ai-usage: ai-assisted
 document_id: 27e0d128-1678-2064-a0d4-d5d7cec002d2
 document_version_independent_id: 574161cc-b2ca-16f7-8573-860f840d81cb
@@ -58,6 +58,7 @@ The benefit is applied based on the workspace billing model:
 
 - **Microsoft Sentinel classic meters**: Applies to Log Analytics ingestion only.
 - **Microsoft Sentinel simplified (unified) meters**: Applies to Microsoft Sentinel ingestion.
+- **Integrated Security Operations Center (ISOC)**: Applies to eligible security tables ingested into the ISOC analytics tier.
 
 ### Supported data types
 

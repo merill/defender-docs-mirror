@@ -15,8 +15,8 @@ ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00Z
-ms.custom: sfi-image-nochange, msecd-doc-authoring-1016
+ms.date: 2026-11-11T00:00:00Z
+ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: d06d511e-bb80-3000-8fc4-bec5945b9d1f
 document_version_independent_id: d06d511e-bb80-3000-8fc4-bec5945b9d1f
@@ -39,7 +39,7 @@ Note
 
 Microsoft Defender for Cloud Apps is now part of [Microsoft Defender XDR](https://security.microsoft.com), which correlates signals from across the Microsoft Defender suite and provides incident-level detection, investigation, and powerful response capabilities. For more information, see [Microsoft Defender for Cloud Apps in Microsoft Defender XDR](/en-us/microsoft-365/security/defender/microsoft-365-security-center-defender-cloud-apps).
 
-Session controls in Microsoft Defender for Cloud Apps can be configured to work with any web apps. This article describes how to onboard and deploy custom line-of-business apps, non-featured SaaS apps, and on-premises apps hosted via the Microsoft Entra ID Application Proxy with session controls. It provides steps to create a Microsoft Entra ID Conditional Access policy that routes app sessions to Defender for Cloud Apps. For other IdP solutions, see [Deploy conditional access app control for custom apps with non-Microsoft IdP](proxy-deployment-any-app-idp).
+Session controls for SaaS security in Microsoft Defender can be configured to work with any web apps. This article describes how to onboard and deploy custom line-of-business apps, non-featured SaaS apps, and on-premises apps hosted via the Microsoft Entra ID Application Proxy with session controls. It provides steps to create a Microsoft Entra ID Conditional Access policy that routes app sessions to Defender. For other IdP solutions, see [Deploy conditional access app control for custom apps with non-Microsoft IdP](proxy-deployment-any-app-idp).
 
 ## Prerequisites
 
@@ -105,7 +105,7 @@ To use pre-onboarded apps with Defender for Cloud Apps, you must route the app t
 
 ## Deploy an app with conditional access app control
 
-Follow these steps to configure any app to be controlled by Defender for Cloud Apps conditional access app control.
+Follow these steps to configure any app to be controlled by Defender conditional access app control.
 
 1. **Configure your Microsoft Entra ID to work with Defender for Cloud Apps**
 2. **Configure the app that you are deploying**
@@ -117,7 +117,7 @@ Note
 
 To deploy conditional access app control for Microsoft Entra ID apps, you need a valid [license for Microsoft Entra ID Premium P1 or higher](/en-us/azure/active-directory/fundamentals/license-users-groups) as well as a Defender for Cloud Apps license.
 
-## Step 1: Configure Microsoft Entra ID to work with Defender for Cloud Apps
+## Step 1: Configure Microsoft Entra ID to work with SaaS security in Microsoft Defender
 
 Note
 
@@ -157,19 +157,19 @@ If your app doesn't appear in the Conditional Access App Control apps table, use
 
     Note
 
-    If an app does not appear in the Defender for Cloud Apps app catalog, it will appear in the dialog under unidentified apps along with the login URL. When you click the + sign for these apps, you can onboard the application as a custom app.
+    If an app does not appear in the Defender app catalog, it will appear in the dialog under unidentified apps along with the login URL. When you click the + sign for these apps, you can onboard the application as a custom app.
 
     ![Screenshot of the Conditional Access App Control page listing discovered Microsoft Entra ID apps available for onboarding as custom apps.](media/caac-discovered-aad-apps.png)
 
 ### To add domains for an app
 
-Associating the correct domains to an app allows Defender for Cloud Apps to enforce policies and audit activities.
+Associating the correct domains to an app allows Defender to enforce policies and audit activities.
 
 For example, if you've configured a policy that blocks downloading files for an associated domain, file downloads by the app from the associated domain will be blocked. However, file downloads by the app from domains not associated with the app won't be blocked and the download won't be audited in the activity log.
 
 Note
 
-Defender for Cloud Apps still adds a suffix to domains not associated with the app to ensure a seamless user experience.
+Defender still adds a suffix to domains not associated with the app to ensure a seamless user experience.
 
 1. From within the app, on the Defender for Cloud Apps admin toolbar, select **Discovered domains**. 
     Note

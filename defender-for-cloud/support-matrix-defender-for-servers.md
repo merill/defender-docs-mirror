@@ -122,7 +122,7 @@ The following table shows feature support for Windows machines in Azure, Azure A
 | [Docker host hardening](harden-docker-hosts) | - | - | Yes |
 | [Missing OS patches assessment](apply-security-baseline) | ✔ | ✔ | Azure: YesAzure Arc-enabled: Yes |
 | Security misconfigurations assessment | ✔ | ✔ | Azure: NoAzure Arc-enabled: Yes |
-| [Endpoint protection assessment](supported-machines-endpoint-solutions-clouds-servers#supported-endpoint-protection-solutions) | ✔ | ✔ | Azure: NoAzure Arc-enabled: Yes |
+| [Endpoint protection assessment](endpoint-detection-response-solution-recommendations) | ✔ | ✔ | Azure: NoAzure Arc-enabled: Yes |
 | Disk encryption assessment | ✔[supported scenarios](/en-us/azure/virtual-machines/windows/disk-encryption-windows) | - | No |
 | Non-Microsoft vulnerability assessment Bring Your Own License (BYOL) | ✔ | - | No |
 | [Network security assessment](protect-network-resources) | ✔ | - | No |
@@ -138,7 +138,7 @@ The following table shows feature support for Linux machines in Azure, Azure Arc
 | --- | --- | --- | --- |
 | [Defender for Endpoint sensor support](integration-defender-for-endpoint) | ✔  ([supported versions](/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint-linux)) | ✔ | Yes |
 | [Virtual machine behavioral analytics (and security alerts)](azure-defender) | ✔ Supported versions | ✔ | Yes |
-| [Fileless security alerts](alerts-windows-machines) | - | - | Yes |
+| [Fileless security alerts](alerts-windows-machines) | ✔ | ✔ | Yes |
 | [Network-based security alerts](other-threat-protections#network-layer) | ✔ | - | Yes |
 | [Just-in-time VM access](just-in-time-access-usage) | ✔ | - | Yes |
 | [File Integrity Monitoring](file-integrity-monitoring-overview) | ✔ | ✔ | Yes |
@@ -146,7 +146,7 @@ The following table shows feature support for Linux machines in Azure, Azure Arc
 | [Docker host hardening](harden-docker-hosts) | ✔ | ✔ | Yes |
 | [Missing OS patches assessment](apply-security-baseline) | ✔ | ✔ | Azure: YesAzure Arc-enabled: Yes |
 | Security misconfigurations assessment | ✔ | ✔ | Azure: NoAzure Arc-enabled: Yes |
-| [Endpoint protection assessment](supported-machines-endpoint-solutions-clouds-servers#supported-endpoint-protection-solutions) | - | - | No |
+| [Endpoint protection assessment](endpoint-detection-response-solution-recommendations) | - | - | No |
 | Disk encryption assessment | ✔[supported scenarios](/en-us/azure/virtual-machines/windows/disk-encryption-windows) | - | No |
 | Non-Microsoft vulnerability assessment (BYOL) | ✔ | - | No |
 | [Network security assessment](protect-network-resources) | ✔ | - | No |
@@ -171,7 +171,7 @@ The following table shows feature support for AWS and GCP machines.
 | [Docker host hardening](harden-docker-hosts) | ✔ | ✔ |
 | [Missing OS patches assessment](apply-security-baseline) | ✔ | ✔ |
 | Security misconfigurations assessment | ✔ | ✔ |
-| [Endpoint protection assessment](supported-machines-endpoint-solutions-clouds-servers#supported-endpoint-protection-solutions) | ✔ | ✔ |
+| [Endpoint protection assessment](endpoint-detection-response-solution-recommendations) | ✔ | ✔ |
 | Disk encryption assessment | ✔for [supported scenarios](/en-us/azure/virtual-machines/windows/disk-encryption-windows) | ✔for [supported scenarios](/en-us/azure/virtual-machines/windows/disk-encryption-windows) |
 | Third-party vulnerability assessment | - | - |
 | [Network security assessment](protect-network-resources) | - | - |

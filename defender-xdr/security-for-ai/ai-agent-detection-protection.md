@@ -82,7 +82,7 @@ Security analysts can use the incident graph and investigation experience to und
 
 Note
 
-Block events from Microsoft Prompt Shields for Foundry and Microsoft Copilot Agent Builder are also recorded as behaviors. This isn't yet supported for agents built with Microsoft Copilot Studio.
+Block events from Microsoft Prompt Shields for Foundry, Copilot Studio and Microsoft Copilot Agent Builder are also recorded as behaviors.
 
 ### Correlate alerts and Agent 365 observability data and hunt for risks using Advanced Hunting
 

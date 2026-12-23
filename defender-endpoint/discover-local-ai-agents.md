@@ -15,7 +15,7 @@ feedback_product_url: https://techcommunity.microsoft.com/t5/security-compliance
 ms.service: defender-endpoint
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-11-02T00:00:00Z
+ms.date: 2026-12-09T00:00:00Z
 ai-usage: ai-assisted
 document_id: 3ab263d3-69ba-bccb-3caf-8a3d135be6b6
 document_version_independent_id: 3ab263d3-69ba-bccb-3caf-8a3d135be6b6
@@ -52,7 +52,7 @@ Before you can discover local AI agents on endpoints, make sure you meet the fol
 
 | Operating system | Minimum Defender version |
 | --- | --- |
-| Windows | Microsoft Defender Antivirus platform version `4.18.26090.9` (2609) or later. |
+| Windows | Microsoft Defender Antivirus platform version `4.18.26090.9` (2609) or later. Microsoft Entra Agent ID for discovered agents (preview) has additional requirements. |
 | macOS | Microsoft Defender for Endpoint version `101.26072.0017` or later. |
 | Linux (Preview) | Microsoft Defender for Endpoint version `101.26102.0001` or later. |
 
@@ -64,15 +64,26 @@ Keep Defender and its security intelligence up to date. On Windows, install curr
 
 You don't need additional deployment, configuration, or scripts beyond the device onboarding requirements. If the device meets all of the prerequisites, agent discovery begins automatically.
 
+### Microsoft Entra Agent ID for discovered agents (preview)
+
+In addition to the discovery prerequisites, Microsoft Entra Agent ID for discovered agents requires:
+
+| Requirement | Details |
+| --- | --- |
+| Operating system | Windows 11 with [KB5132061](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update) or a later cumulative update: version 26H2, build `26300.9974` or later; version 25H2, build `26200.9974` or later; or version 24H2 (Enterprise and Education), build `26100.9974` or later. |
+
+These additional requirements apply to the Agent ID preview, not to basic agent discovery. For supported scenarios and limitations, see [Integration with Microsoft Entra Agent ID](/en-us/defender-xdr/security-for-ai/defender-security-for-ai#integration-with-microsoft-entra-agent-id).
+
 ### Licensing
 
-Microsoft Defender for Endpoint Plan 2 is the minimum license for local AI agent discovery. Security posture capabilities for the agents that Defender discovers require another license, as described in the following table.
+Microsoft Defender for Endpoint Plan 2 is the minimum license for local AI agent discovery. Security posture capabilities and Microsoft Entra Agent ID for discovered agents require additional licenses, as described in the following table.
 
 | Capability | Required license |
 | --- | --- |
 | Discover local AI agents and view them in the AI agent inventory, including the agent details, the device and account, and the configured MCP servers | Microsoft Defender for Endpoint Plan 2 |
 | Query local AI agents in advanced hunting, including the `AgentsInfo` table | Microsoft Defender for Endpoint Plan 2 |
 | View the risk level, risk indicators, and security recommendations for discovered local AI agents | Microsoft 365 E7, or Microsoft Agent 365 together with Microsoft Defender for Endpoint Plan 2 |
+| Microsoft Entra Agent ID for discovered agents (preview) | Microsoft 365 E7, or Microsoft Agent 365 together with Microsoft 365 E5 |
 
 Microsoft 365 E5 and Microsoft 365 E7 both include Microsoft Defender for Endpoint Plan 2. If your organization has Microsoft Defender for Endpoint Plan 2 without Microsoft 365 E7 or Microsoft Agent 365, you can discover local AI agents, view the inventory, and query agents in advanced hunting, but the risk level, risk indicators, and security recommendations aren't available.
 

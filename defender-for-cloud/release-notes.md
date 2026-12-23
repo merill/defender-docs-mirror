@@ -16,8 +16,8 @@ author: noa-cafri-microsoft
 ms.author: noacafri
 ms.service: defender-for-cloud
 ms.topic: overview
-ms.custom: references_regions, msecd-doc-authoring-1032
-ms.date: 2026-12-11T00:00:00Z
+ms.custom: references_regions, msecd-doc-authoring-1034
+ms.date: 2026-12-23T00:00:00Z
 ai-usage: ai-assisted
 document_id: 0cdaa215-1c9d-088d-65a0-67efec1dc3b9
 document_version_independent_id: d0259860-396b-ad91-513a-9468671000bb
@@ -46,6 +46,24 @@ Tip
 Get notified when this page is updated by copying and pasting the following URL into your feed reader:
 
 `https://aka.ms/mdc/rss`
+
+## December 2026
+
+| Date | Category | Update |
+| --- | --- | --- |
+| December 23, 2026 | Upcoming deprecation | Defender for SQL on Machines protection based on Microsoft Monitoring Agent (MMA) retirement |
+
+### Defender for SQL on Machines protection based on Microsoft Monitoring Agent (MMA) retirement
+
+December 23, 2026
+
+On **February 23, 2027**, MMA-based protection retires only for the Defender for SQL on Machines plan in Azure Public and Azure Government clouds.
+
+If your non-Azure SQL Server instances are protected through MMA, connect each affected machine to Azure Arc before that date to keep protection. Otherwise, protection and billing under this plan stop for those instances. You can restore protection later by completing the migration.
+
+Before you migrate, note that pricing changes from per vCore to per instance, which might change your [bill](https://azure.microsoft.com/pricing/details/defender-for-cloud/).
+
+[Identify affected instances](identify-sql-servers-protected-by-monitor-agent), then [connect each machine to Azure Arc](/en-us/azure/azure-arc/servers/quick-enable-hybrid-vm) or [onboard at scale](/en-us/azure/azure-arc/servers/onboard-service-principal). If you use a different subscription from the one that hosts your Log Analytics workspace, make sure Defender for SQL Servers on Machines is enabled there. [Verify protection for each instance](verify-machine-protection).
 
 ## November 2026
 

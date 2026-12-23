@@ -16,7 +16,7 @@ author: CESANU
 ms.author: cesanu
 ms.service: defender-for-cloud
 ms.topic: how-to
-ms.date: 2026-11-25T00:00:00Z
+ms.date: 2026-12-23T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-assisted
 document_id: a3f709bd-79a3-a57a-8f8c-c3756ed607c9
@@ -36,6 +36,10 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 # Identify SQL Servers protected by Microsoft Monitoring Agent - Microsoft Defender for Cloud
 
 Microsoft Defender for Cloud's Defender for SQL Server on Machines plan provides database security to protect SQL Server instances hosted on Azure, Amazon Web Services (AWS), Google Cloud Platform (GCP), and on-premises machines. With the retirement of the Microsoft Monitoring Agent (MMA) on August 1, 2024, the Defender for SQL Server on Machines plan requires that you meet prerequisites and deploy Azure Arc on all non-Azure SQL Server instances. For prerequisites, see [Defender for SQL prerequisites](defender-for-sql-usage#prerequisites).
+
+Important
+
+On **February 23, 2027**, [MMA-based protection retires](release-notes#defender-for-sql-on-machines-protection-based-on-microsoft-monitoring-agent-mma-retirement) only for the Defender for SQL on Machines plan in Azure Public and Azure Government clouds. If your non-Azure SQL Server instances are protected through MMA, connect each affected machine to Azure Arc before that date to keep protection. Otherwise, protection and billing under this plan stop for those instances.
 
 Once Azure Arc is deployed and following the [release on the updated agent](release-notes-archive#update-to-defender-for-sql-servers-on-machines-plan), your SQL Server instances migrate automatically to the updated agent. To ensure your SQL servers are correctly protected, install Azure Arc. For setup steps, see [Connect on-premises machines by using Azure Arc](quickstart-onboard-machines#connect-on-premises-machines-by-using-azure-arc).
 

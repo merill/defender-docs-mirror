@@ -40,6 +40,8 @@ Microsoft Defender discovers local AI agents and their configured MCP servers on
 
 Local AI agent discovery is available in preview on Linux and Windows Subsystem for Linux (WSL).
 
+For how discovery connects supported agents to identity, risk, and governance, see [Integration with Microsoft Entra Agent ID](/en-us/defender-xdr/security-for-ai/defender-security-for-ai#integration-with-microsoft-entra-agent-id).
+
 [![Screenshot showing the local AI agents inventory in the Microsoft Defender portal with discovered agents listed.](media/local-agent-discovery-overview/discovery-overview.png)](media/local-agent-discovery-overview/discovery-overview.png#lightbox)
 
 Learn how local AI agent discovery works, review coverage for agents and MCP server configurations, and view discovered agents in the Microsoft Defender portal.

@@ -51,6 +51,7 @@ In Azure, enable just-in-time access to block inbound traffic on specific ports.
 - These rules restrict access to your Azure VMs' management ports and defend them from attack.
 - If other rules already exist for the selected ports, those existing rules take priority over the new *deny all inbound traffic* rules.
 - If no existing rules are on the selected ports, the new rules take top priority in the NSG and Azure Firewall.
+- A rate limit policy blocks connection attempts when more than 2 requests are made within a 5 second window to the same resource.
 
 ### Just-in-time access for AWS resources
 
@@ -61,6 +62,7 @@ In Amazon Web Services (AWS), enable just-in-time access to revoke the relevant 
 - In AWS, Defender for Cloud creates a new EC2 security group that allows inbound traffic to the specified ports.
 - After the approved access period expires, Defender for Cloud restores the NSGs to their previous states.
 - Connections that are already established aren't interrupted.
+- A rate limit policy blocks connection attempts when more than 2 requests are made within a 5 second window to the same resource.
 
 Note
 

@@ -14,7 +14,7 @@ feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.date: 2026-12-13T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -54,6 +54,7 @@ You can also get product updates and important notifications through the [messag
 
 ## December 2026
 
+- (Preview) The new [SOCHealth](advanced-hunting-sochealth-table) table in advanced hunting brings health records from supported Microsoft Defender workloads into one place. The first supported workload is automation: actions and playbooks that run in Microsoft Defender, including what ran, whether it succeeded, and why it failed. Use it to find failed automation, actions waiting for approval, and failing integrations. For more information, see [Monitor SOCHealth in the Microsoft Defender portal](sochealth-overview).
 - (Preview) The [DisruptionAndResponseEvents](advanced-hunting-disruptionandresponseevents-table) table in advanced hunting now records the outcome of each automatic attack disruption action request (succeeded, failed or skipped) and links it to the alert that triggered the action. New columns include `AlertId` and `FailureReason`.
 
 ## November 2026

@@ -81,8 +81,9 @@ Agentless scanning supports Azure standard VMs and virtual machine scale sets th
 | Combined size of the operating system disk and all data disks is 4 TB or less | The operating system disk and supported data disks can be scanned. |
 | Combined size of the operating system disk and all data disks exceeds 4 TB | Only the operating system disk is scanned, and only when that disk is less than 4 TB. Data disks aren't scanned. |
 | The VM has 14 disks or fewer | The VM is within the supported disk-count limit. VMs with more than 14 disks aren't supported. |
-| Disks use platform-managed keys | Supported. |
-| Managed disks use customer-managed keys | Supported after you grant the additional Key Vault permissions described in Azure VMs with customer-managed keys. |
+| Disks use only platform-managed keys | Supported. |
+| Managed disks use only customer-managed keys | Supported after you grant the additional Key Vault permissions described in Azure VMs with customer-managed keys. |
+| Managed disks use double encryption at rest with both platform-managed and customer-managed keys | Not supported, even if you grant the additional Key Vault permissions. |
 
 Caution
 
@@ -158,6 +159,7 @@ Agentless scanning doesn't support the following configurations.
 | Category | Unsupported configuration | Coverage consequence |
 | --- | --- | --- |
 | Azure disk type | `UltraSSD_LRS`, `PremiumV2_LRS`, or Azure Kubernetes Service (AKS) ephemeral OS disks | If any disk attached to the VM uses one of these disk types, the VM isn't scanned. |
+| Azure disk encryption | [Double encryption at rest](/en-us/azure/virtual-machines/disk-encryption#double-encryption-at-rest) with both platform-managed and customer-managed keys | If the OS disk or a data disk selected for scanning uses double encryption, the VM isn't scanned. |
 | Resource type | Databricks VMs | The VM isn't supported for agentless scanning. |
 | File system | UFS (Unix File System), ReFS (Resilient File System), or ZFS (ZFS Member) | If any disk uses one of these file systems, the VM isn't scanned. |
 | RAID or block-storage format | OracleASM (Oracle Automatic Storage Management), DRBD (Distributed Replicated Block Device), or `Linux_Raid_Member` | If any disk uses one of these formats, the VM isn't scanned. |

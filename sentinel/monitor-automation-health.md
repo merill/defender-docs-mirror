@@ -26,7 +26,7 @@ ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: sshuster
 ms.topic: how-to
-ms.date: 2026-07-01T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1016
 document_id: b4d2e687-5014-a7de-50a7-5f4d88bcc4bf
@@ -49,6 +49,10 @@ To ensure proper functioning and performance of your security orchestration, aut
 Set up notifications of health events for relevant stakeholders, who can then take action. For example, define and send email or Microsoft Teams messages, create new tickets in your ticketing system, and so on.
 
 This article describes how to use Microsoft Sentinel's health monitoring features to keep track of your automation rules and playbooks's health from within Microsoft Sentinel. For more information, see [Auditing and health monitoring in Microsoft Sentinel](health-audit).
+
+Note
+
+The health monitoring described here covers automation rules and playbooks that run through Microsoft Sentinel. Actions and playbooks that run as Microsoft Defender actions in the Defender portal report their health to the [SOCHealth](/en-us/defender-xdr/advanced-hunting-sochealth-table) table in advanced hunting instead (preview). For more information, see [Monitor automation health in Microsoft Defender](/en-us/defender-xdr/sochealth-monitor-automation).
 
 ## Use the SentinelHealth data table
 

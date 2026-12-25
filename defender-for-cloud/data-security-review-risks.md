@@ -12,12 +12,12 @@ feedback_help_link_type: ask-the-community
 permissioned-type: public
 feedback_product_url: ''
 adobe-target: true
-author: noa-cafri-microsoft
-ms.author: noacafri
+author: CESANU
+ms.author: cesanu
 ms.service: defender-for-cloud
 ms.topic: how-to
-ms.date: 2026-07-03T00:00:00Z
-ms.custom: template-how-to-pattern, msecd-doc-authoring-1013
+ms.date: 2026-12-24T00:00:00Z
+ms.custom: template-how-to-pattern, msecd-doc-authoring-1034
 ai-usage: ai-assisted
 document_id: b082e4f8-f307-976c-4b86-24d6f83d6d74
 document_version_independent_id: b5460784-b462-ae1e-c3a5-779e441f4db9
@@ -110,3 +110,69 @@ The CSV file produced includes:
 Note
 
 **Download CSV report** in the Cloud Security Explorer page exports all insights retrieved by the query in raw format (json).
+
+## Query sensitive data discovery findings with advanced hunting
+
+Use [advanced hunting](/en-us/defender-xdr/advanced-hunting-overview) in the Microsoft Defender portal to explore Defender data with Kusto Query Language (KQL). The following query shows which sensitive information types scans detected in samples across Azure, AWS, and GCP.
+
+The query combines two tables in the exposure graph:
+
+- [`ExposureGraphEdges`](/en-us/defender-xdr/advanced-hunting-exposuregraphedges-table) describes relationships between entities. The query filters for `dataSensitivityScan` relationships and reads sample details from `EdgeProperties.rawData.reportInfo`.
+- [`ExposureGraphNodes`](/en-us/defender-xdr/advanced-hunting-exposuregraphnodes-table) describes entities and their properties. The query matches each scan's `TargetNodeId` to a `NodeId` and uses `EntityIds` to identify the cloud resource.
+
+1. In the [Microsoft Defender portal](https://security.microsoft.com), go to **Hunting** &gt; **Advanced hunting**.
+2. In advanced mode, paste the following query into the query editor:
+
+    ```kusto
+    let Scans = ExposureGraphEdges
+        | where SourceNodeLabel == "dataSensitivityScan";
+    // Pick the best native resource ID for each scanned node (any cloud)
+    let ResIds = ExposureGraphNodes
+        | where NodeId in ((Scans | distinct TargetNodeId))
+        | mv-expand E = EntityIds
+        | extend IdType = tostring(E.type), RawId = tostring(E.id)
+        | extend CandId = iff(RawId contains "cloudresource=", extract(@'cloudresource=([^;]+)', 1, RawId), RawId)
+        | where CandId startswith "arn:" or CandId startswith "//" or CandId startswith "/subscriptions/"
+        | extend Priority = case(
+            CandId contains "/providers/microsoft.security/securityconnectors/", 9,   // connector-only IDs = last resort
+            IdType in ("AwsResourceName", "GcpFullResourceName", "AzureResourceId"), 1, // native ID of the resource itself
+            2)                                                                          // parent of a nested object
+        | summarize arg_min(Priority, CandId) by TargetNodeId = NodeId;
+    Scans
+    | join kind=leftouter ResIds on TargetNodeId
+    | extend ResourceId = CandId
+    | extend Cloud = case(ResourceId startswith "arn:", "AWS",
+                          ResourceId startswith "//", "GCP",
+                          ResourceId startswith "/subscriptions/", "Azure", "Unknown")
+    | extend AwsResource = extract(@'^arn:[^:]*:[^:]*:[^:]*:[^:]*:(.+)$', 1, ResourceId)
+    | extend ResourceName = case(
+            Cloud == "AWS",   extract(@'([^:/]+)/?$', 1, AwsResource),
+            Cloud == "GCP",   extract(@'([^/]+)/?$', 1, ResourceId),
+            Cloud == "Azure", extract(@'/providers/[^/]+/[^/]+/([^/]+)', 1, ResourceId), ""),
+             ResourceKind = case(
+            Cloud == "AWS",   strcat(extract(@'^arn:[^:]*:([^:]+):', 1, ResourceId),
+                                     iff(AwsResource matches regex @'^[^:/]+[:/]', strcat("/", extract(@'^([^:/]+)[:/]', 1, AwsResource)), "")),
+            Cloud == "GCP",   strcat(extract(@'^//([^./]+)', 1, ResourceId), "/", extract(@'/([^/]+)/[^/]+/?$', 1, ResourceId)),
+            Cloud == "Azure", extract(@'/providers/([^/]+/[^/]+)', 1, ResourceId),
+            TargetNodeLabel)
+    | extend ResourceName = iff(isempty(ResourceName), TargetNodeName, ResourceName)
+    | extend RI = EdgeProperties.rawData.reportInfo
+    | extend RI = iff(gettype(RI) == "string", parse_json(tostring(RI)), RI)
+    | mv-expand Sample = RI.samples
+    | mv-expand InfoType = Sample.classificationNames to typeof(string)
+    | project Cloud,
+        ['Resource name'] = ResourceName,
+        ['Sample name'] = TargetNodeName,
+        ['Sensitivity label'] = iff(isnotempty(tostring(Sample.labelName)), tostring(Sample.labelName), tostring(RI.effectiveSensitivityLabel)),
+        ['Contained in'] = tostring(Sample.path),
+        ['Sensitive info types'] = InfoType,
+        ResourceKind, SampleType = TargetNodeLabel,
+        LastScan = todatetime(RI.lastScanTimeUtc), ResourceId
+    | order by Cloud asc, ['Resource name'] asc, ['Sample name'] asc
+    ```
+3. Select **Run query**.
+4. Review **Resource name** and **Contained in** to locate each sample. Check **Sensitivity label** and **Sensitive info types** to see how the scan classified it. If a sample contains multiple sensitive information types, the results show a separate row for each type.
+
+Note
+
+To export the query results as a CSV file, on the **Results** tab, select **Export** &gt; **Download to CSV**.

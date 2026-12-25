@@ -13,7 +13,7 @@ permissioned-type: public
 feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 ms.service: microsoft-defender
-ms.date: 2026-12-21T00:00:00Z
+ms.date: 2026-07-15T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
@@ -131,7 +131,3 @@ Enhanced alert trigger rules have the following limitations:
 - For automation on third-party data, you can select only Microsoft Sentinel workspaces where you have the required permissions.
 - You can create up to 500 active automation rules per tenant.
 - You can execute one action per rule.
-
-## Monitor automation health (preview)
-
-Use the [SOCHealth](advanced-hunting-sochealth-table) table in advanced hunting to check whether your automation ran as expected. Each action and playbook that runs as a Microsoft Defender action reports when it starts and finishes. Its health records also identify any failure reason, what started the action or playbook, and the object it ran on. For an overview of SOCHealth monitoring, see [Monitor SOCHealth in the Microsoft Defender portal](sochealth-overview). For step-by-step guidance, see [Monitor automation health in Microsoft Defender](sochealth-monitor-automation).

@@ -26,7 +26,7 @@ ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: noak
 ms.topic: concept-article
-ms.date: 2026-12-21T00:00:00Z
+ms.date: 2025-08-24T00:00:00Z
 document_id: c008d4af-2715-e540-7ef2-432d62652b3c
 document_version_independent_id: 015512aa-b6f6-bdc7-f11a-4d387f83446e
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/sentinel/health-audit.md
@@ -64,10 +64,6 @@ The *SentinelHealth* table doesn't include a record of the execution of a playbo
 The most common way you use this data is by querying these tables. For best results, build your queries on the **pre-built functions** on these tables, ***\_SentinelHealth()*** and ***\_SentinelAudit()***, instead of querying the tables directly. These functions ensure the maintenance of your queries' backward compatibility in the event of changes being made to the schema of the tables themselves.
 
 The *SentinelHealth* table isn't billable and incurs no charges for ingesting health data. The *SentinelAudit* table is billable, and as in other areas of Microsoft Sentinel, costs incurred depend on the log volume, which might be affected by the number of activities and changes made on related rules. For more information, see [Plan costs and understand Microsoft Sentinel pricing and billing](billing).
-
-Note
-
-Microsoft Defender reports the health of supported workloads to a separate table, [SOCHealth](/en-us/defender-xdr/advanced-hunting-sochealth-table), in advanced hunting (preview). Currently, it covers actions and playbooks that run as Microsoft Defender actions. *SOCHealth* doesn't need to be turned on and doesn't include *SentinelHealth* data. For more information, see [Monitor SOCHealth in the Microsoft Defender portal](/en-us/defender-xdr/sochealth-overview).
 
 ### Questions to verify service health and audit data
 

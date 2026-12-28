@@ -1,5 +1,5 @@
 ---
-title: Connect to the Defender for Identity service - Microsoft Defender for Identity | Microsoft Learn
+title: Connect to the Defender for Identity service - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to set up your firewall or proxy to allow communication between the Microsoft Defender for Identity cloud service and Microsoft Defender for Identity sensors.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-proxy
 platformId: 212e2b87-cf51-9144-7b2f-d1b7b1a81e5c
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/configure-proxy.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-proxy.md
 ---
 
-# Connect to the Defender for Identity service - Microsoft Defender for Identity
+# Connect to the Defender for Identity service - Identity security in Microsoft Defender
 
 Each Microsoft Defender for Identity sensor requires internet connectivity to the Defender for Identity cloud service to report sensor data and operate successfully.
 

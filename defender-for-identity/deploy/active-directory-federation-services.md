@@ -1,5 +1,5 @@
 ---
-title: Configure sensors for AD FS, AD CS, and Microsoft Entra Connect - Microsoft Defender for Identity | Microsoft Learn
+title: Configure sensors for AD FS, AD CS, and Microsoft Entra Connect - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to configure Microsoft Defender for Identity on Active Directory Federation Services (AD FS), Active Directory Certificate Services (AD CS), and Microsoft Entra Connect servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/active-directory-federation-services
 platformId: 2436d91c-852c-5e67-0682-7e57e07838f4
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/active-directory-federation-services.m
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/active-directory-federation-services.md
 ---
 
-# Configure sensors for AD FS, AD CS, and Microsoft Entra Connect - Microsoft Defender for Identity
+# Configure sensors for AD FS, AD CS, and Microsoft Entra Connect - Identity security in Microsoft Defender
 
 Use these procedures for Defender for Identity v2.x sensors. For v3.x sensors, follow [v3.x deployment and configuration](deploy-sensor-v3).
 

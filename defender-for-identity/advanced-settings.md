@@ -1,5 +1,5 @@
 ---
-title: Adjust alert thresholds - Microsoft Defender for Identity | Microsoft Learn
+title: Adjust alert thresholds - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to configure the number of Microsoft Defender for Identity alerts triggered of specific alert types by adjusting alert thresholds.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/advanced-settings
 platformId: 64470070-35e0-82c4-06b1-944377b82251
@@ -34,7 +34,7 @@ source_path: defender-for-identity/advanced-settings.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/advanced-settings.md
 ---
 
-# Adjust alert thresholds - Microsoft Defender for Identity
+# Adjust alert thresholds - Identity security in Microsoft Defender
 
 Adjust thresholds for specific identity security alerts in Microsoft Defender to reduce false positives.
 

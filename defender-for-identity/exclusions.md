@@ -1,5 +1,5 @@
 ---
-title: Detection exclusions in Microsoft Defender XDR - Microsoft Defender for Identity | Microsoft Learn
+title: Detection exclusions in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to configure Microsoft Defender for Identity detection exclusions in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/exclusions
 platformId: 0cfd954e-46b0-f6d5-4fb9-d46789f9a90c
@@ -34,7 +34,7 @@ source_path: defender-for-identity/exclusions.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/exclusions.md
 ---
 
-# Detection exclusions in Microsoft Defender XDR - Microsoft Defender for Identity
+# Detection exclusions in Microsoft Defender - Identity security in Microsoft Defender
 
 Configure [identity security](/en-us/defender-for-identity) detection exclusions in [Microsoft Defender](/en-us/microsoft-365/security/defender/overview-security-center).
 
@@ -49,7 +49,7 @@ Note
 
 Important
 
-As Defender for Identity detections move to the Defender extended detection and response (XDR) engine, existing detection exclusions don't automatically carry over. After a detection moves, previously configured exclusions stop applying, and alerts that were previously suppressed can reappear. To preserve your tuning, re-create equivalent tuning by using [alert tuning rules](/en-us/defender-xdr/alert-tuning) in the Microsoft Defender portal.
+As identity security detections move to the Defender extended detection and response (XDR) engine, existing detection exclusions don't automatically carry over. After a detection moves, previously configured exclusions stop applying, and alerts that were previously suppressed can reappear. To preserve your tuning, re-create equivalent tuning by using [alert tuning rules](/en-us/defender-xdr/alert-tuning) in the Microsoft Defender portal.
 
 ## How to add detection exclusions
 
@@ -102,7 +102,7 @@ To configure exclusions for a specific detection rule, follow these steps:
 
 ## Global excluded entities
 
-You can also configure exclusions by using **Global excluded entities**. Global exclusions let you exclude certain entities (IP addresses, subnets, devices, or domains) from all Defender for Identity detections. For example, if you exclude a device, the exclusion applies only to detections that use device identification.
+You can also configure exclusions by using **Global excluded entities**. Global exclusions let you exclude certain entities (IP addresses, subnets, devices, or domains) from all identity security detections. For example, if you exclude a device, the exclusion applies only to detections that use device identification.
 
 1. Select **Global excluded entities** to see the categories of entities that you can exclude.
 

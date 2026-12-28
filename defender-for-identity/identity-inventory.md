@@ -1,5 +1,5 @@
 ---
-title: View the Identity inventory - Microsoft Defender for Identity | Microsoft Learn
+title: View the Identity inventory - Identity security in Microsoft Defender | Microsoft Learn
 description: View and manage all identities across your organization from the Identity inventory page in Microsoft Defender. Investigate identity types, domains, and attributes.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory
 platformId: f514b218-b4d7-7a81-523f-78fc7425be9d
@@ -37,7 +37,7 @@ source_path: defender-for-identity/identity-inventory.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/identity-inventory.md
 ---
 
-# View the Identity inventory - Microsoft Defender for Identity
+# View the Identity inventory - Identity security in Microsoft Defender
 
 The **Identity inventory** provides a centralized view of all identities in your organization, so you can investigate, monitor, and manage them efficiently. At a glance, see key details like the identity's type, domain, tags, and other attributes to quickly spot identities that require attention.
 
@@ -45,18 +45,18 @@ When you [enable the Identity inventory integration](/en-us/defender-cloud-apps/
 
 Important
 
-As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate from the Identity inventory. As a result, identity correlations defined in the Identity inventory, including manual and policy-based correlations, don't currently affect the following Defender for Cloud Apps capabilities:
+As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate from the Identity inventory. As a result, identity correlations defined in the Identity inventory, including manual and policy-based correlations, don't currently affect the following SaaS security capabilities:
 
 - Built-in detections
 - UEBA (User and Entity Behavior Analytics)
 - Scoped deployment
 - Governance actions
-- Defender for Cloud Apps policies
+- SaaS security policies
 - Activity log
 - Cloud discovery user enrichment and anonymization
 - RBAC scoping
 
-These features continue to use the Cloud Application Accounts inventory. For more information, see the relevant Defender for Cloud Apps documentation.
+These features continue to use the Cloud Application Accounts inventory. For more information, see the relevant SaaS security documentation.
 
 The **Identity inventory** page includes tabs for:
 

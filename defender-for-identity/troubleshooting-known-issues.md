@@ -1,5 +1,5 @@
 ---
-title: Troubleshooting known issues - Microsoft Defender for Identity | Microsoft Learn
+title: Troubleshooting known issues - Identity security in Microsoft Defender | Microsoft Learn
 description: Describes how you can troubleshoot issues in Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/troubleshooting-known-issues
 platformId: 6c06c105-31b2-b7f7-48cf-4ddaeb0100f3
@@ -36,7 +36,7 @@ source_path: defender-for-identity/troubleshooting-known-issues.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/troubleshooting-known-issues.md
 ---
 
-# Troubleshooting known issues - Microsoft Defender for Identity
+# Troubleshooting known issues - Identity security in Microsoft Defender
 
 This article describes how to troubleshoot known issues in Microsoft Defender for Identity.
 

@@ -1,5 +1,5 @@
 ---
-title: Identity infrastructure - Microsoft Defender for Identity | Microsoft Learn
+title: Identity infrastructure - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about Microsoft Defender for Identity security posture assessments for identity infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/identity-infrastructure
 platformId: c5344211-ef2a-d0b2-8ed7-87826abb2c73
@@ -32,7 +32,7 @@ source_path: defender-for-identity/security-posture-assessments/identity-infrast
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-posture-assessments/identity-infrastructure.md
 ---
 
-# Identity infrastructure - Microsoft Defender for Identity
+# Identity infrastructure - Identity security in Microsoft Defender
 
 Learn about Microsoft Defender for Identity security posture assessments for identity infrastructure.
 

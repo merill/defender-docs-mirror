@@ -1,5 +1,5 @@
 ---
-title: Configure Windows event auditing - Microsoft Defender for Identity | Microsoft Learn
+title: Configure Windows event auditing - Identity security in Microsoft Defender | Microsoft Learn
 description: Configure Windows event auditing for Defender for Identity sensors. Learn automatic, manual, and PowerShell methods to enable required audit policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-windows-event-collection
 platformId: 05ed5b0c-f510-a947-1ae0-22c5af2fdf44
@@ -36,7 +36,7 @@ source_path: defender-for-identity/deploy/configure-windows-event-collection.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-windows-event-collection.md
 ---
 
-# Configure Windows event auditing - Microsoft Defender for Identity
+# Configure Windows event auditing - Identity security in Microsoft Defender
 
 Configure Windows event auditing to enable identity security detections in Microsoft Defender. The sensor parses specific Windows event logs from domain controllers, Active Directory Federation Services (AD FS), Active Directory Certificate Services (AD CS), and Microsoft Entra Connect servers. For the correct events to be audited and included in the Windows event log, these servers need the correct advanced audit policy settings.
 

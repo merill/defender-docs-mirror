@@ -1,5 +1,5 @@
 ---
-title: Install the sensor v2.x - Microsoft Defender for Identity | Microsoft Learn
+title: Install the sensor v2.x - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to download and install the Microsoft Defender for Identity sensor v2.x on domain controllers, AD FS servers, AD CS servers, or Microsoft Entra Connect servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/install-sensor
 platformId: e266c008-0685-4766-32e5-6accdc1786ae
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/install-sensor.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/install-sensor.md
 ---
 
-# Install the sensor v2.x - Microsoft Defender for Identity
+# Install the sensor v2.x - Identity security in Microsoft Defender
 
 Download and install the Defender for Identity sensor v2.x on domain controllers, or on AD FS, AD CS, and Microsoft Entra Connect servers that aren't domain controllers. Standalone sensor installation is also covered in Install the v2.x sensor in the Defender portal. Before you begin, review the sensor installation prerequisites, including .NET Framework, server specifications, and certificate requirements.
 

@@ -1,5 +1,5 @@
 ---
-title: Offensive Security Testing for Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+title: Offensive Security Testing for Microsoft Defender for Identity - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about best practices for Offensive Security Testing for Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-testing-best-practices
 platformId: 424fd10d-357e-e0f9-1900-87c1474ef7ad
@@ -34,7 +34,7 @@ source_path: defender-for-identity/security-testing-best-practices.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-testing-best-practices.md
 ---
 
-# Offensive Security Testing for Microsoft Defender for Identity - Microsoft Defender for Identity
+# Offensive Security Testing for Microsoft Defender for Identity - Identity security in Microsoft Defender
 
 Before you begin offensive security testing, review these best practices for identity security detections in Microsoft Defender.
 

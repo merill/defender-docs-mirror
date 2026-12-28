@@ -1,5 +1,5 @@
 ---
-title: SIEM log reference - Microsoft Defender for Identity | Microsoft Learn
+title: SIEM log reference - Identity security in Microsoft Defender | Microsoft Learn
 description: Provides samples of logs sent from Microsoft Defender for Identity to your SIEM.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/cef-format-sa
 platformId: 6349b7aa-8639-3755-505b-4f5bd15b1c58
@@ -32,7 +32,7 @@ source_path: defender-for-identity/cef-format-sa.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/cef-format-sa.md
 ---
 
-# SIEM log reference - Microsoft Defender for Identity
+# SIEM log reference - Identity security in Microsoft Defender
 
 Defender for Identity can forward security alert and health alert events to your SIEM. Alerts and events are in the CEF format. This reference article provides samples of the logs sent to your SIEM.
 

@@ -1,12 +1,12 @@
 ---
-title: Microsoft Defender for Identity frequently asked questions - Microsoft Defender for Identity | Microsoft Learn
+title: Identity security in Microsoft Defender frequently asked questions - Identity security in Microsoft Defender | Microsoft Learn
 description: Provides a list of frequently asked questions about Microsoft Defender for Identity and the associated answers
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/technical-faq
 platformId: 1a4fb64f-5fda-ff05-c8a6-2394416c67fd
 locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftDefender
 page_type: faq
-summary: <p>This article provides a list of frequently asked questions and answers about Microsoft Defender for Identity divided into the following categories:</p>
+summary: <p>Get answers to frequently asked questions about identity security in Microsoft Defender, including deployment, licensing, privacy, and integrations.</p>
 schema: FAQ
 feedback_system: Standard
 feedback_product_url: https://aka.ms/MDIcommunity
@@ -32,9 +32,9 @@ source_path: defender-for-identity/technical-faq.yml
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/technical-faq.yml
 ---
 
-# Microsoft Defender for Identity frequently asked questions - Microsoft Defender for Identity
+# Identity security in Microsoft Defender frequently asked questions - Identity security in Microsoft Defender
 
-This article provides a list of frequently asked questions and answers about Microsoft Defender for Identity divided into the following categories:
+Get answers to frequently asked questions about identity security in Microsoft Defender, including deployment, licensing, privacy, and integrations.
 
 ## What is Defender for Identity?
 

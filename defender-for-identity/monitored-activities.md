@@ -1,5 +1,5 @@
 ---
-title: Monitored activities - Microsoft Defender for Identity | Microsoft Learn
+title: Monitored activities - Identity security in Microsoft Defender | Microsoft Learn
 description: Describes each activity type monitored by Microsoft Defender for Identity
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/monitored-activities
 platformId: 2d32fc6f-63bb-8f7a-a6d7-e857b5f8d1ca
@@ -33,7 +33,7 @@ source_path: defender-for-identity/monitored-activities.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/monitored-activities.md
 ---
 
-# Monitored activities - Microsoft Defender for Identity
+# Monitored activities - Identity security in Microsoft Defender
 
 Microsoft Defender uses identity security capabilities to monitor information generated from your organization's Active Directory, network activities and event activities to detect suspicious activity. The monitored activity information enables Defender to help you determine the validity of each potential threat and correctly triage and respond.
 

@@ -1,5 +1,5 @@
 ---
-title: Configure Windows event forwarding - Microsoft Defender for Identity | Microsoft Learn
+title: Configure Windows event forwarding - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about Microsoft Defender for Identity's support for configuring Windows event forwarding.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-event-forwarding
 platformId: 87c77b6c-92a5-5ed9-df3a-80118289ff7c
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/configure-event-forwarding.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-event-forwarding.md
 ---
 
-# Configure Windows event forwarding - Microsoft Defender for Identity
+# Configure Windows event forwarding - Identity security in Microsoft Defender
 
 This article describes an example of how to configure Windows event forwarding to your Microsoft Defender for Identity standalone sensor. Event forwarding is one method for enhancing your detection abilities with extra Windows events that aren't available from the domain controller network. For more information, see [Configure Windows event auditing](configure-windows-event-collection).
 

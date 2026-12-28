@@ -1,5 +1,5 @@
 ---
-title: Identity security posture assessments - Microsoft Defender for Identity | Microsoft Learn
+title: Identity security posture assessments - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how identity security posture assessments identify misconfigurations and legacy components in Active Directory and provide recommended remediation actions.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-assessment
 platformId: 82933fdf-dd0c-5fde-ba50-045f5e385373
@@ -34,7 +34,7 @@ source_path: defender-for-identity/security-assessment.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-assessment.md
 ---
 
-# Identity security posture assessments - Microsoft Defender for Identity
+# Identity security posture assessments - Identity security in Microsoft Defender
 
 Typically, organizations of all sizes have limited visibility into whether or not their on-premise and cloud apps and services could introduce a security vulnerability to their organization. The problem of limited visibility is especially true regarding use of unsupported or outdated components.
 

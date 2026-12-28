@@ -1,5 +1,5 @@
 ---
-title: Identity Security dashboard in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+title: Identity Security dashboard in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to work with the Identity Security dashboard in Microsoft Defender to monitor identity-related security risks.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/dashboard
 platformId: 22ad1df6-41b9-fb18-463d-70e1f305a5b3
@@ -34,7 +34,7 @@ source_path: defender-for-identity/dashboard.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/dashboard.md
 ---
 
-# Identity Security dashboard in Microsoft Defender - Microsoft Defender for Identity
+# Identity Security dashboard in Microsoft Defender - Identity security in Microsoft Defender
 
 ## Identity Security dashboard
 

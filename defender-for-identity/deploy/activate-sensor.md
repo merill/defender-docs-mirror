@@ -1,5 +1,5 @@
 ---
-title: Activate the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity | Microsoft Learn
+title: Activate the Microsoft Defender for Identity sensor v3.x - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to automatically or manually activate the Microsoft Defender for Identity sensor v3.x on eligible identity-role servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/activate-sensor
 platformId: 6dfc672c-4e94-b9f1-bed3-3c261304a302
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/activate-sensor.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/activate-sensor.md
 ---
 
-# Activate the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity
+# Activate the Microsoft Defender for Identity sensor v3.x - Identity security in Microsoft Defender
 
 For complete protection of your on-premises deployment, activate the Microsoft Defender for Identity sensor v3.x on all eligible servers. Supported server types include domain controllers. They also include Active Directory Federation Services (AD FS), Active Directory Certificate Services (AD CS), and Microsoft Entra Connect servers that aren't domain controllers. Eligible servers must meet the sensor v3.x prerequisites, including Windows Server 2019 or later. For supported servers running older operating systems, [deploy the Defender for Identity sensor v2.x](install-sensor) instead.
 

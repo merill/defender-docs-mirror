@@ -1,5 +1,5 @@
 ---
-title: How Microsoft Defender for Identity protects your SailPoint Identity Security Cloud accounts - Microsoft Defender for Identity | Microsoft Learn
+title: How Microsoft Defender protects your SailPoint Identity Security Cloud accounts - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how Microsoft Defender for Identity protect your SailPoint Identity Security Cloud and what the integration enables.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/sail-point-overview
 platformId: fe57c712-4e4f-3c85-06e2-ab3268ddbf4a
@@ -17,6 +17,7 @@ ms.suite: ems
 ms.date: 2026-03-04T00:00:00Z
 ms.topic: overview
 ms.reviewer: himanch
+ai-usage: ai-assisted
 document_id: ce488127-dd8a-4144-1e16-d5d185a51339
 document_version_independent_id: ce488127-dd8a-4144-1e16-d5d185a51339
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/sail-point-overview.md
@@ -32,13 +33,13 @@ source_path: defender-for-identity/sail-point-overview.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/sail-point-overview.md
 ---
 
-# How Microsoft Defender for Identity protects your SailPoint Identity Security Cloud accounts - Microsoft Defender for Identity
+# How Microsoft Defender protects your SailPoint Identity Security Cloud accounts - Identity security in Microsoft Defender
 
-Microsoft Defender for Identity helps protect your on-premises Active Directory and Microsoft Entra ID environments from advanced threats. Connecting SailPoint Identity Security Cloud with Microsoft Defender for Identity (MDI) gives you the ability to detect, investigate, and respond to identity-based threats across both cloud and on-premises infrastructures.
+Microsoft Defender helps protect your on-premises Active Directory and Microsoft Entra ID environments from advanced threats. Connecting SailPoint Identity Security Cloud with Microsoft Defender gives you the ability to detect, investigate, and respond to identity-based threats in both cloud and on-premises infrastructures.
 
-## What you can do after connecting SailPoint Identity Security Cloud to Microsoft Defender for Identity
+## What you can do after connecting SailPoint Identity Security Cloud to Microsoft Defender
 
-After you connect SailPoint Identity Security Cloud, Microsoft Defender for Identity provides the following capabilities:
+After you connect SailPoint Identity Security Cloud, Microsoft Defender provides the following capabilities:
 
 | Capability | Description |
 | --- | --- |

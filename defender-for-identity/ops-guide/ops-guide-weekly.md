@@ -1,5 +1,5 @@
 ---
-title: Weekly Operational Guide - Microsoft Defender for Identity | Microsoft Learn
+title: Weekly operational guide - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about the Microsoft Defender for Identity activities that we recommend for your team on a weekly basis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-weekly
 platformId: 60f1d12d-32f2-2823-b1fe-4b76b3c46345
@@ -34,9 +34,9 @@ source_path: defender-for-identity/ops-guide/ops-guide-weekly.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/ops-guide/ops-guide-weekly.md
 ---
 
-# Weekly Operational Guide - Microsoft Defender for Identity
+# Weekly operational guide - Identity security in Microsoft Defender
 
-This article reviews the Microsoft Defender for Identity activities we recommend for your team on a weekly basis. These tasks include reviewing Secure Score recommendations, responding to emerging threats with custom detections, and proactively hunting for threats. Performing these checks each week helps security administrators and SOC analysts identify identity-related risks early and maintain a strong security posture.
+Review recommended identity security activities in Microsoft Defender for your team on a weekly basis. These tasks include reviewing Secure Score recommendations, responding to emerging threats with custom detections, and proactively hunting for threats. Performing these checks each week helps security administrators and SOC analysts identify identity-related risks early and maintain a strong security posture.
 
 ## Review Secure score recommendations
 
@@ -44,13 +44,13 @@ This article reviews the Microsoft Defender for Identity activities we recommend
 
 **Persona**: Security and compliance administrators, SOC analysts
 
-Microsoft Secure Score shows security recommendations that matter most to your organization. For Defender for Identity, these recommendations focus on monitoring on-premises identities and weak points in your identity infrastructure.
+Microsoft Secure Score shows security recommendations that matter most to your organization. For identity security, these recommendations focus on monitoring on-premises identities and weak points in your identity infrastructure.
 
 To view Secure Score recommendations per product, in Microsoft Defender, select **Secure score &gt; Recommended actions**, and group the list by **Product**.
 
 For more information, see:
 
-- [Microsoft Defender for Identity's security posture assessments](../security-assessment)
+- [Identity security posture assessments](../security-assessment)
 - [Microsoft Secure Score](/en-us/microsoft-365/security/defender/microsoft-secure-score)
 
 ## Review and respond to emerging threats

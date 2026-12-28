@@ -1,5 +1,5 @@
 ---
-title: View Defender for Identity workspace details on the About page in Microsoft Defender XDR - Microsoft Defender for Identity | Microsoft Learn
+title: View Defender for Identity workspace details on the About page in Microsoft Defender XDR - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to collect important details about your Defender for Identity workspace in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/settings-about
 platformId: a0a5947c-dec2-395b-e911-ae6a45508fc8
@@ -34,7 +34,7 @@ source_path: defender-for-identity/settings-about.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/settings-about.md
 ---
 
-# View Defender for Identity workspace details on the About page in Microsoft Defender XDR - Microsoft Defender for Identity
+# View Defender for Identity workspace details on the About page in Microsoft Defender XDR - Identity security in Microsoft Defender
 
 This article explains how to use the About page to collect important details about your Defender for Identity workspace in Microsoft Defender. Before you begin, make sure you meet the [Defender for Identity prerequisites](prerequisites).
 

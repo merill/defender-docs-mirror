@@ -1,5 +1,5 @@
 ---
-title: Microsoft Defender for Identity documentation - Microsoft Defender for Identity | Microsoft Learn
+title: Identity security in Microsoft Defender documentation - Identity security in Microsoft Defender | Microsoft Learn
 description: Microsoft Defender for Identity cloud service helps protect your enterprise hybrid environments from multiple types of advanced targeted cyber attacks and insider threats.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/
 platformId: c1d8f9b8-afc9-2ff1-4855-1125518e728b
@@ -33,21 +33,21 @@ source_path: defender-for-identity/index.yml
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/index.yml
 ---
 
-# Microsoft Defender for Identity documentation
+# Identity security in Microsoft Defender documentation
 
 Microsoft Defender for Identity cloud service helps protect your enterprise hybrid environments from multiple types of advanced targeted cyber attacks and insider threats.
 
-## About Microsoft Defender for Identity
+## About identity security
 
 ### Overview
 
-- [What is Microsoft Defender for Identity?](what-is)
+- [Identity security overview](what-is)
 
 ### What's new
 
 - [Releases](whats-new)
 
-## Check out Defender for Identity alerts
+## Check out identity security alerts
 
 ### Get started
 
@@ -55,7 +55,7 @@ Microsoft Defender for Identity cloud service helps protect your enterprise hybr
 - [Manage security alerts](manage-security-alerts)
 - [Health issues](health-alerts)
 
-## Explore different ways to use Defender for Identity
+## Explore identity security capabilities
 
 ### How-To Guide
 
@@ -63,7 +63,7 @@ Microsoft Defender for Identity cloud service helps protect your enterprise hybr
 - [Configure detection exclusions](exclusions)
 - [Search and filter monitored activities](monitored-activities)
 - [Set entity tags](entity-tags)
-- [Advanced Threat Analytics (ATA) to Defender for Identity migration](migrate-from-ata-overview)
+- [Migrate from Advanced Threat Analytics (ATA) to identity security](migrate-from-ata-overview)
 
 ## Investigate threats
 
@@ -78,4 +78,4 @@ Microsoft Defender for Identity cloud service helps protect your enterprise hybr
 
 - [Frequently asked questions](technical-faq)
 - [Support](support)
-- [Defender for Identity data security and privacy](privacy-compliance)
+- [Identity security data privacy](privacy-compliance)

@@ -1,5 +1,5 @@
 ---
-title: Remediate hybrid security posture assessments - Microsoft Defender for Identity | Microsoft Learn
+title: Remediate hybrid security posture assessments - Identity security in Microsoft Defender | Microsoft Learn
 description: View all hybrid security posture assessments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/hybrid-security
 platformId: 305914a7-7de5-2a78-c465-eeb985889b6b
@@ -34,7 +34,7 @@ source_path: defender-for-identity/security-posture-assessments/hybrid-security.
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-posture-assessments/hybrid-security.md
 ---
 
-# Remediate hybrid security posture assessments - Microsoft Defender for Identity
+# Remediate hybrid security posture assessments - Identity security in Microsoft Defender
 
 This article lists all hybrid security posture assessments.
 

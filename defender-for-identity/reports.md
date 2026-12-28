@@ -1,5 +1,5 @@
 ---
-title: Manage reports - Microsoft Defender for Identity | Microsoft Learn
+title: Manage reports - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to download and schedule Microsoft Defender for Identity reports from Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/reports
 platformId: 3f6e708c-1ab7-2198-71cf-617bc8e40f27
@@ -34,7 +34,7 @@ source_path: defender-for-identity/reports.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/reports.md
 ---
 
-# Manage reports - Microsoft Defender for Identity
+# Manage reports - Identity security in Microsoft Defender
 
 ## Overview
 

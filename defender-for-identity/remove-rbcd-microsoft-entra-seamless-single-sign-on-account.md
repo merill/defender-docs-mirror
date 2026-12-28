@@ -1,5 +1,5 @@
 ---
-title: 'Security assessment: Remove Resource Based Constrained Delegation for Microsoft Entra seamless SSO account - Microsoft Defender for Identity | Microsoft Learn'
+title: 'Security assessment: Remove Resource Based Constrained Delegation for Microsoft Entra seamless SSO account - Identity security in Microsoft Defender | Microsoft Learn'
 description: This article describes Microsoft Defender for Identity's Microsoft Entra Seamless Single sign-on (SSO) account with Resource Based Constrained Delegation (RBCD) applied security posture assessment report.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/remove-rbcd-microsoft-entra-seamless-single-sign-on-account
 platformId: 92a78fdc-d29e-cd24-c4ec-f8f3f9891dba
@@ -33,9 +33,9 @@ source_path: defender-for-identity/remove-rbcd-microsoft-entra-seamless-single-s
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/remove-rbcd-microsoft-entra-seamless-single-sign-on-account.md
 ---
 
-# Security assessment: Remove Resource Based Constrained Delegation for Microsoft Entra seamless SSO account - Microsoft Defender for Identity
+# Security assessment: Remove Resource Based Constrained Delegation for Microsoft Entra seamless SSO account - Identity security in Microsoft Defender
 
-This article describes Microsoft Defender for Identity's Microsoft Entra Seamless Single sign-on (SSO) account with Resource Based Constrained Delegation (RBCD) applied security posture assessment report.
+Review the **Microsoft Entra Seamless Single sign-on (SSO) account with Resource Based Constrained Delegation (RBCD) applied** security posture assessment report in Microsoft Defender.
 
 Note
 

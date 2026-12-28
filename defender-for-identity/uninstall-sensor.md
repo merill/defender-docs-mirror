@@ -1,5 +1,5 @@
 ---
-title: Remove the Microsoft Defender for Identity sensor - Microsoft Defender for Identity | Microsoft Learn
+title: Remove the Microsoft Defender for Identity sensor - Identity security in Microsoft Defender | Microsoft Learn
 description: Remove the Microsoft Defender for Identity sensor from servers by deleting, uninstalling, or cleaning up orphaned and duplicate entries in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/uninstall-sensor
 platformId: 956293f4-c9be-c774-103b-3c49f82b9c9e
@@ -34,7 +34,7 @@ source_path: defender-for-identity/uninstall-sensor.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/uninstall-sensor.md
 ---
 
-# Remove the Microsoft Defender for Identity sensor - Microsoft Defender for Identity
+# Remove the Microsoft Defender for Identity sensor - Identity security in Microsoft Defender
 
 Remove the Microsoft Defender for Identity sensor when you need to decommission a server, clean up orphaned or duplicate sensor entries, or stop Defender for Identity monitoring on a specific server. For sensors onboarded without Microsoft Defender for Endpoint deployment, follow the dedicated offboarding procedure before removing the sensor entry.
 

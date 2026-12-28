@@ -1,5 +1,5 @@
 ---
-title: 'Security assessment: Unsafe permissions on the DnsAdmins group - Microsoft Defender for Identity | Microsoft Learn'
+title: 'Security assessment: Unsafe permissions on the DnsAdmins group - Identity security in Microsoft Defender | Microsoft Learn'
 description: 'This recommendation lists any Group policy objects in your environment that contains password data. '
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/unsafe-permissions-dns-admins-group
 platformId: bd477776-b02f-736c-c2f4-06bd0ddb2737
@@ -32,7 +32,7 @@ source_path: defender-for-identity/unsafe-permissions-dns-admins-group.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/unsafe-permissions-dns-admins-group.md
 ---
 
-# Security assessment: Unsafe permissions on the DnsAdmins group - Microsoft Defender for Identity
+# Security assessment: Unsafe permissions on the DnsAdmins group - Identity security in Microsoft Defender
 
 This recommendation lists any member of the DNS Admins group that is not a privileged user. Privileged accounts are accounts that are being members of a privileged group such as Domain admins, Schema admins, Read only domain controllers and so on. 
 

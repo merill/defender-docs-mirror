@@ -1,5 +1,5 @@
 ---
-title: Migrate from Advanced Threat Analytics - Microsoft Defender for Identity | Microsoft Learn
+title: Migrate from Advanced Threat Analytics - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to move an existing Advanced Threat Analytics installation to Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/migrate-from-ata-overview
 platformId: df580881-1dac-e9b7-d5c2-5f6c5533dfe8
@@ -34,7 +34,7 @@ source_path: defender-for-identity/migrate-from-ata-overview.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/migrate-from-ata-overview.md
 ---
 
-# Migrate from Advanced Threat Analytics - Microsoft Defender for Identity
+# Migrate from Advanced Threat Analytics - Identity security in Microsoft Defender
 
 Important
 

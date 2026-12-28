@@ -1,5 +1,5 @@
 ---
-title: Security alerts - Microsoft Defender for Identity | Microsoft Learn
+title: Security alerts - Identity security in Microsoft Defender | Microsoft Learn
 description: This article provides a list of the security alerts issued by Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/alerts-overview
 platformId: 793c3823-d342-1bf3-0b44-2533e46e06f7
@@ -34,9 +34,9 @@ source_path: defender-for-identity/alerts-overview.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/alerts-overview.md
 ---
 
-# Security alerts - Microsoft Defender for Identity
+# Security alerts - Identity security in Microsoft Defender
 
-## What are Microsoft Defender for Identity security alerts?
+## What are identity security alerts?
 
 Microsoft Defender's identity security alerts provide information about suspicious activities and the actors and computers involved in each threat. Alert evidence lists contain direct links to the involved users and computers, to help make your investigations easy and direct.
 
@@ -75,5 +75,5 @@ For example, there are categories for:
 
 For detailed information about each alert see:
 
-- [Microsoft Defender for Identity classic alerts](alerts-mdi-classic)
-- [Microsoft Defender for Identity Defender alerts](alerts-xdr)
+- [Classic identity security alerts](alerts-mdi-classic)
+- [Defender-format identity security alerts](alerts-xdr)

@@ -1,5 +1,5 @@
 ---
-title: Manage action accounts in Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+title: Manage action accounts in Microsoft Defender for Identity - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to manage action accounts to work with Microsoft Defender for Identity. This step is optional.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/manage-action-accounts
 platformId: 2eb17f4c-78b1-35e8-dbb5-bc334d6c412b
@@ -33,7 +33,7 @@ source_path: defender-for-identity/deploy/manage-action-accounts.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/manage-action-accounts.md
 ---
 
-# Manage action accounts in Microsoft Defender for Identity - Microsoft Defender for Identity
+# Manage action accounts in Microsoft Defender for Identity - Identity security in Microsoft Defender
 
 Use an action account with the required permissions to take [remediation actions](../remediation-actions) on compromised on-premises Active Directory accounts. Action accounts are separate from [Directory Service Accounts](directory-service-accounts), which read Active Directory data.
 

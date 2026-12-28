@@ -1,5 +1,5 @@
 ---
-title: Identity Security Initiative - Microsoft Defender for Identity | Microsoft Learn
+title: Identity Security Initiative - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to enhance your organization's identity security using the Identity Security Initiative in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/identity-security-initiative
 platformId: 05a358e4-b2a1-19c3-3f4b-80c4013c2030
@@ -33,7 +33,7 @@ source_path: defender-for-identity/identity-security-initiative.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/identity-security-initiative.md
 ---
 
-# Identity Security Initiative - Microsoft Defender for Identity
+# Identity Security Initiative - Identity security in Microsoft Defender
 
 Identity security is the practice of protecting the digital identities of individuals and organizations. This includes protecting passwords, usernames, and other credentials that can be used to access sensitive data or systems. Identity security is essential for protecting against a wide range of cyber threats, including phishing, malware, and data breaches.
 

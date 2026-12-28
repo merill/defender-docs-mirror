@@ -1,5 +1,5 @@
 ---
-title: Manage and update Microsoft Defender for Identity sensors - Microsoft Defender for Identity | Microsoft Learn
+title: Manage and update Microsoft Defender for Identity sensors - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to view, manage, and update Microsoft Defender for Identity sensors in the Microsoft Defender portal, including sensor health, migration state, and delayed updates.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/sensor-settings
 platformId: 96575b4f-b073-d9e8-0134-38e9fcf5b59d
@@ -34,7 +34,7 @@ source_path: defender-for-identity/sensor-settings.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/sensor-settings.md
 ---
 
-# Manage and update Microsoft Defender for Identity sensors - Microsoft Defender for Identity
+# Manage and update Microsoft Defender for Identity sensors - Identity security in Microsoft Defender
 
 View, manage, and update Defender for Identity sensors in the Microsoft Defender portal. Use this guidance to monitor sensor status and health, review sensor properties, manage updates, and configure proxy settings.
 

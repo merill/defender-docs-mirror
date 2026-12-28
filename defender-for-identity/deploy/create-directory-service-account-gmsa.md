@@ -1,5 +1,5 @@
 ---
-title: Configure a gMSA directory service account for Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+title: Configure a gMSA directory service account for Defender for Identity - Identity security in Microsoft Defender | Microsoft Learn
 description: Create and configure a group managed service account (gMSA) for use as the Directory service account in Microsoft Defender for Identity.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/create-directory-service-account-gmsa
 platformId: f2bb2486-f4ff-6a2d-f103-b0da0f92d430
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/create-directory-service-account-gmsa.
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/create-directory-service-account-gmsa.md
 ---
 
-# Configure a gMSA directory service account for Defender for Identity - Microsoft Defender for Identity
+# Configure a gMSA directory service account for Defender for Identity - Identity security in Microsoft Defender
 
 Create and configure a [group managed service account (gMSA)](/en-us/windows-server/security/group-managed-service-accounts/getting-started-with-group-managed-service-accounts) for the sensor v2.x to use when reading Active Directory data (querying objects, tracking changes, resolving entities). This is separate from the [action account](manage-action-accounts) used to perform remediation actions like disabling users or resetting passwords. Before you begin, review the prerequisites for creating a gMSA for sensor v2.x deployments.
 

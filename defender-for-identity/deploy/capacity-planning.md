@@ -1,5 +1,5 @@
 ---
-title: Plan capacity for deployment - Microsoft Defender for Identity | Microsoft Learn
+title: Plan capacity for deployment - Identity security in Microsoft Defender | Microsoft Learn
 description: Use the Microsoft Defender for Identity sizing tool to assess whether domain controllers have sufficient resources for sensor v2 deployments. Includes prerequisites and manual sizing guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/capacity-planning
 platformId: b78d4e5a-f3b3-82ba-f4d4-ec0095ec3a13
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/capacity-planning.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/capacity-planning.md
 ---
 
-# Plan capacity for deployment - Microsoft Defender for Identity
+# Plan capacity for deployment - Identity security in Microsoft Defender
 
 Note
 

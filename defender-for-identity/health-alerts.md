@@ -1,5 +1,5 @@
 ---
-title: Identity security health issues in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+title: Identity security health issues in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about identity security health issues in Microsoft Defender, including causes and resolution steps for sensor and domain-related alerts.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/health-alerts
 platformId: 002e00a7-0e1d-673c-d854-8ddd420d02f6
@@ -36,7 +36,7 @@ source_path: defender-for-identity/health-alerts.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/health-alerts.md
 ---
 
-# Identity security health issues in Microsoft Defender - Microsoft Defender for Identity
+# Identity security health issues in Microsoft Defender - Identity security in Microsoft Defender
 
 The **Health issues** page in Microsoft Defender lists issues affecting your identity security deployment and sensors. It alerts you to detected problems that might result from configuration or environmental factors.
 

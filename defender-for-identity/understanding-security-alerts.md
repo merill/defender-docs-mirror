@@ -1,6 +1,6 @@
 ---
-title: View and manage Microsoft Defender for Identity security alerts - Microsoft Defender for Identity | Microsoft Learn
-description: Learn how to view, filter, investigate, classify, and manage security alerts in Microsoft Defender for Identity using the alerts queue in the Microsoft Defender portal.
+title: View and manage identity security alerts in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
+description: Learn how to view, filter, investigate, classify, and manage identity security alerts using the alerts queue in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/understanding-security-alerts
 platformId: 81f306c5-35b3-46e0-9156-7df5d68328ad
 locale: en-us
@@ -34,7 +34,7 @@ source_path: defender-for-identity/understanding-security-alerts.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/understanding-security-alerts.md
 ---
 
-# View and manage Microsoft Defender for Identity security alerts - Microsoft Defender for Identity
+# View and manage identity security alerts in Microsoft Defender - Identity security in Microsoft Defender
 
 The alerts queue shows a list of alerts that were flagged from identities in your network. By default, the queue displays alerts seen in the last seven days in a grouped view. The most recent alerts are shown at the top of the list helping you see the most recent alerts first.
 
@@ -95,13 +95,13 @@ The alerts page provides context into the alert, by combining attack signals and
 
 Note
 
-Identity security alerts currently appear in two different layouts in the Microsoft Defender portal. While the alert views show different information, all alerts are based on Defender for Identity collected data. The differences between these two alert layouts are part of an ongoing transition to a unified alerting experience in Defender.
+Identity security alerts currently appear in two different layouts in the Microsoft Defender portal. While the alert views show different information, all alerts are based on data collected by Defender for Identity sensors. The differences between these two alert layouts are part of an ongoing transition to a unified alerting experience in Defender.
 
 To view alerts from both Defender for Identity and Defender XDR, select **Filter**, then under **Service sources** choose **Microsoft Defender for Identity** and **Defender XDR**, and select **Apply**:
 
 ![Screenshot showing the alerts filter menu per service.](media/understanding-security-alerts/filter-alerts-menu.png)
 
-### Microsoft Defender for Identity alerts
+### Classic identity security alerts
 
 At the top of the page, there are sections for the **Accounts**, **Destination Host**, and **Source Host** of the alert. Depending on the alert, you might see details about additional hosts, accounts, IP addresses, domains, and security groups. Select any listed entity to get more details about the entities involved.
 
@@ -118,7 +118,7 @@ At the top of the page, there are sections for the **Accounts**, **Destination H
 
 [![Screenshot showing the Defender for Identity alert structure.](media/understanding-security-alerts/legacy-mdi-alert-structure.png)](media/understanding-security-alerts/legacy-mdi-alert-structure.png#lightbox)
 
-### Microsoft Defender XDR alerts
+### Defender-format identity security alerts
 
 At the top of the page, there are sections for the **Accounts**, **Destination Host**, and **Source Host** of the alert. Depending on the alert, you might see buttons for details about additional hosts, accounts, IP addresses, domains, and security groups. Select any of these entities to get more details about the entities involved.
 

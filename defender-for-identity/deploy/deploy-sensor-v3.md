@@ -1,5 +1,5 @@
 ---
-title: Deploy the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity | Microsoft Learn
+title: Deploy the Microsoft Defender for Identity sensor v3.x - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn the requirements and configuration steps to deploy the Defender for Identity sensor v3.x on eligible identity-role servers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/deploy-sensor-v3
 platformId: 1d6f7caa-98cc-b973-667d-5b1673c51a02
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/deploy-sensor-v3.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/deploy-sensor-v3.md
 ---
 
-# Deploy the Microsoft Defender for Identity sensor v3.x - Microsoft Defender for Identity
+# Deploy the Microsoft Defender for Identity sensor v3.x - Identity security in Microsoft Defender
 
 Deploy the Defender for Identity sensor v3.x on eligible domain controllers and AD FS, AD CS, or Microsoft Entra Connect servers that aren't domain controllers. Complete the prerequisite checks before activation, then configure auditing and identity settings.
 

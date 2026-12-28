@@ -1,5 +1,5 @@
 ---
-title: Deploy Microsoft Defender for Identity sensors - Microsoft Defender for Identity | Microsoft Learn
+title: Deploy Microsoft Defender for Identity sensors - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to deploy Microsoft Defender for Identity sensors on domain controllers and identity servers. Choose the right sensor version for your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/deploy-defender-identity
 platformId: 38073ffd-893f-40cf-08b0-5025b9b627a8
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/deploy-defender-identity.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/deploy-defender-identity.md
 ---
 
-# Deploy Microsoft Defender for Identity sensors - Microsoft Defender for Identity
+# Deploy Microsoft Defender for Identity sensors - Identity security in Microsoft Defender
 
 Microsoft Defender for Identity sensors collect signals from your on-premises identity infrastructure. Microsoft Defender uses these signals to detect threats such as privilege escalation and high-risk lateral movement. It also reports identity security issues, such as unconstrained Kerberos delegation, so your security team can correct them.
 

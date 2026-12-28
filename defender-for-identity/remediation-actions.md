@@ -1,5 +1,5 @@
 ---
-title: Remediate compromised identities in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+title: Remediate compromised identities in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to respond to compromised identities with remediation actions in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/remediation-actions
 platformId: 2f76b528-6f99-5127-cd8f-42178b1dfddd
@@ -33,7 +33,7 @@ source_path: defender-for-identity/remediation-actions.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/remediation-actions.md
 ---
 
-# Remediate compromised identities in Microsoft Defender - Microsoft Defender for Identity
+# Remediate compromised identities in Microsoft Defender - Identity security in Microsoft Defender
 
 Applies to:
 

@@ -1,5 +1,5 @@
 ---
-title: Configure sensor settings in Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+title: Configure sensor settings in Microsoft Defender for Identity - Identity security in Microsoft Defender | Microsoft Learn
 description: Configure Microsoft Defender for Identity sensor settings to start collecting data, validate your deployment, and prepare additional integrations for full functionality.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-sensor-settings
 platformId: 13afe88e-daf3-aed8-5946-c16b2539ff91
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/configure-sensor-settings.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-sensor-settings.md
 ---
 
-# Configure sensor settings in Microsoft Defender for Identity - Microsoft Defender for Identity
+# Configure sensor settings in Microsoft Defender for Identity - Identity security in Microsoft Defender
 
 Configure Microsoft Defender for Identity v2.x sensor settings to collect data and validate the installation. For v3.x sensors, follow [Configure settings after activation](deploy-sensor-v3#after-you-activate). To check portal data for either version, see [Validate sensor deployment](test-sensor).
 

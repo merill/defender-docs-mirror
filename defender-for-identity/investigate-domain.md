@@ -1,5 +1,5 @@
 ---
-title: Investigate an Active Directory domain - Microsoft Defender for Identity | Microsoft Learn
+title: Investigate an Active Directory domain - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to investigate an Active Directory domain in Microsoft Defender. Review domain health scores, security policies, trust relationships, and recommendations.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/investigate-domain
 platformId: ad25c832-db00-c58e-fb6d-b753bfbb86ee
@@ -33,7 +33,7 @@ source_path: defender-for-identity/investigate-domain.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/investigate-domain.md
 ---
 
-# Investigate an Active Directory domain - Microsoft Defender for Identity
+# Investigate an Active Directory domain - Identity security in Microsoft Defender
 
 Active Directory domains are frequently targeted in identity-based attacks. Configuration issues such as unhealthy sensors, weak security policies, or risky trust relationships can expose an environment, but the information needed to assess a domain's security is often distributed between different tools and views.
 

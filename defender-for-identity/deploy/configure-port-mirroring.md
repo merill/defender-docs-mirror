@@ -1,5 +1,5 @@
 ---
-title: Configure port mirroring - Microsoft Defender for Identity | Microsoft Learn
+title: Configure port mirroring - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about Defender for Identity port mirroring options.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-port-mirroring
 platformId: 247c1f3f-b369-60a4-3750-aa5b627cfb4d
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/configure-port-mirroring.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-port-mirroring.md
 ---
 
-# Configure port mirroring - Microsoft Defender for Identity
+# Configure port mirroring - Identity security in Microsoft Defender
 
 Configure port mirroring for Microsoft Defender for Identity standalone sensors. The standalone sensor uses deep packet inspection over network traffic to and from your domain controllers. For Defender for Identity standalone sensors to see network traffic, you must either configure port mirroring, or use a Network TAP. Port mirroring copies the traffic from one port (the source port) to another port (the destination port).
 

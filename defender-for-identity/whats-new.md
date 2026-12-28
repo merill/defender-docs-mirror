@@ -1,5 +1,5 @@
 ---
-title: What's new - Microsoft Defender for Identity | Microsoft Learn
+title: What's new - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about the latest Microsoft Defender for Identity features, sensor updates, security alerts, enhancements, and preview capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/whats-new
 platformId: 40ff3b63-e58a-65f9-679b-e6b024715b88
@@ -34,19 +34,19 @@ source_path: defender-for-identity/whats-new.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/whats-new.md
 ---
 
-# What's new - Microsoft Defender for Identity
+# What's new - Identity security in Microsoft Defender
 
-This article is updated frequently to let you know what's new in the latest releases of Microsoft Defender for Identity.
+Find the latest identity security features and updates in Microsoft Defender.
 
 ## What's new scope and references
 
-Defender for Identity releases are deployed gradually to customer organizations. If you don't see a feature documented here in your organization yet, check back later for the update.
+Identity security updates are deployed gradually to customer organizations. If you don't see a feature documented here in your organization yet, check back later for the update.
 
 For more information, see also:
 
-- [What's new in Microsoft Defender XDR](/en-us/microsoft-365/security/defender/whats-new)
-- [What's new in Microsoft Defender for Endpoint](/en-us/microsoft-365/security/defender-endpoint/whats-new-in-microsoft-defender-endpoint)
-- [What's new in Microsoft Defender for Cloud Apps](/en-us/cloud-app-security/release-notes)
+- [What's new in Microsoft Defender](/en-us/microsoft-365/security/defender/whats-new)
+- [What's new in endpoint security](/en-us/microsoft-365/security/defender-endpoint/whats-new-in-microsoft-defender-endpoint)
+- [What's new in SaaS security](/en-us/cloud-app-security/release-notes)
 
 For updates about versions and features released six months ago or earlier, see the [What's new archive for Microsoft Defender for Identity](whats-new-archive).
 

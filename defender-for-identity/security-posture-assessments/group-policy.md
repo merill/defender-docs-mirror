@@ -1,5 +1,5 @@
 ---
-title: Group Policy security posture assessments - Microsoft Defender for Identity | Microsoft Learn
+title: Group Policy security posture assessments - Identity security in Microsoft Defender | Microsoft Learn
 description: This section provides security assessments related to Group Policy Objects (GPOs) in Active Directory environments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/group-policy
 platformId: 98f38c37-5d7a-a768-d259-a659347e27d5
@@ -33,7 +33,7 @@ source_path: defender-for-identity/security-posture-assessments/group-policy.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-posture-assessments/group-policy.md
 ---
 
-# Group Policy security posture assessments - Microsoft Defender for Identity
+# Group Policy security posture assessments - Identity security in Microsoft Defender
 
 Group Policy security posture assessments identify Group Policy Objects (GPOs) that grant excessive access or expose credentials in your Active Directory environment.
 

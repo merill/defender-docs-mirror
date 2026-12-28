@@ -1,5 +1,5 @@
 ---
-title: Troubleshoot the Defender for Identity sensor using logs - Microsoft Defender for Identity | Microsoft Learn
+title: Troubleshoot the Defender for Identity sensor using logs - Identity security in Microsoft Defender | Microsoft Learn
 description: Use Microsoft Defender for Identity sensor logs to diagnose component behavior and investigate installation or runtime issues. Includes log locations and guidance for troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/troubleshooting-using-logs
 platformId: d55f0e7c-cd47-77ce-cda8-421763fbbd3a
@@ -34,7 +34,7 @@ source_path: defender-for-identity/troubleshooting-using-logs.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/troubleshooting-using-logs.md
 ---
 
-# Troubleshoot the Defender for Identity sensor using logs - Microsoft Defender for Identity
+# Troubleshoot the Defender for Identity sensor using logs - Identity security in Microsoft Defender
 
 The Defender for Identity logs provide insight into sensor activity and status at any given point in time.
 

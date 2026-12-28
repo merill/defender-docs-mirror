@@ -1,5 +1,5 @@
 ---
-title: Certificate security posture assessments - Microsoft Defender for Identity | Microsoft Learn
+title: Certificate security posture assessments - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to identify and remediate certificate-related security risks in Active Directory Certificate Services (AD CS) using Microsoft Defender for Identity security posture assessments.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/certificates
 platformId: 0e2f1431-5b71-7560-9611-d0ecc8973ffd
@@ -34,9 +34,9 @@ source_path: defender-for-identity/security-posture-assessments/certificates.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-posture-assessments/certificates.md
 ---
 
-# Certificate security posture assessments - Microsoft Defender for Identity
+# Certificate security posture assessments - Identity security in Microsoft Defender
 
-This article describes **Certificates** security posture assessments in Microsoft Defender for Identity.
+Review **Certificates** security posture assessments for identity security in Microsoft Defender.
 
 Note
 

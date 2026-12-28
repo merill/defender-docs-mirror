@@ -1,5 +1,5 @@
 ---
-title: Test connectivity for Microsoft Defender for Identity sensor servers - Microsoft Defender for Identity | Microsoft Learn
+title: Test connectivity for Microsoft Defender for Identity sensor servers - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to test whether the server where you're installing your Microsoft Defender for Identity sensor can access the Defender for Identity cloud service.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/test-connectivity
 platformId: f28aac24-5233-b0d8-9c4f-2306cfec5c58
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/test-connectivity.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/test-connectivity.md
 ---
 
-# Test connectivity for Microsoft Defender for Identity sensor servers - Microsoft Defender for Identity
+# Test connectivity for Microsoft Defender for Identity sensor servers - Identity security in Microsoft Defender
 
 The Defender for Identity sensor requires network connectivity to the Defender for Identity service. Depending on which version of the sensor you deployed, see [Sensor v2.x prerequisites](prerequisites-sensor-version-2) or [Sensor v3.x prerequisites](deploy-sensor-v3).
 

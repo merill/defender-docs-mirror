@@ -1,5 +1,5 @@
 ---
-title: What's new archive - Microsoft Defender for Identity | Microsoft Learn
+title: What's new archive - Identity security in Microsoft Defender | Microsoft Learn
 description: This article lists Microsoft Defender for Identity release notes for versions and features released over 6 months ago.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/whats-new-archive
 platformId: db8bfb64-14ba-3534-ee51-2f2ff82847a6
@@ -32,7 +32,7 @@ source_path: defender-for-identity/whats-new-archive.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/whats-new-archive.md
 ---
 
-# What's new archive - Microsoft Defender for Identity
+# What's new archive - Identity security in Microsoft Defender
 
 This article lists Microsoft Defender for Identity release notes for versions and features released over 6 months ago.
 

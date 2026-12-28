@@ -1,5 +1,5 @@
 ---
-title: How Microsoft Defender for Identity protects your CyberArk identity accounts - Microsoft Defender for Identity | Microsoft Learn
+title: How Microsoft Defender protects your CyberArk identity accounts - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how Microsoft Defender for Identity protect your CyberArk accounts and what the integration enables.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/defender-for-identity-cyber-ark-overview
 platformId: 9d405a8b-a543-a5c6-1893-2387724ff81b
@@ -32,15 +32,15 @@ source_path: defender-for-identity/defender-for-identity-cyber-ark-overview.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/defender-for-identity-cyber-ark-overview.md
 ---
 
-# How Microsoft Defender for Identity protects your CyberArk identity accounts - Microsoft Defender for Identity
+# How Microsoft Defender protects your CyberArk identity accounts - Identity security in Microsoft Defender
 
 CyberArk Identity is a SaaS-based privileged access management (PAM) solution that manages privileged accounts across cloud and enterprise environments.
 
-When you connect CyberArk Identity with Microsoft Defender for Identity, identity data from CyberArk Identity is added to the identity inventory and correlated with identities from on-premises Active Directory and Microsoft Entra ID. Accounts that are managed by CyberArk Identity as PAM accounts are tagged in the inventory.
+When you connect CyberArk Identity with Microsoft Defender, identity data from CyberArk Identity is added to the identity inventory and correlated with identities from on-premises Active Directory and Microsoft Entra ID. Accounts that are managed by CyberArk Identity as PAM accounts are tagged in the inventory.
 
-## What you can do after connecting CyberArk Identity to Microsoft Defender for Identity
+## What you can do after connecting CyberArk Identity to Microsoft Defender
 
-After you connect CyberArk Identity, Microsoft Defender for Identity provides the following capabilities:
+After you connect CyberArk Identity, Microsoft Defender provides the following capabilities:
 
 | Capability | Description |
 | --- | --- |

@@ -1,5 +1,5 @@
 ---
-title: Daily Operational Guide - Microsoft Defender for Identity | Microsoft Learn
+title: Daily operational guide - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about the Microsoft Defender for Identity activities that we recommend for your team on a daily basis.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily
 platformId: 7ed5925a-4c67-a4a4-3abb-af68acbc8925
@@ -34,9 +34,9 @@ source_path: defender-for-identity/ops-guide/ops-guide-daily.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/ops-guide/ops-guide-daily.md
 ---
 
-# Daily Operational Guide - Microsoft Defender for Identity
+# Daily operational guide - Identity security in Microsoft Defender
 
-This article reviews the Microsoft Defender for Identity activities we recommend for your team on a daily basis. It covers key tasks such as reviewing identity security dashboards, triaging incidents, tuning alerts, proactive threat hunting, and monitoring deployment health. These daily activities are intended for SOC analysts, security administrators, and identity management teams to help maintain a strong security posture and quickly detect identity-based threats.
+Review recommended identity security activities in Microsoft Defender for your team on a daily basis. It covers key tasks such as reviewing identity security dashboards, triaging incidents, tuning alerts, proactive threat hunting, and monitoring deployment health. These daily activities are intended for SOC analysts, security administrators, and identity management teams to help maintain a strong security posture and quickly detect identity-based threats.
 
 ## Review the Identity Security dashboard
 
@@ -44,9 +44,9 @@ This article reviews the Microsoft Defender for Identity activities we recommend
 
 **Persona**: SOC analysts, security administrators, identity, and access management administrators
 
-Use Defender for Identity's **Dashboard** page to view critical insights and real-time data about identity security. On a daily basis, we recommend that you focus on the **Top insights**, **Identity related incidents**, and **Entra ID users at risk** widgets.
+Use Defender's **Dashboard** page to view critical insights and real-time data about identity security. On a daily basis, we recommend that you focus on the **Top insights**, **Identity related incidents**, and **Entra ID users at risk** widgets.
 
-For more information, see [Work with Defender for Identity's Identity Security dashboard (Preview)](../dashboard).
+For more information, see [View the identity security dashboard (Preview)](../dashboard).
 
 ## Triage incidents by priority
 

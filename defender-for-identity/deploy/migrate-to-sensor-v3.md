@@ -1,5 +1,5 @@
 ---
-title: Migrate from sensor v2.x to sensor v3.x - Microsoft Defender for Identity | Microsoft Learn
+title: Migrate from sensor v2.x to sensor v3.x - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to migrate from the Microsoft Defender for Identity sensor v2.x to the sensor v3.x with no downtime using Sensor Management in the Microsoft Defender portal.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/migrate-to-sensor-v3
 platformId: 982046f3-65f5-06b3-d694-7c8bb18f0a39
@@ -33,7 +33,7 @@ source_path: defender-for-identity/deploy/migrate-to-sensor-v3.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/migrate-to-sensor-v3.md
 ---
 
-# Migrate from sensor v2.x to sensor v3.x - Microsoft Defender for Identity
+# Migrate from sensor v2.x to sensor v3.x - Identity security in Microsoft Defender
 
 You can migrate your Defender for Identity sensors from v2.x to v3.x directly from the Microsoft Defender portal. The migration automatically completes the switchover and maintains your server configurations and security monitoring, with no downtime or data duplication.
 

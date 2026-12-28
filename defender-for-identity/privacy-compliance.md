@@ -1,6 +1,6 @@
 ---
-title: Microsoft Defender for Identity – privacy - Microsoft Defender for Identity | Microsoft Learn
-description: Learn how Microsoft Defender for Identity collects data in a manner that protects personal privacy.
+title: Identity security data privacy in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
+description: Learn how identity security data is collected, stored, retained, and shared in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/privacy-compliance
 platformId: 8d2ce0e8-9ff0-6c0e-8c89-cefc66106a32
 locale: en-us
@@ -17,6 +17,7 @@ ms.suite: ems
 ms.date: 2025-09-28T00:00:00Z
 ms.topic: article
 ms.reviewer: rlitinsky
+ai-usage: ai-assisted
 document_id: 564fc12f-19b3-f30b-05c1-bd44d314b559
 document_version_independent_id: 564fc12f-19b3-f30b-05c1-bd44d314b559
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-for-identity/privacy-compliance.md
@@ -32,9 +33,9 @@ source_path: defender-for-identity/privacy-compliance.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/privacy-compliance.md
 ---
 
-# Microsoft Defender for Identity – privacy - Microsoft Defender for Identity
+# Identity security data privacy in Microsoft Defender - Identity security in Microsoft Defender
 
-This article describes how Microsoft Defender for Identity collects data in a manner that protects personal privacy.
+Identity security capabilities in Microsoft Defender collect data to help detect threats while protecting personal privacy. The following data handling details apply to the Microsoft Defender for Identity service.
 
 Note
 

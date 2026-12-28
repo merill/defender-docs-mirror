@@ -1,5 +1,5 @@
 ---
-title: Password protection in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+title: Password protection in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how the Password protection page in Microsoft Defender helps you find leaked credentials, exposed passwords, and weak password policies across your identity sources.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/password-protection
 platformId: 63eb5be3-593e-6b69-0658-f7189bdcb651
@@ -33,7 +33,7 @@ source_path: defender-for-identity/password-protection.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/password-protection.md
 ---
 
-# Password protection in Microsoft Defender - Microsoft Defender for Identity
+# Password protection in Microsoft Defender - Identity security in Microsoft Defender
 
 Compromised credentials remain one of the most common ways attackers gain initial access, even in environments that use multifactor authentication and modern authentication protocols. Password risks are often spread between different tools and identity providers, which can make it difficult for security teams to assess exposure and prioritize remediation.
 

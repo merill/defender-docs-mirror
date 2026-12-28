@@ -1,5 +1,5 @@
 ---
-title: Cloud identity assessments in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+title: Cloud identity assessments in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how Microsoft Defender security assessments for cloud identities in Okta, CyberArk Identity, and SailPoint Identity Security Cloud help identify security risks.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/security-posture-assessments/cloud-identities
 platformId: 8864c430-5f37-a01b-abe4-8b3b8e93a3d8
@@ -34,7 +34,7 @@ source_path: defender-for-identity/security-posture-assessments/cloud-identities
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/security-posture-assessments/cloud-identities.md
 ---
 
-# Cloud identity assessments in Microsoft Defender - Microsoft Defender for Identity
+# Cloud identity assessments in Microsoft Defender - Identity security in Microsoft Defender
 
 Microsoft Defender provides security assessments for cloud identities in Okta, CyberArk Identity, and SailPoint Identity Security Cloud. Use these assessments to identify potential security risks and review recommended remediation actions.
 

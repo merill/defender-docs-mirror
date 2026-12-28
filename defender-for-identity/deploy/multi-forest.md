@@ -1,5 +1,5 @@
 ---
-title: Multi-forest considerations - Microsoft Defender for Identity | Microsoft Learn
+title: Multi-forest considerations - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about how Microsoft Defender for Identity supports multiple Active Directory forests.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/multi-forest
 platformId: 42f38fcc-54af-5734-3c92-7dde7f8f60ad
@@ -33,7 +33,7 @@ source_path: defender-for-identity/deploy/multi-forest.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/multi-forest.md
 ---
 
-# Multi-forest considerations - Microsoft Defender for Identity
+# Multi-forest considerations - Identity security in Microsoft Defender
 
 For identity security, Microsoft Defender supports organizations with multiple Active Directory forests, so you can monitor activity and profile users in multiple forests.
 

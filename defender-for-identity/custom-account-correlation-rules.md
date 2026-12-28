@@ -1,5 +1,5 @@
 ---
-title: Identity accounts correlation rules in Microsoft Defender (Preview) - Microsoft Defender for Identity | Microsoft Learn
+title: Identity accounts correlation rules in Microsoft Defender (Preview) - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to add, edit, and remove identity account correlation rules in Microsoft Defender for identity accounts that don't share strong identifiers.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/custom-account-correlation-rules
 platformId: 7171e3e5-64e8-976c-8cbd-bfb3e5a48f0e
@@ -33,7 +33,7 @@ source_path: defender-for-identity/custom-account-correlation-rules.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/custom-account-correlation-rules.md
 ---
 
-# Identity accounts correlation rules in Microsoft Defender (Preview) - Microsoft Defender for Identity
+# Identity accounts correlation rules in Microsoft Defender (Preview) - Identity security in Microsoft Defender
 
 Use custom identity account correlation rules in Microsoft Defender to correlate identity accounts that don't share strong identifiers. These identifiers include account ID, SID, object ID, or UPN. The rules are especially useful for privileged accounts with unique naming conventions. By defining custom rules, you get full visibility and better protection for all identity accounts.
 

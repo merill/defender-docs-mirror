@@ -1,5 +1,5 @@
 ---
-title: Validate sensor deployment on domain controllers - Microsoft Defender for Identity | Microsoft Learn
+title: Validate sensor deployment on domain controllers - Identity security in Microsoft Defender | Microsoft Learn
 description: Validate your Microsoft Defender for Identity sensor deployment by checking the Identity Security dashboard, entity pages, advanced hunting, and alert functionality.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/test-sensor
 platformId: 958d0c23-8abd-cb0d-deb1-c937e70deb0e
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/test-sensor.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/test-sensor.md
 ---
 
-# Validate sensor deployment on domain controllers - Microsoft Defender for Identity
+# Validate sensor deployment on domain controllers - Identity security in Microsoft Defender
 
 Validate Microsoft Defender for Identity sensor deployment on domain controllers by checking portal data, advanced hunting results, and test alerts.
 

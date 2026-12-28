@@ -1,5 +1,5 @@
 ---
-title: Listen for SIEM events - Microsoft Defender for Identity | Microsoft Learn
+title: Listen for SIEM events - Identity security in Microsoft Defender | Microsoft Learn
 description: Configure a Microsoft Defender for Identity standalone sensor to listen for supported SIEM event types, including the required message syntax and guidance for using extra Windows events to improve detections.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-event-collection
 platformId: 111e0766-8862-cbb6-ec61-1d816647c96a
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/configure-event-collection.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/configure-event-collection.md
 ---
 
-# Listen for SIEM events - Microsoft Defender for Identity
+# Listen for SIEM events - Identity security in Microsoft Defender
 
 This article describes the required message syntax when configuring a Defender for Identity standalone sensor to listen for supported SIEM event types. Listening for SIEM events is one method for enhancing your detection abilities with extra Windows events that aren't available from the domain controller network.
 

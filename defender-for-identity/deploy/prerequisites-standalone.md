@@ -1,5 +1,5 @@
 ---
-title: Standalone sensor prerequisites - Microsoft Defender for Identity | Microsoft Learn
+title: Standalone sensor prerequisites - Identity security in Microsoft Defender | Microsoft Learn
 description: This article describes the prerequisites required for a successful Microsoft Defender for Identity deployment using a standalone sensor.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/prerequisites-standalone
 platformId: 0d77395c-3e5d-e7a2-e5b3-1d4f6185c426
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/prerequisites-standalone.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/prerequisites-standalone.md
 ---
 
-# Standalone sensor prerequisites - Microsoft Defender for Identity
+# Standalone sensor prerequisites - Identity security in Microsoft Defender
 
 Prepare a dedicated server for a Microsoft Defender for Identity standalone sensor. Review the [main deployment prerequisites](../prerequisites), then complete the additional standalone requirements below.
 

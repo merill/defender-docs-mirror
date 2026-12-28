@@ -1,5 +1,5 @@
 ---
-title: Quarterly or Ad-hoc Operational Guide - Microsoft Defender for Identity | Microsoft Learn
+title: Quarterly or Ad-hoc Operational Guide - Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Review quarterly and ad hoc Microsoft Defender for Identity tasks, including checking service health, verifying sensor deployment in server setup processes, and validating domain controller audit policies.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-quarterly
 platformId: 55c1c75f-0705-4cd0-c84b-e4a7d3a25b09
@@ -34,9 +34,9 @@ source_path: defender-for-identity/ops-guide/ops-guide-quarterly.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/ops-guide/ops-guide-quarterly.md
 ---
 
-# Quarterly or Ad-hoc Operational Guide - Microsoft Defender for Identity
+# Quarterly or Ad-hoc Operational Guide - Microsoft Defender - Identity security in Microsoft Defender
 
-This article reviews the Microsoft Defender for Identity activities we recommend for your team on a quarterly or ad-hoc basis, depending on your organization's needs and processes.
+Review recommended identity security activities in Microsoft Defender for your team on a quarterly or ad-hoc basis, depending on your organization's needs and processes.
 
 Perform ad hoc activities as issues arise in your organization, or as part of a quarterly operational review.
 

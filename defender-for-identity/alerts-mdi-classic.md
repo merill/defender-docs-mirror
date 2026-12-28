@@ -1,6 +1,6 @@
 ---
-title: Microsoft Defender for Identity classic security alerts - Microsoft Defender for Identity | Microsoft Learn
-description: This article provides a list of the classic security alerts issued by Microsoft Defender for Identity.
+title: Classic identity security alerts in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
+description: Review classic identity security alerts in Microsoft Defender, including their severity, external IDs, and investigation guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/alerts-mdi-classic
 platformId: 7b0ed51c-d402-68a3-c9cb-5ecb772a5c11
 locale: en-us
@@ -34,7 +34,7 @@ source_path: defender-for-identity/alerts-mdi-classic.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/alerts-mdi-classic.md
 ---
 
-# Microsoft Defender for Identity classic security alerts - Microsoft Defender for Identity
+# Classic identity security alerts in Microsoft Defender - Identity security in Microsoft Defender
 
 Identity security alerts in the Microsoft Defender portal can appear in two different formats: classic and Defender. All alerts are based on detections from Defender for Identity sensors. The differences in layout and information are part of an ongoing transition to a unified alerting experience in Defender.
 
@@ -42,7 +42,7 @@ To learn more about how to understand the structure, and common components of id
 
 Some vulnerability-related alerts can still trigger after you install the relevant security update because the activity matches a suspicious pattern. If every affected system has the update, applicable alerts have Low severity. Patch status appears in the evidence when the alert supports it. Review the alert, and use [Microsoft Defender alert tuning rules](/en-us/defender-xdr/alert-tuning) only if you confirm that repeated activity is expected or benign.
 
-## Microsoft Defender for Identity classic alert categories
+## Classic identity security alert categories
 
 Classic identity security alerts in Defender are divided into the following categories or phases, like the phases seen in a typical cyber-attack kill chain. Learn more about each phase, the alerts designed to detect each attack, and how to use the alerts to help protect your network using the following links:
 

@@ -1,5 +1,5 @@
 ---
-title: Directory Service Accounts for Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
+title: Directory Service Accounts for Microsoft Defender for Identity - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about how Microsoft Defender for Identity uses Directory Service accounts (DSAs).
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/deploy/directory-service-accounts
 platformId: 114c57b4-cbb8-b80d-5121-9d48f99bc424
@@ -34,7 +34,7 @@ source_path: defender-for-identity/deploy/directory-service-accounts.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/deploy/directory-service-accounts.md
 ---
 
-# Directory Service Accounts for Microsoft Defender for Identity - Microsoft Defender for Identity
+# Directory Service Accounts for Microsoft Defender for Identity - Identity security in Microsoft Defender
 
 Defender for Identity v2.x sensors use Directory Service Accounts (DSAs) to read data from Active Directory, such as querying objects, tracking changes, and resolving entities. This is separate from the [action account](manage-action-accounts), which performs remediation actions like disabling users or resetting passwords.
 

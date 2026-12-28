@@ -1,6 +1,6 @@
 ---
-title: Integrate VPN with Microsoft Defender for Identity - Microsoft Defender for Identity | Microsoft Learn
-description: Learn how to collect accounting information by integrating a VPN for Microsoft Defender for Identity in Microsoft Defender XDR.
+title: Integrate VPN with Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
+description: Learn how to collect accounting information by integrating a VPN with identity security in Microsoft Defender.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/vpn-integration
 platformId: b7d83603-923c-cfb8-d0ea-dd43c6d98339
 locale: en-us
@@ -34,7 +34,7 @@ source_path: defender-for-identity/vpn-integration.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/vpn-integration.md
 ---
 
-# Integrate VPN with Microsoft Defender for Identity - Microsoft Defender for Identity
+# Integrate VPN with Microsoft Defender - Identity security in Microsoft Defender
 
 Note
 
@@ -61,7 +61,7 @@ Before you start, make sure that you have:
 
 - [Microsoft Defender for Identity deployed](deploy-defender-identity)
 - At least one connected and healthy Defender for Identity sensor version 2.x to receive RADIUS accounting events.
-- Access to the **Settings** area in Microsoft Defender. For more information, see [Microsoft Defender for Identity role groups](role-groups).
+- Access to the **Settings** area in Microsoft Defender. For more information, see [Identity security role groups](role-groups).
 - The ability to configure RADIUS on your VPN system.
 
     The following procedure provides an example of how to configure Microsoft Defender for Identity to collect accounting information from VPN solutions, using Microsoft Routing and Remote Access Server (RRAS). If you're using a third-party VPN solution, consult their documentation for instructions on how to enable RADIUS Accounting.

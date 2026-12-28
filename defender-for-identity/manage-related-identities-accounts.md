@@ -1,5 +1,5 @@
 ---
-title: Manage related identities and accounts in Microsoft Defender - Microsoft Defender for Identity | Microsoft Learn
+title: Manage related identities and accounts in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to correlate identity accounts manually or with account correlation rules in Microsoft Defender, and unlink accounts that are no longer needed.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/manage-related-identities-accounts
 platformId: 02fde170-2c3b-517e-daef-f9e6bb8ae784
@@ -34,11 +34,11 @@ source_path: defender-for-identity/manage-related-identities-accounts.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/manage-related-identities-accounts.md
 ---
 
-# Manage related identities and accounts in Microsoft Defender - Microsoft Defender for Identity
+# Manage related identities and accounts in Microsoft Defender - Identity security in Microsoft Defender
 
 In enterprise environments, identities are often fragmented. A single user might have multiple accounts across systems, including personal, privileged, legacy, cloud-based, or orphaned accounts. These accounts can cover on-premises Active Directory, Microsoft Entra ID, or non-Microsoft identity providers such as Okta and Ping.
 
-Fragmentation makes it difficult to maintain a unified view of identity across the organization. Manually linking or unlinking related accounts in Microsoft Defender for Identity helps you:
+Fragmentation makes it difficult to maintain a unified view of identity in the organization. Manually linking or unlinking related accounts in Microsoft Defender helps you:
 
 - Correlate identity components across different systems.
 - Improve protection by creating a complete identity context.
@@ -69,18 +69,18 @@ Use the procedures in this article to manually link accounts to identities and t
 
 Note
 
-As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate from the Identity inventory. Manual and policy-based identity correlations defined in the Identity inventory don't currently affect the following Defender for Cloud Apps features:
+As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate from the Identity inventory. Manual and policy-based identity correlations defined in the Identity inventory don't currently affect the following SaaS security features:
 
 - Built-in detections
 - UEBA (User and Entity Behavior Analytics)
 - Scoped deployment
 - Governance actions
-- Defender for Cloud Apps policies
+- SaaS security policies
 - Activity log
 - Cloud discovery user enrichment and anonymization
 - RBAC scoping
 
-These Defender for Cloud Apps features continue to use the Cloud Application Accounts inventory.
+These SaaS security features continue to use the Cloud Application Accounts inventory.
 
 ## Prerequisites
 

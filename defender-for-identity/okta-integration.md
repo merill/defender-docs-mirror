@@ -1,5 +1,5 @@
 ---
-title: Connect Okta to Microsoft Defender (Preview) - Identity security in Microsoft Defender | Microsoft Learn
+title: Connect Okta to Microsoft Defender for Identity (Preview) - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to connect your Okta app to Defender for Identity using the API connector.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/okta-integration
 platformId: 92ec149f-5c75-852f-a836-db995e8258af
@@ -34,7 +34,7 @@ source_path: defender-for-identity/okta-integration.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/okta-integration.md
 ---
 
-# Connect Okta to Microsoft Defender (Preview) - Identity security in Microsoft Defender
+# Connect Okta to Microsoft Defender for Identity (Preview) - Identity security in Microsoft Defender
 
 This page explains how to connect Microsoft Defender for Identity to your Okta account. Connecting Microsoft Defender for Identity to your Okta account provides visibility into Okta activity and enables shared data collection across Microsoft security products. The connector allows Defender for Identity to collect Okta system logs once and share them with other supported Microsoft security products, such as Microsoft Sentinel. Collecting Okta system logs once and sharing them across supported Microsoft security products reduces API usage, avoids duplicate data collection, and simplifies connector management. Before you begin, make sure your Okta and Defender for Identity environments meet the following prerequisites, including required licenses, roles, and access configurations.
 
@@ -44,7 +44,7 @@ If your Okta environment is already integrated with [Protect Okta with Microsoft
 
 ## Prerequisites
 
-Before connecting your Okta account to Microsoft Defender, make sure the following prerequisites are met:
+Before connecting your Okta account to Microsoft Defender for Identity, make sure the following prerequisites are met:
 
 ### Okta licenses
 
@@ -57,9 +57,9 @@ Your Okta environment must have one of the following licenses:
 
 The Super Admin role is required only to create the API token. After you create the token, remove the Super Admin role and assign the Read-Only Administrator and Defender for Identity custom roles for ongoing API access.
 
-### Microsoft Entra and Defender role-based access options
+### Microsoft Entra and Defender XDR role-based access options
 
-To configure the Okta connector in Microsoft Defender, your account must have either of the following access configurations assigned:
+To configure the Okta connector in Microsoft Defender for Identity, your account must have either of the following access configurations assigned:
 
 - **Microsoft Entra roles:**
 
@@ -69,15 +69,15 @@ To configure the Okta connector in Microsoft Defender, your account must have ei
 
     - Core security settings (manage)
 
-### Connect Okta to Microsoft Defender
+### Connect Okta to Microsoft Defender for Identity
 
-The following procedure explains how to connect Microsoft Defender to your dedicated Okta account using the connector APIs. Connecting Microsoft Defender to your dedicated Okta account gives you visibility into and control over Okta use.
+The following procedure explains how to connect Microsoft Defender for Identity to your dedicated Okta account using the connector APIs. Connecting Microsoft Defender for Identity to your dedicated Okta account gives you visibility into and control over Okta use.
 
 ### Create a dedicated Okta account
 
 Perform the following steps to create a dedicated Okta account for the connector.
 
-1. Create a dedicated Okta account for Microsoft Defender use only.
+1. Create a dedicated Okta account for Microsoft Defender for Identity use only.
 2. Assign your Okta account as a Super Admin role.
 3. Verify your Okta account.
 4. Store the account credentials for later use.
@@ -99,12 +99,12 @@ Perform the following steps to create an API token in Okta.
     ![Screenshot of the Okta API Tokens tab with the Create token button highlighted.](media/okta-integration/create-an-okta-token.png)
 5. In the Create token pop-up:
 
-    1. Enter a name for your Defender token.
+    1. Enter a name for your Defender for Identity token.
     2. Select **Any IP**.
     3. Select **Create token**.
 
     ![Screenshot of the Okta Create token form with fields for token name and IP restriction, and the Create token button highlighted.](media/okta-integration/enter-okta-token-details.png)
-6. In the **Token created successfully** pop-up, copy the **Token value** and store it securely. The copied Okta API token is used to connect Okta to Defender.
+6. In the **Token created successfully** pop-up, copy the **Token value** and store it securely. The copied Okta API token is used to connect Okta to Defender for Identity.
 
     ![Screenshot of the Okta token creation success message.](media/okta-integration/okta-token-created-successfully.png)
 

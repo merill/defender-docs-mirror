@@ -73,7 +73,7 @@ To enable identity scoping, follow these steps:​
 
 ### Known limitations
 
-The following table lists the current limitations and supported scenarios for scoped access in Microsoft Defender.
+The following table lists the current limitations and supported scenarios for scoped access in Microsoft Defender for Identity.
 
 Note
 
@@ -81,7 +81,7 @@ Note
 - The Exposure Management section in the Defender Portal is not visible to users with an MDI scope assignment.
 - Microsoft Entra ID IP alerts aren't included within scoped MDI detections.
 
-| Identity security experience | Scoping by OU's | Scoping by AD domain |
+| Defender for Identity experience | Scoping by OU's | Scoping by AD domain |
 | --- | --- | --- |
 | MDI alerts and incidents | Available | Available |
 | Hunting tables: AlertEvidence+Info, IdentityInfo, AccountInfo, IdentityDirectoryEvents, IdentityLogonEvents, IdentityQueryEvents | Available | Available |
@@ -92,7 +92,7 @@ Note
 | Identities settings: manual tagging | Available | Available |
 | Identities settings: On-premises &gt; Sensor management \* | Unavailable | Available |
 | Identities settings: Health issues notifications \* | Unavailable | Available |
-| Defender incident email notifications | Available | Unavailable |
+| Defender XDR Incident email notifications | Available | Unavailable |
 | Domain page | Available | Available |
 | Dashboard and Coverage & Maturity | Unavailable | Unavailable |
 | Identity reports | Unavailable | Unavailable |
@@ -113,7 +113,7 @@ Note
 
 ### Related articles
 
-- [Identity security role groups](role-groups)
+- [Microsoft Defender for Identity role groups](role-groups)
 - [Microsoft Defender unified role-based access control (RBAC)](/en-us/defender-xdr/manage-rbac)
 - [Create custom roles with Microsoft Defender unified RBAC](/en-us/defender-xdr/create-custom-rbac-roles)
 - [Import roles to Microsoft Defender unified role-based access control (RBAC)](/en-us/defender-xdr/import-rbac-roles)

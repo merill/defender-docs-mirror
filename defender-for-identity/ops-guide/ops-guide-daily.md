@@ -44,9 +44,9 @@ Review recommended identity security activities in Microsoft Defender for your t
 
 **Persona**: SOC analysts, security administrators, identity, and access management administrators
 
-Use Defender's **Dashboard** page to view critical insights and real-time data about identity security. On a daily basis, we recommend that you focus on the **Top insights**, **Identity related incidents**, and **Entra ID users at risk** widgets.
+Use Defender for Identity's **Dashboard** page to view critical insights and real-time data about identity security. On a daily basis, we recommend that you focus on the **Top insights**, **Identity related incidents**, and **Entra ID users at risk** widgets.
 
-For more information, see [View the identity security dashboard (Preview)](../dashboard).
+For more information, see [Work with Defender for Identity's Identity Security dashboard (Preview)](../dashboard).
 
 ## Triage incidents by priority
 

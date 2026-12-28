@@ -259,11 +259,11 @@ Regularly updating the built-in Administrator account's password is essential du
 
 **Description**
 
-Microsoft Defender discovers if particular users are **sensitive** along with providing attributes that surface if they're inactive, disabled, or expired.
+Microsoft Defender for Identity discovers if particular users are **sensitive** along with providing attributes that surface if they're inactive, disabled, or expired.
 
 However, **Sensitive** accounts can also become *dormant* if they aren't used for a period of 180 days. Dormant sensitive entities are targets of opportunity for malicious actors to gain sensitive access to your organization.
 
-For more information, see [Defender entity tags in Microsoft Defender](../entity-tags#default-sensitive-entities).
+For more information, see [Defender for Identity entity tags in Microsoft Defender](../entity-tags#default-sensitive-entities).
 
 **User impact**
 
@@ -504,7 +504,7 @@ Note
 
 Findings can include false positives. Always validate the results before taking action.
 
-Microsoft Defender detects potential credential exposure in Active Directory by analyzing commonly used free-text attributes. This includes looking for common password formats, hints, `'description'`, `'info'`, and `'adminComment'` fields, and other contextual clues that might suggest the presence of credential misuse. This recommendation uses GenAI-powered analysis of Active directory attributes to detect:
+Microsoft Defender for Identity detects potential credential exposure in Active Directory by analyzing commonly used free-text attributes. This includes looking for common password formats, hints, `'description'`, `'info'`, and `'adminComment'` fields, and other contextual clues that might suggest the presence of credential misuse. This recommendation uses GenAI-powered analysis of Active directory attributes to detect:
 
 - Plaintext passwords or variations. For example, '`Password=Summer2025!'`
 - Credential patterns, reset hints, or sensitive account information.
@@ -605,7 +605,7 @@ Resource-based constrained delegation restricts which entities can impersonate t
 
 SID History is an attribute that supports [migration scenarios](/en-us/previous-versions/windows/it-pro/windows-server-2003/cc779590%28v=ws.10%29). Every user account has an associated [Security Identifier (SID)](/en-us/windows/win32/secauthz/security-identifiers) which is used to track the security principal and the access the account has when connecting to resources. SID History enables access for another account to effectively be cloned to another and is useful to ensure users retain access when moved (migrated) from one domain to another.
 
-The assessment checks for accounts with SID History attributes which Microsoft Defender profiles to be risky.
+The assessment checks for accounts with SID History attributes which Microsoft Defender for Identity profiles to be risky.
 
 **User impact**
 
@@ -637,7 +637,7 @@ For example, a nonsensitive account in a domain can contain the Enterprise Admin
 
 **Description**
 
-Microsoft Defender continuously monitors your environment to identify accounts with attribute values that expose a security risk, and reports on these accounts to assist you in protecting your environment.
+Microsoft Defender for Identity continuously monitors your environment to identify accounts with attribute values that expose a security risk, and reports on these accounts to assist you in protecting your environment.
 
 **User impact**
 

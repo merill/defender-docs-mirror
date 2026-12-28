@@ -38,9 +38,9 @@ CyberArk Identity is a SaaS-based privileged access management (PAM) solution th
 
 When you connect CyberArk Identity with Microsoft Defender, identity data from CyberArk Identity is added to the identity inventory and correlated with identities from on-premises Active Directory and Microsoft Entra ID. Accounts that are managed by CyberArk Identity as PAM accounts are tagged in the inventory.
 
-## What you can do after connecting CyberArk Identity to Microsoft Defender
+## What you can do after connecting CyberArk Identity to Microsoft Defender for Identity
 
-After you connect CyberArk Identity, Microsoft Defender provides the following capabilities:
+After you connect CyberArk Identity, Microsoft Defender for Identity provides the following capabilities:
 
 | Capability | Description |
 | --- | --- |

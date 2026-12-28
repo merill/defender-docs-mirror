@@ -51,16 +51,16 @@ We recommend reviewing your tuning configurations regularly to make sure that th
 - Check to see if your existing rules have matches as expected
 - If a rule has no matches, consider whether you still need it or if you can remove it
 
-For more information, see [Investigate Defender security alerts in Microsoft Defender](../manage-security-alerts).
+For more information, see [Investigate Defender for Identity security alerts in Microsoft Defender](../manage-security-alerts).
 
-## Track identity security changes in Microsoft Defender
+## Track new changes in Microsoft Defender and Defender for Identity
 
 **Persona**: Security administrators, SOC analysts
 
-Use the following resources to stay informed about recent changes and new identity security features in Microsoft Defender:
+Use the following resources to stay informed about recent changes and new features in Microsoft Defender XDR and Defender for Identity:
 
 **Where**:
 
 - In the Microsoft 365 admin center, select **Health &gt; Message center**. For more information, see [Track new and changed features in the Microsoft 365 Message center](/en-us/microsoft-365/admin/manage/message-center).
 - The [Microsoft Defender XDR monthly news](https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/bg-p/MicrosoftThreatProtectionBlog/label-name/Defender%20News).
-- For details about identity security updates, see [What's new in identity security](../whats-new).
+- For details about Defender for Identity updates, see [What's new in Microsoft Defender for Identity](../whats-new).

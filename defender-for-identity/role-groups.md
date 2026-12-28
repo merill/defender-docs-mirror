@@ -39,7 +39,7 @@ Identity security capabilities in Microsoft Defender use role-based security to 
 
 ## Unified role-based access control (RBAC)
 
-Users assigned the [Security Administrator](/en-us/entra/identity/role-based-access-control/permissions-reference) role in your tenant's Microsoft Entra ID automatically have administrator access to identity security. Microsoft Entra Security Administrators don't need extra permissions to access identity security capabilities in Microsoft Defender.
+Users that are already have the [Security Administrators](/en-us/entra/identity/role-based-access-control/permissions-reference) on your tenant's Microsoft Entra ID are also automatically Defender for Identity administrator. Microsoft Entra Security Administrators don't need extra permissions to access identity security capabilities in Microsoft Defender.
 
 For other users, enable and use Microsoft 365 role-based access control (RBAC) to create custom roles and to support more Entra ID roles such as Security operator or Security Reader by default to manage access to identity security capabilities in Microsoft Defender.
 
@@ -49,7 +49,7 @@ Starting March 2, 2025, new Microsoft Defender for Identity tenants can only con
 
 When creating your custom roles, make sure that you apply the permissions listed in the following table:
 
-| Identity security access level | Minimum required Microsoft 365 unified RBAC permissions |
+| Defender for Identity access level | Minimum required Microsoft 365 unified RBAC permissions |
 | --- | --- |
 | **Administrators** | - `Authorization and settings/Security settings/Read`- `Authorization and settings/Security settings/All permissions` - `Authorization and settings/System settings/Read`- `Authorization and settings/System settings/All permissions` - `Security operations/Security data/Alerts (manage)` -`Security operations/Security data /Security data basics (Read)`- `Authorization and settings/Authorization/All permissions` - `Authorization and settings/Authorization/Read` |
 | **Users** | - `Security operations/Security data /Security data basics (Read)`- `Authorization and settings/System settings/Read`- `Authorization and settings/Security settings/Read`- `Security operations/Security data/Alerts (manage)`- `microsoft.xdr/configuration/security/manage` |
@@ -63,9 +63,9 @@ Information included from the [Defender for Cloud Apps activity log](classic-mca
 
 Exception: If you have configured [Scoped deployment](/en-us/defender-cloud-apps/scoped-deployment) for Microsoft Defender for Identity alerts in Microsoft Defender for Cloud Apps, these permissions do not carry over and you will have to explicitly grant the Security operations \ Security data \ Security data basics (read) permissions for the relevant portal users.
 
-## Required permissions for identity security in Microsoft Defender
+## Required permissions Defender for Identity in Microsoft Defender
 
-The following table details the specific permissions required for identity security activities in [Microsoft Defender](/en-us/microsoft-365/security/defender/microsoft-365-security-center-mdi).
+The following table details the specific permissions required for Defender for Identity activities in [Microsoft Defender](/en-us/microsoft-365/security/defender/microsoft-365-security-center-mdi).
 
 | Activity | Least required permissions |
 | --- | --- |
@@ -74,16 +74,16 @@ The following table details the specific permissions required for identity secur
 | **View Defender for Identity settings** | Microsoft Entra roles:- [Security Reader](/en-us/entra/identity/role-based-access-control/permissions-reference)**Or**The following Unified RBAC permissions:- `Authorization and settings/Security settings/Read`- `Authorization and settings/System settings/Read` |
 | **Manage Defender for Identity security alerts and activities** | One of the following Microsoft Entra roles:- [Security Operator](/en-us/entra/identity/role-based-access-control/permissions-reference)**Or**The following Unified RBAC permissions:- `Security operations/Security data/Alerts (Manage)`- `Security operations/Security data /Security data basics (Read)` |
 | **View Defender for Identity security assessments** (now part of Microsoft Secure Score) | [Permissions](/en-us/microsoft-365/security/defender/microsoft-secure-score#required-permissions) to access Microsoft Secure Score **And** The following Unified RBAC permissions: `Security operations/Security data /Security data basics (Read)` |
-| **View the Assets / Identities page** | [Permissions](/en-us/defender-cloud-apps/manage-admins) to access SaaS security **Or** One of the Microsoft Entra roles required by [Microsoft Defender](/en-us/microsoft-365/security/defender/m365d-permissions) |
+| **View the Assets / Identities page** | [Permissions](/en-us/defender-cloud-apps/manage-admins) to access Defender for Cloud Apps **Or** One of the Microsoft Entra roles required by [Microsoft Defender](/en-us/microsoft-365/security/defender/m365d-permissions) |
 | **Perform Defender for Identity response actions** | A [custom role](/en-us/microsoft-365/security/defender/create-custom-rbac-roles) defined with permissions for **Response (manage)** **Or** One of the following Microsoft Entra roles:- [Security Operator](/en-us/entra/identity/role-based-access-control/permissions-reference)- [SOC Identity Responder](/en-us/entra/identity/role-based-access-control/permissions-reference) |
 
-## Identity security groups
+## Defender for Identity security groups
 
 Important
 
 Starting March 2, Defender for Identity will no longer create Microsoft Entra ID security groups. Tenants can still configure the same permissions through Microsoft Defender XDR [Unified Role-Based Access Control (RBAC)](/en-us/defender-xdr/manage-rbac)
 
-Defender provides the following security groups to help manage access to Defender resources:
+Defender for Identity provides the following security groups to help manage access to Defender for Identity resources:
 
 - **Azure ATP *(workspace name)* Administrators**
 - **Azure ATP *(workspace name)* Users**
@@ -112,12 +112,12 @@ The following table lists the activities available for each security group:
 
 ## Add and remove users
 
-Defender uses Microsoft Entra security groups as a basis for role groups.
+Defender for Identity uses Microsoft Entra security groups as a basis for role groups.
 
 Manage your role groups from [Groups management page](https://aad.portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/AllGroups) on the Azure portal. Only Microsoft Entra users can be added or removed from security groups.
 
 ## Assign Identity scoping
 
-User Role-Based Access Control (URBAC) enables organizations to define custom roles that restrict visibility to specific Active Directory domains. Individuals assigned to these scoped roles will only see data, such as alerts, identities, and activities, related to the Active Directory domains included in their Defender role assignment.
+User Role-Based Access Control (URBAC) enables organizations to define custom roles that restrict visibility to specific Active Directory domains. Individuals assigned to these scoped roles will only see data, such as alerts, identities, and activities, related to the Active Directory domains included in their Defender XDR role assignment.
 
-For more information, see: [Scoped access for Microsoft Defender](configure-scoped-access)
+For more information, see: [Scoped access for Microsoft Defender for Identity](configure-scoped-access)

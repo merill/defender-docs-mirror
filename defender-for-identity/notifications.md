@@ -1,6 +1,6 @@
 ---
-title: Identity security notifications in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
-description: Learn how to use and configure identity security notifications in Microsoft Defender.
+title: Microsoft Defender for Identity Notifications - Identity security in Microsoft Defender | Microsoft Learn
+description: Learn how to use and configure Microsoft Defender for Identity notifications in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/notifications
 platformId: dfc86433-254d-986c-ee17-619723770934
 locale: en-us
@@ -34,11 +34,11 @@ source_path: defender-for-identity/notifications.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/notifications.md
 ---
 
-# Identity security notifications in Microsoft Defender - Identity security in Microsoft Defender
+# Microsoft Defender for Identity Notifications - Identity security in Microsoft Defender
 
 Note
 
-These identity security notifications are currently supported only by the Defender for Identity sensor version 2.x.
+Defender for Identity notifications are currently supported only by the Defender for Identity sensor version 2.x.
 
 Microsoft Defender provides identity security notifications for health issues and security alerts, either via email notifications or to a Syslog server.
 
@@ -46,7 +46,7 @@ Configure notifications so that you're aware of any identity security health iss
 
 Tip
 
-In addition to email or Syslog notifications, we recommend that SOC admins use Microsoft Sentinel to view all alerts in a single portal. For more information, see [Microsoft Defender integration with Microsoft Sentinel](/en-us/azure/sentinel/microsoft-365-defender-sentinel-integration). To integrate other SIEM tools, see [Integrate your SIEM tools with Microsoft Defender](/en-us/microsoft-365/security/defender/configure-siem-defender).
+In addition to email or Syslog notifications, we recommend that SOC admins use Microsoft Sentinel to view all alerts in a single portal. For more information, see [Microsoft Defender XDR integration with Microsoft Sentinel](/en-us/azure/sentinel/microsoft-365-defender-sentinel-integration). To integrate other SIEM tools, see [Integrate your SIEM tools with Microsoft Defender XDR](/en-us/microsoft-365/security/defender/configure-siem-defender).
 
 ## Configure email notifications
 

@@ -14,7 +14,7 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-11T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
 ms.topic: tutorial
@@ -107,9 +107,9 @@ When you restore a file:
 
         ![quarantine warning.](media/quarantine-warning.png)
 
-        To set admin quarantine settings, in the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Information Protection**, choose **Admin quarantine**. Provide a site for the quarantine folder location and a user notification that your user will receive when their file is quarantined.
+        To set admin quarantine settings, in the Microsoft Defender portal, select **Settings**. Then choose **SaaS security**. Under **Information Protection**, choose **Admin quarantine**. Provide a site for the quarantine folder location and a user notification that your user will receive when their file is quarantined.
 
-        [![quarantine settings.](media/quarantine-settings.png)](media/quarantine-settings.png#lightbox)
+        [![Screenshot of admin quarantine settings under SaaS security.](media/quarantine-settings.png)](media/quarantine-settings.png#lightbox)
 
         Note
 

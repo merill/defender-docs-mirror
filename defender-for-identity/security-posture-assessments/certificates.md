@@ -36,7 +36,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Certificate security posture assessments - Identity security in Microsoft Defender
 
-Review **Certificates** security posture assessments for identity security in Microsoft Defender.
+This article describes **Certificates** security posture assessments in Microsoft Defender for Identity.
 
 Note
 

@@ -14,7 +14,7 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-11T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 ms.topic: how-to
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
@@ -35,11 +35,11 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Cloud app catalog and risk scores - Microsoft Defender for Cloud Apps
 
-For SaaS security in Microsoft Defender, the **Cloud app catalog** page provides a full list of over 31,000 discoverable cloud apps. Defender discovery analyzes your traffic logs against discoverable cloud apps to give you ongoing visibility into cloud use, Shadow IT, and risks posed to your organization. Use the **Cloud apps catalog** to identify the apps that fit into your organization's security requirements.
+For SaaS security in Microsoft Defender, the **SaaS app catalog** page provides a full list of over 31,000 discoverable cloud apps. Defender discovery analyzes your traffic logs against discoverable cloud apps to give you ongoing visibility into cloud use, Shadow IT, and risks posed to your organization. Use the **SaaS app catalog** to identify the apps that fit into your organization's security requirements.
 
 For example:
 
-[![Screenshot showing the cloud app catalog](media/cloud-app-catalog.png)](media/cloud-app-catalog.png#lightbox)
+[![Screenshot of the SaaS app catalog under SaaS security in the Microsoft Defender portal.](media/cloud-app-catalog.png)](media/cloud-app-catalog.png#lightbox)
 
 Apps in the cloud app catalog are scored based on more than 90 risk factors. The following sections describe how to identify apps covered by the catalog, and how to use and customize the cloud app risk scores.
 
@@ -78,7 +78,7 @@ Risk scores are kept up to date using the following sources:
 
 Check the cloud app catalog to ensure that the apps used by the organization fit into your organization's security requirements. For example, you might want to periodically check that CRM apps used in your organization are adequately secure. To identify CRM apps in your organization that meet these security criteria, use the following steps:
 
-1. Sign into the Defender portal and select **Cloud apps** &gt; **Cloud app catalog**.
+1. Sign into the Defender portal and select **SaaS security** &gt; **SaaS app catalog**.
 2. In the **Browse by category** list, select **CRM**. Use the search box to find a category if needed.
 3. Select the **Advanced filters** toggle to configure the following advanced filter:
 
@@ -105,7 +105,7 @@ By default, all the various parameters evaluated are given equal weight. If ther
 
 For example:
 
-1. Sign into Microsoft Defender XDR and select **Settings** &gt; **Cloud Apps** &gt; **Cloud Discovery** &gt; **Score metrics**.
+1. Sign into Microsoft Defender and select **Settings** &gt; **SaaS security** &gt; **SaaS discovery** &gt; **Score metrics**.
 2. For each field or risk category slide the **Importance** slide to change the weight of the field or the risk category. Importance can be set to **Ignored**, **Low**, **Medium**, **High**, or **Very High**.
 3. Select the **N/A values** checkbox to define whether a value is either not available or not applicable in the score calculation. When N/A values are included in the score calculation, they have a negative contribution to the calculated score.
 
@@ -115,7 +115,7 @@ You might want to override the risk score for a specific app without changing th
 
 **To override the risk score for a specific app**:
 
-1. Sign into the Defender portal. In the **Cloud discovery** or **Cloud app catalog** page, locate the app you want to override.
+1. Sign into the Defender portal. In the **SaaS discovery** or **SaaS app catalog** page, locate the app you want to override.
 2. Select the three dot menu and then select **Override app score**.
 3. In the **Override score** dialog, select the risk score you want to apply and select **Save**.
 
@@ -127,8 +127,8 @@ You might want to request a review by the Defender security analysis team for a 
 
 **To request a risk score change**:
 
-1. Sign into Microsoft Defender XDR and select **Cloud apps** &gt; **Cloud app catalog**, and locate the app you want to update.
-2. In the **Cloud App Catalog** page, click on the app row you want to update, and choose **Request score update**. For example:
+1. Sign into Microsoft Defender and select **SaaS security** &gt; **SaaS app catalog**, and locate the app you want to update.
+2. In the **SaaS app catalog** page, click on the app row you want to update, and choose **Request score update**. For example:
 
     ![Screenshot of how to request a risk score update.](media/request-score-update.png)
 3. In the **Suggest an improvement** dialog, select whether you want to request a score update, suggest a new risk factor, or update app data.
@@ -140,7 +140,7 @@ If you find a new app in your environment that hasn't been scored by Defender, r
 
 **To suggest a new app:**
 
-1. On the **Cloud Discovery** page, on the **Discovered apps** tab, select **Actions** and then choose **Suggest new app**.
+1. On the **SaaS discovery** page, on the **Discovered apps** tab, select **Actions** and then choose **Suggest new app**.
 
     [![Screenshot showing the **Suggest an app** menu item in Defender for Cloud Apps.](media/suggest-new-app.png)](media/suggest-new-app.png#lightbox)
 2. In the **Suggest new cloud app** pop-up, fill in details about the new app. Include the name and domain of the app.
@@ -154,7 +154,7 @@ If your organization has enabled integration between endpoint security and SaaS 
 
 ## Supported filters and categories
 
-The **Cloud app catalog** page supports basic filters available from the dropdowns listed across the top of the page. To use advanced filters, toggle on the **Advanced filters** option at the top right.
+The **SaaS app catalog** page supports basic filters available from the dropdowns listed across the top of the page. To use advanced filters, toggle on the **Advanced filters** option at the top right.
 
 Advanced filters include the following:
 
@@ -162,7 +162,7 @@ Advanced filters include the following:
 | --- | --- |
 | **App tags** | Select **Sanctioned**, **Unsanctioned**, or create custom tags to use in a customized filter. |
 | **Apps and domains** | Filter for specific apps or apps used in specific domains. |
-| **Categories** | Filter according to app categories, listed on the left of the **Cloud app catalog** page. For more information, see Supported Cloud app catalog categories. |
+| **Categories** | Filter according to app categories, listed on the left of the **SaaS app catalog** page. For more information, see Supported Cloud app catalog categories. |
 | **Compliance risk factor** | Filter for specific standards, certifications, and compliance your app might comply with. For example: HIPAA, ISO 27001, SOC 2, and PCI-DSS. |
 | **General risk factor** | Filter for general risk factors such as consumer popularity, data center locale, and more. |
 | **Legal risk factor** | Filter based on all legal regulations and policies to ensure data protection your user privacy. For example, DMCA, and data retention policies. |

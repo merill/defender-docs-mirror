@@ -1,5 +1,5 @@
 ---
-title: Integrate Defender with PAM services - Identity security in Microsoft Defender | Microsoft Learn
+title: Integrate Defender for Identity with PAM services - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to integrate Microsoft Defender for Identity with your Privileged Access Management (PAM) services.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/integrate-microsoft-and-pam-services
 platformId: 682637a8-7946-c17d-95e9-714d000778c9
@@ -32,19 +32,19 @@ source_path: defender-for-identity/integrate-microsoft-and-pam-services.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/integrate-microsoft-and-pam-services.md
 ---
 
-# Integrate Defender with PAM services - Identity security in Microsoft Defender
+# Integrate Defender for Identity with PAM services - Identity security in Microsoft Defender
 
 ## What are PAM services?
 
 Privileged Access Management (PAM) solutions help reduce the risk of credential misuse by securing, monitoring, and controlling privileged account access to critical resources. PAM solutions secure privileged accounts by storing their credentials in a secure vault, controlling access through approval workflows, and monitoring active sessions to enforce just-in-time (JIT) and just-enough-access (JEA) policies. Common PAM capabilities include, automated password rotation, multifactor authentication, session isolation, and anomaly detection.
 
-## Defender and PAM
+## Defender for Identity and PAM
 
-Defender helps identify and investigate suspicious activities related to privileged accounts, such as unusual sign in patterns or privilege escalation attempts. When integrated with a PAM solution, Microsoft Defender can detect and investigate suspicious activity involving privileged accounts—such as abnormal sign-ins or privilege escalation attempts. The integration combines PAM’s access controls with Defender’s behavioral analytics for enhanced threat detection and containment.
+Defender for Identity helps identify and investigate suspicious activities related to privileged accounts, such as unusual sign in patterns or privilege escalation attempts. When integrated with a PAM solution, Microsoft Defender for Identity can detect and investigate suspicious activity involving privileged accounts—such as abnormal sign-ins or privilege escalation attempts. The integration combines PAM’s access controls with Defender for Identity’s behavioral analytics for enhanced threat detection and containment.
 
 ## Technology partners
 
-Microsoft Defender currently supports integration with the following PAM vendors. Dedicated integrations for each partner are now available in the Microsoft 365 Defender partner catalog for streamlined onboarding and visibility.
+Microsoft Defender for Identity currently supports integration with the following PAM vendors. Dedicated integrations for each partner are now available in the Microsoft 365 Defender partner catalog for streamlined onboarding and visibility.
 
 ![Screenshot of the defender for identity connections page](media/integrate-with-partner-system-services/screenshot-of-mdi-technology-partners.png)
 

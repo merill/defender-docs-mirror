@@ -44,13 +44,13 @@ Review recommended identity security activities in Microsoft Defender for your t
 
 **Persona**: Security and compliance administrators, SOC analysts
 
-Microsoft Secure Score shows security recommendations that matter most to your organization. For identity security, these recommendations focus on monitoring on-premises identities and weak points in your identity infrastructure.
+Microsoft Secure Score shows security recommendations that matter most to your organization. For Defender for Identity, these recommendations focus on monitoring on-premises identities and weak points in your identity infrastructure.
 
 To view Secure Score recommendations per product, in Microsoft Defender, select **Secure score &gt; Recommended actions**, and group the list by **Product**.
 
 For more information, see:
 
-- [Identity security posture assessments](../security-assessment)
+- [Microsoft Defender for Identity's security posture assessments](../security-assessment)
 - [Microsoft Secure Score](/en-us/microsoft-365/security/defender/microsoft-secure-score)
 
 ## Review and respond to emerging threats

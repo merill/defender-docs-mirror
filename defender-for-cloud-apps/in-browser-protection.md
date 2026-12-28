@@ -14,7 +14,7 @@ ms.author: mravela
 ms.collection: M365-security-compliance
 ms.service: defender-for-cloud-apps
 ms.suite: ems
-ms.date: 2026-11-11T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
@@ -94,7 +94,7 @@ For more information, see [Microsoft Edge for Business](/en-us/deployedge/micros
 
 In-browser protection with Microsoft Edge for Business is turned on by default, with **Do not enforce** selected. You can turn the integration off and on, change settings to enforce use of Microsoft Edge for Business, and configure a prompt for non-Microsoft Edge users to switch to Microsoft Edge for enhanced performance and security.
 
-1. In the Microsoft Defender portal at https://security.microsoft.com, go to **System** &gt; **Settings** &gt; **Cloud apps** &gt; **Conditional Access App Control** section &gt; **Edge for Business protection**. Or, to go directly to the **Edge for Business protection** page, use https://security.microsoft.com/cloudapps/settings?tabid=edgeIntegration.
+1. In the Microsoft Defender portal at https://security.microsoft.com, go to **Setup & configuration** &gt; **Settings** &gt; **SaaS security** &gt; **Conditional Access App Control** section &gt; **Edge for Business protection**. Or, to go directly to the **Edge for Business protection** page, use https://security.microsoft.com/cloudapps/settings?tabid=edgeIntegration.
 2. On the **Edge for Business protection** page, configure the following settings as needed:
 
     - **Turn on Edge for Business browser protection**: The default value for **Turn on Edge for Business browser protection** is **On**, but you can toggle the setting to **Off**.
@@ -119,7 +119,7 @@ For more information, see [Learn about Endpoint data loss prevention](/en-us/pur
 
 Because the barrier to circumventing session controls using Microsoft Edge is much higher than with reverse proxy technology, administrators can require users to use Microsoft Edge when accessing corporate resources. For Purview DLP policies, these settings are required to be on and enforcing access only from Microsoft Edge for business application when using policies that [help prevent users from sharing sensitive info with Cloud Apps in Edge for Business](/en-us/purview/dlp-create-policy-prevent-cloud-sharing-from-edge-biz).
 
-1. In the Microsoft Defender portal at https://security.microsoft.com, go to **System** &gt; **Settings** &gt; **Cloud apps** &gt; **Conditional Access App Control** section &gt; **Edge for Business protection**. Or, to go directly to the **Edge for Business protection** page, use https://security.microsoft.com/cloudapps/settings?tabid=edgeIntegration.
+1. In the Microsoft Defender portal at https://security.microsoft.com, go to **Setup & configuration** &gt; **Settings** &gt; **SaaS security** &gt; **Conditional Access App Control** section &gt; **Edge for Business protection**. Or, to go directly to the **Edge for Business protection** page, use https://security.microsoft.com/cloudapps/settings?tabid=edgeIntegration.
 2. On the **Edge for Business protection** page, as long as **Turn on Edge for Business browser protection** is on, **Enforce usage of Edge for Business** is available with the following values:
 
     - **Do not enforce** (default)
@@ -137,4 +137,4 @@ Because the barrier to circumventing session controls using Microsoft Edge is mu
     - **Unmanaged devices only**
 4. When you're finished on the **Edge for Business protection** page, select **Save**.
 
-    [![Screenshot of Microsoft Edge for business protection settings.](media/in-browser-protection/edge-for-business-protection-settings.png)](media/in-browser-protection/edge-for-business-protection-settings.png#lightbox)
+    [![Screenshot of Microsoft Edge for Business protection settings under SaaS security.](media/in-browser-protection/edge-for-business-protection-settings.png)](media/in-browser-protection/edge-for-business-protection-settings.png#lightbox)

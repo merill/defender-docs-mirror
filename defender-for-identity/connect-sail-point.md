@@ -1,5 +1,5 @@
 ---
-title: Connect SailPoint Identity Security Cloud to Microsoft Defender (preview) - Identity security in Microsoft Defender | Microsoft Learn
+title: Connect SailPoint Identity Security Cloud to Microsoft Defender for Identity (Preview) - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to connect your SailPoint Identity Security Cloud app to Defender for Identity using the API connector.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/connect-sail-point
 platformId: 3c68cd9f-4ce0-5ad4-7777-67bf8067717e
@@ -34,7 +34,7 @@ source_path: defender-for-identity/connect-sail-point.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/connect-sail-point.md
 ---
 
-# Connect SailPoint Identity Security Cloud to Microsoft Defender (preview) - Identity security in Microsoft Defender
+# Connect SailPoint Identity Security Cloud to Microsoft Defender for Identity (Preview) - Identity security in Microsoft Defender
 
 This article describes how to connect SailPoint Identity Security Cloud to Microsoft Defender for Identity by using the API connector in the Microsoft Defender portal. After you set up this integration, security administrators can gain visibility into SailPoint-managed identities, investigate identity-related threats, and monitor account activity directly from Defender for Identity. Before you start, make sure you have the required SailPoint IdentityNow Admin role and the necessary Microsoft Entra or Defender XDR permissions. For full details, review the prerequisites for connecting SailPoint.
 
@@ -58,7 +58,7 @@ Your account needs one of these access options to set up the connector:
 
     - Core security settings (manage)
 
-## Connect SailPoint Identity Security Cloud to Microsoft Defender
+## Connect SailPoint Identity Security Cloud to Microsoft Defender for Identity
 
 To set up the connection, create a personal access token in SailPoint and then configure the connector in the Defender portal.
 
@@ -76,7 +76,7 @@ Before you begin, create a dedicated SailPoint Identity Security Cloud user for 
     4. idn:accounts-state:manage
 5. Copy the **Client ID** and **Secret**. You need these values later to finish the setup.
 
-### Connect SailPoint Identity Security Cloud to Defender
+### Connect SailPoint Identity Security Cloud to Defender for Identity
 
 Use the Defender portal to configure the SailPoint connector:
 

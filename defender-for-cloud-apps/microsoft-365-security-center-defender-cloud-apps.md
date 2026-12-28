@@ -17,7 +17,7 @@ ms.collection:
 ms.service: defender-xdr
 ms.suite: ems
 ms.localizationpriority: medium
-ms.date: 2026-11-11T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 ai-usage: ai-assisted
 ms.topic: article
 ms.custom: sfi-image-nochange, msecd-doc-authoring-1032
@@ -48,9 +48,9 @@ Learn more about the benefits of [extended detection and response capabilities i
 
 ## Perform cloud app security tasks
 
-Find SaaS security capabilities in the Microsoft Defender portal under **Cloud Apps**. For example:
+Find SaaS security capabilities in the Microsoft Defender portal under **SaaS security**. For example:
 
-[![Screenshot that shows the Defender for Cloud Apps Cloud discovery page.](media/microsoft-365-security-center-defender-cloud-apps/cloud-apps.png)](media/microsoft-365-security-center-defender-cloud-apps/cloud-apps.png#lightbox)
+[![Screenshot of the SaaS discovery dashboard under SaaS security in the Microsoft Defender portal.](media/microsoft-365-security-center-defender-cloud-apps/cloud-apps.png)](media/microsoft-365-security-center-defender-cloud-apps/cloud-apps.png#lightbox)
 
 ## Investigate cloud app alerts
 

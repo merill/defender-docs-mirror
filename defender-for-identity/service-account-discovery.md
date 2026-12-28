@@ -124,7 +124,7 @@ Classification rules work alongside Defender's automatic discovery and provide a
 
 To create a rule:
 
-1. Go to Settings &gt; Microsoft Defender &gt; Service accounts classification.
+1. Go to Settings &gt; Microsoft Defender XDR &gt; Service accounts classification.
 2. Select on **+ Create a new rule**.
 3. Enter a name for the rule.
 4. Optional: Add a description.
@@ -135,4 +135,4 @@ To create a rule:
     - **Organizational unit**
 6. Select Create to save the rule.
 
-For more information about Defender details, see: [Investigate assets](/en-us/defender-for-identity/investigate-assets#identity-details).
+For more information about Defender for Identity details, see: [Investigate assets](/en-us/defender-for-identity/investigate-assets#identity-details).

@@ -1,5 +1,5 @@
 ---
-title: Connect CyberArk Identity to Microsoft Defender (Preview) - Identity security in Microsoft Defender | Microsoft Learn
+title: Connect CyberArk Identity to Microsoft Defender for Identity (Preview) - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to connect your CyberArk Identity app to Defender for Identity using the API connector.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/connect-cyber-ark
 platformId: 2409996d-1c96-21e4-ec03-5f97a6652933
@@ -34,13 +34,13 @@ source_path: defender-for-identity/connect-cyber-ark.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/connect-cyber-ark.md
 ---
 
-# Connect CyberArk Identity to Microsoft Defender (Preview) - Identity security in Microsoft Defender
+# Connect CyberArk Identity to Microsoft Defender for Identity (Preview) - Identity security in Microsoft Defender
 
-Learn how to connect Microsoft Defender to your existing CyberArk Identity account by using the connector APIs. Connecting Defender to CyberArk Identity gives you visibility into and control over CyberArk identities. Before you begin, review the Prerequisites to confirm you have the required roles and permissions.
+Learn how to connect Microsoft Defender for Identity to your existing CyberArk Identity account by using the connector APIs. Connecting Defender for Identity to CyberArk Identity gives you visibility into and control over CyberArk identities. Before you begin, review the Prerequisites to confirm you have the required roles and permissions.
 
 ## Prerequisites
 
-Before connecting your CyberArk Identity to Microsoft Defender, make sure the following prerequisites are met:
+Before connecting your CyberArk Identity to Microsoft Defender for Identity, make sure the following prerequisites are met:
 
 **CyberArk Identity roles**
 
@@ -48,7 +48,7 @@ Before connecting your CyberArk Identity to Microsoft Defender, make sure the fo
 
 **Microsoft Entra and Defender role-based access options**
 
-To configure the CyberArk Identity connector in Microsoft Defender, your account must have either of the following access configurations assigned:
+To configure the CyberArk Identity connector in Microsoft Defender for Identity, your account must have either of the following access configurations assigned:
 
 - **Microsoft Entra roles:**
 
@@ -58,9 +58,9 @@ To configure the CyberArk Identity connector in Microsoft Defender, your account
 
     - Core security settings (manage)
 
-## Connect CyberArk Identity to Microsoft Defender
+## Connect CyberArk Identity to Microsoft Defender for Identity
 
-This procedure explains how to connect Microsoft Defender to a dedicated CyberArk Identity account by using the connector APIs. Connecting Defender to a dedicated CyberArk Identity account gives you visibility into and control over CyberArk Identity use.
+This procedure explains how to connect Microsoft Defender for Identity to a dedicated CyberArk Identity account by using the connector APIs. Connecting Defender for Identity to a dedicated CyberArk Identity account gives you visibility into and control over CyberArk Identity use.
 
 ### Create a custom CyberArk Identity role
 
@@ -90,7 +90,7 @@ To support ongoing API access, create a new user and assign the custom role. If 
 10. Select **Save**.
 11. Add the user to the **Privileged Cloud Auditors** role. This role is required to tag identities in the Microsoft Defender portal as privileged accounts.
 
-### Connect CyberArk Identity to Defender
+### Connect CyberArk Identity to Defender for Identity
 
 Configure the CyberArk Identity data connector in the Microsoft Defender portal:
 

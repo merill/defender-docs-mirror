@@ -1,5 +1,5 @@
 ---
-title: Entity tags in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
+title: Entity tags in Microsoft Defender for Identity - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn about when to use entity tags with Microsoft Defender for Identity and how to apply them in Microsoft Defender XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/entity-tags
 platformId: 4829cf74-df4a-82c7-3880-42fc37990d3d
@@ -34,24 +34,24 @@ source_path: defender-for-identity/entity-tags.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/entity-tags.md
 ---
 
-# Entity tags in Microsoft Defender - Identity security in Microsoft Defender
+# Entity tags in Microsoft Defender for Identity - Identity security in Microsoft Defender
 
-Apply identity security entity tags in Microsoft Defender to mark accounts as sensitive, as Exchange servers, or as honeytokens.
+This article describes how to apply entity tags in Microsoft Defender for Identity. You can tag accounts as sensitive, as Exchange servers, or as honeytokens.
 
 - Tag sensitive accounts so that detections work correctly. Some detections, like sensitive group changes, rely on this tag.
 
-    Defender tags Exchange servers as sensitive by default. You can also tag devices as Exchange servers manually.
+    Defender for Identity tags Exchange servers as sensitive by default. You can also tag devices as Exchange servers manually.
 - Tag honeytoken accounts to set traps for malicious actors. These accounts are usually dormant. Any sign-in from a honeytoken account triggers an alert.
 
 ## Prerequisites
 
-To set identity security entity tags in Microsoft Defender, you'll need Defender for Identity [deployed in your environment](deploy-defender-identity), and administrator or user access to Microsoft Defender.
+To set Defender for Identity entity tags in Microsoft Defender, you'll need Defender for Identity [deployed in your environment](deploy-defender-identity), and administrator or user access to Microsoft Defender.
 
-For more information, see [Identity security role groups](role-groups).
+For more information, see [Microsoft Defender for Identity role groups](role-groups).
 
 ## Tag entities manually
 
-To manually tag an entity in Microsoft Defender, such as a honeytoken account or an entity not automatically tagged as *Sensitive*, use the following steps:
+To manually tag an entity in Microsoft Defender XDR, such as a honeytoken account or an entity not automatically tagged as *Sensitive*, use the following steps:
 
 1. Sign into [Microsoft Defender XDR](https://security.microsoft.com) and select **Settings** &gt; **Identities**.
 2. Select the type of tag you want to apply: **Sensitive**, **Honeytoken**, or **Exchange server**.
@@ -70,7 +70,7 @@ To manually tag an entity in Microsoft Defender, such as a honeytoken account or
 
 ## Default sensitive entities
 
-The groups in the following list are considered **Sensitive** by Defender. Any entity that is a member of one of these Active Directory groups, including nested groups and their members, is automatically considered sensitive:
+The groups in the following list are considered **Sensitive** by Defender for Identity. Any entity that is a member of one of these Active Directory groups, including nested groups and their members, is automatically considered sensitive:
 
 - Administrators
 - Power Users
@@ -92,9 +92,9 @@ The groups in the following list are considered **Sensitive** by Defender. Any e
 
     Note
 
-    Until September 2018, Remote Desktop Users were also automatically considered sensitive by Defender. Remote Desktop entities or groups added after this date are no longer automatically marked as sensitive while Remote Desktop entities or groups added before this date may remain marked as Sensitive. This Sensitive setting can now be changed manually.
+    Until September 2018, Remote Desktop Users were also automatically considered sensitive by Defender for Identity. Remote Desktop entities or groups added after this date are no longer automatically marked as sensitive while Remote Desktop entities or groups added before this date may remain marked as Sensitive. This Sensitive setting can now be changed manually.
 
-In addition to these groups, Defender identifies the following high value asset servers and automatically tags them as **Sensitive**:
+In addition to these groups, Defender for Identity identifies the following high value asset servers and automatically tags them as **Sensitive**:
 
 - Certificate Authority Server
 - DHCP Server
@@ -104,11 +104,11 @@ In addition to these groups, Defender identifies the following high value asset 
 
 ## Supported integrations for entity tags
 
-The following roles are designated as Sensitive by Microsoft Defender. Any entity assigned membership in these roles is automatically classified as sensitive.
+The following roles are designated as Sensitive by Microsoft Defender for Identity. Any entity assigned membership in these roles is automatically classified as sensitive.
 
 ### Okta sensitive roles
 
-The following Okta roles are designated as Sensitive by Defender:
+The following Okta roles are designated as Sensitive by Defender for Identity:
 
 - Super Administrator
 - Application Administrator
@@ -123,7 +123,7 @@ The following Okta roles are designated as Sensitive by Defender:
 
 ### CyberArk Identity sensitive roles
 
-The following CyberArk Identity roles are designated as Sensitive by Defender:
+The following CyberArk Identity roles are designated as Sensitive by Defender for Identity:
 
 - Administration Role
 - Cloud Onboarding Admin
@@ -141,11 +141,11 @@ The following CyberArk Identity roles are designated as Sensitive by Defender:
 
 ### SailPoint Identity Security Cloud sensitive roles
 
-The following Entra ID and SailPoint Identity Security Cloud roles are used for sensitive entity tagging in Defender.
+The following Entra ID and SailPoint Identity Security Cloud roles are used for sensitive entity tagging in Defender for Identity.
 
 #### Entra ID roles used for tagging
 
-The following Entra ID roles are designated as Sensitive by Defender:
+The following Entra ID roles are designated as Sensitive by Defender for Identity:
 
 - Global Administrator
 - User Administrator
@@ -163,6 +163,6 @@ The following Entra ID roles are designated as Sensitive by Defender:
 
 #### SailPoint Identity Security Cloud roles used for tagging
 
-The following SailPoint Identity Security Cloud role is designated as Sensitive by Defender:
+The following SailPoint Identity Security Cloud role is designated as Sensitive by Defender for Identity:
 
 - IdentityNow Administrator

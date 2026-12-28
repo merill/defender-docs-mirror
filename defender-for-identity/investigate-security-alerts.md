@@ -1,5 +1,5 @@
 ---
-title: Investigate alerts in Microsoft Defender - Identity security in Microsoft Defender | Microsoft Learn
+title: Investigate alerts in Microsoft Defender for Identity - Identity security in Microsoft Defender | Microsoft Learn
 description: Learn how to investigate and respond to security alerts issued by Microsoft Defender for Identity
 canonicalUrl: https://learn.microsoft.com/en-us/defender-for-identity/investigate-security-alerts
 platformId: 4ab2e8aa-89c8-2658-320c-35b8de74c5bf
@@ -33,7 +33,7 @@ source_path: defender-for-identity/investigate-security-alerts.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-for-identity/investigate-security-alerts.md
 ---
 
-# Investigate alerts in Microsoft Defender - Identity security in Microsoft Defender
+# Investigate alerts in Microsoft Defender for Identity - Identity security in Microsoft Defender
 
 Investigate alerts that are affecting your environment, understand what they mean, and how to resolve them.
 
@@ -51,7 +51,7 @@ Together, the alert story, alert graph, and Important information give you a com
 
 Note
 
-The **alert story** is only visible for alerts that use the classic identity security alert format. For more information about differences in how alerts are presented in the Defender portal, see [View and manage alerts](understanding-security-alerts).
+The **alert story** is only visible for alerts that use the classic Defender for Identity structure. For more information about differences in how alerts are presented in the Defender portal, see [View and manage alerts](understanding-security-alerts).
 
 ## Take action from the details pane
 
@@ -65,7 +65,7 @@ To get more details on a security alert, select **Export** on an alert details p
 
 Note
 
-The **export to Excel** option is also only available for alerts that use the classic identity security alert format. For more information about differences in how alerts are presented in the Defender portal, see [View and manage alerts](understanding-security-alerts).
+The **export to Excel** option is also only available for alerts that use the classic Defender for Identity structure. For more information about differences in how alerts are presented in the Defender portal, see [View and manage alerts](understanding-security-alerts).
 
 The downloaded file includes summary details about the alert on the first tab, including:
 
@@ -105,7 +105,7 @@ For example:
 
 [![Screenshot showing a Microsoft Defender for Identity alert summary for network mapping reconnaissance (DNS), with summary details.](media/understanding-security-alerts/involved-entities.png)](media/understanding-security-alerts/involved-entities.png#lightbox)
 
-## How can I use Defender information in an investigation?
+## How can I use Defender for Identity information in an investigation?
 
 Investigations can be as detailed as needed. Here are some ideas of ways to investigate using the data provided by Defender.
 

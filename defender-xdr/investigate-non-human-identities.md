@@ -16,7 +16,7 @@ ms.reviewer: maelgami
 ms.date: 2026-09-28T00:00:00Z
 ms.topic: concept-article
 ms.service: microsoft-defender-for-identity
-ms.custom: msecd-doc-authoring-1016
+ms.custom: msecd-doc-authoring-1034
 ai-usage: ai-assisted
 document_id: 06529557-eb8b-ea52-899c-e46895927a54
 document_version_independent_id: 06529557-eb8b-ea52-899c-e46895927a54
@@ -70,3 +70,5 @@ Each identity type shows different columns, filters, and detail tabs in the inve
 
 - **Entra ID, Google Workspace, and Salesforce OAuth apps**: For inventory columns, filtering options, and identity details, see [View your app details with app governance](/en-us/defender-cloud-apps/app-governance-visibility-insights-view-apps).
 - **Active Directory service accounts**: For inventory columns, connections, and classification rules, see [Investigate and protect Service Accounts](/en-us/defender-for-identity/service-account-discovery).
+
+If you're investigating a compromised application, see how the [App compromise action](automatic-attack-disruption#app-compromise) disables its service principal in Microsoft Entra ID.

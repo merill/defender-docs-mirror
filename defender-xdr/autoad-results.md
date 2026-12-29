@@ -22,7 +22,7 @@ ms.topic: article
 ms.custom:
 - autoir
 - admindeeplinkDEFENDER
-- msecd-doc-authoring-1012
+- msecd-doc-authoring-1034
 ai-usage: ai-assisted
 ms.reviewer: evaldm, isco
 document_id: 42131a1f-00c7-b9c9-30fd-0ad8caaecc6c
@@ -73,6 +73,8 @@ To review the summary card:
     - A summary of the automatic actions taken as part of this incident.
     - **View activities** — navigates to the **Activities** tab where you can see all automated actions.
     - **View related assets** — lists the assets (endpoints, accounts, mailboxes, applications) where automated actions were applied.
+
+When the [App compromise](automatic-attack-disruption#app-compromise) action succeeds, Defender disables the application's service principal in Microsoft Entra ID. To review the application's permissions and activity, [investigate the non-human identity](investigate-non-human-identities#investigate-identity-details).
 
 ## Track the actions in the Action center
 

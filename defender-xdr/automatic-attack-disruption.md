@@ -22,7 +22,7 @@ ms.collection:
 ms.topic: concept-article
 ai-usage: ai-assisted
 ms.date: 2026-12-15T00:00:00Z
-ms.custom: msecd-doc-authoring-1033
+ms.custom: msecd-doc-authoring-1034
 document_id: e2a2fcc5-295f-80e4-4192-13023e5f5e67
 document_version_independent_id: e2a2fcc5-295f-80e4-4192-13023e5f5e67
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/automatic-attack-disruption.md
@@ -102,11 +102,12 @@ For containment actions, Defender for Endpoint applies a containment policy on a
 | --- | --- | --- | --- |
 | [Contain device](/en-us/defender-endpoint/respond-machine-alerts#contain-devices-from-the-network) | Attack disruption | Defender for Endpoint | Automatically contains a suspicious device by applying a policy on all Defender for Endpoint onboarded devices to block communication from that device. |
 | [Contain IP](/en-us/defender-endpoint/respond-machine-alerts#contain-ip-addresses-of-undiscovered-devices) | Attack disruption | Defender for Endpoint | Contains an IP address associated with undiscovered/not onboarded devices by applying a policy on all Defender for Endpoint onboarded devices to block communication from that IP address. |
-| [Isolate device](/en-us/defender-endpoint/respond-machine-alerts#isolate-device-automatic-attack-disruption) | Attack disruption | Defender for Endpoint | Automatically isolates a compromised device from the network when it's identified as an active foothold. Most network traffic is blocked while the device remains connected to required security services. |
+| [Isolate device](/en-us/defender-endpoint/respond-machine-alerts#isolate-device-automatic-attack-disruption) | Attack disruption | Defender for Endpoint | Automatically isolates a compromised workstation from the network when it's identified as an active foothold. Defender might also isolate servers to stop the attacker's progress, but only if it determines that a compromise involves an agentic offensive framework (AOF). Isolation blocks most network traffic but maintains connectivity to required security services. |
 | Disable user | Attack disruption | Defender for Identity | Disables the user account to prevent further sign-in and access. |
 | Contain user | Attack disruption, Predictive shielding | Defender for Endpoint | Temporarily contains a suspicious identity by applying a policy on all Defender for Endpoint onboarded devices to block communication from that user and reduce lateral movement and remote encryption risk. |
 | [Revoke user session](/en-us/defender-for-identity/remediation-actions#supported-actions) | Attack disruption | Microsoft Entra ID | Revokes active user sessions to interrupt access. |
 | [Suspend user in Entra](/en-us/defender-xdr/investigate-users#identity-actions) | Attack disruption | Microsoft Entra ID | Suspends the user account in Microsoft Entra ID to prevent further access. |
+| App compromise | Attack disruption | Microsoft Entra ID | Automatically disables the compromised application's service principal in Microsoft Entra ID to disrupt attacks involving agentic offensive frameworks. |
 | [OAuth app compromise](/en-us/defender-cloud-apps/governance-actions) | Attack disruption | Defender for Cloud Apps | Executes protective measures for a potentially compromised OAuth application. |
 | [Safeboot hardening](/en-us/defender-endpoint/respond-machine-alerts#safeboot-hardening) | Predictive shielding | Defender for Endpoint | Applies preventive hardening to block potential tampering through Safe Mode reboots. |
 | [GPO hardening](/en-us/defender-endpoint/respond-machine-alerts#gpo-hardening) | Predictive shielding | Defender for Endpoint | Applies preventive hardening to block potential Group Policy abuse. |
@@ -115,6 +116,10 @@ For containment actions, Defender for Endpoint applies a containment policy on a
 | [Application Attack Path Shielding](/en-us/defender-endpoint/respond-machine-alerts#automatically-apply-app-exposure-shielding-predictive-shielding) | Predictive shielding | Defender for Endpoint | Blocks a compromised source device from communicating with a specific vulnerable process on a network-reachable target device. Other connections remain unaffected by this action. |
 | [Attach deny policy to AWS user](/en-us/azure/sentinel/aws-disruption) | Attack disruption | Microsoft Sentinel (AWS connector) | Attaches a deny policy to a compromised AWS IAM user or federated role to revoke permissions and block further access to AWS resources. |
 | [Suspend user in Okta](okta-attack-disruption) | Attack disruption | Microsoft Sentinel (Okta connector) | Suspends a compromised Okta user account to temporarily deactivate the account and block login and activity until the suspension is lifted. |
+
+### App compromise
+
+A service principal is the identity an application uses to access resources in your tenant. If an attacker uses a compromised app with an agentic offensive framework, Defender can disable the app's service principal in Microsoft Entra ID.
 
 ### Contain user considerations
 

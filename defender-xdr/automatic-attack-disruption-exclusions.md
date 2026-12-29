@@ -22,7 +22,7 @@ ms.collection:
 ms.topic: how-to
 ms.date: 2026-10-04T00:00:00Z
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1028
+ms.custom: msecd-doc-authoring-1034
 document_id: f3006777-871c-e28b-7788-ece7737856a9
 document_version_independent_id: f3006777-871c-e28b-7788-ece7737856a9
 original_content_git_url: https://github.com/MicrosoftDocs/defender-docs-pr/blob/live/defender-xdr/automatic-attack-disruption-exclusions.md
@@ -42,7 +42,11 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Use exclusion policies to prevent [automatic attack disruption](automatic-attack-disruption) in Microsoft Defender XDR from applying selected responses to specific assets.
 
-Automatic attack disruption and exclusion policies work together to contain active cyber threats. Automatic attack disruption is a built-in, AI-powered capability that analyzes attacker intent and identifies compromised assets. It can isolate devices or disable user accounts to stop an ongoing attack. Exclusion policies let security teams exempt specific assets or actions from these responses. For example, you can prevent critical servers from being isolated or critical accounts from being disabled to avoid unintended business disruption. You can remove exclusions at any time to include assets in automated responses again.
+Automatic attack disruption is a built-in, AI-powered capability that analyzes attacker intent and identifies compromised assets. It can isolate devices or disable user accounts to stop an ongoing attack.
+
+Automatic attack disruption normally isolates only end-user workstations. Defender might also isolate servers to stop the attacker's progress, but only if it determines that a compromise involves an agentic offensive framework (AOF).
+
+For example, you can exclude a critical server from automatic isolation in an AOF incident or prevent a critical account from being disabled. You can remove exclusions at any time to include assets in automated responses again.
 
 Caution
 

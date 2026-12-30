@@ -26,7 +26,7 @@ ms.subservice: sentinel-siem
 search.appverid: met150
 ms.reviewer: jesko
 ms.topic: concept-article
-ms.date: 2026-06-29T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ai-usage: ai-assisted
 document_id: fa6e0697-1566-04ac-bd21-a6c5129cfd34
 document_version_independent_id: 37ed03f9-6382-d86d-e677-e636e5075c96
@@ -45,9 +45,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 Microsoft Sentinel SIEM includes a range of capabilities that partners can use to create impactful solutions they can publish through Sentinel SIEM Content Hub. By building on top of Sentinel, partners can enable new scenarios that use security data and analytics capabilities to help customers detect and respond to threats.
 
-This article provides an overview of the lifecycle of building and publishing Microsoft Sentinel SIEM solutions, from learning about Sentinel and planning your solution, to building, testing, and publishing it to customers. Each section includes links to more detailed documentation to help you through each step of the process.
-
-[![Diagram that shows high-level phases for the Microsoft Sentinel SIEM solution lifecycle from learn through go-to-market.](media/sentinel-integration-guide/sentinel-integration-timeline.png)](media/sentinel-integration-guide/sentinel-integration-timeline.png#lightbox)
+Plan the content and its Marketplace identity, build a candidate, and collect evidence for review. For a new offer with Defender XDR content, start the **draft offer before packaging**. Preview and publish it only after the solution PR is approved and merged.
 
 ## Prerequisites
 
@@ -62,14 +60,14 @@ To get started, learn about Microsoft Sentinel, identify the data and functional
 
 | Step | Description |
 | --- | --- |
-| **Learn about Sentinel** | Microsoft Sentinel SIEM is a scalable, cloud-native security information and event management (SIEM) application that delivers an intelligent and comprehensive solution for SIEM and security orchestration, automation, and response (SOAR). It provides cyberthreat detection, investigation, response, and proactive hunting, with a bird's-eye view across your enterprise. For more information, see:[What is Microsoft Sentinel?](/en-us/azure/sentinel/overview) |
+| **Learn about Sentinel** | Microsoft Sentinel provides threat detection, investigation, response, and proactive hunting for your enterprise. For more information, see [What is Microsoft Sentinel?](../overview). |
 | **Identify what to build** | The most important step to a successful integration is deciding which types of content to include in your solution. Explore the following resources to understand Microsoft Sentinel.  For more information, see:[Technology Integration Scenarios with Microsoft Sentinel](siem-components-to-include)[Building Microsoft Sentinel Integrations - Part 1: Onboarding](https://www.youtube.com/watch?v=eK5bmKhy2iI)[Decide which components to include in your solution](siem-components-to-include) |
 | **Review the docs** | There's a rich collection of documentation to support with your journey. Here are some key resources to get you started.  For more information, see:[Guide to understand Microsoft Sentinel solution repository in GitHub](https://github.com/Azure/Azure-Sentinel/tree/master/Solutions)[Guide to understand ASIM (Advanced Security Information Model) Schema](/en-us/azure/sentinel/normalization-content)[Guide to understand Kusto query language](/en-us/archive/blogs/msdn/ben/getting-started-with-the-kusto-query-language) |
 | **Become a Cloud Partner and create a Publisher Account** | Microsoft Sentinel solutions are published on the Azure Commercial Marketplace. To publish to the marketplace, join the cloud partner program.  For more information, see:[Guide to understand Microsoft commercial marketplace](/en-us/partner-center/marketplace-offers/overview)[Guide to create a commercial marketplace account in Microsoft Partner Center](/en-us/partner-center/account-settings/create-account)[Join ISV Success program](https://www.microsoft.com/isv/offer-benefits)[Sign up for Microsoft for Startups program, if applicable](https://www.microsoft.com/startups) |
 
 ## Build your solution
 
-Once you have a good understanding of Microsoft Sentinel and the solution you want to building, follow these steps:
+For a new offer with Defender XDR content, create a draft **Azure Application** offer and a **Solution template** plan. Copy the full Customer Usage Attribution ID from Partner Center into `trackingId` in `SolutionMetadata.json`; don't generate a placeholder. For an existing offer, verify the resolved attribution ID. See [Publish SIEM solutions to Microsoft Sentinel](publish-sentinel-solutions#prerequisites).
 
 | Step | Description |
 | --- | --- |
@@ -81,22 +79,18 @@ Once you have a good understanding of Microsoft Sentinel and the solution you wa
 
 ## Test your solution
 
-Once the solution is built you need to package and test your solution. Once you have tested you will validate your solution locally and then submit a pull request (PR), address feedback as needed, and have your PR approved and merged.
-
-| Step | Description |
-| --- | --- |
-| **Package and test your SIEM solution** | Once your solution is built, package it and test it to ensure that it meets SIEM solution quality standards and is ready for publishing. For more information, see [Develop a SIEM solution for Microsoft Sentinel](develop-siem-solutions-overview) and [Microsoft Sentinel SIEM solution quality guidelines](sentinel-siem-solution-quality-guidance). |
-| **Run local validation** | Run validation scripts against your packaged solution to check whether your solution passes CI validation checks before you submit a PR. For more information, see [Local validation scripts](https://github.com/Azure/Azure-Sentinel/tree/master/.script/local-validation). |
-| **Open a GitHub pull request** | Raise a pull request (PR) in the Microsoft Sentinel solutions repository so the Microsoft Sentinel engineering staff can review it and provide feedback. |
-| **Resolve technical feedback, merge PR, and generate package** | The Microsoft Sentinel engineering staff reviews your solution and provides feedback. After you address all technical feedback, the engineering staff merges the pull request into the main branch and generates the final package that you submit with your offer. For more information, see [Develop SIEM solutions](develop-siem-solutions-overview). |
+1. Ask **XDR Solution Manager** to inventory the selected content, verify dependencies, and [build a V3.1 candidate](develop-siem-solutions-overview#package-your-solution). Use the equivalent manual commands there if you don't use an agent.
+2. [Run the official checks](develop-siem-solutions-overview#run-local-validations) against that candidate without rebuilding it.
+3. Use [Qualification](develop-siem-solutions-overview#choose-authoring-or-qualification) to verify installation and behavior in an explicitly approved nonproduction target. If you have only offline results, identify the live checks that didn't run.
+4. Open a PR in Azure-Sentinel with [sanitized review evidence](develop-siem-solutions-overview#prepare-qualification-evidence-for-your-pull-request). Address CI and reviewer findings. If the candidate changes, update the affected evidence before merge.
 
 ## Publish
 
-Once your solution is built, tested, and certified, you can publish it to the Azure Commercial Marketplace. This section provides guidance on how to publish your solution.
+After the PR is approved and merged, use the reviewed release package for Marketplace submission.
 
 | Step | Description |
 | --- | --- |
-| **Create an offer** | Once you have a solution package, you're ready to create an offer in the Security Store or Marketplace.  For more information, see:[Publish Solutions to Microsoft Sentinel](/en-us/azure/sentinel/publish-sentinel-solutions) |
+| **Complete the offer** | Open the draft offer in Partner Center, confirm its plan and version, and upload the release package. See [Publish SIEM solutions to Microsoft Sentinel](publish-sentinel-solutions). |
 | **Test Offer Preview** | We create a version of your offer that is accessible only to the preview audience you specified. Creating a preview offer ensures that specific audiences test your solution before your solution is broadly shared with all customers. We recommend keeping your solution in preview for at least four weeks to gather feedback from customers and address any issues that arise.  For more information, see:[Microsoft Sentinel Solution Lifecycle in Partner Center](sentinel-solutions-post-publish-tracking) |
 | **Fix certification issues** | Offers submitted to the commercial marketplace must be certified before being published. If your offer fails any of the checks or if you aren't eligible to submit an offer of that type, a certification failure report is sent to your email address. The errors also show up within Action Center in Partner Center. For more information, see [Certification issues](sentinel-solutions-post-publish-tracking#certification). After the issues are fixed, you can resubmit the offer for certification. This triggers the review process again and once the offer passes certification. Your solution is published to the marketplace and available for customers in Microsoft Sentinel content hub within two working days. |
 | **Make the offer broadly available** | Ensure that you validate all aspects of your solution in the test offer preview phase before you make the offer live.For more information, see:[Publisher approval](sentinel-solutions-post-publish-tracking#publisher-approval) |

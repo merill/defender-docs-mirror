@@ -44,6 +44,10 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/defender-docs/
 
 # Package a SIEM solution for Microsoft Sentinel
 
+Important
+
+The V3 instructions below are for legacy Sentinel-only packages. For the maintained V3.1 workflow, including Defender XDR content, see [Package your solution](develop-siem-solutions-overview#package-your-solution) and [Test your package](develop-siem-solutions-overview#test-your-package). Don't use legacy V3 to package custom detections.
+
 After you've developed and tested your Microsoft Sentinel solution components, packaging is the next critical step in the solution lifecycle. The packaging tool consolidates all your solution content—data connectors, parsers, workbooks, analytic rules, hunting queries, Azure Logic apps custom connectors, and playbooks—into a standardized format for deployment. This automated packaging process generates the necessary ARM templates and configuration files, validates the package structure, and prepares your solution artifact for submission to Partner Center. Packaging ensures your solution is properly formatted, complete, and ready for customers to deploy into their Sentinel environments.
 
 ## Package your solution

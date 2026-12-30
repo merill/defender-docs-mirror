@@ -14,12 +14,12 @@ feedback_system: Standard
 feedback_product_url: https://techcommunity.microsoft.com/t5/microsoft-365-defender/bd-p/MicrosoftThreatProtection
 ms.service: defender-xdr
 ms.localizationpriority: medium
-ms.date: 2026-12-27T00:00:00Z
+ms.date: 2026-12-29T00:00:00Z
 ms.collection:
 - M365-security-compliance
 - tier1
 ms.topic: whats-new
-ms.custom: msecd-doc-authoring-1023
+ms.custom: msecd-doc-authoring-1034
 ai-usage: ai-assisted
 document_id: 551f70f0-8d02-5eec-751d-e03a7fc533d0
 document_version_independent_id: 551f70f0-8d02-5eec-751d-e03a7fc533d0
@@ -54,6 +54,8 @@ You can also get product updates and important notifications through the [messag
 
 ## December 2026
 
+- (Preview) **Automatic attack disruption for compromised application identities**: Microsoft Defender XDR can now [disable a compromised application's service principal](automatic-attack-disruption#app-compromise) in Microsoft Entra ID to disrupt attacks that use an agentic offensive framework (AOF).
+- (Preview) **Server isolation during AOF attacks**: Automatic attack disruption normally isolates only end-user workstations. If Defender determines that a compromise involves an AOF, it might also [isolate servers](configure-attack-disruption#automatic-device-isolation-prerequisites-and-safeguards-preview) to stop the attacker's progress.
 - (Preview) The new [SOCHealth](advanced-hunting-sochealth-table) table in advanced hunting brings health records from supported Microsoft Defender workloads into one place. The first supported workload is automation: actions and playbooks that run in Microsoft Defender, including what ran, whether it succeeded, and why it failed. Use it to find failed automation, actions waiting for approval, and failing integrations. For more information, see [Monitor SOCHealth in the Microsoft Defender portal](sochealth-overview).
 - (Preview) The [DisruptionAndResponseEvents](advanced-hunting-disruptionandresponseevents-table) table in advanced hunting now records the outcome of each automatic attack disruption action request (succeeded, failed or skipped) and links it to the alert that triggered the action. New columns include `AlertId` and `FailureReason`.
 

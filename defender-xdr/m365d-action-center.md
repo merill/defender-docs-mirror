@@ -127,14 +127,16 @@ The Action center includes an **Action source** column that tells you where each
 
 | Action source value | Description |
 | --- | --- |
-| **Manual device action** | A manual action taken on a device. Examples include [device isolation](/en-us/defender-endpoint/respond-machine-alerts#isolate-devices-from-the-network) or [file quarantine](/en-us/defender-endpoint/respond-file-alerts#stop-and-quarantine-files). |
-| **Manual email action** | A manual action taken on email. An example includes soft-deleting email messages or [remediating an email message](/en-us/defender-office-365/remediate-malicious-email-delivered-office-365). |
+| **Advanced hunting action** | Actions taken on devices or email with [advanced hunting](advanced-hunting-overview). |
+| **Attack disruption** | Actions taken by [automatic attack disruption](automatic-attack-disruption). Examples include user containment and device isolation. |
 | **Automated device action** | An automated action taken on an entity, such as a file or process. Examples of automated actions include sending a file to quarantine, stopping a process, and removing a registry key. (See [Remediation actions in Microsoft Defender for Endpoint](/en-us/defender-endpoint/manage-auto-investigation#remediation-actions).) |
 | **Automated email action** | An automated action taken on email content, such as an email message, attachment, or URL. Examples of automated actions include soft-deleting email messages, blocking URLs, and turning off external mail forwarding. (See [Remediation actions in Microsoft Defender for Office 365](/en-us/defender-office-365/air-remediation-actions).) |
-| **Advanced hunting action** | Actions taken on devices or email with [advanced hunting](advanced-hunting-overview). |
 | **Explorer action** | Actions taken on email content with [Explorer](/en-us/defender-office-365/threat-explorer-real-time-detections-about). |
-| **Manual live response action** | Actions taken on a device with [live response](/en-us/defender-endpoint/live-response). Examples include deleting a file, stopping a process, and removing a scheduled task. |
 | **Live response action** | Actions taken on a device with [Microsoft Defender for Endpoint APIs](/en-us/defender-endpoint/api/management-apis#microsoft-defender-for-endpoint-apis). Examples of actions include isolating a device, running an antivirus scan, and getting information about a file. |
+| **Manual device action** | A manual action taken on a device. Examples include [device isolation](/en-us/defender-endpoint/respond-machine-alerts#isolate-devices-from-the-network) or [file quarantine](/en-us/defender-endpoint/respond-file-alerts#stop-and-quarantine-files). |
+| **Manual email action** | A manual action taken on email. An example includes soft-deleting email messages or [remediating an email message](/en-us/defender-office-365/remediate-malicious-email-delivered-office-365). |
+| **Manual live response action** | Actions taken on a device with [live response](/en-us/defender-endpoint/live-response). Examples include deleting a file, stopping a process, and removing a scheduled task. |
+| **Portal** | A manual action taken in the Microsoft Defender portal, such as stopping device isolation. |
 
 ## Required permissions for Action center tasks
 

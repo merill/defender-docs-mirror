@@ -16,7 +16,7 @@ ms.topic: whats-new
 ms.service: defender-endpoint
 ms.reviewer: moeghasemi, ericlaw, ryaoff, noamhadash
 ms.localizationpriority: medium
-ms.date: 2026-12-04T00:00:00Z
+ms.date: 2026-12-30T00:00:00Z
 ai-usage: ai-assisted
 document_id: a82695da-2a19-ab7b-fd85-324ba1ae897f
 document_version_independent_id: a82695da-2a19-ab7b-fd85-324ba1ae897f
@@ -53,6 +53,7 @@ This table includes supported releases for all supported platforms in the past s
 | Android | 1.0.9603.0104 | Dec 2026 | - Build: 1.0.9603.0104- Release: Dec 9, 2026 | Release details and updates |
 | macOS | 101.26102.0009 | December 2026 | - Release version: 20.126102.9.0- Engine version: 1.1.26100.9000- Signature version: 1.463.291.0 | Release details and updates |
 | Linux | 101.26102.0001 | December 2026 | - Release version: 30.126102.0001.0- Engine version: 1.1.26100.2000- Signature version: 1.461.37.0 | Release details and updates |
+| Windows | 10.8845 | November 2026 | OS-decoupled EDR sensor update - applicable Windows package | Release KBs and updates |
 | iOS | 1.1.83250101 | Nov 2026 | - Build: 1.1.83250101- Release: Nov 30, 2026 | Release details and updates |
 | Android | 1.0.9511.0102 | Nov 2026 | - Build: 1.0.9511.0102- Release: Nov 13, 2026 | Release details and updates |
 | iOS | 1.1.83150101 | Nov 2026 | - Build: 1.1.83150101- Release: Nov 18, 2026 | Release details and updates |
@@ -68,6 +69,7 @@ This table includes supported releases for all supported platforms in the past s
 | macOS | 101.26082.0012 | October 2026 | - Release version: 20.126082.12.0- Engine version: 1.1.26100.3000- Signature version: 1.461.61.0 | Release details and updates |
 | Linux | 101.26091.0003 | October 2026 | - Release version: 30.126091.0003.0- Engine version: 1.1.26090.3000- Signature version: 1.461.35.0 | Release details and updates |
 | Windows Antivirus | Platform 4.18.26090.9 / Engine 1.1.26090.9 | September 2026 | - Platform: 4.18.26090.9- Engine: 1.1.26090.9- Security intelligence: 1.461.1.0 | Release details and updates |
+| Windows | 10.8839 | September 2026 | OS-decoupled EDR sensor update - applicable Windows package | Release KBs and updates |
 | Windows Antivirus | Platform 4.18.26080.4 / Engine 1.1.26080.3 | August 2026 | - Platform: 4.18.26080.4- Engine: 1.1.26080.3- Security intelligence: 1.159.11.0 | Release details and updates |
 | Android | 1.0.9330.0101 | Sep 2026 | - Build: 1.0.9330.0101- Release: Sep 30, 2026 | Release details and updates |
 | iOS | 1.1.81160103 | Sep 2026 | - Build: 1.1.81160103- Release: Sep 24, 2026 | Release details and updates |
@@ -80,6 +82,7 @@ This table includes supported releases for all supported platforms in the past s
 | iOS | 1.1.80270104 | Sep 2026 | - Build: 1.1.80270104- Release: Sep 7, 2026 | Release details and updates |
 | Linux | 101.26072.0004 | September 2026 | - Release version: 30.126072.0004.0- Engine version: 1.1.26070.5001- Signature version: 1.459.28.0 | Release details and updates |
 | Android | 1.0.9228.0101 | Aug 2026 | - Build: 1.0.9228.0101- Release: Aug 31, 2026 | Release details and updates |
+| Windows | 10.8837 | August 2026 | OS-decoupled version: 10.8838. See release details for applicable Windows versions. | Release KBs and updates |
 | Windows Antivirus | Platform 4.18.26080.3 / Engine 1.1.26080.3 | August 2026 | - Platform: 4.18.26080.3- Engine: 1.1.26080.3- Security intelligence: 1.159.11.0 | Release details and updates |
 | Android | 1.0.9212.0102 | Aug 2026 | - Build: 1.0.9212.0102- Release: Aug 20, 2026 | Release details and updates |
 | iOS | 1.1.80120102 | Aug 2026 | - Build: 1.1.80120102- Release: Aug 20, 2026 | Release details and updates |
@@ -103,6 +106,7 @@ This table includes supported releases for all supported platforms in the past s
 | Android | 1.0.9003.0101 | June 2026 | - Build: 1.0.9003.0101- Release: June 8, 2026 | Release details and updates |
 | iOS | 1.1.77280101 | June 2026 | - Build: 1.1.77280101- Release: June 1, 2026 | Release details and updates |
 | iOS | 1.1.77130101 | May 2026 | - Build: 1.1.77130101- Release: May 15, 2026 | Release details and updates |
+| Windows | 10.8830 | May 2026 | OS-decoupled version: 10.8831. See release details for applicable Windows versions. | Release KBs and updates |
 | Android | 1.0.8913.0101 | May 2026 | - Build: 1.0.8913.0101- Released: May 18, 2026 | Release details and updates |
 | Windows Antivirus | Platform 4.18.26050.15 / Engine 1.1.26050.11 | May 2026 | - Platform: 4.18.26050.15- Engine: 1.1.26050.11- Security intelligence: 1.453.4.0 | Release details and updates |
 | Linux | 101.26032.0000 | April 2026 | - Release version: 30.126032.0000.0- Engine version: 1.1.26010.1004- Signature version: 1.445.617.0 | Release details and updates |
@@ -166,6 +170,106 @@ This section covers Microsoft Defender for Endpoint EDR `MsSense.exe` versions. 
 - [Windows Server 2022 updates](https://support.microsoft.com/servicing/os/windows-server/2021/07/windows-server-2022-update-history)
 - [Windows Server 2019 updates](https://support.microsoft.com/servicing/os/windows-10/2020/11/windows-10-and-windows-server-2019-update-history)
 - [Windows Server 2025 updates](https://support.microsoft.com/servicing/os/windows-server/2024/10/windows-server-2025-update-history)
+
+### Windows | November 2026 | Platform: 10.8845
+
+#### Release details
+
+| OS | KB |
+| --- | --- |
+| OS-decoupled EDR sensor update - applicable Windows package | [KB5005292](https://support.microsoft.com/help/5005292) |
+
+#### Enhancements and features
+
+| Feature area | Update summary |
+| --- | --- |
+| Data Loss Prevention (DLP) | Improved in-memory classification performance for browser paste and AI-agent interactions. |
+| Data Loss Prevention (DLP) | Expanded large-file classification coverage from 64 MB to 256 MB through background processing. |
+| Data Loss Prevention (DLP) | Expanded optical character recognition (OCR) and document parsing coverage, including improved support on Arm64 devices. |
+| Endpoint detection and response | Expanded evidence collection for endpoint investigations. |
+| Custom data collection | Expanded filtering options for file-creation events, including process, account, and remote-session context. |
+| Sensor configuration | Added partial support for environment variables in exclusion paths. |
+| General | Improved sensor health monitoring, CPU-utilization measurement accuracy on devices with large processor-group configurations, and antivirus-state collection resilience during transient communication failures. |
+| Onboarding | Fixed an issue that could prevent onboarding when required policy settings were not yet present. |
+| Sensor reliability | Fixed an issue that could cause excessive memory consumption during registry collection with wildcard patterns. |
+
+### Windows | September 2026 | Platform: 10.8839
+
+#### Release details
+
+| OS | KB |
+| --- | --- |
+| OS-decoupled EDR sensor update - applicable Windows package | [KB5005292](https://support.microsoft.com/help/5005292) |
+
+#### Enhancements and features
+
+| Feature area | Update summary |
+| --- | --- |
+| Task Manager | Updated Task Manager names, executable descriptions, and icons for supported Defender processes. Supported DLP worker processes appear as Microsoft Purview Data Loss Prevention. Availability depends on feature settings, Windows version and architecture, platform components, and Task Manager support. |
+| Deployment policy | Added support for coordinating feature enablement with the configured Microsoft Defender deployment channel. Individual features remain subject to policy settings and device capabilities. |
+| Support diagnostics | Where supported, remote support-log collection reports progress, completion, and errors. |
+| Sensor updates | Expanded eligibility for sensor updates while retaining onboarding and minimum Windows version checks. Improved diagnostics when an update is blocked. |
+| Sensor updates and reliability | Fixed issues with renamed update installers and Defender process startup on older Windows versions. Improved shutdown reliability. |
+| Support diagnostics | Fixed support-log collection issues on Windows Server 2012 R2 and older systems. |
+| Branding and localization | Improved branding compatibility and use of English when translations are missing or out of date. |
+
+### Windows | August 2026 | Platform: 10.8837
+
+#### Release details
+
+| OS | KB |
+| --- | --- |
+| Windows 11 26H1 | [KB5120996](https://support.microsoft.com/help/5120996) - August 27, 2026 |
+| Windows 11 24H2 / 25H2 | [KB5120998](https://support.microsoft.com/help/5120998) - August 27, 2026 |
+| Windows 11 23H2 | [KB5122880](https://support.microsoft.com/help/5122880) - September 8, 2026 |
+| Windows Server 2022 | [KB5122882](https://support.microsoft.com/help/5122882) - September 8, 2026 |
+| Windows Server 2025 | [KB5122871](https://support.microsoft.com/help/5122871) - September 8, 2026 |
+| Windows 10 1809 LTSC / Windows Server 2019 | [KB5122876](https://support.microsoft.com/help/5122876) - September 8, 2026 |
+| Windows 10 22H2 / applicable 21H2 LTSC editions | [KB5122878](https://support.microsoft.com/help/5122878) - September 8, 2026 |
+| OS-decoupled EDR sensor update - version 10.8838, applicable Windows package | [KB5005292](https://support.microsoft.com/help/5005292) |
+
+#### Enhancements and features
+
+| Feature area | Update summary |
+| --- | --- |
+| Data Loss Prevention (DLP) | Improved image text extraction, classification processing, and cold data scan performance. Reduced memory consumption in DLP components. |
+| Live response | Improved command-status reporting to provide more detail about execution steps. |
+| Vulnerability management | Expanded inventory coverage for JSON-based manifests and improved collection of development libraries from large manifest files. |
+| Device discovery | Expanded network-device discovery coverage and reduced scanning time for unreachable devices. |
+| General | Reduced memory consumption in network inspection components and improved sensor reliability. |
+| Sensor reliability | Fixed an issue that could cause excessive disk usage by sensor telemetry storage. |
+| Live response | Improved process-dump collection reliability with size checks and timeouts to prevent processes from remaining suspended indefinitely. |
+| Custom data collection | Fixed an issue affecting file-open event collection. |
+| Identity | Fixed proxy-related errors and improved collection of Windows events from channels with lowercase names. |
+| Vulnerability management | Corrected inventory reporting cadence to improve data freshness. |
+
+### Windows | May 2026 | Platform: 10.8830
+
+#### Release details
+
+| OS | KB |
+| --- | --- |
+| Windows 11 26H1 | [KB5095051](https://support.microsoft.com/help/5095051) - June 9, 2026 |
+| Windows 11 24H2 / 25H2 | [KB5089573](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/05/may-26-2026-kb5089573-os-builds-26200-8524-and-26100-8524-preview) - May 26, 2026 |
+| Windows 11 23H2 | [KB5099414](https://support.microsoft.com/help/5099414) - July 14, 2026 |
+| Windows Server 2022 | [KB5099540](https://support.microsoft.com/help/5099540) - July 14, 2026 |
+| Windows 10 22H2 / applicable 21H2 LTSC editions | [KB5099539](https://support.microsoft.com/help/5099539) - July 14, 2026 |
+| Windows 10 1809 LTSC / Windows Server 2019 | [KB5099538](https://support.microsoft.com/help/5099538) - July 14, 2026 |
+| Windows Server 2025 | [KB5099536](https://support.microsoft.com/help/5099536) - July 14, 2026 |
+| OS-decoupled EDR sensor update - version 10.8831, applicable Windows package | [KB5005292](https://support.microsoft.com/help/5005292) |
+
+#### Enhancements and features
+
+| Feature area | Update summary |
+| --- | --- |
+| Data Loss Prevention (DLP) | Improved classification performance by reusing cold data scan results during on-demand classification. Improved archive processing. |
+| Live response | Added support for encrypted process-dump uploads and improved error reporting for response actions. |
+| Custom data collection | Expanded configuration support for registry monitoring and file-open event collection. |
+| Vulnerability management | Expanded software inventory coverage and improved responsiveness to file-system changes. |
+| Identity | Improved data collection, auditing, and entity synchronization for Microsoft Entra Connect, Active Directory Certificate Services, and Active Directory Federation Services integrations. |
+| Device discovery | Expanded network-device discovery coverage. |
+| Response actions | Improved reporting of the final remediation state. |
+| General | Bug fixes and stability improvements. |
 
 ### Windows | February 2026 | Platform: 10.8821
 
